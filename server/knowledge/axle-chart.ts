@@ -1,5 +1,5 @@
 import { isWheelTable, wheelTableReference } from './wheel-table';
-import { archiveModelKey, manualNumbersIn, queryWithoutIdentity } from './scope';
+import { archiveModelKey, manualNumbersIn, queryWithoutIdentity, type ResolvedScope } from './scope';
 import type { KnowledgeChunk } from './types';
 
 // A tyre's load index is not a whole-axle reading. Keep these two tables
@@ -7,7 +7,23 @@ import type { KnowledgeChunk } from './types';
 // Some historical tables identify a column by load index alone.
 // Other books have an explicit speed grade. Never guess a missing grade,
 // copy one from a nearby column, or infer a serial range from the model.
+const chineseIndex = ['OMAL213153', 'OMAL213189', 'OMETN78802', 'OMRE321411'];
+const chineseGraded = [
+  'OMRE299306', 'OMRE558745', 'OMRE583535', 'OMRE589198', 'OMRE589322', 'OMRE591484',
+  'OMRE592054', 'OMRE592208', 'OMRE593243', 'OMRE594847',
+];
+const chineseBooks = new Set([...chineseIndex, ...chineseGraded]);
+const chinaMarket = new Set(['OMRE593243', 'OMRE594847']);
+
+// Chinese-language export editions are not China-market manuals. Also
+// reject an explicitly different language even when the book number fits.
+export function axleMarketConflict(code: string | undefined, scope: ResolvedScope) {
+  if (!code || !chineseBooks.has(code)) return scope.nonEnglishManual;
+  return chinaMarket.has(code) ? scope.incompatibleChinaEdition : scope.incompatibleDtcExport;
+}
+
 const indexColumns = new Set([
+  ...chineseIndex,
   'OMAL211531', 'OMAL212500', 'OMAL212524', 'OMAL212532', 'OMAL213126', 'OMAL213150',
   'OMAL213158', 'OMAL213162', 'OMAL213186', 'OMAL213190', 'OMAL216252', 'OMAL216276',
   'OMAL217682', 'OMAL218252', 'OMAL219392', 'OMAL219396', 'OMAL222827', 'OMAL222851',
@@ -15,10 +31,12 @@ const indexColumns = new Set([
   'OMRE346563', 'OMRE558762', 'OMRE560402', 'OMRE564172',
 ]);
 const gradedColumns = new Set([
+  ...chineseGraded,
   'OMAR276030', 'OMAR276055', 'OMAR287583', 'OMAR287586', 'OMAR287594', 'OMRE299303',
   'OMRE314023', 'OMRE314063', 'OMRE325992', 'OMRE335713', 'OMRE573317',
 ]);
 const boundedSeries = new Set([
+  ...chineseGraded, 'OMRE321411',
   'OMAR276055', 'OMAR287583', 'OMAR287586', 'OMAR287594', 'OMRE299303', 'OMRE314023',
   'OMRE314063', 'OMRE317037', 'OMRE317087', 'OMRE325992', 'OMRE335713', 'OMRE346473',
   'OMRE558762', 'OMRE564172', 'OMRE573317',
@@ -34,7 +52,8 @@ export const listedAxleModels = new Set([
   '7730', '7830', '7930', '8130', '8225R', '8230',
   '8235R', '8245R', '8260R', '8270R', '8285R', '8295R',
   '8310R', '8320R', '8330', '8335R', '8345R', '8360R',
-  '8430', '8530',
+  '8430', '8530', '8370R', '8400R', '7210R', '7250R', '7270R', '7290R', '7310R',
+  '7M2204', '8R2304', '8R2704', '8R3004',
 ]);
 export function printedAxleBook(code = '') {
   return indexColumns.has(code) || gradedColumns.has(code);
@@ -103,7 +122,7 @@ export function readAxleFields(text: string): AxleFields | undefined {
   const load = take(/(?:最大|最高)(?:允许|额定)?(?:载荷|承载量|承重|负荷)|(?:最多|最大)(?:能)?(?:承载|承受|承重|载重|承多少|扛|载)/);
   const pressure = take(/(?:基准|基础)?(?:胎压|(?:轮胎的?)?充气压力|轮胎的?压力)/);
   // Any extra unit, number, qualifier or second topic blocks a numeric answer.
-  q = q.replace(/北美版|欧洲版|欧版|英文出口版|出口版|英文版?|美版|随车|随机|原车|操作手册|使用说明书|说明书|手册|拖拉机|这台车?|我的|我想|我这|帮我|麻烦|请问|请查|看一下|查一下|看看|核对|查表|原表|表里|表上|表中|表列|胎侧|实测|称重|称了|装的|安装|装了|配置|轮胎|标的|写的|标注|规格|型号|胎号|标记|读数|对应|数值|应该|是|为|的|查|多少|几公斤|几千克|公斤|千克|多重|多大|呢|啊|呀|嘛|[\s,。?!、:()]/g, '');
+  q = q.replace(/简体中文出口版|中文出口版|简体中文版|中文版|中国版|国行|北美版|欧洲版|欧版|英文出口版|出口版|英文版?|美版|随车|随机|原车|操作手册|使用说明书|说明书|手册|拖拉机|这台车?|我的|我想|我这|帮我|麻烦|请问|请查|看一下|查一下|看看|核对|查表|原表|表里|表上|表中|表列|胎侧|实测|称重|称了|装的|安装|装了|配置|轮胎|标的|写的|标注|规格|型号|胎号|标记|读数|对应|数值|应该|是|为|的|查|多少|几公斤|几千克|公斤|千克|多重|多大|呢|啊|呀|嘛|[\s,。?!、:()]/g, '');
   if (q || each && !load || load && (!each || pressure || tyre || speed || kg || group) ||
       rating && !load) return;
   return { type: load ? 'load' : pressure ? 'pressure' : undefined, side: side?.[1] ?? side?.[2],
@@ -159,15 +178,27 @@ export function axleReference(row: KnowledgeChunk, model?: string) {
   const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, minimumMachineSerial: lo, maximumMachineSerial: hi } = row;
   if (!entryId || !isAxleEntry(row) || !model || !manual || !issue || !locator) return;
   const singlePage = printedCell.test(entryId);
+  const chinese = chineseBooks.has(manual);
+  const china = chinaMarket.has(manual);
+  const china8R = manual === 'OMRE593243' && issue === 'A3';
+  // In this manual a general pressure cell and the Trelleborg exception
+  // can be on separate pages. Keep both in the evidence and citation.
+  const regularLocator = /^PDF物理第[1-9]\d*页，印刷第\d+[AC]?-\d+页$/.test(locator);
+  const withCaution = china8R && /^PDF物理第[1-9]\d*、(?:171页，印刷第80C-\d+、80C-5|187页，印刷第80C-\d+、80C-21)页$/.test(locator)
+    && row.text.includes('Trelleborg');
   if (!lo && (!singlePage || axleNeedsSerial(manual)) || singlePage && (!printedAxleBook(manual) ||
-      Boolean(lo) !== axleNeedsSerial(manual) || !/^PDF物理第[1-9]\d*页，印刷第\d+-\d+页$/.test(locator))) return;
+      Boolean(lo) !== axleNeedsSerial(manual) || !regularLocator && !withCaution)) return;
+  if (chinese && (row.requiredMarket !== (china ? 'CN' : 'EXPORT') ||
+      !china && !row.version?.includes('简体中文出口版'))) return;
   const name = row.models?.find(item => archiveModelKey(item) === archiveModelKey(model));
-  const market = row.requiredMarket === 'EXPORT' ? '英文出口版' : row.requiredMarket === 'EU' ? '欧洲版' :
+  const market = china ? '中国版' : chinese ? '简体中文出口版' :
+    row.requiredMarket === 'EXPORT' ? '英文出口版' : row.requiredMarket === 'EU' ? '欧洲版' :
     row.requiredMarket === 'NA' ? '北美版' : undefined;
   const range = hi ? lo + ' 至 ' + hi : lo + ' 起';
   const identity = '随车' + market + ' ' + manual + ' ' + issue + (lo ? '，整机序列号 ' + range : '') + '。';
   const boundary = row.scopeBoundary?.split('\n').find(line => line.startsWith('限约翰迪尔 ') && line.includes(identity));
-  const expected = singlePage && manual === 'OMRE314063' && issue === 'D1' && market === '欧洲版'
+  const expected = china8R ? 'SRC-JD-8R-CN-OMRE593243-A3' :
+    singlePage && manual === 'OMRE314063' && issue === 'D1' && market === '欧洲版'
     ? 'SRC-JD-8R-OMRE314063-D1-EU-FACTORY-PDF' : 'SRC-JD-' + manual + '-' + issue + '-' + row.requiredMarket;
   if (!name || !market || !boundary || row.sourceId !== expected) return;
   const conditions = '约翰迪尔 ' + name + '，' + identity + boundary.split(identity)[1];

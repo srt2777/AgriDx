@@ -33,7 +33,9 @@ function response(step: ClusterField | undefined, label: string, message: string
 // context checks. Reparse user text, never a number from a previous answer.
 export function clusterInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext, model: string) {
   const vehicle = model.replace(/\s+/g, '');
-  const cab = /^6MH?\d{2,3}$/.test(vehicle);
+  // A 6xxxM serial family can be covered by both a cab manual and
+  // an open station manual. Resolve it from the supplied book each turn.
+  const cabModel = /^6(?:(?:MH?|R)\d{2,3}|155MH)$/.test(vehicle);
   const label = model + ' 轮距图组';
   let start = history.length - 1;
   while (start >= 2 && history.length - start < 17 &&
@@ -41,13 +43,14 @@ export function clusterInquiry(history: readonly DiagnosticHistoryMessage[], sco
       history[start - 2].role === 'user') start -= 2;
   if (start < 0 || history[start].role !== 'user') return;
   let text = history[start].content;
-  if (!clusterHint.test(text) || !/轮距/.test(text) || !cab && !/^6\d{3}M$/.test(model)) return;
+  if (!clusterHint.test(text) || !/轮距/.test(text) || !cabModel && !/^6\d{3}M$/.test(model)) return;
   for (let i = start; i < history.length; i += 2) {
     const info = clusterFields(text);
     if (!info) return;
     const stated = resolveScope(text, scope);
     const edition = info.book && cabRimEdition(info.book);
-    if (info.book && cab !== !!edition) return;
+    if (info.book && cabModel && !edition) return;
+    const cab = cabModel || !!edition;
     if (cab && info.book && edition) {
       const spec = cabRimModel(info.book, model);
       if (!spec || info.frame && !spec.frame.toLowerCase().startsWith(info.frame) ||
@@ -73,7 +76,7 @@ export function clusterInquiry(history: readonly DiagnosticHistoryMessage[], sco
     }
     if (i === history.length - 1) {
       const answer = response(step, label, '先核对原表条件，避免把其他装配位置的数值套过来。');
-      if (step === 'axle' && info.frame?.startsWith('mr')) {
+      if (step === 'axle' && (info.frame?.startsWith('mr') || info.frame === 'mw' && info.book?.startsWith('OMAL234'))) {
         answer.reply.questions = [{ ...prompts.axle,
           options: ['三段式前桥版本 2', '法兰后桥分布圆 275 mm', '法兰后桥分布圆 335 mm', '不清楚'] }];
       }
@@ -103,28 +106,33 @@ export function standaloneCluster(text: string, scope: RetrievalContext):
     { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined } | undefined {
   const t = text.normalize('NFKC');
   if (!clusterHint.test(t) || !/轮距/.test(t) || !/轮辋|轮圈|钢圈/.test(t) ||
-      !/图组|图号|零件号|\bAL\d{6}\b/i.test(t) || !/车架|OMAL(?:23287[03]|243\d{3})/i.test(t)) return;
+      !/图组|图号|零件号|\bAL\d{6}\b/i.test(t) || !/车架|OMAL(?:23287[03]|(?:229|234|243)\d{3})/i.test(t)) return;
   const unrelated = withoutClusterNote(t).replace(
-    /随车|说明书|原表|操作|手册|欧洲|出口|北美|英文|版本|版次|印次|标准|三段式|法兰|螺栓|分布圆|节圆|直径|轴径|前|后|轮辋|轮圈|钢圈|车架|车桥|车轴|轮胎|零件|件号|图组|图号|位置|第|个|列|多少|什么|多大|多宽|怎么查|查看|读数|数值|查表|查一下|约翰迪尔|迪尔|小厂|拖拉机|自制|拼装|改装|无驾驶室|没有驾驶室|不带驾驶室|驾驶室|驾驶台|封闭式|开放式|年款|毫米|[带有非孔式桥胎款轮号位距组表版的为是]|[0-9a-z\s.,。、:?!/()×-]/gi, '');
+    /随车|说明书|原表|操作|手册|欧洲|出口|北美|英文|版本|版次|印次|标准|三段式|法兰|螺栓|分布圆|节圆|直径|轴径|前|后|轮辋|轮圈|钢圈|车架|车桥|车轴|轮胎|零件|件号|图组|图号|位置|第|个|列|多少|什么|多大|多宽|怎么查|查看|读数|数值|查表|查一下|约翰迪尔|迪尔|拖拉机|(?:小厂|自制|拼装|改装)(?:车|机)?|手搓(?:车|机|的)?|无驾驶室|没有驾驶室|不带驾驶室|驾驶室|驾驶台|封闭式|开放式|年款|毫米|[带有非孔式桥胎款轮号位距组表版的为是]|[0-9a-z\s.,。、:?!/()×-]/gi, '');
   if (unrelated || /\b(?!(?:issue|rim|cluster|pcd)\b)[a-z]{3,}\b/i.test(t)) return;
-  const fields = clusterFields(t);
   const local = (message: string) => response(undefined, '轮距查表', message);
-  const cab = /^6MH?\s*\d{2,3}$/i.test(scope.model ?? '');
-  if (cab && /开放式|改装|自制|拼装|小厂|无驾驶室|没有驾驶室|不带驾驶室/.test(t)) {
+  // Only a chart-only request reaches this point. A report of wheel
+  // damage or a request to change a fitting still goes to the safety router.
+  if (/改装|拼装|自制|小厂|手搓/.test(t)) {
+    return local('这张轮距表只适用于原厂配置。先核对车桥铭牌、轮辋零件号和胎侧规格。缺少匹配的装配图时，不能照搬同型号的位置和轮距。');
+  }
+  const fields = clusterFields(t);
+  const edition = fields?.book && cabRimEdition(fields.book);
+  const cab = !!edition || /^6(?:(?:MH?|R)\s*\d{2,3}|155MH)$/i.test(scope.model ?? '');
+  if (cab && /开放式|无驾驶室|没有驾驶室|不带驾驶室/.test(t)) {
     return local('这些表只覆盖原厂带驾驶室的车型。请先核对车辆配置，不能按同名车型直接套用。');
   }
-  if (!cab && /驾驶室|改装|自制|拼装|小厂/.test(t)) {
+  if (!cab && /驾驶室/.test(t)) {
     return local('这两册的表限原厂开放式驾驶台。请先核实实车的车架、车桥和轮辋资料，不能按相近车型套用。');
   }
   if (/(?:年款|MY\s*\d{2})/i.test(t)) return local('请先确认车辆在随车手册所列年款和配置范围内。');
   if (canonicalBrand(scope.brand) !== '约翰迪尔' || !cab && !/^6\d{3}M$/i.test(scope.model ?? '')) {
     return local('请核对铭牌品牌、完整机型和本机随车资料。不同车型即使用相同胎号，也可能对应不同轮距。');
   }
-  if (scope.model?.toUpperCase() === '6145M') {
+  if (!cab && scope.model?.toUpperCase() === '6145M') {
     return local('目前还不能确认这张表适用于 6145M。请按整机编号向经销商核实车架版本。');
   }
   const doc = resolveScope(text, scope);
-  const edition = fields?.book && cabRimEdition(fields.book);
   const expected = cab ? (edition && edition.issue) : fields?.book === 'OMAL232870' ? 'K5' : fields?.book === 'OMAL232873' ? 'J5' : undefined;
   if (fields) {
     if (!expected || fields.issue !== expected ||

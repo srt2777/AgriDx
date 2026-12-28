@@ -1,5 +1,6 @@
 import { axleInquiry } from '../server/diagnosis/axle-inquiry';
-import { axleBook, axleIndexKeys, axleReference, axleSubjects, isAxleEntry } from '../server/knowledge/axle-chart';
+import { axleMarketConflict, axleBook, axleIndexKeys, axleReference, axleSubjects, isAxleEntry } from '../server/knowledge/axle-chart';
+import { resolveScope } from '../server/knowledge/scope';
 import { changesMachine } from '../shared/machine-change';
 import { rimTreadSubjects, rimTreadLocator } from '../server/knowledge/rim-tread';
 import assert from 'node:assert/strict';
@@ -157,4 +158,47 @@ test('按原印胎号及桥型选择轮辋表，未写桥型与明确二段式�
   assert.equal([...rimTreadSubjects(r.replace('轮辋', '重型轮辋'))][0], '轮辋表型rrh2');
   assert.equal([...rimTreadSubjects(r.replace('轮辋', '普通轮辋'))][0], '轮辋表型rrn2');
   assert.equal(rimTreadSubjects(r.replace('轮辋', '普通重型轮辋')).size, 0);
+});
+
+test('中文表按实册区分出口机型和中国版，不能跨语言和版次套用', () => {
+  const books = [
+    ['OMRE593243', 'A3', '8R-2304', '中国版', '简体中文出口版'],
+    ['OMRE594847', 'G9', '7M-2204', '中国版', '北美版'],
+    ['OMRE589322', 'I7', '7210R', '简体中文出口版', '中国版'],
+    ['OMAL213153', 'L5', '6105M', '简体中文出口版', '英文出口版'],
+  ];
+  for (const [manual, issue, model, correct, other] of books) {
+    const where = (edition: string) => resolveScope('随车手册 ' + manual + ' ' + issue + ' ' + edition, { ...machine, model });
+    assert.ok(!axleMarketConflict(manual, where(correct)), manual);
+    assert.ok(axleMarketConflict(manual, where(other)), manual);
+    assert.ok(axleMarketConflict(manual, where('日文版')), manual);
+  }
+  const q = '随车手册 OMAL213153 L5 简体中文出口版，前轮第42组290/90R38单胎，载荷指数138，实测轴荷1814kg，原表基准胎压是多少？';
+  assert.equal(axleSubjects(q).size, 4);
+  assert.equal(axleSubjects(q.replace('OMAL213153 L5', 'OMRE589322 I7')).size, 0);
+  assert.equal(axleSubjects(q + ' 米其林专用胎呢？').size, 0);
+});
+
+test('8R 中国版查表须有整机号，同时引出品牌例外所在页，不能套用到 8R 230', () => {
+  const question = '随车手册 OMRE593243 A3 中国版，后轮第48组800/70R38单胎，载荷指数173，速度级别A8，实测轴荷4082kg，原表基准胎压是多少？';
+  const ask = (content: string) => axleInquiry([{ role: 'user', content }], { ...machine, model: '8R-2304' });
+  assert.match(ask(question)?.reply?.questions[0].text ?? '', /六位整机序列号/);
+  assert.ok(ask('整机序列号072001，' + question)?.question);
+  for (const other of ['英文出口版', '简体中文出口版']) {
+    const result = ask(question.replace('中国版', other));
+    assert.match(result?.reply?.understanding ?? '', /市场或语言不符/);
+    assert.doesNotMatch(result?.reply?.understanding ?? '', /kPa/);
+  }
+  const row = {
+    source: '8R', heading: '后轮和轮胎', text: '- 图表查值：胎压规格后800/70R38单胎。Trelleborg 轮胎另有提示。',
+    entryId: 'KB-JD-OMRE593243-A3-AXP-P185-001', sourceId: 'SRC-JD-8R-CN-OMRE593243-A3',
+    models: ['8R-2304'], requiredManualNumber: 'OMRE593243', requiredManualIssue: 'A3',
+    requiredMarket: 'CN' as const, minimumMachineSerial: '072001',
+    scopeBoundary: '限约翰迪尔 8R-2304，随车中国版 OMRE593243 A3，整机序列号 072001 起。限原表。',
+    locator: 'PDF物理第185、171页，印刷第80C-19、80C-5页',
+  };
+  assert.ok(axleReference(row, '8R-2304')?.citation.includes(row.locator));
+  assert.equal(axleReference(row, '8R 230'), undefined);
+  assert.equal(axleReference({ ...row, locator: row.locator.replace('171', '187') }, '8R-2304'), undefined);
+  assert.equal(axleReference({ ...row, requiredMarket: 'EXPORT' }, '8R-2304'), undefined);
 });

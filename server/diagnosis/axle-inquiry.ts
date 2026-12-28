@@ -1,7 +1,7 @@
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
 import { archiveModelKey, canonicalBrand, manualNumbersIn, resolveScope, type RetrievalContext } from '../knowledge/scope';
-import { axleBook, axleNeedsGrade, axleNeedsSerial, axleSubjects, listedAxleModels, readAxleFields } from '../knowledge/axle-chart';
+import { axleMarketConflict, axleBook, axleNeedsGrade, axleNeedsSerial, axleSubjects, listedAxleModels, readAxleFields } from '../knowledge/axle-chart';
 
 const prompts = {
   side: { text: '要查前轮还是后轮？', options: ['前轮', '后轮', '不清楚'] },
@@ -10,7 +10,7 @@ const prompts = {
   index: { text: '胎侧的载荷指数（LI）是多少？请抄下三位数和紧跟的速度符号。' },
   speed: { text: '载荷指数后面是哪个速度符号？请按胎侧标记填写。' },
   kg: { text: '这根车桥的实测轴荷是多少？请带上 kg 或公斤，不能用整车或单个车轮的重量代替。' },
-  book: { text: '随车英文手册封面是哪一版？请抄下市场、OM 开头的编号和 ISSUE 后的印次。' },
+  book: { text: '随车手册封面是哪一版？请抄下市场、OM 开头的编号和版本或 ISSUE 后的印次。' },
   serial: { text: '已有记录里的六位整机序列号是多少？请保留开头的零，不用发整张铭牌。' },
 } satisfies Record<string, DiagnosticReply['questions'][number]>;
 type Step = keyof typeof prompts;
@@ -41,7 +41,7 @@ function detail(key: Step, value: string, load: boolean) {
     if (hit) return '整机序列号' + hit[1];
   }
   if (key === 'book') {
-    const hit = /^(?:随车)?(?:手册)?(北美版|欧洲版|英文出口版)?[,]?(OM[A-Z]+\d{5,6})[,/-]?(?:ISSUE|印次|版次)?[:=]?([A-Z]\d{1,2})$/.exec(s);
+    const hit = /^(?:随车)?(?:手册)?(北美版|欧洲版|英文出口版|简体中文出口版|中文出口版|中国版)?[,]?(OM[A-Z]+\d{5,6})[,/-]?(?:ISSUE|印次|版次)?[:=]?([A-Z]\d{1,2})$/.exec(s);
     if (hit && axleBook.test(hit[2])) return '随车手册 ' + hit[2] + ' ' + hit[3] + '，' + (hit[1] ?? '');
   }
 }
@@ -85,9 +85,13 @@ export function axleInquiry(history: readonly DiagnosticHistoryMessage[], scope:
     if (!f?.type) return;
     const where = resolveScope(question, scope);
     const books = manualNumbersIn(question);
-    if (where.ambiguous || where.identityConflict || where.nonEnglishManual || where.models.length !== 1 ||
+    if (where.ambiguous || where.identityConflict || where.models.length !== 1 ||
         where.models[0] !== model || books.length > 1 || books.some(book => !axleBook.test(book)) ||
         (where.manualIssues?.length ?? 0) > 1) return;
+    if (axleMarketConflict(books[0], where)) {
+      if (i !== history.length - 1 || books.length !== 1) return;
+      return reply('手册 ' + books[0] + ' 与所填市场或语言不符。请核对封面上的市场、语种和印次，再按本车随车手册查胎压。');
+    }
     if (f.side === '前' && f.mount === '三联胎') {
       if (i !== history.length - 1) return;
       return reply('当前收录的三联胎表值只适用于后轮。请核对前后轮和同一侧轮胎数量，前轮不能套用后轮的表值。');

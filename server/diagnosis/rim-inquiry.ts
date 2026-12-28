@@ -77,7 +77,7 @@ function answer(step: Step, value: string, d: Details) {
 export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext):
     { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined } | undefined {
   const model = scope.model?.trim().toUpperCase();
-  if (model && /^6MH?\s*\d{2,3}$/.test(model)) {
+  if (model && /^6(?:(?:MH?|R)\s*\d{2,3}|155MH)$/.test(model)) {
     if (scope.faultCodes?.length || scope.engineModel || canonicalBrand(scope.brand) !== '约翰迪尔') return;
     return clusterInquiry(history, scope, model);
   }

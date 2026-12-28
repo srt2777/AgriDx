@@ -6,7 +6,7 @@ import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-se
 import { engineRequest, engineRows, isElectronicEngineRow, isEngineRow } from './engine-trouble';
 import { isWheelTable, wheelTableKeys, wheelTableSubjects } from './wheel-table';
 import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
-import { axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-chart';
+import { axleMarketConflict, axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-chart';
 /**
  * 本地轻量 RAG
  *
@@ -1386,7 +1386,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
           standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial)))) continue;
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
-    if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
+    // A fully specified, bare Chinese-language citation is also a request
+    // to read a row. Extra pressure, tyre or repair questions do not match
+    // this closed grammar. Edition, market and serial gates still apply.
+    const axleCitation = axle && requestedIds.size === 1 && scope.models.length === 1 &&
+      scope.manualNumbers?.length === 1 && /^(?:中国版|简体中文出口版)，/.test(query) && publicReference.test(query);
+    if (axle && ((!exactAxleCell && !standaloneById && !axleCitation) || !indexed.requiredSubjects || !scope.brand ||
+        scope.customBuild || axleMarketConflict(c.requiredManualNumber, scope) ||
         axleNeedsSerial(c.requiredManualNumber) !== Boolean(scope.machineSerial) ||
         !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
         c.requiredManualNumber !== scope.manualNumbers?.[0] || applicabilityFor(indexed) !== 'matched')) continue;

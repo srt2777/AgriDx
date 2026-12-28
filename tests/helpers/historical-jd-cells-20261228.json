@@ -1,0 +1,939 @@
+{
+  "baselineBlob": "48c028349595f122c7ef4ae45a578be572ecc2c4",
+  "reviewedBlob": "d57d39dc74d8e66746086a103d8d833f4d337899",
+  "marker": "SRC-JD-OMAL213153-L5-EXPORT",
+  "records": {
+    "SRC-JD-8R-CN-OMRE593243-A3": {
+      "reviewedSha256": "423ecf896de20596deaf281f3a6534ad5825bdb3a6056ed1389a4497f1ee3524",
+      "originalSha256": "f0569768f473474261934754258d8a6dc5ab19541b74738b12000f9158a6890e",
+      "changes": [
+        {
+          "line": 30,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"828fa914dcf715975cc0e3438daae011915193a1e77feabc73ff8c4adb1b68fc\",\n    \"bytes\": 592,\n"
+        },
+        {
+          "line": 49,
+          "reviewedLines": 37,
+          "original": "      \"374\": \"目视核对 故障排除—程序，变速箱，AutoClutch 接合过快或过慢、故障排除—程序，变速箱，换挡慢与转向困难、故障排除—程序，变速箱，换油后换挡异常、故障排除—程序，变速箱，显示的车轮速度不正确、故障排除—程序，变速箱，起动过快或过慢\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL226282-A0-EU": {
+      "reviewedSha256": "caec23127b7a8fa11462c44b6ce58f97ef95e72264abd49336d3a1761696ce14",
+      "originalSha256": "273ae57e04c7f8d626985a70e9c239691830b74c7f5f4bedcf36d3dbd96bcf7c",
+      "changes": [
+        {
+          "line": 33,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"b1afde5cb25a93d83ec5538363a29c742ed1677b42cc1601d0ff60a24e39ca27\",\n    \"bytes\": 18077,\n"
+        },
+        {
+          "line": 169,
+          "reviewedLines": 5,
+          "original": "      \"414\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL225902-L1-EU": {
+      "reviewedSha256": "31cc6deed5df7e5258bdddcc449b5cc2736d66fb7fc78846c79e0ef11b8ba385",
+      "originalSha256": "5cc5ed2a04a735dda02c7f8557399c3b26555e7caa47879aec2a074de1fcf27c",
+      "changes": [
+        {
+          "line": 29,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"6779d68c693658b53ea9c1b43ff4c4522ad77b96e9ef3eb4e7986887041168fa\",\n    \"bytes\": 35461,\n"
+        },
+        {
+          "line": 316,
+          "reviewedLines": 6,
+          "original": "      \"752\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL225926-L4-EU": {
+      "reviewedSha256": "752a884db569796e8aa3864020f42479a3766d57427d9dcd8c66361506753d1a",
+      "originalSha256": "4ee1c49b6937c974056a9530d4eb25a2585a3a64043aa4ab1b0813739d089e2a",
+      "changes": [
+        {
+          "line": 29,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"9225540bc833ee512ff6d093732718cb2f7bd1cf1b6986abc1a2a2fab519345f\",\n    \"bytes\": 26326,\n"
+        },
+        {
+          "line": 244,
+          "reviewedLines": 6,
+          "original": "      \"752\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL226005-A0-EU": {
+      "reviewedSha256": "dc4713c9a54d8557e9a379188ec572d381efe718be2258ccc582fbeea463956a",
+      "originalSha256": "a0ebc1fdd0350a81290f8db4e6e64917cfd5e62cb69278ff9ea25b2715b7c9f1",
+      "changes": [
+        {
+          "line": 31,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"532b23b9a6c318371cc33ea6d234529c03d95f670977632dbd9812623016bf95\",\n    \"bytes\": 28194,\n"
+        },
+        {
+          "line": 243,
+          "reviewedLines": 9,
+          "original": "      \"545\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL226029-A0-EU": {
+      "reviewedSha256": "9fd7d85451e29070dc9ed71b50f34768526bc0c569f76bae6e9ba11a0348a828",
+      "originalSha256": "7add81798fc9f77f1c54268803ba6ee8b2454e16268a956d9960f07355e84a8f",
+      "changes": [
+        {
+          "line": 35,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"9153d0da467e164e1c0e85e38cbc05920c94c38a4b2e6afde1156bd5a741e51c\",\n    \"bytes\": 35360,\n"
+        },
+        {
+          "line": 285,
+          "reviewedLines": 14,
+          "original": "      \"589\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL226045-I9-NA": {
+      "reviewedSha256": "fdaffb8b5ba3d9f6ae4ac78d4c62db0ec240331592b5b3ee558020d44cd5c03c",
+      "originalSha256": "fb478f0a2da3a9b61b4a6318ff66b7ddc2422e2ba054bb2938dd38c159fb6085",
+      "changes": [
+        {
+          "line": 29,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"57f3645f903dc55c7147ba2755b66430cc03237b711b951849e2e8ff93a1563d\",\n    \"bytes\": 22780,\n"
+        },
+        {
+          "line": 200,
+          "reviewedLines": 10,
+          "original": "      \"528\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL226049-A0-EU": {
+      "reviewedSha256": "01022f5ba7c60722afce0f318c2422a5f92a3fb639e6d01bb5a32c79ffd41739",
+      "originalSha256": "926dc453955f9bcc5d1a8d219f1c8214e13edc1afba388bae70a43d470045953",
+      "changes": [
+        {
+          "line": 27,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"e7f986b889e158dc27018772520878eadf286e56021fc26c96a3b79fb79520e2\",\n    \"bytes\": 19978,\n"
+        },
+        {
+          "line": 181,
+          "reviewedLines": 4,
+          "original": "      \"480\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL226089-I9-NA": {
+      "reviewedSha256": "f2a394a644682608a1ba4c348e8d2736166f2a6da90746d0227374bfe3e1fbfd",
+      "originalSha256": "11bf38860ae2c35218f33954bc07b50aec47eb65cb37ec78f3f244efa0f240a4",
+      "changes": [
+        {
+          "line": 27,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"4f5b738504fba7c9a8362d2895c93d1f259e634715654b7c5990f8fd40363bbe\",\n    \"bytes\": 19859,\n"
+        },
+        {
+          "line": 181,
+          "reviewedLines": 5,
+          "original": "      \"468\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL228760-L1-NA": {
+      "reviewedSha256": "53e65105451b330df67d9615967d03cc88735b64ac3eabba9598b971d4f85b5f",
+      "originalSha256": "26ecb1e04fc90d74e8f21e9d32abe5ef2c83b3a50e44d27cd76230a50825536e",
+      "changes": [
+        {
+          "line": 25,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"deaedd5f9b17c256578f4e5b5a636f3b093f78d46712186517132766b838873e\",\n    \"bytes\": 7587,\n"
+        },
+        {
+          "line": 91,
+          "reviewedLines": 2,
+          "original": "      \"519\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL229676-J5-EU": {
+      "reviewedSha256": "7f68ad1e909bc30821b82eb2895e26622590680478790fd2cdbb748fbf940369",
+      "originalSha256": "b3ec55bc3b5747438f36a06d0beed8d1919edd4a890da20bb2e90e0c5113355e",
+      "changes": [
+        {
+          "line": 26,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"66675f42ddb75618949856b056dc2d03ddafceda9ead6cc4f58cf052e070bb5c\",\n    \"bytes\": 13837,\n"
+        },
+        {
+          "line": 131,
+          "reviewedLines": 1,
+          "original": "      \"313\": \"印刷第 80-1 页。核对本批采用的图中标号及原文名称。\",\n"
+        },
+        {
+          "line": 147,
+          "reviewedLines": 25,
+          "original": "      \"603\": \"印刷第 300A-5 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL229717-K5-NA": {
+      "reviewedSha256": "6e94616e742462ad30162a964c7bfb0121e1cff54dac7132c2a67d59ccb6a58d",
+      "originalSha256": "a02a99c2fff78bfee164613d862a4d3a1b987f77cc68922195746f673653578c",
+      "changes": [
+        {
+          "line": 26,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"ab95eaf0e75f5799a0163371990669177d0393184a72799556997629d8358f55\",\n    \"bytes\": 12825,\n"
+        },
+        {
+          "line": 121,
+          "reviewedLines": 1,
+          "original": "      \"306\": \"印刷第 80-1 页。核对本批采用的图中标号及原文名称。\",\n"
+        },
+        {
+          "line": 142,
+          "reviewedLines": 26,
+          "original": "      \"579\": \"印刷第 300A-5 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL225966-L1-NA": {
+      "reviewedSha256": "5173c341bcbfc3f8410ccbdaca3d10db55c26145bef7d7a7dfaeb726eabffc9f",
+      "originalSha256": "0c96c595f9018c0f44fe40f5acdd21cc2656ebed19a75a67b2ab5089ec107901",
+      "changes": [
+        {
+          "line": 32,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"616eb59b108726d376bb06e1dbebf29a34929acef51609764521fe88b423117a\",\n    \"bytes\": 32028,\n"
+        },
+        {
+          "line": 289,
+          "reviewedLines": 8,
+          "original": "      \"752\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL225969-L1-NA": {
+      "reviewedSha256": "7db53ab2ee739f283e670b17d3d035276ef4fcf5eb17bfdec310562318cb5f72",
+      "originalSha256": "ae2cb7d18dce94e925f09d4084515c34bcdfcb3f85c003e4338133c6d0756e3a",
+      "changes": [
+        {
+          "line": 32,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"12e8273c335f7943105f06a37fa9972c0fb9b289f2669b6504e94c8fe903a093\",\n    \"bytes\": 22967,\n"
+        },
+        {
+          "line": 218,
+          "reviewedLines": 8,
+          "original": "      \"746\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL229725-J5-EU": {
+      "reviewedSha256": "86b6a4277080cff947742e94e17d29bb3a7dbc2ffe760544533446e91f2a1af1",
+      "originalSha256": "74099f403fa547a49f9b5087bc32d36829e813267c88a14442eeb107eacdeef0",
+      "changes": [
+        {
+          "line": 28,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"72e3d87c482a4c8e881766c57ca067b480dc305e300f86a446abb5fda83789f0\",\n    \"bytes\": 12420,\n"
+        },
+        {
+          "line": 123,
+          "reviewedLines": 1,
+          "original": "      \"288\": \"印刷第 80-1 页。核对本批采用的图中标号及原文名称。\",\n"
+        },
+        {
+          "line": 139,
+          "reviewedLines": 25,
+          "original": "      \"551\": \"印刷第 300A-5 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL225932-L4-NA": {
+      "reviewedSha256": "4da6057544fbaec1ffe1e608f92abc4ccf0939c376c1558b41809077aa51df7a",
+      "originalSha256": "39ae32a7607c8985eedff5f21aba58f03f04b79456db9fd60e1c5fb083db9350",
+      "changes": [
+        {
+          "line": 26,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"54de478207a4aad4193a012174318c4dfe1d692d3afc4d841a1e793910249664\",\n    \"bytes\": 28417,\n"
+        },
+        {
+          "line": 254,
+          "reviewedLines": 5,
+          "original": "      \"701\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL225960-L4-EU": {
+      "reviewedSha256": "ea6a332011dfba97fbb6828624aa5ad46ee36a5d49b0793250cfa29d75274db5",
+      "originalSha256": "4ce0b94eae015a6da5b85393cdd2afd15742eb5250e92f4f850b6198322228f7",
+      "changes": [
+        {
+          "line": 30,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"c4b9ca8a11a2ccc4e878ea20dfa8e1cba928dfb849b32a82c173f0308f0129b0\",\n    \"bytes\": 29699,\n"
+        },
+        {
+          "line": 274,
+          "reviewedLines": 5,
+          "original": "      \"750\": \"印刷第 300A-4 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL217682-D7-EU": {
+      "reviewedSha256": "1b06c944d913af2805abac1269310cc426a920dda0d8e180e5290d177b553a72",
+      "originalSha256": "db4cb9b4b6665946c6b5e883e88822e87b385afe01282efaa23ee0e31978208a",
+      "changes": [
+        {
+          "line": 30,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"c33b87f68fde7880a2fdc8c4e6c83c3b9b2aa7278c01bcbf2faeec35e79f5bee\",\n    \"bytes\": 38509,\n"
+        },
+        {
+          "line": 381,
+          "reviewedLines": 10,
+          "original": "      \"519\": \"印刷第 65-135 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL218252-L4-NA": {
+      "reviewedSha256": "e1dd082c0cab5f7cd7d26c5ed6a5e6eca1e826683eb310501367b6f71fae8bb2",
+      "originalSha256": "b818e891674a4fed4780348caf6a34e26e47a0add2db5dcb8cacb60e2e57987a",
+      "changes": [
+        {
+          "line": 32,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"513236214333b667d75327a61d7e17a62c40301e6c0f48fe6a4dd43478974d44\",\n    \"bytes\": 29241,\n"
+        },
+        {
+          "line": 291,
+          "reviewedLines": 8,
+          "original": "      \"453\": \"印刷第 65-88 页。核对适用机型、版本或脚注条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL219392-L4-NA": {
+      "reviewedSha256": "bdd728b4aa578cee04954574391739d770e68603e91ade9f3eaa8fcc46f68b0e",
+      "originalSha256": "7bc1a0607ee3f8c78101be1bb77af2e8dadb2f76457253f39182dec1c2ac1723",
+      "changes": [
+        {
+          "line": 26,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"f467b50e845d19afebde54126152302c11c2c2590e61524c40d43342e807a026\",\n    \"bytes\": 30517,\n"
+        },
+        {
+          "line": 273,
+          "reviewedLines": 14,
+          "original": "      \"429\": \"印刷第 65-91 页。核对适用机型、版本或脚注条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL219396-L6-EU": {
+      "reviewedSha256": "947ad6cd21592e64a11052f041621d27f6d3e3890efaec32fdc0d29411a8ba87",
+      "originalSha256": "be1f42f88a2c78523e3bcf9b524478264da36f83835060b3c0cecc58ce00150a",
+      "changes": [
+        {
+          "line": 28,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"6200cbcdcf2417abd69a36c964cacaf0583fdda675fa008a0006f0a19b70a81d\",\n    \"bytes\": 37906,\n"
+        },
+        {
+          "line": 366,
+          "reviewedLines": 14,
+          "original": "      \"488\": \"印刷第 65-128 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL229766-K5-NA": {
+      "reviewedSha256": "e8fb56d5373017204526f5cf10b79e37afdb0cfaa19753dca63aee4f142a4e6b",
+      "originalSha256": "bedbf593418e5bae15a8806ef2a4d8876f0f9d5fe3acc2d9915411e2d27e8a47",
+      "changes": [
+        {
+          "line": 28,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"d8cd3b950c62ae36e97006920e2ec7c53bd7e705cdbc6d62afce59472207ff0e\",\n    \"bytes\": 12160,\n"
+        },
+        {
+          "line": 123,
+          "reviewedLines": 1,
+          "original": "      \"286\": \"印刷第 80-1 页。核对本批采用的图中标号及原文名称。\",\n"
+        },
+        {
+          "line": 145,
+          "reviewedLines": 26,
+          "original": "      \"550\": \"印刷第 300A-5 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA30581-H3-NA": {
+      "reviewedSha256": "413588403e09f8ca4d6432ddb6523f5d407de01bc899d9691e9027071a3e4d12",
+      "originalSha256": "bbcc2c26b1db74e217809ed151ca72a18926277647409615d9062b5d883bf397",
+      "changes": [
+        {
+          "line": 37,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"e09af5ab33eb6c3a80e57c762d6470ca5988bcc69c1db253df2a7e0663e54b4c\",\n    \"bytes\": 7360,\n"
+        },
+        {
+          "line": 94,
+          "reviewedLines": 8,
+          "original": "      \"403\": \"印刷第 220F-5 页。核对本批采用的图中标号及原文名称。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL219616-L4-EU": {
+      "reviewedSha256": "7c7a97ddf12544b87de3095f178ed3535e2913db9a183a009de9c66bfb6602ba",
+      "originalSha256": "b8085ebf5436464e4b960622987363b23595b543fddc804e2dd150e8f50eb7ab",
+      "changes": [
+        {
+          "line": 35,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"829523e9afa96ffb9f3d7e8b07504a57581d4b3d47b903ce6ea05a517ea14320\",\n    \"bytes\": 47152,\n"
+        },
+        {
+          "line": 392,
+          "reviewedLines": 22,
+          "original": "      \"847\": \"印刷第 145-37 页。核对适用机型、版本或脚注条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL219652-L4-NA": {
+      "reviewedSha256": "38263c960e91dbca5aa2339c8e89f78d0a1e9adba0e5b230a44b6d0eb7321e3f",
+      "originalSha256": "d9f15e34a94baed7a5029928b2c3e1ae3169b80e7214dfb46102b4b08c4baa49",
+      "changes": [
+        {
+          "line": 27,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"e7ba88aa0204b6d3ae92ce8d589ce5602a8275f85523c67f4a5f029d9720cabf\",\n    \"bytes\": 29423,\n"
+        },
+        {
+          "line": 251,
+          "reviewedLines": 7,
+          "original": "      \"670\": \"印刷第 145-21 页。核对适用机型、版本或脚注条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL213126-L5-EU": {
+      "reviewedSha256": "88da260e606291cc64e1140a509a5753b26aba8b0da86ba1febf33515cf29ba2",
+      "originalSha256": "05a36f94b0c3fbbbd426e14e8e39e4aa6cbe6ca4dfc84144c67c6b4211a28c20",
+      "changes": [
+        {
+          "line": 31,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"02fb80d77557795c683c1fdc401f043d95196bfe64ef441f7d083004fcf4794f\",\n    \"bytes\": 20244,\n"
+        },
+        {
+          "line": 180,
+          "reviewedLines": 17,
+          "original": "      \"223\": \"印刷第 65-43 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL213150-L4-EU": {
+      "reviewedSha256": "699f0528fe3a2cdc352e4e31bc1c606c1385fcee5796d4d00dade2bc614d684f",
+      "originalSha256": "644d6b9493e016f7b89707bc3fec6c1547e269a8726f0672fe9c5003d26f5f52",
+      "changes": [
+        {
+          "line": 31,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"0f6c0b05091a0ced89b2790a0dda6b84d6e997a4d9805a696e345075a000f6e1\",\n    \"bytes\": 22036,\n"
+        },
+        {
+          "line": 195,
+          "reviewedLines": 16,
+          "original": "      \"240\": \"印刷第 65-47 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL213158-F4-NA": {
+      "reviewedSha256": "5a1ef64969d9eaf437758f646ba037c360bcc4bee98ce4aee65d712ba4218f6b",
+      "originalSha256": "e7c22be232bfc106d646deb5968dea9350a0c58ea64cef8f3b1ac37f254ac2d3",
+      "changes": [
+        {
+          "line": 29,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"7f1e2f772f48a5aacb6dc1124ecb62c848fe3371e6cee79226b62fdd9efcd623\",\n    \"bytes\": 17129,\n"
+        },
+        {
+          "line": 152,
+          "reviewedLines": 22,
+          "original": "      \"212\": \"印刷第 65-34 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL212524-L4-EU": {
+      "reviewedSha256": "9bc40b4b4bdfe12ed520a57a90583e2c6e2a0489075b61a5067520132cd1c1bb",
+      "originalSha256": "9da3f42d5bc440773582c5e561d802188329476637720f9fcfd12aa3a9c32b2a",
+      "changes": [
+        {
+          "line": 29,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"93993cf2fb06907bf9c1e35a333a0908ff2ab5d789cd564789f250e5aca294cf\",\n    \"bytes\": 25556,\n"
+        },
+        {
+          "line": 233,
+          "reviewedLines": 3,
+          "original": "      \"307\": \"印刷第 65-36 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL212532-L4-NA": {
+      "reviewedSha256": "2a481e52c0071c45b043939f15b5388e8e0d18e66880685062889081109f5b54",
+      "originalSha256": "f019e70fee7df5186bec766090f060f4ba25958270afd0cb8f76157bcdcab473",
+      "changes": [
+        {
+          "line": 27,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"495732efc6011c746bb301249c4431d26aaf0c35ef6a6df517eb22b9adb11a5b\",\n    \"bytes\": 21872,\n"
+        },
+        {
+          "line": 199,
+          "reviewedLines": 8,
+          "original": "      \"293\": \"印刷第 65-31 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL222827-G6-EU": {
+      "reviewedSha256": "7f85d87cb8fa92c883f162a7eb5397c91ae267c7f92dd1f9e94b81c505b8dd3c",
+      "originalSha256": "f767bdca4f23cf91cf1ff60a6f27f571984adb495f4e8c6c0e233c125a71db64",
+      "changes": [
+        {
+          "line": 33,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"5b85b01d90a6c77cb271623a37f96efbbf8b080cc445669f62805a64aeff3a55\",\n    \"bytes\": 21342,\n"
+        },
+        {
+          "line": 195,
+          "reviewedLines": 8,
+          "original": "      \"421\": \"印刷第 145-14 页。核对适用机型、版本或脚注条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL222851-G6-EU": {
+      "reviewedSha256": "95586573fc4ccc21c97036bee5f4ba1bc3da73644254ae2798ba61230258bb3c",
+      "originalSha256": "dfd4e4a92ac59cca284cbe3f850c2b1e004cdace4bbfd4a51538c77b26e208bd",
+      "changes": [
+        {
+          "line": 33,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"7fa2c3a5fdc33f15b859a0290a6745a31a65582d95a00f2636a0f60e206f59a6\",\n    \"bytes\": 21340,\n"
+        },
+        {
+          "line": 195,
+          "reviewedLines": 9,
+          "original": "      \"425\": \"印刷第 145-14 页。核对适用机型、版本或脚注条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL216252-J3-EU": {
+      "reviewedSha256": "d5c8789faa5ee594f297d9e459883de44b796443a6a773fd285c15045c658e23",
+      "originalSha256": "8cb80b97d0a5ca47de6ed0983510301032fb19b657a56a6863b61588fd74d382",
+      "changes": [
+        {
+          "line": 33,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"e2f1615f6a8b48fa924248045cf30b4a99b8df4108f5c062a138ed825cee7414\",\n    \"bytes\": 17189,\n"
+        },
+        {
+          "line": 154,
+          "reviewedLines": 13,
+          "original": "      \"182\": \"印刷第 65-26 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL216276-L4-EU": {
+      "reviewedSha256": "ae36b109f297500db72fbca42ab93bd71a1b29d3e7995c7960ba238922d3704a",
+      "originalSha256": "58c058d1778bbf4587bf62d2a54380b63bb0c2f57c814a2a83d317838befbc97",
+      "changes": [
+        {
+          "line": 33,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"81148402957083add3c3345b2a21f510c510a378e05ec32b5d0592d80fcc99f6\",\n    \"bytes\": 18056,\n"
+        },
+        {
+          "line": 163,
+          "reviewedLines": 14,
+          "original": "      \"197\": \"印刷第 65-30 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL234828-07AUG2026-NA": {
+      "reviewedSha256": "cce37fee14b1377b21e4dc179e6aa2c6c635bda639b0d1d0c9f0a16ef433cbbd",
+      "originalSha256": "c47cce3c58e24d6b4b41f0c68c809549ba3a8e66f277f2bc3132cfc2b26ac753",
+      "changes": [
+        {
+          "line": 146,
+          "reviewedLines": 31,
+          "original": "      \"693\": \"印刷第 300A-5 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 178,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"aa363eb34e2a068052eb19eb7d569e034dcb5f392fb8cf52f854be342b9c4f9f\",\n    \"bytes\": 14409\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL234641-07AUG2026-NA": {
+      "reviewedSha256": "2c0638b7d533d3ae6cf955601e0ce38a98634f3e77f669fc7fc0b0ed4370633b",
+      "originalSha256": "73b0b2ef1c54b0788f7c4d233d9f19e0574ca8db28aa1051085678975a4dbae5",
+      "changes": [
+        {
+          "line": 162,
+          "reviewedLines": 38,
+          "original": "      \"737\": \"印刷第 300A-5 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 201,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"84ff7718ec67cb839698ef767cacfaa980126abc015993ce6709556093b04c6f\",\n    \"bytes\": 15746\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL234699-07AUG2026-EU": {
+      "reviewedSha256": "bea018ed1a2b513e90f71be4b7e3bfd6fb494f80f14a6b938c489eb01f00298c",
+      "originalSha256": "86a1ecdfb9471e0a40d828753424b7efa6ea03ad5e1ef8d649147427d7102a48",
+      "changes": [
+        {
+          "line": 164,
+          "reviewedLines": 38,
+          "original": "      \"729\": \"印刷第 300A-5 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 203,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"7657944c643a3c4a642a8201b5a87ea88a2a43e292a6e383019ac3a9a0988c27\",\n    \"bytes\": 15676\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL211531-L3-NA": {
+      "reviewedSha256": "9089bec87b8d49dcbd78d89c5e0ee38f4021af88cb0eff0ce945d87f73e85c72",
+      "originalSha256": "22da0a6531e1464a2001b3d58b5d01983f3cece6dd8bb394c0f04e64adcebb77",
+      "changes": [
+        {
+          "line": 197,
+          "reviewedLines": 7,
+          "original": "      \"296\": \"印刷第 65-25 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        },
+        {
+          "line": 205,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"dc01d6405e77a6d71b7a8e3cc28e1313cdb2066a0a41e093215e91db1b1a4601\",\n    \"bytes\": 20442\n"
+        }
+      ]
+    },
+    "SRC-JD-OMETN78776-L3-EU": {
+      "reviewedSha256": "b7948d6000ac15634b8263bb63956f305534651811308747c5b825c43f2243a6",
+      "originalSha256": "c83ea34700cc062e6336fe5e0d7d8c9ecda5fe49924c9b945fa270b2bfc9e866",
+      "changes": [
+        {
+          "line": 211,
+          "reviewedLines": 7,
+          "original": "      \"306\": \"印刷第 65-29 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        },
+        {
+          "line": 219,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"f453bc22f8752b05ccd899072156d50442fd2c76ff839c63487453c42bab4cd3\",\n    \"bytes\": 22082\n"
+        }
+      ]
+    },
+    "SRC-JD-OMETN78900-L4-EU": {
+      "reviewedSha256": "db5eb3d1d49677a427a9a87de008cc4a7b04b798d4d72fb4f1000809a91ae0cd",
+      "originalSha256": "32b83467f4aaf4abcb4987b56ff994e79e092458340c70559bbc18536c7180f0",
+      "changes": [
+        {
+          "line": 224,
+          "reviewedLines": 9,
+          "original": "      \"334\": \"印刷第 65-38 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        },
+        {
+          "line": 234,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"becd1afa71cb2f21c7e2ea264f64c10c9972627be790de5c26cedd3343e23694\",\n    \"bytes\": 23978\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL213162-L5-EU": {
+      "reviewedSha256": "ea05ba0d9ff8f1a1d3cdc590f8fb5df9057b17c5cae1a188d1c759dffcc7788e",
+      "originalSha256": "08bd8ff2bbbbd300463b04ef627efe1b5fbd3480e722aa95af441a94c6196182",
+      "changes": [
+        {
+          "line": 110,
+          "reviewedLines": 5,
+          "original": "      \"184\": \"印刷第 65-28 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        },
+        {
+          "line": 116,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"c4dc4495c857925cae4cb98dc39cfca4d2a268aef8057eaa97f905c6bfef456f\",\n    \"bytes\": 12067\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL213186-L4-EU": {
+      "reviewedSha256": "120e3831bf680e8285949919af463398adc024975f75cb7abaf8e4a8292be95e",
+      "originalSha256": "35d6aad5aa3fbd0bec3a88de42cf36261b89d4023490b0c6c6f46cbdc9f9e29f",
+      "changes": [
+        {
+          "line": 116,
+          "reviewedLines": 5,
+          "original": "      \"196\": \"印刷第 65-32 页。核对适用机型、版本或脚注条件。\"\n"
+        },
+        {
+          "line": 122,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"016c770beeb385f6ac0b6104f8fccd7929f4746e6ce34316fa58ccc5bc2a7401\",\n    \"bytes\": 13194\n"
+        }
+      ]
+    },
+    "SRC-JD-OMAL213190-L4-NA": {
+      "reviewedSha256": "770cbf65b1db17f94dc200e84d2cdadc9a0a7adc8487b7a705afe7c56d4bae27",
+      "originalSha256": "9269b17f020df1e2922c21ac1de1024b1180767a6d9f7572773b6dd010257b38",
+      "changes": [
+        {
+          "line": 105,
+          "reviewedLines": 12,
+          "original": "      \"202\": \"印刷第 65-32 页。核对挡泥板设置表值、列位置和原表条件。\"\n"
+        },
+        {
+          "line": 118,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"91556d05871b73b18240e46e209f14146742d856e3ddf988026321ee6cf95bba\",\n    \"bytes\": 11909\n"
+        }
+      ]
+    },
+    "SRC-JD-OMRE594847-G9-CN": {
+      "reviewedSha256": "3acb0bd96846657a8958426572992a10c18c1b212d3e71eb5c406ee711e6e69f",
+      "originalSha256": "26bf95f15be1ca650b9893b3a71689e6e498dbe5f67915f613e37ba9c713e32e",
+      "changes": [
+        {
+          "line": 45,
+          "reviewedLines": 10,
+          "original": "      \"327\": \"印刷第155-17页。核对 TEC、VLC 的 13 个引用行及表头、显示项和限制。\"\n"
+        },
+        {
+          "line": 59,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"609264c18340849a3b5b7966e881a6fd2853670b51e810761cba9517bde57f67\",\n    \"bytes\": 3168\n"
+        }
+      ]
+    },
+    "SRC-JD-OMRE589198-I7-EXPORT": {
+      "reviewedSha256": "2f24da1604995a3858a11a8e7364a7e202d9aded53327be3e0ae2560186fef56",
+      "originalSha256": "b9a5e0c653bacfd2967ceaf47ee67776ad4d1551bb698ae0570d249be8dfc94f",
+      "changes": [
+        {
+          "line": 148,
+          "reviewedLines": 10,
+          "original": "      \"348\": \"印刷第 170-3 页。核对本批采用的图中标号及原文名称。\"\n"
+        },
+        {
+          "line": 162,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"7576909a7585fe02c9c0b92e93884229a71589d55d909f855f60ec090a19ff07\",\n    \"bytes\": 13706\n"
+        }
+      ]
+    },
+    "SRC-JD-OMRE558745-K2-EXPORT": {
+      "reviewedSha256": "11d06d912d890686bdc9ac5c56246a30a07c3bebf90e3c7e4f21a15aace1f6dd",
+      "originalSha256": "d6957e0f6674c44e0f4d06bc183b58889ac0a1c67cb7252df056aee2c2d4f792",
+      "changes": [
+        {
+          "line": 142,
+          "reviewedLines": 6,
+          "original": "      \"320\": \"印刷第 170-3 页。核对本批采用的图中标号及原文名称。\"\n"
+        },
+        {
+          "line": 153,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"ca33d6972004875251034de83aa1d0059c0286bcb86d75c3639e338b1951aad8\",\n    \"bytes\": 13121\n"
+        }
+      ]
+    },
+    "SRC-JD-OMRE299306-C1-EXPORT": {
+      "reviewedSha256": "e3456dfd09166297a39890cf5c5a8635525d07837344f80452466ab2c3a6a8dd",
+      "originalSha256": "988b59951d05dc1148b8159ebe0c923c4e8cb70d6a02de508247592147bee1ff",
+      "changes": [
+        {
+          "line": 192,
+          "reviewedLines": 6,
+          "original": "      \"407\": \"印刷第 180-3 页。核对本批采用的图中标号及原文名称。\"\n"
+        },
+        {
+          "line": 203,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"427e6866df5b6f04e220b7fe1ae13d3439bc24229ac3c9a87788f529e7917c94\",\n    \"bytes\": 18154\n"
+        }
+      ]
+    },
+    "SRC-JD-OMRE321411-L3-EXPORT": {
+      "reviewedSha256": "1fb2656df3d67512c6a20c75f86adfab7d8687a9de758503d5565b917c51df02",
+      "originalSha256": "28e267fcc2e442acab1871b68613950d85a45a203004557c40a4ada289b0c613",
+      "changes": [
+        {
+          "line": 296,
+          "reviewedLines": 11,
+          "original": "      \"558\": \"印刷第 195-3 页。核对本批采用的图中标号及原文名称。\"\n"
+        },
+        {
+          "line": 312,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"de2d1730683b018b034d0e2580aa164da68dbf3c59d3308163b51198b9c70867\",\n    \"bytes\": 28165\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA17289-H0-NA": {
+      "reviewedSha256": "91fa6df4e48068e7093b6207a39d5f82502a69d11c79e8ed1c2864a6d65d66a8",
+      "originalSha256": "2cd3fdeb653e1ae988a47d30f47e504b53fa5796dbf13118261f61a435359c53",
+      "changes": [
+        {
+          "line": 82,
+          "reviewedLines": 15,
+          "original": "      \"427\": \"印刷第 300A-9 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 100,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"ddfa9fd72e539e05700d8a8679770fbe8ee969c945d883040641bc2646d14a11\",\n    \"bytes\": 7673\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA17292-H0-EXPORT": {
+      "reviewedSha256": "72cf3d4f98b3f4f5584fda1f2bfa2f66eb18eb93f2fae43c116142bdf76f59ae",
+      "originalSha256": "bbbcda39454456a8fc025f5730d796f2161504d8240bf0a57dc60ce86bc8846c",
+      "changes": [
+        {
+          "line": 84,
+          "reviewedLines": 15,
+          "original": "      \"437\": \"印刷第 300A-9 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 102,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"62576aea28951940ef29168afa0f472309f1cef3afc46e6287e75f193476edf1\",\n    \"bytes\": 8022\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA17295-H0-EU": {
+      "reviewedSha256": "f95201c94fa496ed34c68ad63bbc774309b5191a8235d65a1d3927b54f8eb923",
+      "originalSha256": "3e8adf432047aa5050962ed39bebfbbb6d8b5bc70166fedaa857101a279cc344",
+      "changes": [
+        {
+          "line": 82,
+          "reviewedLines": 15,
+          "original": "      \"435\": \"印刷第 300A-9 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 100,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"9092b76e235226498842f04ce6920f145a6c615b704aadb3c9626ea26b8d9a9b\",\n    \"bytes\": 7857\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA22619-G1-NA": {
+      "reviewedSha256": "2999827d78bd6ed18567440f11704198ef0b79750843011820f1335d98db7201",
+      "originalSha256": "5b363c5e02132b4afb95961c591975affee88340e47d82aba3369416146c9560",
+      "changes": [
+        {
+          "line": 89,
+          "reviewedLines": 17,
+          "original": "      \"425\": \"印刷第 300A-9 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 109,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"5edb81a0c89c8bd0d59c81fbdfb72e4081e9fd5caa584b55bc9cd8c21bf2a2c5\",\n    \"bytes\": 8613\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA22622-G1-EXPORT": {
+      "reviewedSha256": "5ec3e9c8c90d254c0c9c397ec061065028fa4d07d4497da8b5770ea618d5c54f",
+      "originalSha256": "48dd1e3f42397afbb6c1f41997d4fde0b2976ed0d2a608f2e3c070826c373366",
+      "changes": [
+        {
+          "line": 89,
+          "reviewedLines": 17,
+          "original": "      \"433\": \"印刷第 300A-9 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 109,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"039dccd5c053fe06e564e13e1e5ea0a558a64c7281a65a59447a5c81845ed5c8\",\n    \"bytes\": 8614\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA22621-G1-EU": {
+      "reviewedSha256": "367cfd0a0307c6379c46ebc67324fb7ad18f30f195f322439006e526902aa2ac",
+      "originalSha256": "a1b7711e2da05ebdc88b55f4a35a0bf6973af46f177e52967fae34dafdbb2b28",
+      "changes": [
+        {
+          "line": 87,
+          "reviewedLines": 16,
+          "original": "      \"432\": \"印刷第 300A-9 页。核对故障表现、可能原因及相应检查或处理方向，限已录表行。\"\n"
+        },
+        {
+          "line": 106,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"edba3b058de8fac36133dc692633c571c85e670a829666e1c5219cc34d4de983\",\n    \"bytes\": 8586\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA28689-G2-EU": {
+      "reviewedSha256": "50b042a612b3336b6fb2f4bfcd2d762fbe5a53b229a6a54c87a9a2fc49b1ebc9",
+      "originalSha256": "ab5e1ff97d9cb3cd4133c2a6ace01b5be8304fda0795f8ff1e77e5df8e880919",
+      "changes": [
+        {
+          "line": 85,
+          "reviewedLines": 7,
+          "original": "      \"395\": \"印刷第 220D-19 页。核对本批采用的图中标号及原文名称。\"\n"
+        },
+        {
+          "line": 95,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"aa18a3007a47f3c9bfb011b41e4f956b444c61de99af8b9b463f31d37bb8596a\",\n    \"bytes\": 7740\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA28701-G2-EXPORT": {
+      "reviewedSha256": "e1367c588f7d16b13a06892e926e6d463542360027dc38fbaf28a3d80d370eb6",
+      "originalSha256": "dc9920ce29b096f0666650e3b6975debe211612ac148a314f613210105e26aaf",
+      "changes": [
+        {
+          "line": 86,
+          "reviewedLines": 8,
+          "original": "      \"401\": \"印刷第 220F-4 页。核对本批采用的图中标号及原文名称。\"\n"
+        },
+        {
+          "line": 97,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"517f6716235ee584905d7b437c35dec9fccbc91a7be42a5c6709b49e2fe913bd\",\n    \"bytes\": 7740\n"
+        }
+      ]
+    },
+    "SRC-JD-OMTA28704-G2-NA": {
+      "reviewedSha256": "3566d6b02673cf757a7392ba34c812e90c17881fd73e86c547974764adb27ac6",
+      "originalSha256": "536e30c12dc9ecdf0485c9e2a5996af0fe3b764866390d9c51a62c4a86ca72cc",
+      "changes": [
+        {
+          "line": 86,
+          "reviewedLines": 8,
+          "original": "      \"394\": \"印刷第 220F-4 页。核对本批采用的图中标号及原文名称。\"\n"
+        },
+        {
+          "line": 97,
+          "reviewedLines": 2,
+          "original": "    \"sha256\": \"5d5aad416b4565cffc8ac91cd6ce20fb12df841d596a0fcb8c75315c5842cf95\",\n    \"bytes\": 7659\n"
+        }
+      ]
+    }
+  }
+}
