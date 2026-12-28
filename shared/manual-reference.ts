@@ -16,7 +16,7 @@ export function parseManualReference(text: string) {
 export function manualReferenceType(type: string | undefined, id: string | undefined, status: string | undefined, content: string) {
   if (type === '机型资料') return true;
   if (type !== '安全操作' && type !== '操作/维护知识') return false;
-  const parent = /^(KB-JD-[A-Z0-9-]+)-(?:GUIDE|RISK|RULE|SAFE|STEP|ITEM|POINT|DETAIL|CARE|FACT|FEATURE|PARAM)-\d{3}$/.exec(id ?? '')?.[1];
+  const parent = /^(KB-JD-[A-Z0-9-]+)-(?:GUIDE|RISK|RULE|SAFE|STEP|ITEM|POINT|CLAUSE|DETAIL|CARE|FACT|FEATURE|PARAM)-\d{3}$/.exec(id ?? '')?.[1];
   if (!parent || !status?.startsWith('证据页文本已核验。已审') || !status.endsWith('自动复核通过。')) return false;
   const lines = content.split(/\r?\n/);
   return lines.includes('- 汇总条目：' + parent + '。') && lines.some(line => line.startsWith('- 整理边界：') && line.length > 7);

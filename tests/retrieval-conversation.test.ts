@@ -2001,3 +2001,28 @@ test('挡泥板各列按原表单列，方向代码与英寸标记保留各自�
     assert.ok(!bad.some(row => row.entryId === cases[0][2]), q);
   }
 });
+
+test('机具后部拖地与升起时上翘分开查阅，保留 5085M 的印次、范围和悬挂条件', async () => {
+  const machine = { brand: '约翰迪尔', model: '5085M', machineType: '拖拉机' };
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const sourceId = 'SRC-JD-5085M-5100M-5100MH-5115M-5115ML-OMSU30108';
+  for (const [suffix, claim] of [['004', '机具后部拖地——用 B 或 C 孔'], ['003', '机具后部升起时上翘过多——用 A 或 B 孔']]) {
+    const id = 'KB-JD-5085M-186-CLAUSE-' + suffix;
+    const query = '查阅手册条目 ' + id + ' · ' + sourceId;
+    const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+    const line = answer.choices[0].message.content;
+    assert.ok(line.split('\n')[0].includes(claim));
+    assert.match(line, /北美版 OMSU30108 H5，IT4/);
+    assert.match(line, /PDF物理第148页/);
+    assert.match(line, /较低孔位时可提升的机具重量略有减少/);
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.equal(answer.knowledgeSources[0]?.sourceId, sourceId);
+    assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+    for (const [model, question] of [['5085E', query], ['5085M', query.replace('30108', '30109')]]) {
+      const other = await service({ history: [user(question)], ...machine, model, diagnosisMode: 'auto' });
+      assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+    }
+  }
+});

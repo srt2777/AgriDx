@@ -4837,6 +4837,13 @@
       "base": "4.1.544",
       "version": "4.1.545",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-handbook-findings-20261228",
+      "kind": "knowledge",
+      "base": "4.1.545",
+      "version": "4.1.546",
+      "date": "2026-12-28"
     }
   ]
 }
