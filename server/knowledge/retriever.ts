@@ -367,7 +367,12 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
       return index[position];
     }
     if (!chunk.editionEvidence) return prepare(chunk);
-    const views = evidenceEditions(chunk).map(prepare);
+    const evidence = evidenceEditions(chunk);
+    // evidenceEditions omits the sibling list from a private primary copy.
+    // Restore immutability before ranking, so it can defer its search text
+    // and diagnostic fields just like the other views of this same fact.
+    if (!snapshot.prepared && Object.isFrozen(chunk)) Object.freeze(evidence[0]);
+    const views = evidence.map(prepare);
     editions.set(position, views);
     return views[0];
   }) ?? [];
