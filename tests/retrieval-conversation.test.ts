@@ -659,7 +659,7 @@ test('电子表行按册和控制器独立核对，重叠型号仅返回本册�
     const views = manualEntryViews(id).filter(row => row.sourceId === source);
     const chunk = views[0];
     if (views.length !== 1 || !chunk?.singleFaultRow || !chunk.controllerRow || chunk.locator !== sample.locator ||
-        !chunk.text.includes(sample.source_url) || !chunk.text.includes(sample.expected) ||
+        chunk.sourceUrl !== sample.source_url || !chunk.text.includes(sample.source_url) || !chunk.text.includes(sample.expected) ||
         chunk.faultCodes?.length !== 1 || chunk.faultCodes[0] !== code ||
         JSON.stringify(chunk.models) !== JSON.stringify(models) || chunk.minimumMachineSerial !== sample.serial) {
       errors.push(id + ' ' + source);

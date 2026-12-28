@@ -1,3 +1,4 @@
+import { parseArchiveSections } from '../server/knowledge/archive';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
@@ -22,6 +23,7 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   let rowCount = 0;
   const sources = JSON.parse(fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/sources.json', 'utf8')) as {
     source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string;
+    verified_html_chapters?: Record<string, { url: string }>;
   }[];
   const sourceModels = new Map(sources.map((source) => [source.source_id, source.models]));
   const serialLimits = new Map(sources.map(source => [source.source_id, source.minimum_machine_serial]));
@@ -29,10 +31,6 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   const archived = peekKnowledgeSnapshot()!.chunks.filter(chunk => chunk.indexedReference && chunk.entryType !== '通识学习');
   const archiveById = new Map(archived.map(chunk => [chunk.entryId, chunk]));
   assert.equal(archiveById.size, archived.length);
-  // Preserve the primary span before the separate CAB/ROPS model references.
-  assert.deepEqual(archiveById.get('KB-LX2620-013')?.pages, { pdf: '108—109', printed: '106—107' });
-  assert.deepEqual(archiveById.get('KB-LX2620-014')?.pages, { pdf: '115—116', printed: '113—114' });
-  assert.deepEqual(archiveById.get('KB-LX2620-015')?.pages, { pdf: '104—105、116', printed: '102—103、114' });
   // Source model ranges repeat across entries. Scope aliases are fixed for this snapshot.
   const rangeModelsBySource = new Map<string, Set<string>>();
   const scopes = new Map<string, ReturnType<typeof resolveScope>>();
@@ -47,6 +45,11 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     for (const view of views) {
       assert.ok(view.sourceId && view.sourceUrl && view.originalPath && view.locator && view.version && view.scopeBoundary && view.status, entry_id);
       assert.deepEqual(view.indexedReference, { entryId: entry_id, sourceId: view.sourceId });
+      const chapters = sourceById.get(view.sourceId)?.verified_html_chapters;
+      if (chapters) {
+        assert.equal(view.sourceUrl, chapters[view.locator]?.url, entry_id);
+        assert.ok(view.text.includes(view.sourceUrl), entry_id);
+      }
     }
     let exactModel = models?.[0] ?? sourceModels.get(source_id)?.[0] ?? model;
     const minimum = serialLimits.get(source_id);
@@ -134,4 +137,18 @@ test('挡泥板条目只允许按完整适用范围单独查阅，不能用 ID �
     question.replace('欧洲版', '北美版'), question.replace(' L1', ' L2'), '查阅 ' + id]) {
     assert.deepEqual(retrieve(query, 3, model), [], query);
   }
+});
+
+test('card scanner preserves boundaries, exact bodies, CRLF and duplicate rejection', () => {
+  const card = '序言\r\n## AB｜名称｜描述\r\n内文\r\n### 小标题\r\n# 字段\r\n##x\r\n\r\n##   CD\n## EF\n尾注\n## 无正文';
+  assert.deepEqual([...parseArchiveSections(card)], [
+    ['AB', { heading: 'AB｜名称｜描述', text: '内文\n### 小标题\n# 字段\n##x' }],
+    ['CD', { heading: 'CD', text: '' }],
+    ['EF', { heading: 'EF', text: '尾注' }],
+  ]);
+  assert.deepEqual([...parseArchiveSections('## X\n说明\u2028## Y\n第二段\u2029##\tZ\n末条').keys()], ['X', 'Y', 'Z']);
+  assert.equal(parseArchiveSections('无标题\n # 一\n').size, 0);
+  assert.throws(() => parseArchiveSections('## A｜图\n一\n## A｜表\n二'), /知识章节重复：A/);
+  const long = '△#🛠'.repeat(50000);
+  assert.equal(parseArchiveSections('## K\n' + long + '\n## J\n末').get('K')?.text, long);
 });

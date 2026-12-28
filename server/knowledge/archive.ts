@@ -181,14 +181,23 @@ function requireStrings(value: unknown, fields: string[], label: string): void {
 
 export function parseArchiveSections(text: string) {
   const sections = new Map<string, { heading: string; text: string }>();
-  // Normalize once. Per-section replace on a CRLF checkout otherwise leaves
-  // hundreds of thousands of rope fragments alive through the cached chunks.
+  // A lazy wildcard plus a lookahead tests for a heading at every character
+  // of the body. Scan for the next marker once, keeping empty sections,
+  // malformed trailing markers and duplicate detection byte-compatible.
   const normalized = text.replace(/\r\n/g, '\n');
-  for (const match of normalized.matchAll(/^##\s+([^\r\n]+)\n([\s\S]*?)(?=^##\s+|(?![\s\S]))/gm)) {
+  const header = /^##\s+([^\r\n]+)\n/gm;
+  const boundary = /^##\s+/gm;
+  let match: RegExpExecArray | null;
+  while ((match = header.exec(normalized))) {
     const heading = match[1].trim();
-    const key = heading.split('｜')[0].trim();
-    if (sections.has(key)) throw new Error(`知识章节重复：${key}`);
-    sections.set(key, { heading, text: match[2].trim() });
+    const bar = heading.indexOf('｜');
+    const key = (bar === -1 ? heading : heading.slice(0, bar)).trim();
+    if (sections.has(key)) throw new Error('知识章节重复：' + key);
+    const start = header.lastIndex;
+    boundary.lastIndex = start;
+    const end = boundary.exec(normalized)?.index ?? normalized.length;
+    sections.set(key, { heading, text: normalized.slice(start, end).trim() });
+    header.lastIndex = end;
   }
   return sections;
 }
@@ -359,7 +368,9 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     emissionStage: entry.emission_stage ?? source.emission_stage,
     emissionStageUnknown: source.emission_stage_unknown,
     requiresBrand: source.require_explicit_brand,
-    sourceUrl: source.url,
+    // The registry keeps the manual root. A citation opens the chapter
+    // whose link and locator were validated for this exact edition.
+    sourceUrl: source.verified_html_chapters?.[entry.locator]?.url ?? source.url,
     originalPath: source.path,
     locator: entry.locator,
     version: source.version,
