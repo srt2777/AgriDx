@@ -88,6 +88,17 @@ class PrereviewTest(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, '质量检查存在错误'):
                 pr.screen(f.root, 0.8)
 
+    def test_streamed_pairs_keep_exact_buckets_ties_and_lexical_order(self):
+        data = {f'行{i:04}': {
+            'normalized_hash': str(i % 8), 'normalized': '小型拖拉机 ' + str(i % 8),
+            'case_key': str(i % 12), 'symptom': str(i % 25), 'title': '变速时转速异常 ' + str(i % 17),
+        } for i in reversed(range(155))}
+        for k in (0, 1, 12, 180):
+            expected = sorted(pr.semantic.lexical_candidates(data, k))
+            actual = pr.semantic.lexical_candidates(dict.fromkeys(data), k, pairs_only=True, ordered=True,
+                                                    feature_for=data.__getitem__)
+            self.assertEqual(list(actual), expected)
+
     def test_compact_recall_is_the_same_for_ties_legacy_cards_and_exact_groups(self):
         features, minimal = {}, {}
         for n in range(35):

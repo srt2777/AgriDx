@@ -53,12 +53,31 @@ class SemanticCache(IncrementalCache):
         }, ensure_ascii=False) + '\n')
 
 
-def lexical_candidates(features, top_k, *, pairs_only=False):
+def _ordered_pairs(identities, following):
+    # A neighbour may occur in both directions and in several exact
+    # buckets. Emit the same order and pairs as sorted(set(...)) while
+    # holding only the integer neighbours of each key, never the set of
+    # millions of Python tuples alongside the classification result.
+    for slot, neighbours in enumerate(following):
+        following[slot] = None
+        if neighbours:
+            for other in sorted(set(neighbours)):
+                yield identities[slot], identities[other]
+
+
+def lexical_candidates(features, top_k, *, pairs_only=False, ordered=False, feature_for=None):
     """Stream candidate scores for each record without storing a second pair matrix."""
+    if ordered and not pairs_only:
+        raise ValueError('ordered mode returns only pairs, not relation labels')
+    identities = sorted(features)
+    rank = {identity: index for index, identity in enumerate(identities)}
+    following = [[] for _ in identities] if ordered else None
     pairs = set() if pairs_only else collections.defaultdict(set)
     buckets = collections.defaultdict(list)
     postings = collections.defaultdict(list)
     for identity, feature in features.items():
+        if feature_for is not None:
+            feature = feature_for(identity)
         for key, value in [('normalized_hash', feature.get('normalized_hash') if feature.get('normalized') else None),
                            ('case_key', feature.get('case_key')), ('symptom', feature.get('symptom'))]:
             if value:
@@ -70,6 +89,12 @@ def lexical_candidates(features, top_k, *, pairs_only=False):
             if len(ids) <= 128:
                 ids.append(identity)
     for (kind, _), ids in buckets.items():
+        if ordered:
+            if len(ids) > 1:
+                slots = sorted(map(rank.__getitem__, ids))
+                for i, slot in enumerate(slots[:-1]):
+                    following[slot].extend(slots[i + 1:])
+            continue
         for pair in itertools.combinations(sorted(ids), 2):
             if pairs_only:
                 pairs.add(pair)
@@ -80,8 +105,7 @@ def lexical_candidates(features, top_k, *, pairs_only=False):
     # and the deterministic score/ID tie-break then match the inverted pair scan.
     # Dense slots avoid building a new dictionary of string keys for each
     # record. Sorted IDs keep the original secondary ordering on score ties.
-    identities = sorted(features)
-    rank = {identity: index for index, identity in enumerate(identities)}
+    del buckets
     terms_by_entry = [[] for _ in identities]
     for token in sorted(key for key, ids in postings.items() if 2 <= len(ids) <= 128):
         slots = [rank[identity] for identity in postings[token]]
@@ -91,6 +115,7 @@ def lexical_candidates(features, top_k, *, pairs_only=False):
     del postings, rank
     scores = [0.0] * len(identities)
     for index, terms in enumerate(terms_by_entry):
+        terms_by_entry[index] = None
         if not terms:
             continue
         touched = []
@@ -106,6 +131,9 @@ def lexical_candidates(features, top_k, *, pairs_only=False):
             top_k, touched, key=lambda other: (-scores[other], other))
         for other in neighbours:
             lo, hi = (index, other) if index < other else (other, index)
+            if ordered:
+                following[lo].append(hi)
+                continue
             pair = identities[lo], identities[hi]
             if pairs_only:
                 pairs.add(pair)
@@ -114,7 +142,8 @@ def lexical_candidates(features, top_k, *, pairs_only=False):
         scores[index] = 0.0
         for other in touched:
             scores[other] = 0.0
-    return pairs
+    return _ordered_pairs(identities, following) if ordered else pairs
+
 
 def embedding_candidates(vectors, pairs, top_k, threshold):
     if not vectors:

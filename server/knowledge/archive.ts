@@ -657,7 +657,7 @@ function snapshotParts(directory: string, singlePartPerFile = false) {
   return Array.from(snapshotPartStream(directory, singlePartPerFile));
 }
 
-function archiveInputs<T extends Iterable<string | Buffer>>(archiveRoot: string, readParts: (directory: string) => T) {
+function archiveInputs<T extends Iterable<string | Buffer | SnapshotShard>>(archiveRoot: string, readParts: (directory: string) => T) {
   const index = path.join(archiveRoot, '农用拖拉机知识库');
   return {
     sourcesText: fs.readFileSync(path.join(index, 'sources.json'), 'utf8'),
@@ -722,6 +722,43 @@ interface SnapshotArchive extends ReturnType<typeof validateArchive> {
   cwd: string;
 }
 
+// On a reload, an unchanged index still has to be read byte-for-byte.
+// A changed card or source may subsequently require some of those original
+// rows. Keep a lossless shard until then, not the entire raw index. Do not
+// reread a changing path. The browser and small/string inputs need no codec.
+interface SnapshotShard {
+  digest: string;
+  raw: string | Buffer;
+  packed?: boolean;
+}
+const retainedShards = new WeakMap<ArchiveRange, SnapshotShard>();
+const zstd = typeof process === 'undefined' ? undefined : process.getBuiltinModule?.('node:zlib');
+
+function* retainShards(parts: Iterable<string | Buffer>, result: SnapshotShard[], previous?: SnapshotArchive) {
+  for (const part of parts) {
+    const digest = hashKnowledgeSnapshotInput(part);
+    const old = previous?.ranges[result.length];
+    if (typeof part !== 'string' && part.length >= 65536 && zstd?.zstdCompressSync) {
+      const cached = old && retainedShards.get(old);
+      if (cached?.digest === digest) result.push(cached);
+      else {
+        const raw = zstd.zstdCompressSync(part, { params: { [zstd.constants.ZSTD_c_compressionLevel]: 1 } });
+        const record = { digest, raw, packed: true };
+        if (old?.digest === digest) retainedShards.set(old, record);
+        result.push(record);
+      }
+    } else result.push({ digest, raw: part });
+    yield part;
+  }
+}
+
+function readShard(shard: SnapshotShard) {
+  if (!shard.packed) return shard.raw;
+  const bytes = zstd!.zstdDecompressSync(shard.raw);
+  if (hashKnowledgeSnapshotInput(bytes) !== shard.digest) throw new Error('重载知识分片校验失败');
+  return bytes;
+}
+
 /** The caller owns the previous, successfully published generation. Compare
  * bytes of all its inputs, including unversioned sidecars and bodies. Paths
  * are checked again before every read, even if the content is identical.
@@ -741,10 +778,11 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
       yield part;
     }
   }
-  const inputs = archiveInputs(ARCHIVE_ROOT, directory => coldHash ? coldParts(directory) : snapshotParts(directory));
+  const inputs = archiveInputs(ARCHIVE_ROOT, directory => coldHash ? coldParts(directory) : snapshotPartStream(directory));
+  const retained: SnapshotShard[] = [];
   const indexDigests = {
     'sources.json': hashKnowledgeSnapshotInput(inputs.sourcesText),
-    'entries.jsonl': coldHash ? '' : hashArchiveParts(inputs.parts),
+    'entries.jsonl': coldHash ? '' : hashArchiveParts(retainShards(inputs.parts, retained, previous)),
   };
   // For parsed JSON/JSONL only, CRLF and LF are the same separator.
   // Newlines inside a valid JSON string are escaped, so these replacements
@@ -782,8 +820,8 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
       const priorRanges = new Map(prior.ranges.map(range => [range.digest, range]));
       const changed = new Set<string>();
       const seen = new Set<string>();
-      for (const part of inputs.parts) {
-        const digest = hashKnowledgeSnapshotInput(part);
+      for (const part of retained) {
+        const { digest } = part;
         const range = priorRanges.get(digest);
         ranges.push({ digest, start: 0, end: 0, files: new Set() });
         matches.push(range);
@@ -797,7 +835,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
             if (document) retain.set(file, document);
           }
         } else {
-          for (const line of part.toString().split('\n')) {
+          for (const line of readShard(part).toString().split('\n')) {
             if (!line.trim()) continue;
             const value: unknown = JSON.parse(line);
             if (value && typeof value === 'object' && 'knowledge_path' in value &&
@@ -819,14 +857,16 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
         ? prior : { ...prior, indexDigests };
     }
   }
-  if (!coldHash && !ranges.length) for (const part of inputs.parts) {
-    const digest = hashKnowledgeSnapshotInput(part);
+  if (!coldHash && !ranges.length) for (const { digest } of retained) {
     // Equal concatenated bytes do not imply equal shard boundaries.
     const samePart = prior?.ranges[ranges.length];
     matches.push(samePart?.digest === digest ? samePart : undefined);
     ranges.push({ digest, start: 0, end: 0, files: new Set() });
   }
-  const data = validateArchive(inputs, (file, id) => {
+  for (const [i, range] of ranges.entries()) {
+    if (retained[i].packed) retainedShards.set(range, retained[i]);
+  }
+  const data = validateArchive({ ...inputs, parts: coldHash ? inputs.parts : retained }, (file, id) => {
     const body = bodies.get(file) ?? read(file, id);
     bodies.delete(file);
     documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body), dependencies: new Map() });
@@ -1027,7 +1067,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     }
     return absolute;
   }
-  for (const part of parts) {
+  for (const item of parts) {
     partIndex++;
     // A reload owns its buffer list after the digest and range checks.
     // Standalone exports keep all raw parts for indexTexts and entryParts.
@@ -1052,6 +1092,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       range.end = chunks.length;
       continue;
     }
+    const part = typeof item === 'string' || !('raw' in item) ? item : readShard(item);
     let offset = snapshot?.sameIndex ? chunks.length : match?.start;
     for (const raw of offset !== undefined && typeof part !== 'string'
       ? unchangedIndexLines(part) : part.toString().split('\n')) {
