@@ -1304,6 +1304,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // and position group. Require the same exact chart and edition.
     if (exactRimCell && c.entryId?.includes('-RIM-FND-') && fenderBook.test(c.requiredManualNumber ?? '')) {
       if (c.entryId.endsWith('-LDR') !== (fenderField === 'loader')) continue;
+      if (c.entryId.endsWith('-COL1') !== (fenderField === 'first')) continue;
       const positionColumn = c.entryId.endsWith('-POS');
       if (positionColumn && fenderField === 'both') fenderPositions.push(c);
       if (positionColumn !== (fenderField === 'position')) continue;

@@ -4795,6 +4795,13 @@
       "base": "4.1.538",
       "version": "4.1.539",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-fender-position-slot-20261228",
+      "kind": "knowledge",
+      "base": "4.1.539",
+      "version": "4.1.540",
+      "date": "2026-12-28"
     }
   ]
 }

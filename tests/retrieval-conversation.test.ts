@@ -1825,3 +1825,36 @@ test('前装载机单星、超过作业范围和未标推荐分别检索，混�
   const mixed = '约翰迪尔 6135R，随车手册 OMAL225902 L1，三段式前桥版本 2 750，固定式挡泥板，前胎 16.9R30-R2，SRI 725，前轮距 184 cm（72.5 英寸），前装载机推荐轮距标记？';
   assert.ok(!retrieve(mixed, 5, { ...machine, model: '6135R' }, options).some(hit => hit.entryId?.endsWith('-LDR')));
 });
+
+test('位置 I 的代码可查离散轮距，只按同条件、同一原表反查', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6110R' };
+  const options = { vectorRecall: false };
+  const base = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 320/85R24，SRI 550，';
+  const first = base + '前轮距 193 cm（75.8 英寸），位置 I 代码是什么？';
+  const reverse = base + '位置 Ⅰ 代码 E-2-OUT 对应哪些前轮距？';
+  const id = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P430-005-COL1';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const q of [first, reverse, base + '前轮距 202 厘米，第一个位置代码是什么？']) {
+    const result = retrieve(q, 4, machine, options);
+    assert.deepEqual(result.map(hit => hit.entryId), [id], q);
+    assert.match(result[0].locator ?? '', /PDF物理第430页/);
+    assert.match(result[0].text, /表列轮距 193 cm（75.8 in.）、196 cm（77.0 in.）、199 cm（78.2 in.）、202 cm（79.4 in.）/);
+    assert.match(result[0].text, /均超出前装载机作业的 175–185 cm 范围/);
+  }
+  for (const q of [first, reverse]) {
+    const answer = await diagnose({ history: [user(q)], diagnosisMode: 'auto' });
+    assert.equal(answer.knowledgeSources[0]?.entryId, id, q);
+    const value = answer.diagnosticReply?.understanding ?? '';
+    assert.ok(value.includes('E-2-OUT') && value.includes('202 cm') && value.includes('175–185 cm'), value);
+  }
+  const alternate = retrieve(reverse.replace('OMAL225902 L1', 'OMAL225932 L4'), 3, machine, options);
+  assert.equal(alternate[0]?.sourceId, 'SRC-JD-OMAL225932-L4-NA');
+  assert.match(alternate[0]?.locator ?? '', /PDF物理第421页/);
+  for (const q of [first.replace('193', '194'), first.replace('位置 I', '位置 II'),
+    reverse.replace('L1', 'L3'), reverse.replace('SRI 550', ''), reverse.replace('E-2-OUT', 'E-2-OUT-3'),
+    first + '还想知道怎么调整', reverse + '轮距 193 cm']) {
+    assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId?.endsWith('-COL1')), q);
+  }
+});
