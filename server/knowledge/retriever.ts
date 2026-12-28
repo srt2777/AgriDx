@@ -163,6 +163,10 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
 }
 
 export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
+  return indexChunk(chunk, false);
+}
+
+function indexChunk(chunk: KnowledgeChunk, deferReference: boolean): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
   const manualTopic = MANUAL_TOPIC.exec(chunk.text)?.[1];
   const { figures, required } = tableSubjects(chunk.text);
@@ -170,7 +174,11 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
   // Precompute lexical text once, keeping citations/identity from inflating symptom scores.
   const body = chunk.entryId ? indexedBody(chunk.text) : chunk.text;
-  return { chunk: { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
+  // Pure reference rows never contribute diagnostic coverage. Keep the
+  // frozen server row until selected. Public exports still include metadata.
+  const defer = deferReference && chunk.entryType === '机型资料' && !chunk.diagnosticMetadata &&
+    !chunk.faultCodes && !/现象|症状|原因/.test(chunk.text) && Object.isFrozen(chunk);
+  return { chunk: defer ? chunk : { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
     ...(manualTopic ? { manualTopic } : {}),
     figureSubjects: figures.length ? figures : undefined,
@@ -201,7 +209,8 @@ function cloneChunk(chunk: KnowledgeChunk): KnowledgeChunk {
     pages: chunk.pages ? { ...chunk.pages } : undefined,
     indexedReference: chunk.indexedReference ? Object.freeze({ ...chunk.indexedReference }) : undefined,
     diagnosticMetadata: chunk.diagnosticMetadata ? { ...chunk.diagnosticMetadata,
-      coverage: { ...chunk.diagnosticMetadata.coverage } } : undefined,
+      coverage: { ...chunk.diagnosticMetadata.coverage } }
+      : chunk.entryType === '机型资料' ? deriveDiagnosticMetadata(chunk) : undefined,
     relevance: chunk.relevance ? { ...chunk.relevance } : undefined,
     retrieval: chunk.retrieval ? { ...chunk.retrieval, basis: [...chunk.retrieval.basis] } : undefined,
   };
@@ -223,7 +232,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   // retains its own subject, verification, citation and model gates.
   const keys = new Map<string, string>();
   const prepare = (chunk: KnowledgeChunk) => {
-    const view = prepareChunk(chunk);
+    const view = indexChunk(chunk, !snapshot?.prepared);
     const key = view.applicabilityKey;
     const shared = keys.get(key);
     if (shared === undefined) keys.set(key, key);
@@ -774,7 +783,9 @@ export function manualEntryViews(entryId: string): KnowledgeChunk[] {
   if (!snapshot) return [];
   prepareSnapshot(snapshot);
   return positionsByEntryId.positions(entryId).flatMap(position =>
-    (editionsByPosition.get(position) ?? [index[position]]).map(view => view.chunk));
+    (editionsByPosition.get(position) ?? [index[position]]).map(({ chunk }) =>
+      chunk.entryType === '机型资料' && !chunk.diagnosticMetadata
+        ? { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) } : chunk));
 }
 
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */

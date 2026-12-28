@@ -205,13 +205,19 @@ export function parseArchiveSections(text: string) {
 
 // Publication metadata is shared by many cells. Limit parsed numbers
 // to the lifetime of the source, including on reload or failed validation.
-const sourceNumbers = new WeakMap<ArchiveSource, { version: string; ids: readonly string[] }>();
-function sourceManuals(source: ArchiveSource) {
+const sourceNumbers = new WeakMap<ArchiveSource, { version: string; ids: readonly string[]; issues: ReadonlySet<string> }>();
+function sourceInfo(source: ArchiveSource) {
   const previous = sourceNumbers.get(source);
-  if (previous && previous.version === source.version) return previous.ids;
+  if (previous && previous.version === source.version) return previous;
   const ids = manualNumbersIn(source.version);
-  sourceNumbers.set(source, { version: source.version, ids });
-  return ids;
+  const issues = new Set(source.version.split(/[^A-Z0-9]+/i).filter(validManualIssue));
+  const info = { version: source.version, ids, issues };
+  sourceNumbers.set(source, info);
+  return info;
+}
+
+function sourceManuals(source: ArchiveSource) {
+  return sourceInfo(source).ids;
 }
 
 function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: string): void {
@@ -259,8 +265,7 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
   if (entry.required_engine_fuel !== undefined && !['diesel', 'gasoline', 'lpg'].includes(entry.required_engine_fuel)) {
     throw new Error(`发动机燃料限定无效：${id}`);
   }
-  if (entry.required_manual_issue !== undefined && (!validManualIssue(entry.required_manual_issue) ||
-      !source.version?.split(/[^A-Z0-9]+/i).includes(entry.required_manual_issue) ||
+  if (entry.required_manual_issue !== undefined && (!sourceInfo(source).issues.has(entry.required_manual_issue) ||
       source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
     throw new Error('条目指定版次与来源不符：' + id);
   }
@@ -304,7 +309,8 @@ function verifiedControllerChapter(entry: ArchiveEntry, source: ArchiveSource, c
     chapter.url === source.url + '/' + position[1] + '_' + position[2] + '_19_' + position[3] + '_' + position[6] + '.htm';
 }
 
-function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
+function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string,
+  pagesOf: typeof parsePages = parsePages): KnowledgeChunk {
   if (entry.maximum_machine_serial !== undefined &&
       (!source.minimum_machine_serial || !isManualMinimumSerial(entry.maximum_machine_serial) ||
        !serialIsInEdition(entry.maximum_machine_serial, source.minimum_machine_serial, source.maximum_machine_serial))) {
@@ -321,7 +327,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
       throw new Error('轮胎、挡泥板或轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
     }
   }
-  const pages = parsePages(entry.locator);
+  const pages = pagesOf(entry.locator);
   const rows = documentedSpnFmiRows(text);
   if (rows.length) {
     if (faultCodes.length || entry.same_row_codes || !entry.models?.length || !pages?.printed ||
@@ -355,7 +361,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
       i < parts.length - 1 && !/[a-z0-9_.-]$/i.test(left) && !/^[a-z0-9_.-]/i.test(parts[i + 1]));
     if (!Array.isArray(codes) || !entry.models?.length || !codes.length || codes.length > 2 ||
         codes.some(code => typeof code !== 'string' || !/^(?:[A-Z][A-Z0-9]{1,7} \d{1,7}\.\d{1,2}|P[A-F0-9]{4})$/.test(code) || !hasCode(code)) ||
-        codes.filter(code => code.includes('.')).length !== 1 || !parsePages(entry.locator)?.printed ||
+        codes.filter(code => code.includes('.')).length !== 1 || !pages?.printed ||
         faultCodes.some(code => !codes.includes(code))) throw new Error('同一原表行须列出已核完整报码、机型及页码：' + entry.entry_id);
     faultCodes = [...codes];
   }
@@ -467,7 +473,8 @@ function sourceLink(source: ArchiveSource) {
 }
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
-  modelKey: (model: string) => string, heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[]): KnowledgeChunk[] {
+  modelKey: (model: string) => string, heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[],
+  pagesOf: typeof parsePages): KnowledgeChunk[] {
   const editions = entry.edition_evidence;
   const primaryModels = entry.models ?? primary.models;
   if (!primaryModels?.length || !Array.isArray(editions) || !editions.length || editions.length !== citations.length) {
@@ -611,7 +618,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
       ...(comparisonCodes.length ? [`- 故障码：${comparisonCodes.join('、')}`] : []),
       ...(troubleshooting.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
       (sameCell ? prefix : citation).replace('- 分册依据：', '- 依据 ')].join('\n');
-    const view = evidenceChunk(projection, source, heading, text);
+    const view = evidenceChunk(projection, source, heading, text, undefined, pagesOf);
     if (webSupplement) view.corroboratesWebSource = true;
     return view;
   });
@@ -835,8 +842,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     if (source.emission_stage !== undefined && !['国三', '国四'].includes(source.emission_stage)) {
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
     }
-    if (source.required_manual_issue !== undefined && (!validManualIssue(source.required_manual_issue) ||
-        !source.version.split(/[^A-Z0-9]+/i).includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
+    if (source.required_manual_issue !== undefined && !sourceInfo(source).issues.has(source.required_manual_issue)) throw new Error('手册版次与来源不符：' + source.source_id);
     if (source.required_market !== undefined) {
       const market = source.required_market;
       const exportLabel = source.version.includes('简体中文出口版') ? '简体中文出口版' : '英文出口版';
@@ -916,6 +922,16 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   // The previous map is in logical index order. Its keys include the
   // full card digest, so a change anywhere in the card refreshes its rows.
   const share = snapshot && snapshotStrings();
+  // Most adjacent cells come from the same page. Never cache a mutable caller's result.
+  const pageCache = new Map<string, ReturnType<typeof parsePages>>();
+  const pagesOf = (locator: string) => {
+    if (!snapshot) return parsePages(locator);
+    if (pageCache.has(locator)) return pageCache.get(locator);
+    const parsed = parsePages(locator);
+    if (pageCache.size >= 8192) pageCache.clear();
+    pageCache.set(locator, parsed && Object.freeze(parsed));
+    return parsed;
+  };
   const priorRows = snapshot?.sameIndex?.rows.entries();
   const paths = new Map<string, string>();
   const cwd = process.cwd();
@@ -1016,10 +1032,10 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       if (citations.length || figures.length || troubleshooting.length) primaryText = mainLines.join('\n').trim();
     }
     if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
-    const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
+    const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope, pagesOf);
     if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
       primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
-        primary.faultCodes ?? []);
+        primary.faultCodes ?? [], pagesOf);
     }
     if (share) {
       share(primary);

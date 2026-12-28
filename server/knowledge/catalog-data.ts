@@ -155,20 +155,20 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
   if (index.schema_version !== 1 || !Array.isArray(index.components) || !Array.isArray(index.entries)) {
     throw new Error('分层导航索引格式无效');
   }
-  const components = new Map<string, ComponentDefinition>();
+  const components = new Map<string, Map<string, PartDefinition>>();
   for (const component of index.components) {
     if (!component.id || !component.name || !Array.isArray(component.parts) || components.has(component.id)) {
       throw new Error('分层导航组件定义无效或重复');
     }
-    const ids = new Set<string>();
+    const ids = new Map<string, PartDefinition>();
     for (const part of component.parts) {
       if (!part.id || !part.name || ids.has(part.id) || !part.evidence_terms?.length ||
         part.evidence_terms.some((term) => typeof term !== 'string' || !term.trim())) {
         throw new Error(`分层导航零件定义无效：${component.id}`);
       }
-      ids.add(part.id);
+      ids.set(part.id, part);
     }
-    components.set(component.id, component);
+    components.set(component.id, ids);
   }
   const byId = new Map<string, KnowledgeChunk>();
   for (const chunk of chunks) byId.set(chunk.entryId!, chunk);
@@ -187,7 +187,6 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
     for (const view of chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk]) {
       const parts = linksForSource(record, view.sourceId!);
       const seen = parts.length > 1 ? new Set<string>() : undefined;
-      let text: string | undefined;
       for (const link of parts) {
         const component = components.get(link.component_id);
         if (!component || seen?.has(link.component_id) || !Array.isArray(link.part_ids) ||
@@ -196,9 +195,11 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
         }
         seen?.add(link.component_id);
         for (const partId of link.part_ids) {
-          const body = text ??= `${view.heading}\n${view.text}`;
-          const part = component.parts.find(candidate => candidate.id === partId);
-          if (!part?.evidence_terms.some(term => body.includes(term))) {
+          // Only a term containing LF can cross the heading/body boundary.
+          const part = component.get(partId);
+          if (!part?.evidence_terms.some(term => term.includes('\n')
+            ? (view.heading + '\n' + view.text).includes(term)
+            : view.heading.includes(term) || view.text.includes(term))) {
             throw new Error(`零件关联须在原知识段中有依据：${record.entry_id}/${view.sourceId}/${partId}`);
           }
         }
