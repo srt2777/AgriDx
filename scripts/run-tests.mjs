@@ -31,10 +31,13 @@ export function scheduleWorkers(workers) {
 // each independent generation. Leave small machines, user heap settings,
 // coverage and isolated runs alone. This changes neither test selection
 // nor the number of workers, their deadlines or their old-space limits.
+// Each 4-core Actions runner executes three test processes concurrently.
+// Give each one a GC helper, not another entire machine's thread pool.
 export function testHeapOptions({ ci, bytes, cores, flags, coverage, isolated }) {
   const workers = Math.max(1, cores - 1);
-  if (!ci || isolated || coverage || /(?:max[-_](?:semi|old)[-_]space[-_]size|test[-_]coverage)/.test(flags)) return [];
+  if (!ci || isolated || coverage || /(?:max[-_](?:semi|old)[-_]space[-_]size|test[-_]coverage|v8[-_]pool[-_]size)/.test(flags)) return [];
   if (bytes < Math.max(10, 5 * workers) * 1024 ** 3) return [];
+  if (cores === 4) return ['--max-semi-space-size=48', '--v8-pool-size=1'];
   return ['--max-semi-space-size=32'];
 }
 
