@@ -1,9 +1,10 @@
+import { spawn } from 'node:child_process';
 import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { availableParallelism, tmpdir, totalmem } from 'node:os';
 import { batchReaders, calculationReaders, catalogReaders, manualReaders } from './lib/manual-readers.mjs';
 import { appendSummary } from './lib/github-test-summary.mjs';
-import { isMain, main, rootDir, run } from './lib/process.mjs';
+import { isMain, rootDir } from './lib/process.mjs';
 
 export function testWorkers(files, isolated = false) {
   if (isolated) return files;
@@ -66,11 +67,30 @@ export function verificationPasses(workers, capacity) {
   const early = new Set(names.map(file => path.join(rootDir, 'scripts', file)));
   const files = workers.filter(file => early.has(file));
   if (files.length !== names.length || files.length === workers.length) return [normal];
-  return [{ files, heap: ['--max-semi-space-size=48', '--v8-pool-size=2'], parallel: ['--test-concurrency=2'] },
-    { ...normal, files: workers.filter(file => !early.has(file)) }];
+  // Both of these suites use synthetic fixtures only and fit in the
+  // remaining memory. Give them a single separate slot while the two
+  // independent archive readers run. Do not admit another full snapshot.
+  const small = new Set([path.join(rootDir, 'scripts/test-pure-readers.mjs'),
+    path.join(rootDir, 'tests/tencent-deploy.test.ts')]);
+  const fixtures = workers.filter(file => small.has(file));
+  const later = workers.filter(file => !early.has(file) && !small.has(file));
+  if (!later.length) return [normal];
+  return [{ files, fixtures, heap: ['--max-semi-space-size=48', '--v8-pool-size=2'], parallel: ['--test-concurrency=2'] },
+    { ...normal, files: later }];
 }
 
-export function runTests({ isolated = false } = {}) {
+function testProcess(args, env) {
+  return new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, args, { cwd: rootDir, stdio: 'inherit', shell: false, env });
+    child.once('error', reject);
+    child.once('close', (status, signal) => {
+      if (status === 0) resolve();
+      else reject(new Error('测试进程失败 (' + (signal ?? status) + ')'));
+    });
+  });
+}
+
+export async function runTests({ isolated = false } = {}) {
   const testsDir = path.join(rootDir, 'tests');
   const files = readdirSync(testsDir, { withFileTypes: true })
     .filter((entry) => entry.isFile() && /\.test\.(ts|mjs)$/.test(entry.name))
@@ -95,35 +115,47 @@ export function runTests({ isolated = false } = {}) {
   const passes = verificationPasses(isolated ? workers : scheduleWorkers(workers), capacity);
   const costs = capacity.ci && !isolated && !capacity.coverage
     ? ['--import', './scripts/lib/test-cost.mjs'] : [];
-  function runAll(env) {
+  async function runAll(env) {
     const failures = [];
     for (const [index, pass] of passes.entries()) {
-      const { heap, parallel, files: paths } = pass;
+      const { heap, parallel, files: paths, fixtures } = pass;
       if (capacity.ci) console.log('[test] cores=%d memoryMiB=%d workers=%s pass=%d/%d files=%d',
         capacity.cores, Math.floor(capacity.bytes / (1024 ** 2)), parallel[0]?.split('=')[1] ?? 'auto',
         index + 1, passes.length, paths.length);
       if (passes.length > 1 && process.env.GITHUB_STEP_SUMMARY) {
-        appendSummary(index === 0 ? '## 浏览器预览和历史快照' : '## 其余独立与集成测试');
+        appendSummary(index === 0 ? '## 浏览器预览、历史快照和独立测试夹具' : '## 其余独立与集成测试');
       }
-      const args = [...heap, '--import', 'tsx', ...costs, '--test', ...parallel, ...reporters, ...paths];
-      try { run(process.execPath, args, { env }); } catch (error) { failures.push(error); }
+      const args = [...heap, '--import', 'tsx', ...costs, '--test'];
+      const tasks = [testProcess([...args, ...parallel, ...reporters, ...paths], env)];
+      if (fixtures?.length) {
+        console.log('[test] isolated fixture workers=1 files=%d', fixtures.length);
+        tasks.push(testProcess([...args, '--test-concurrency=1', ...reporters, ...fixtures], env));
+      }
+      // Wait for both reporters, including cleanup after an assertion or a
+      // killed worker. Run later files too, then propagate every failure.
+      for (const result of await Promise.allSettled(tasks)) {
+        if (result.status === 'rejected') failures.push(result.reason);
+      }
     }
-    if (failures.length) throw failures[0];
+    if (failures.length) throw new AggregateError(failures, failures.map(error => error.message).join(' / '));
   }
   // Each worker still has a fresh heap and module graph. Share only V8's
   // compiled code within this run, and leave coverage instrumentation alone.
   if (process.env.NODE_COMPILE_CACHE || process.env.NODE_DISABLE_COMPILE_CACHE ||
       process.env.NODE_V8_COVERAGE || process.env.NODE_OPTIONS?.includes('test-coverage')) {
-    runAll(process.env);
+    await runAll(process.env);
     return;
   }
   const cache = mkdtempSync(path.join(tmpdir(), 'agridx-test-compile-'));
   try {
-    runAll({ ...process.env, NODE_COMPILE_CACHE: cache });
+    await runAll({ ...process.env, NODE_COMPILE_CACHE: cache });
   } finally {
     rmSync(cache, { recursive: true, force: true, maxRetries: 3 });
   }
 }
 
-if (isMain(import.meta.url)) main(() => runTests({ isolated: process.argv.includes('--isolated') }), 'test');
+if (isMain(import.meta.url)) {
+  try { await runTests({ isolated: process.argv.includes('--isolated') }); }
+  catch (error) { console.error('[test]', error.message); process.exitCode = 1; }
+}
 

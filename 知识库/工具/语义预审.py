@@ -307,19 +307,19 @@ def screen(repo, threshold):
     del report
     by_source = {row['source_id']: row for row in sources}
     by_id = {row['entry_id']: row for _, row in records}
+    del records
 
-    def feature(identity, recall_only):
+    def feature(identity):
         row = by_id[identity]
         section = audit.document(row['knowledge_path'])[identity]
-        return semantic.extract_features(row, by_source[row['source_id']], section, recall_only=recall_only)
+        return semantic.extract_features(row, by_source[row['source_id']], section, recall_only=True)
 
-    recall = {eid: feature(eid, True) for eid in by_id}
-    candidates = semantic.lexical_candidates(recall, semantic.DEFAULT_TOP_K, pairs_only=True)
-    del recall
+    candidates = semantic.lexical_candidates(by_id, semantic.DEFAULT_TOP_K, pairs_only=True,
+                                             ordered=True, feature_for=feature)
 
     @functools.lru_cache(maxsize=16384)
     def protections(identity):
-        row = by_id[identity]
+        row = entries[identity]
         return section_protections(row, audit.document(row['knowledge_path'])[identity])
 
     def reasons_for(a, b):
@@ -328,8 +328,15 @@ def screen(repo, threshold):
         return protection_reasons(protections(a), protections(b))
 
     entries = load_entries(repo, indexed=by_id)
+    del by_id
+    # The audit also retains card bodies for the safety check. Share equal
+    # immutable strings only after both readers chose their own boundaries.
+    for key, row in entries.items():
+        checked = audit.document(row['knowledge_path'])[key]['body']
+        if checked == row['body']:
+            row['body'] = checked
     clusters, member_of = fold_templates(entries)
-    pairs = classify(sorted(candidates), entries, member_of, threshold, reasons_for=reasons_for)
+    pairs = classify(candidates, entries, member_of, threshold, reasons_for=reasons_for)
     semantic.assert_stable(audit, hash_content=True)
     return entries, clusters, pairs
 
