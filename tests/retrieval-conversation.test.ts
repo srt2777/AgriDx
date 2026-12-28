@@ -2072,3 +2072,25 @@ test('国行分项分别定位磨合期检查和轻负荷限速，保留印次�
     assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
   }
 });
+
+test('北美 IT4 的 5085M 能查到后 SCV 伸缩软管对应接头和同段检查', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const id = 'KB-JD-5085M-196-CARE-006';
+  const source = 'SRC-JD-5085M-5100M-5100MH-5115M-5115ML-OMSU30108';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '5085M' };
+  const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+  const content = answer.choices[0].message.content;
+  assert.match(content.split('\n')[0], /伸出软管连接至上接头（A），缩回软管连接至下接头（B）/);
+  assert.match(content, /拉动软管确认连接牢固/);
+  assert.match(content, /北美版 OMSU30108 H5，IT4/);
+  assert.match(content, /PDF物理第158页/);
+  assert.match(content, /印刷页70-4/);
+  assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  const other = await service({ history: [user(query)], ...machine, model: '5085E', diagnosisMode: 'auto' });
+  assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+});

@@ -4858,6 +4858,13 @@
       "base": "4.1.547",
       "version": "4.1.548",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-conditional-controls-20261228",
+      "kind": "knowledge",
+      "base": "4.1.548",
+      "version": "4.1.549",
+      "date": "2026-12-28"
     }
   ]
 }
