@@ -1635,3 +1635,25 @@ test('三点悬挂口语症状对应原表检查项，牵引安全条目按编�
   const wrong = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
   assert.ok(!wrong.knowledgeSources.some(source => source.entryId === safety));
 });
+
+test('滑转率百分比显示保留选装雷达限制，极湿工况的黄油嘴保养不推广到其他工况', async () => {
+  const machine = { brand: '约翰迪尔', model: '4055', machineType: '拖拉机' };
+  const id = 'KB-JD-4055-4255-4455-OM-OMRW25629-071-FEATURE-001';
+  const q = '随车手册 OMRW25629 K9，滑转率百分比显示需要选装雷达吗？';
+  const options = { vectorRecall: false };
+  const answer = retrieve(q, 8, machine, options).find(row => row.entryId === id);
+  assert.ok(answer, q);
+  assert.ok(answer.text.includes('滑转率百分比显示仅在安装可选雷达单元时工作'));
+  assert.match(answer.locator!, /物理第36页/);
+  assert.ok(!retrieve(q.replace('K9', 'K8'), 8, machine, options).some(row => row.entryId === id));
+  const task = 'KB-JD-4120-4320-4520-4720-OM-OMLVU17927-125-GUIDE-001';
+  const question = '查阅手册条目 ' + task + ' · SRC-JD-4120-4320-4520-4720-OM-OMLVU17927';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const cited = await diagnose({ history: [user(question)], ...machine, model: '4120', diagnosisMode: 'auto' });
+  assert.equal(cited.knowledgeSources[0]?.entryId, task);
+  assert.match(cited.choices[0].message.content, /极湿与泥泞条件下每 10 小时作业或每日润滑机器黄油嘴/);
+  const miss = await diagnose({ history: [user(question)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!miss.knowledgeSources.some(row => row.entryId === task));
+});
