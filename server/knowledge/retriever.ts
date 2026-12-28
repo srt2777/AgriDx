@@ -1,6 +1,6 @@
 import { indexedBody, snapshotModelKeys } from './index-inputs';
 import { isWheelTable as isElectronicWheelTable, wheelChapter } from './electronic-width';
-import { tableSubjects } from '../../shared/table-subjects';
+import { snapshotSubjects, tableSubjects } from '../../shared/table-subjects';
 import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
 import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-selection';
 import { engineRequest, engineRows, isElectronicEngineRow, isEngineRow } from './engine-trouble';
@@ -57,11 +57,75 @@ let positionsByEntryId = new PositionIndex();
 let engineTables = new Map<string, KnowledgeChunk[]>();
 let selectedCells = new Map<string, KnowledgeChunk | null>();
 let figureLabels = new Map<string, IndexedChunk | null>();
-let positionsByExactCell = new PositionIndex();
-let sriChartManuals = new Set<string>();
-let rimChartManuals = new Set<string>();
-let wheelTableManuals = new Set<string>();
-let axleChartManuals = new Set<string>();
+// Build only the printed book being consulted. Positions refer to the
+// generation's immutable evidence views. Different manuals can use the
+// same tyre and column for different readings.
+type ChartIndex = {
+  offsets: PositionIndex;
+  rim: boolean; axle: boolean; wheel: boolean; sri: boolean;
+};
+const chartRows = new Map<string, number[]>();
+const chartIndexes = new Map<string, ChartIndex>();
+const legendRows = new Map<string, IndexedChunk[]>();
+let pendingCells: KnowledgeChunk[] = [];
+
+function manualCharts(manual: string): ChartIndex | undefined {
+  const pending = chartRows.get(manual);
+  if (!pending) return chartIndexes.get(manual);
+  const result: ChartIndex = { offsets: new PositionIndex(), rim: false, axle: false, wheel: false, sri: false };
+  function include(view: IndexedChunk, position: number) {
+    if (view.chunk.requiredManualNumber !== manual || isEngineRow(view.chunk) || isFigureLabel(view.chunk)) return;
+    const groups = view.requiredSubjects;
+    if (!groups) return;
+    const fender = fenderIndexKeys(groups);
+    const rim = fender?.[0] ?? rimTreadIndexKey(groups);
+    const axle = !rim && isAxleEntry(view.chunk) ? axleIndexKeys(groups) : undefined;
+    const wheel = !rim && !axle && isWheelTable(view.chunk) ? wheelTableKeys(groups) : undefined;
+    const keys = rim ? fender ?? [rim] : axle ?? wheel ?? sriSpeedIndexKeys(groups);
+    if (!keys) return;
+    if (rim) result.rim = true;
+    else if (axle) result.axle = true;
+    else if (wheel) result.wheel = true;
+    else result.sri = true;
+    for (const key of keys) result.offsets.add(key, position);
+  }
+  for (const position of pending) {
+    const editions = editionsByPosition.get(position);
+    if (editions) for (const view of editions) include(view, position);
+    else include(index[position], position);
+  }
+  chartIndexes.set(manual, result);
+  chartRows.delete(manual);
+  return result;
+}
+
+function legendEntry(manual: string, query: string) {
+  const rows = legendRows.get(manual);
+  if (rows) {
+    for (const view of rows) for (const term of figureLabelKeys(view.chunk)) {
+      const key = manual + ':' + term;
+      figureLabels.set(key, figureLabels.has(key) ? null : view);
+    }
+    legendRows.delete(manual);
+  }
+  return figureLabels.get(manual + ':' + query)?.chunk;
+}
+
+function selectedEntry(key: string) {
+  if (pendingCells.length) {
+    const cells = new Map<string, KnowledgeChunk | null>();
+    for (const chunk of pendingCells) {
+      const cell = indexedCell(chunk);
+      if (cell) for (const alias of cell.keys) {
+        // A second claim to the same cell invalidates this lookup.
+        cells.set(alias, cells.has(alias) ? null : chunk);
+      }
+    }
+    selectedCells = cells;
+    pendingCells = [];
+  }
+  return selectedCells.get(key);
+}
 // Keep the original snapshot offsets for both vector ranking and citations.
 // A row requiring a direct reference or a full table lookup can never be
 // admitted by the broad question path. Mixed editions still need ranking.
@@ -183,10 +247,10 @@ function searchText(view: IndexedChunk): string {
   return view.haystack;
 }
 
-function indexChunk(chunk: KnowledgeChunk, deferReference: boolean): IndexedChunk {
+function indexChunk(chunk: KnowledgeChunk, deferReference: boolean, subjects = tableSubjects): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
   const manualTopic = MANUAL_TOPIC.exec(chunk.text)?.[1];
-  const { figures, required } = tableSubjects(chunk.text);
+  const { figures, required } = subjects(chunk.text);
   const boxes = !chunk.text.includes('- 查表答疑：') ? [] : [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
     match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
   // Pure reference rows never contribute diagnostic coverage. Keep the
@@ -247,8 +311,9 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   // Intern only the exact serialized key within this build. Each view
   // retains its own subject, verification, citation and model gates.
   const keys = new Map<string, string>();
+  const subjects = snapshot?.prepared ? tableSubjects : snapshotSubjects();
   const prepare = (chunk: KnowledgeChunk) => {
-    const view = indexChunk(chunk, !snapshot?.prepared);
+    const view = indexChunk(chunk, !snapshot?.prepared, subjects);
     const key = view.applicabilityKey;
     const shared = keys.get(key);
     if (shared === undefined) keys.set(key, key);
@@ -298,17 +363,14 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   controllerBooks.clear();
   // Each edition has its own selector, scope, and original chapter.
   selectedCells = new Map();
+  pendingCells = [];
   controllerModels.clear();
   singleRowViews = [];
   const scopes = new Map<string, KnowledgeChunk>();
   for (const { chunk, applicabilityKey } of allViews) {
     if (chunk.sourceId && manualIds.has(chunk.sourceId)) scopes.set(applicabilityKey, chunk);
     if (chunk.singleFaultRow && review(chunk.status) === 'verified') singleRowViews.push(chunk);
-    const cell = indexedCell(chunk);
-    if (cell) for (const key of cell.keys) {
-      // A second claim to the same cell invalidates this lookup.
-      selectedCells.set(key, selectedCells.has(key) ? null : chunk);
-    }
+    if (isIndexedCell(chunk)) pendingCells.push(chunk);
     if (!chunk.controllerRow || !chunk.requiredManualNumber || review(chunk.status) !== 'verified') continue;
     controllerBooks.add(chunk.requiredManualNumber);
     for (const key of archiveModelKeys(chunk)) controllerModels.add(key);
@@ -333,13 +395,11 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   faultRangeViews = [];
   spnFmiTables = [];
   positionsByEntryId = new PositionIndex();
-  positionsByExactCell = new PositionIndex();
+  chartRows.clear();
+  chartIndexes.clear();
+  legendRows.clear();
   engineTables = new Map();
   figureLabels = new Map();
-  sriChartManuals = new Set();
-  rimChartManuals = new Set();
-  wheelTableManuals = new Set();
-  axleChartManuals = new Set();
   generalPositions = [];
   positionsByBrand = new Map();
   positionsByModel = new Map();
@@ -366,22 +426,15 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     }
     if (isFigureLabel(view.chunk)) {
       if (review(view.chunk.status) !== 'verified' || !hasIndexedReference(view.chunk)) return;
-      for (const term of figureLabelKeys(view.chunk)) {
-        const key = manual + ':' + term;
-        figureLabels.set(key, figureLabels.has(key) ? null : view);
-      }
+      const labels = legendRows.get(manual) ?? [];
+      labels.push(view);
+      legendRows.set(manual, labels);
       return;
     }
-    const groups = view.requiredSubjects;
-    const rim = rimTreadIndexKey(groups);
-    const axle = isAxleEntry(view.chunk) ? axleIndexKeys(groups) : undefined;
-    const wheels = isWheelTable(view.chunk) ? wheelTableKeys(groups) : undefined;
-    const keys = rim ? fenderIndexKeys(groups) ?? [rim] : axle ?? wheels ?? sriSpeedIndexKeys(groups);
-    if (!keys) return;
-    (rim ? rimChartManuals : axle ? axleChartManuals : wheels ? wheelTableManuals : sriChartManuals).add(manual);
-    for (const key of keys) {
-      positionsByExactCell.add(key, position);
-    }
+    if (!view.requiredSubjects) return;
+    const positions = chartRows.get(manual) ?? [];
+    if (positions.at(-1) !== position) positions.push(position);
+    chartRows.set(manual, positions);
   };
   for (const [position, { chunk }] of nextIndex.entries()) {
     // Index only dedicated chart cards. Positions refer to this snapshot,
@@ -1051,7 +1104,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // result is safer than falling back to a nearby speed or load.
   const selectedCell = cellRequest(query);
   if (selectedCell) {
-    let row = selectedCells.get(selectedCell.key);
+    let row = selectedEntry(selectedCell.key);
     if (row && isElectronicWheelTable(row)) {
       const link = wheelChapter(row, selectedCell.model);
       if (!link) return [];
@@ -1153,7 +1206,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (scope.models.length !== 1 || !scope.brand || scope.customBuild || scope.engineModels?.length ||
         scope.identityConflict || scope.ambiguous || context.faultCodes?.length ||
         scope.manualNumbers?.length !== 1 || !scope.manualIssues?.length) return [];
-    const label = figureLabels.get(scope.manualNumbers[0] + ':' + labelQuery)?.chunk;
+    const label = legendEntry(scope.manualNumbers[0], labelQuery);
     if (!label || scope.manualIssues.some(issue => issue !== label.requiredManualIssue) ||
         archiveApplicability(label, scope) !== 'matched') return [];
     return [cloneChunk({ ...label, applicability: 'matched',
@@ -1221,14 +1274,14 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const selectedEditions = new Map<number, IndexedChunk>();
   // Keep snapshot order for equally ranked ID lookups and the original
   // position used by the keyword/vector indexes.
-  const exactRimCell = !requestedIds.size && rimTread.size === 3 && scope.models.length === 1 &&
-    scope.manualNumbers?.length === 1 && rimChartManuals.has(scope.manualNumbers[0]);
-  const exactSriCell = !requestedIds.size && sri.size === 3 && scope.models.length === 1 &&
-    scope.manualNumbers?.length === 1 && sriChartManuals.has(scope.manualNumbers[0]);
-  const exactWheelCell = !requestedIds.size && wheelSubjects.size === 3 && scope.models.length === 1 &&
-    scope.manualNumbers?.length === 1 && wheelTableManuals.has(scope.manualNumbers[0]);
-  const exactAxleCell = !requestedIds.size && !wheelSubjects.size && pressureSubjects.size > 0 && scope.models.length === 1 &&
-    scope.manualNumbers?.length === 1 && axleChartManuals.has(scope.manualNumbers[0]);
+  // A bare ID and a general symptom do not require expanding any chart.
+  const printed = !requestedIds.size && scope.models.length === 1 && scope.manualNumbers?.length === 1 &&
+    (rimTread.size === 3 || sri.size === 3 || wheelSubjects.size === 3 || pressureSubjects.size > 0)
+    ? manualCharts(scope.manualNumbers[0]) : undefined;
+  const exactRimCell = rimTread.size === 3 && !!printed?.rim;
+  const exactSriCell = sri.size === 3 && !!printed?.sri;
+  const exactWheelCell = wheelSubjects.size === 3 && !!printed?.wheel;
+  const exactAxleCell = !wheelSubjects.size && pressureSubjects.size > 0 && !!printed?.axle;
   // A single bare reference may be opened with its complete machine and
   // edition context. An ID in a measurement or repair request cannot
   // substitute for the tyre, load index, speed rating or axle reading.
@@ -1238,7 +1291,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.positions(id)).sort((a, b) => a - b)
     : exactCell
-      ? positionsByExactCell.positions([...(exactRimCell ? rimTread : (exactAxleCell || exactWheelCell) ? pressureSubjects : sri)].join('＋'))
+      ? printed!.offsets.positions([...(exactRimCell ? rimTread : (exactAxleCell || exactWheelCell) ? pressureSubjects : sri)].join('＋'))
       : scopedPositions(scope, generalAllowed && namedScope);
   for (const position of positions) {
     let indexed = index[position];
