@@ -96,11 +96,28 @@ export function symptomGroup(req: Request, chunks: KnowledgeChunk[], scope: Reso
 
 export type Section = NonNullable<ReturnType<typeof symptomGroup>>;
 
+// A named electronic chapter has no separately confirmed print date.
+// Read only its listed checks. Never mark the machine as diagnosed or
+// turn this reference into a direct repair recommendation.
+function chapterReference(section: Section, chunk: KnowledgeChunk): boolean {
+  const { book, model } = section.req;
+  if (section.group !== 'WEB' || book.group !== 'ENGINE' || book.issue || !book.number ||
+      !chunk.entryId?.includes('-OMV-TS-') || chunk.sourceId !== 'SRC-JD-' + book.number + '-19-OMVIEW' ||
+      chunk.requiredManualNumber !== book.number || chunk.requiredManualIssue || chunk.brand !== '约翰迪尔' ||
+      !chunk.models?.includes(model) || chunk.applicability !== 'matched' || chunk.retrieval?.recall !== 'keyword' ||
+      !chunk.locator?.startsWith('电子手册第 ') || !chunk.sourceUrl?.startsWith('https://manuals.deere.com/omview/' + book.number + '_19/')) return false;
+  const notice = '未列的独立印刷日期、排放阶段或市场待核实。';
+  return !!chunk.scopeBoundary?.includes(notice) &&
+    !/待核实|待核验|待确认|未确认|未核实|未核验|未知|不明确/.test(chunk.scopeBoundary.replace(notice, ''));
+}
+
 export function admissibleGroup(section: Section, routing: CoordinationDecision) {
   return routing.effectiveMode !== 'ai_assisted' && routing.route !== 'clarify' &&
     routing.reason !== 'unknown_operation_risk' && routing.reason !== 'invalid_config' &&
     section.items.every(({ chunk }) => routing.candidates?.some(row => row.entryId === chunk.entryId &&
-      row.referenceVerification === 'verified' && row.modelMatch === 'exact' && row.sourceIndexed &&
+      row.referenceVerification === 'verified' && row.sourceIndexed &&
+      (row.modelMatch === 'exact' || row.modelMatch === 'unknown' && row.sourceId === chunk.sourceId &&
+        chapterReference(section, chunk) && !row.directEligible) &&
       row.relevance.level === 'high' && !row.excluded));
 }
 

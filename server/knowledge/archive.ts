@@ -1,3 +1,4 @@
+import { wheelLinks } from './electronic-width';
 import { electronicCodeManual } from './controller-details';
 import { validManualIssue } from './manual-issue';
 import fs from 'node:fs';
@@ -301,6 +302,16 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     throw new Error(`知识条目终止整机序列号超出来源范围：${entry.entry_id}`);
   }
   let faultCodes = documentedFaultCodes(text);
+  if (entry.entry_id.includes('-OMV-WD-')) {
+    const links = wheelLinks(text);
+    const chapters = source.verified_html_chapters;
+    if (!entry.models?.length || !chapters || links.length !== entry.models.length ||
+        new Set(links.map(link => link.model)).size !== links.length ||
+        links.some(({ model, locator, sourceUrl }) => !entry.models?.includes(model) ||
+          !locator.endsWith('（' + model + '）') || chapters[locator]?.url !== sourceUrl)) {
+      throw new Error('轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
+    }
+  }
   const pages = parsePages(entry.locator);
   const rows = documentedSpnFmiRows(text);
   if (rows.length) {

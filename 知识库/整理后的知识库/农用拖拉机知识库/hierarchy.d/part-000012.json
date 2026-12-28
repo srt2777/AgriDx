@@ -1,0 +1,3955 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-28",
+  "entries": [
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003751-S20160317-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003751-S20160317-T1-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003751-S20160317-T1-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003751-S20160317-T1-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003751-S20160317-T1-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R7-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R10-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R13-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R16-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R19-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003752-S20160317-T1-R22-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R10-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R13-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R22-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R28-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003753-S20160317-T1-R31-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003754-S20160317-T1-R19-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003756-S20161018-T1-R22-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003756-S20161018-T1-R22-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T1-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003757-S20161004-T2-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R7-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003764-S20161017-T1-R13-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R7-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R16-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R22-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003765-S20161017-T1-R25-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003766-S20161017-T1-R16-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T1-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003769-S20161017-T2-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R7-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7A-S20161017-T1-R16-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R7-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R13-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7B-S20161017-T1-R28-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T1-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T2-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T2-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T2-R4-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T2-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T2-R4-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T2-R4-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E7F-S20161017-T2-R4-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL218255-OMV-WD-OULXA64-0003E80-S20161017-T2-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219420-OMV-WD-OULXA64-0003956-S20161122-T1-R31-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219420-OMV-WD-OULXA64-0003956-S20161122-T1-R37-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219420-OMV-WD-OULXA64-000393D-S20150812-T1-R85-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219420-OMV-WD-OULXA64-000393D-S20150812-T1-R91-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T1-R16-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T1-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T1-R16-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T1-R16-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T1-R52-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T1-R52-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T1-R52-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T2-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T2-R16-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T2-R52-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D2-S20151030-T2-R52-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF5-S20170119-T1-R19-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF5-S20170119-T1-R19-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF5-S20170119-T1-R19-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF2-S20170119-T1-R16-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF2-S20170119-T1-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF2-S20170119-T1-R16-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R16-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R16-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R19-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R19-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R22-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R22-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R25-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-0003EF7-S20170119-T1-R25-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D1-S20151030-T1-R22-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D1-S20151030-T1-R22-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D1-S20151030-T1-R22-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D5-S20151030-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D5-S20151030-T1-R4-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039D5-S20151030-T1-R4-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DB-S20151102-T1-R94-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL219592-OMV-WD-OULXA64-00039DC-S20151102-T1-R94-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038B4-S20161115-T1-R37-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038B5-S20160309-T1-R19-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038B5-S20160309-T1-R19-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038B5-S20160309-T1-R22-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038B6-S20160309-T1-R10-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038B6-S20160309-T1-R16-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038B9-S20160309-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BB-S20160310-T1-R4-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BB-S20160310-T1-R7-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BD-S20160309-T1-R22-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T1-R4-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T1-R25-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T1-R40-C3",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C4",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C7",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C8",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C9",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R25-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038BE-S20161026-T2-R67-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038C8-S20161024-T1-R4-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-00038C8-S20161024-T1-R10-C6",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMAL217706-OMV-WD-OULXA64-0003E8A-S20161024-T1-R22-C11",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    }
+  ]
+}
