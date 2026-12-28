@@ -92,3 +92,16 @@ test('原文定位仅显示一遍页码，保留图表或其他附加定位', ()
   assert.equal(evidenceLocation({ pages: data.pages, locator: '表 3' }, zh), 'PDF第243页 · 印刷第80A-22页 · 表 3');
   assert.equal(evidenceLocation({ pages: data.pages, locator: 'PDF 第243页' }, zh), '印刷第80A-22页 · PDF 第243页');
 });
+
+test('仅允许已复核且父卡、整理边界齐全的操作分项生成目录查阅请求', () => {
+  const parent = 'KB-JD-1023E-036';
+  const item = { ...link, entryId: parent + '-RISK-002', entryType: '安全操作',
+    status: '证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。',
+    content: '- 手册要点：牵引负载过重可能导致失控。\n- 汇总条目：' + parent + '。\n- 整理边界：只限本机型。' };
+  assert.ok(manualReferenceQuestion(item, 'zh', ''));
+  for (const patch of [{ content: item.content.replace(parent, 'KB-JD-1023E-037') },
+    { content: item.content.split('\n- 整理边界')[0] }, { riskLevel: 'high' as const },
+    { status: '待核实' }, { entryType: '维护/故障知识' }]) {
+    assert.equal(manualReferenceQuestion({ ...item, ...patch }, 'zh', ''), undefined);
+  }
+});

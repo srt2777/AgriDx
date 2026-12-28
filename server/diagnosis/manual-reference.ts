@@ -1,5 +1,5 @@
 import type { ChatKnowledgeSource, ChatResponse } from '../../shared/chat';
-import type { parseManualReference } from '../../shared/manual-reference';
+import { manualReferenceType, type parseManualReference } from '../../shared/manual-reference';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { archiveModelKey, archiveModelKeys, canonicalBrand } from '../knowledge/scope';
 import { isRimTreadEntry, rimTreadLocator, rimTreadReference } from '../knowledge/rim-tread';
@@ -26,7 +26,8 @@ export function manualReferenceReply(ref: Reference, candidates: KnowledgeChunk[
   const rows = candidates.filter(row => row.entryId === ref.entryId && row.sourceId === ref.sourceId);
   const row = rows.length === 1 ? rows[0] : undefined;
   if (!row || !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified' ||
-      row.riskLevel === 'high' || row.entryType !== '机型资料' || !row.pages?.pdf ||
+      row.riskLevel === 'high' || !manualReferenceType(row.entryType, row.entryId, row.status, row.text) ||
+      !row.pages?.pdf ||
       !row.locator || !row.version || !row.scopeBoundary?.trim()) {
     return response(t('这条手册资料当前没有可引用的已核验原页。请回到机型目录核对编号、来源和复核状态。',
       'No verified manual page is available for this selection. Check the entry, source and review status in the model directory.'));
@@ -57,7 +58,7 @@ export function manualReferenceReply(ref: Reference, candidates: KnowledgeChunk[
   }
   const reference = rimTreadReference({ ...row, locator }, model) ?? sriSpeedReference(row, model) ?? axleReference(row, model);
   const limits = lines.flatMap(line => {
-    const match = /^- (适用范围|限制|安全[^：]*|警告|禁止|注意事项|适用条件|脚注|表头条件|原印核对|使用限制|补证范围|图表边界|同册配置依据)：(.+)$/.exec(line);
+    const match = /^- (适用范围|限制|安全[^：]*|警告|禁止|注意事项|适用条件|脚注|表头条件|原印核对|使用限制|补证范围|图表边界|同册配置依据|同页条件与提示|同段提示|工序条件|整理边界)：(.+)$/.exec(line);
     if (!match) return [];
     const value = (match[1] === '图表边界' ? match[2].split('｜').at(-1)! : match[2]).trim();
     if (!value || point.includes(value) || reference?.conditions.includes(value)) return [];
