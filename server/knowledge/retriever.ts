@@ -3,7 +3,7 @@ import { isWheelTable as isElectronicWheelTable, wheelChapter } from './electron
 import { tableSubjects } from '../../shared/table-subjects';
 import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
 import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-selection';
-import { engineRequest, engineRows, isEngineRow } from './engine-trouble';
+import { engineRequest, engineRows, isElectronicEngineRow, isEngineRow } from './engine-trouble';
 import { isWheelTable, wheelTableKeys, wheelTableSubjects } from './wheel-table';
 import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
 import { axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-chart';
@@ -1233,7 +1233,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if ((isFigureLabel(c) || isEngineRow(c)) && (requestedIds.size !== 1 || !scope.brand || scope.models.length !== 1 ||
         scope.customBuild || scope.engineModels?.length || context.faultCodes?.length ||
         scope.manualNumbers?.length !== 1 || scope.manualNumbers[0] !== c.requiredManualNumber ||
-        !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
+        (isElectronicEngineRow(c)
+          ? scope.manualIssues?.length || scope.regionalManualMarket || scope.nonEnglishManual ||
+            !hasIndexedReference(c) || referenceVerification(c.status) !== 'verified'
+          : !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue)) ||
         applicabilityFor(indexed) !== 'matched' ||
         !standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial))) continue;
     const wheel = isWheelTable(c);
