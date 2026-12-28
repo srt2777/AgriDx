@@ -794,7 +794,7 @@ function modelMentions(text: string): ModelMention[] {
     // The speed-rated load index can look like a tractor (e.g. 178D).
     // Keep it in the original question for the exact table matcher. Only
     // hide it from machine recognition between a labelled SRI and axle limit.
-    .replace(/(\bsri\s*\d{3,4}\s*(?:mm|毫米)[，,\s]*li\s*)(\d{3}(?:a8(?:\/[bd])?|[bd]))(?=[，,\s]*(?:的)?(?:允许的?轴荷|轴荷上限))/gi,
+    .replace(/(\bsri\s*\d{3,4}\s*(?:mm|毫米)[，,\s]*li\s*)(\d{3}(?:a8(?:\/[bd])?|a2|[bd]))(?=[，,\s]*(?:的)?(?:允许的?轴荷|轴荷上限|两胎合计承载能力))/gi,
       (_match, label: string, grade: string) => label + ' '.repeat(grade.length))
     // In an unballasted weight lookup the inch designation is a tyre,
     // e.g. 20.8R42 is not an additional 8R tractor. Keep named models.
@@ -842,6 +842,10 @@ function modelMentions(text: string): ModelMention[] {
       label => ' '.repeat(label.length))
     // A labeled JDM F13 coating code describes the fastener finish.
     .replace(/\bJDM[ \t]+F13[BCEFHJ]\b/gi, label => ' '.repeat(label.length))
+    // F2 and F3 are tread patterns when attached to the full tyre size
+    // in a two-tyre axle chart. Do not hide a separate machine or issue.
+    .replace(/(每轴(?:两|2)条轮胎\s*\d{1,2}(?:\.\d{1,2}|L)?-\d{1,2}(?:\.\d)?-)(F[23])(?=[，,\s]*SRI\s*\d{3,4}\s*(?:mm|毫米))/gi,
+      (_match, tyre: string, pattern: string) => tyre + ' '.repeat(pattern.length))
     // The label between a tire size and its ply rating describes the tread pattern.
     .replace(/(?<![a-z0-9_.-])(\d{1,2}(?:\.\d{1,2})?L?[-‐‑–]\d{1,2}(?:\.\d)?[ \t、，,]+(?:胎型[ \t]*)?)(F-?[123])(?=[ \t]*\d{1,2}[ \t]*(?:PR(?![a-z0-9])|层级|层))/gi,
       (_match, tyre: string, pattern: string) => tyre + ' '.repeat(pattern.length))
@@ -2072,7 +2076,9 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   if (chunk.requiredAttachment === 'air_conditioning' && !scope.airConditioning) return undefined;
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
-  if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;
+  // Some general reference cards permit a missing serial number. Do
+  // not inherit that exception for a conditional axle-pressure reading.
+  if (missingSerial && (!chunk.allowReferenceWithoutMachineSerial || chunk.entryId?.includes('-AXP-'))) return undefined;
   if (chunk.minimumMachineSerial && scope.machineSerial &&
     !serialIsInEdition(scope.machineSerial, chunk.minimumMachineSerial, chunk.maximumMachineSerial)) return undefined;
   const allowed = archiveModelKeys(chunk);

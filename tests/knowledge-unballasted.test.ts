@@ -3,8 +3,9 @@ import { weightColumnRiskText } from '../server/knowledge/unballasted';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { wheelInquiry } from '../server/diagnosis/wheel-inquiry';
-import { wheelTableSubjects, wheelTableKeys } from '../server/knowledge/wheel-table';
+import { wheelTableSubjects, wheelTableReference, wheelTableKeys } from '../server/knowledge/wheel-table';
 
+const seven = '约翰迪尔 7R 210，整机序列号 130001，随车手册 OMTA28701 G2 英文出口版，满油未加配重，1300 MFWD，IVT，前胎 420/85R34、后胎 320/105R54 单胎，前轴重量是多少？';
 const metric = '约翰迪尔 8225R，随车手册 OMAR276030 C1 北美版，未加配重，1500 MFWD，IVT，前单胎、后单胎，47 组 320/90R54，前轴重量是多少？';
 const full = '约翰迪尔 9230，整机序列号 016000，随车手册 OMRE312191 L3 英文出口版，满油未加配重，480/80R46 双胎，无悬挂无 PTO，前轴重量是多少？';
 
@@ -32,6 +33,7 @@ test('缺轮胎数量或组别时只补充一项，出现新故障后不续接�
   for (const [question, model, missing, answer] of [
     [metric, '8225R', '47 组 ', '第47组'],
     [full, '9230', ' 双胎', '双胎'],
+    [seven, '7R 210', ' 单胎', '单胎'],
   ]) {
     const scope = { model, brand: '约翰迪尔', machineType: '拖拉机' };
     const first = { role: 'user' as const, content: question.replace(missing, '') };
@@ -73,4 +75,30 @@ test('20.8R42 是英制胎号，不会切换到 8R 系列，明确给出的第�
   } finally {
     configureIndexedModels([]);
   }
+});
+
+test('7R 210 以完整前后胎和表列桥型查重量，不复用 7210R 或相邻行', () => {
+  const keys = ['整机表型7rmivt1f420/85r34', '整机胎号320/105r54', '整机栏位wtf'];
+  for (const q of [seven, seven.replace('IVT', 'AutoPowr'), seven.replace('前轴重量是多少', '前轴重多少千克')]) {
+    assert.deepEqual([...wheelTableSubjects(q)], keys);
+  }
+  assert.ok(wheelTableSubjects(seven.replace('1300 MFWD', 'TLS Plus')).has('整机表型7rpivt1f420/85r34'));
+  assert.ok(wheelTableSubjects(seven.replace('1300 MFWD', 'TLS')).has('整机表型7rlivt1f420/85r34'));
+  assert.ok(wheelTableSubjects(seven.replace('320/105R54', 'IF710/70R42')).has('整机胎号if710/70r42'));
+  for (const bad of [seven.replace('7R 210', '7210R'), seven.replace('满油', ''), seven.replace('前胎 420/85R34', ''),
+    seven.replace('320/105R54', ''), seven.replace('1300 MFWD', '1300 MFWD 或 TLS'), seven.replace('单胎', ''),
+    seven.replace('前轴重量', '允许轴荷'), seven + '可以加多少配重？', seven.replace('后胎', '改装后胎')]) {
+    assert.equal(wheelTableSubjects(bad).size, 0, bad);
+  }
+});
+
+test('7R 表格按物理页和印刷页逐项引用，车型和机号必须在原件内', () => {
+  const row = { entryId: 'KB-JD-OMTA28701-G2-W7-P306-001', sourceId: 'SRC-JD-OMTA28701-G2-EXPORT', source: '', heading: '', text: '',
+    requiredManualNumber: 'OMTA28701', requiredManualIssue: 'G2', requiredMarket: 'EXPORT' as const, models: ['7R 210'],
+    scopeBoundary: '限约翰迪尔 7R 210，随车英文出口版 OMTA28701 G2，整机序列号 130001 至 135000。',
+    minimumMachineSerial: '130001', maximumMachineSerial: '135000', locator: 'PDF物理第306、304页，印刷第100-15、100-13页' };
+  assert.ok(wheelTableReference(row, '7R 210')?.citation.includes(row.locator));
+  assert.equal(wheelTableReference(row, '7210R'), undefined);
+  assert.equal(wheelTableReference({ ...row, maximumMachineSerial: undefined }, '7R 210'), undefined);
+  assert.equal(wheelTableReference({ ...row, locator: row.locator.replace('、100-13', '') }, '7R 210'), undefined);
 });

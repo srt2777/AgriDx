@@ -4907,6 +4907,13 @@
       "base": "4.1.554",
       "version": "4.1.555",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-recovered-tables-20261228",
+      "kind": "knowledge",
+      "base": "4.1.555",
+      "version": "4.1.556",
+      "date": "2026-12-28"
     }
   ]
 }

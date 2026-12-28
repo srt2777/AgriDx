@@ -87,3 +87,41 @@ test('表中 LI 178D 不与另一品牌 178 机型混淆，额外声明的机型
     configureIndexedModels([]);
   }
 });
+
+test('按前桥驱动型式和工况定位，层级、花纹与速度符号要完整', () => {
+  const text = '约翰迪尔 6110R，随车手册 OMAL219392 L4 北美版，非驱动前桥，前装载作业不超过10 km/h，每轴两条轮胎 10.00-16-F2，SRI 425 mm，层级 10PR，允许轴荷多少？';
+  const fields = (q: string) => [...wheelTableSubjects(q)];
+  assert.deepEqual(fields(text), ['整机表型plainl', '整机胎号10.00-16-f2', '整机栏位425li10pr']);
+  assert.deepEqual(fields(text.replace('允许轴荷', '两胎合计承载能力')), fields(text));
+  assert.equal(fields(text.replace('非驱动', '驱动'))[0], '整机表型drivel');
+  assert.equal(fields(text.replace('前装载作业不超过10', '普通行驶≤40'))[0], '整机表型plainn');
+  assert.notDeepEqual(fields(text.replace('-F2', '')), fields(text));
+  assert.notDeepEqual(fields(text.replace('10PR', '12PR')), fields(text));
+  for (const bad of ['不是' + text, text.replace('10PR', '10'), text.replace('10PR', '10PR或12PR'),
+    text.replace('非驱动前桥', '前桥'), text.replace('两条', '四条'), text.replace('10 km', '40 km'),
+    text.replace('允许轴荷', '单胎承载能力'), text.replace('10.00-16-F2', '10.00-16-F2或11L-15')]) {
+    assert.deepEqual(fields(bad), [], bad);
+  }
+  const machine = { model: '6110R', brand: '约翰迪尔', machineType: '拖拉机' };
+  const start = { role: 'user', content: text.replace('层级 10PR，', '') };
+  const intake = wheelInquiry([start], machine)?.reply;
+  assert.match(intake?.questions[0].text ?? '', /10PR/);
+  const next = wheelInquiry([start, { role: 'assistant', content: intake!.topic + ' ' + intake!.questions[0].text },
+    { role: 'user', content: '10PR' }], machine);
+  assert.deepEqual(fields(next!.question!), fields(text));
+});
+
+test('带 SRI 的每轴两胎表不将 F2 或 F3 花纹误读成第二台车', () => {
+  const machine = { brand: '约翰迪尔', model: '6110R', machineType: '拖拉机' };
+  configureIndexedModels(['F2', 'F3', '6110R'].map(model => ({ model, models: [model], source: '', heading: '', text: '' })));
+  try {
+    for (const tyre of ['10.00-16-F2', '11L-15-F3', '14L-16.1-F2']) {
+      const q = '约翰迪尔 6110R，随车手册 OMAL219392 L4 北美版，非驱动前桥，前装载作业不超过10 km/h，每轴两条轮胎 ' +
+        tyre + '，SRI 425 mm，层级 10PR，允许轴荷多少？';
+      assert.deepEqual(resolveScope(q, machine).models, ['6110r']);
+      assert.equal(resolveScope(q, machine).identityConflict, false);
+      const other = resolveScope(q + '另一台机型 F2', machine);
+      assert.ok(other.identityConflict || other.ambiguous || other.models.length > 1);
+    }
+  } finally { configureIndexedModels([]); }
+});

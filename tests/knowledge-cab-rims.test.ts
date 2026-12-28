@@ -84,3 +84,54 @@ test('轮距问题中报告轮子正在晃动，先给停车提示，不等待�
     assert.equal(response.diagnosisTrace?.aiAttempts, 0);
   }
 });
+
+const classic = '随车手册 OMAL229725 J5 欧洲版，MW 车架，三段式前桥（版本 2），16 位标准轮辋，前胎 320/90R50，零件号 AL242160，图组 LI16X3 位置 1，前轮距表列多少？';
+const sixR = '随车手册 OMAL234699 07AUG2026 欧洲版，MW 车架，三段式前桥（版本 2），16 位标准轮辋，前胎 320/90R42，零件号 AL242110，图组 LI16X1 位置 1，前轮距表列多少？';
+
+test('同一 MW 车架按 6155MH 专表选位置，不借用 6155M 或开放驾驶台表', () => {
+  const keys = (model: string) => [...rimTreadSubjects(classic, model)];
+  assert.deepEqual(keys('6155MH'), ['轮辋表型3f2k16mhal242160li16x3', '轮辋胎号320/90r50', '轮辋栏1']);
+  assert.equal(keys('6155M')[0], '轮辋表型3f2k16mwal242160li16x3');
+  assert.deepEqual(keys('6MH 155'), []);
+  assert.deepEqual(keys('6210M'), []);
+  assert.equal(cabRimEdition('OMAL229749'), undefined);
+  assert.equal(cabRimEdition('OMAL229766')?.market, 'NA');
+  assert.equal(cabRimModel('OMAL229676', '6140M')?.engines[0], '4045U');
+  const open = classic + '无驾驶室';
+  assert.ok(standaloneCluster(open, { brand: '约翰迪尔', model: '6155MH' })?.reply);
+  assert.equal(rimTreadSubjects(open, '6155MH').size, 0);
+});
+
+test('七册带驾驶室的印次、车型与图组约束保留在查值条件中', () => {
+  assert.equal(cabRimEdition('OMAL234699')?.year, 'MY22');
+  assert.equal(clusterFields(sixR)?.issue, '07AUG2026');
+  assert.equal(rimTreadSubjects(sixR, '6R 185').size, 3);
+  assert.equal(rimTreadSubjects(sixR, '6R 145').size, 3);
+  assert.equal(rimTreadSubjects(sixR, '6R 175').size, 0);
+  assert.equal(rimTreadSubjects(sixR, '6145R').size, 0);
+  assert.equal(cabRimModel('OMAL234641', '6R 185'), undefined);
+  assert.equal(cabRimModel('OMAL234828', '6R 150'), undefined);
+  assert.equal(rimTreadSubjects(sixR.replace('LI16X1', 'L32X1'), '6R 145').size, 0);
+  assert.equal(rimTreadSubjects(sixR.replace('标准', ''), '6R 145').size, 0);
+  assert.equal(rimTreadSubjects(sixR.replace('位置 1', '位置 17'), '6R 145').size, 0);
+});
+
+test('6145M 的 203 mm 分布圆不能套用同册 6140M 的列', () => {
+  const q = '随车手册 OMAL229717 K5 北美版，MX 车架，法兰后桥分布圆 203 mm，16 位轮辋，后胎 16.9R34，零件号 AL218728，图组 LI16X1 位置 1，后轮距表列多少？';
+  assert.equal(rimTreadSubjects(q, '6140M').size, 3);
+  assert.equal(rimTreadSubjects(q, '6145M').size, 0);
+  assert.equal(rimTreadSubjects(q.replace('203', '275'), '6145M').size, 3);
+  assert.equal(rimTreadSubjects(q + '怎么装？', '6140M').size, 0);
+});
+
+test('改装车和手工拼装机只提示核对配置，现场险情仍交给安全路由', () => {
+  const vehicle = { brand: '约翰迪尔', model: '6155MH' };
+  for (const kind of ['改装车', '手搓的拖拉机', '小厂拼装机', '自制车']) {
+    const q = kind + '，' + classic;
+    const reply = standaloneCluster(q, vehicle);
+    assert.equal(reply?.reply?.supportLevel, 'none');
+    assert.match(reply?.reply?.understanding ?? '', /轮辋零件号/);
+    assert.equal(reply?.question, undefined);
+    assert.equal(standaloneCluster(q + '前轮突然松了', vehicle), undefined);
+  }
+});

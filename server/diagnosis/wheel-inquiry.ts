@@ -18,10 +18,10 @@ const details = {
     field: (value: string) => value.toUpperCase() + ' 位',
   },
   index: {
-    text: '轮胎的载荷指数 LI 和速度符号怎么写？请把数字后的字母和斜杠一起抄下。',
-    format: /^(?:li)?(\d{3}(?:a8(?:\/[bd])?|[bd]))$/i,
-    before: /(?:的)?(?:允许的?轴荷|轴荷上限)/,
-    field: (value: string) => 'LI ' + value.toUpperCase(),
+    text: '轮胎的载荷指数 LI 和速度符号怎么写？请把数字后的字母和斜杠一起抄下。如果标的是层级，请写全，例如 10PR。',
+    format: /^(?:li)?(\d{3}(?:a8(?:\/[bd])?|a2|[bd])|\d{1,2}pr)$/i,
+    before: /(?:的)?(?:允许的?轴荷|轴荷上限|两胎合计承载能力)/,
+    field: (value: string) => (/pr$/i.test(value) ? '层级 ' : 'LI ') + value.toUpperCase(),
   },
 };
 
@@ -50,14 +50,17 @@ function weightInquiry(history: readonly DiagnosticHistoryMessage[], scope: Retr
   if (!resume && wheelTableSubjects(question).size === 3) return { question };
   // Ask for a missing selector only when replacing just this one field
   // makes the rest of the lookup unambiguous.
+  const seven = model.startsWith('7R');
   const pounds = model.startsWith('9');
-  const prompt = pounds ? '表中写的是单胎、双胎还是三联胎？' : '手册的轮胎组号是多少？请核对 47 组或 48 组。';
+  const prompt = seven ? '后轮是单胎还是双胎？请核对同一张表中的后胎栏。' : pounds ? '表中写的是单胎、双胎还是三联胎？' : '手册的轮胎组号是多少？请核对 47 组或 48 组。';
   const offset = question.search(pounds ? /(?:\d{3}\/\d{2}|\d{2}\.\d)r\d{2}/i : /\d{3}\/\d{2}\/?r\d{2}/i);
   if (offset < 0) return;
-  const insert = (detail: string) => pounds
+  const insert = (detail: string) => seven
+    ? question.replace(/后胎\s*(?:if|vf)?\d{3}\/\d{2,3}r\d{2}(?:hd)?/i, value => value + ' ' + detail)
+    : pounds
     ? question.replace(/(?:\d{3}\/\d{2}|\d{2}\.\d)r\d{2}/i, value => value + ' ' + detail)
     : question.slice(0, offset) + detail + ' 组 ' + question.slice(offset);
-  if (wheelTableSubjects(insert(pounds ? '单胎' : '47')).size !== 3) return;
+  if (wheelTableSubjects(insert(pounds || seven ? '单胎' : '47')).size !== 3) return;
   const identity = resolveScope(question, scope);
   if (identity.ambiguous || identity.identityConflict || identity.customBuild || identity.nonEnglishManual ||
       identity.models.length !== 1 || identity.models[0] !== model.toLowerCase() ||
@@ -66,7 +69,7 @@ function weightInquiry(history: readonly DiagnosticHistoryMessage[], scope: Retr
     supportLevel: 'none', questions: [{ text: prompt }], suggestions: [], causes: [], sourceNote: '' } };
   if (!prev.content.includes(prompt)) return;
   const answer = history.at(-1)!.content.normalize('NFKC').trim().replace(/\s/g, '');
-  const match = (pounds ? /^(单胎|双胎|三胎|三联胎)[。.]?$/ : /^(?:第)?(47|48)(?:组)?[。.]?$/).exec(answer);
+  const match = (seven ? /^(单胎|双胎)[。.]?$/ : pounds ? /^(单胎|双胎|三胎|三联胎)[。.]?$/ : /^(?:第)?(47|48)(?:组)?[。.]?$/).exec(answer);
   if (!match) return;
   const completed = insert(match[1]);
   return wheelTableSubjects(completed).size === 3 ? { question: completed } : undefined;
@@ -74,7 +77,7 @@ function weightInquiry(history: readonly DiagnosticHistoryMessage[], scope: Retr
 
 export function wheelInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model && archiveModelKey(scope.model).toUpperCase();
-  if (model && /^[89]\d{3}R?$/.test(model) && canonicalBrand(scope.brand) === '约翰迪尔' &&
+  if (model && /^(?:[89]\d{3}R?|7R\d{3})$/.test(model) && canonicalBrand(scope.brand) === '约翰迪尔' &&
       !scope.engineModel && !scope.faultCodes?.length && history.at(-1)?.role === 'user') return weightInquiry(history, scope, model);
   if (!model || !/^[56]\d{3}[RM][CL]?$/.test(model) || canonicalBrand(scope.brand) !== '约翰迪尔' ||
       scope.engineModel || scope.faultCodes?.length || history.at(-1)?.role !== 'user') return;
@@ -82,7 +85,7 @@ export function wheelInquiry(history: readonly DiagnosticHistoryMessage[], scope
   const previous = history.at(-2);
   const resume = previous?.role === 'assistant' && previous.content.includes(topic) && history.at(-3)?.role === 'user';
   const question = history.at(resume ? -3 : -1)!.content.normalize('NFKC').trim();
-  if (!/多位置|允许的?轴荷|轴荷上限/.test(question)) return;
+  if (!/多位置|允许的?轴荷|轴荷上限|两胎合计承载能力/.test(question)) return;
   if (!resume && wheelTableSubjects(question).size === 3) return { question };
   const step = missing(question);
   if (!step) return;

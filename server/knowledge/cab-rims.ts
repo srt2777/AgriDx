@@ -1,9 +1,16 @@
 // Cab and open-station books reuse tyre numbers and even position codes.
 // Keep frame ID and engine row tied to the cover and its vehicle table.
-export const cabRimBook = /^OMAL243(?:692|722|731|767|791|816|842|877)$/;
+export const cabRimBook = /^OMAL(?:229(?:676|717|725|766)|234(?:641|699|828)|243(?:692|722|731|767|791|816|842|877))$/;
 
 export function cabRimEdition(book: string) {
   if (!cabRimBook.test(book)) return;
+  if (book.startsWith('OMAL229')) {
+    const na = /(?:717|766)$/.test(book);
+    return { issue: na ? 'K5' : 'J5', market: na ? 'NA' : 'EU', year: 'MY20' };
+  }
+  if (book.startsWith('OMAL234')) {
+    return { issue: '07AUG2026', market: book === 'OMAL234699' ? 'EU' : 'NA', year: 'MY22' };
+  }
   const issue = book === 'OMAL243842' ? '30JUN2026' : book === 'OMAL243877' ? '03JUL2026' : '10JUL2026';
   const market = /(?:731|816)$/.test(book) ? 'NA' : 'EU';
   return { issue, market, year: book === 'OMAL243791' ? 'MY27' : 'MY25' };
@@ -14,6 +21,23 @@ const mx = ['110', '125', '130', '140', '150'];
 const mw = ['145', '155', '165', '185'];
 
 export function cabRimModel(book: string, model: string) {
+  // Intersect the particular cover with the tractor/axle overview.
+  // The two 6155 versions have the same frame but separate wheel tables.
+  if (/^OMAL(?:229|234)/.test(book) && cabRimBook.test(book)) {
+    const name = model.toUpperCase().replace(/\s+/g, '');
+    const chart = (frame: string, key = frame.toLowerCase()) => ({
+      frame, key, engines: [frame === 'MX' ? '4045U' : '6068U'],
+    });
+    if (/(?:676|717)$/.test(book)) return /^61(?:30|40|45)M$/.test(name) ? chart('MX') : undefined;
+    if (/(?:725|766)$/.test(book)) {
+      if (name === '6155MH') return chart('MW', 'mh');
+      if (name === '6155M') return chart('MW');
+      return /^61(?:75|95)M$/.test(name) ? chart('MR') : undefined;
+    }
+    if (book === 'OMAL234828') return /^6R1[1-4]0$/.test(name) ? chart('MX') : undefined;
+    if (/^6R1[456]5$/.test(name) || name === '6R185' && book === 'OMAL234699') return chart('MW');
+    return /^6R(?:175|195|215)$/.test(name) ? chart('MR') : undefined;
+  }
   const series = /^6M(H?)(\d{2,3})$/.exec(model.toUpperCase().replace(/\s+/g, ''));
   if (!series || !cabRimBook.test(book)) return;
   const [, high, size] = series;

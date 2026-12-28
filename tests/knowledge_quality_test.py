@@ -20,6 +20,22 @@ from knowledge_quality import RULES, body_checks, fingerprint, markdown_report, 
 
 
 class QualityTests(unittest.TestCase):
+    def test_fender_multimodel_pages(self):
+        base = 'KB-JD-6R-OMAL211531-L3-RIM-'
+        for column in ['COL1', 'COL2', 'COL3', 'COL4', 'COL5', 'COL6', 'DIM', 'STOP0', 'STOP1']:
+            self.assertTrue(validator.RIM_ID.fullmatch(base + 'FND-P290-001-' + column))
+        for suffix in ['KIT', 'BAN', 'WIDE']:
+            self.assertTrue(validator.RIM_ID.fullmatch(base + 'P290-001-' + suffix))
+        for suffix in ['COL0', 'COL7', 'STOP2', 'KIT']:
+            self.assertIsNone(validator.RIM_ID.fullmatch(base + 'FND-P290-001-' + suffix))
+        self.assertTrue(validator.RIM_ID.fullmatch('KB-JD-6R-OMETN78776-L3-RIM-FND-P300-001-COL2'))
+        source = dict(manual_pdf_pages=300, verified_pdf_pages={'300': '印刷第65-23页', '299': '印刷第65-22页'})
+        view = dict(models=['6140R', '6150R'], locator='PDF物理第300、299页，印刷第65-23、65-22页（6140R、6150R）')
+        self.assertEqual(validator.rim_pages(view, source), ['300', '299'])
+        for old, new in [('299', '301'), ('299', '300'), ('、6150R', ''), ('、65-22', ''), ('65-22', '65-27')]:
+            changed = dict(view, locator=view['locator'].replace(old, new))
+            self.assertFalse(validator.rim_pages(changed, source))
+
     def test_manual_issue_supports_original_cover_dates_and_real_calendar_days(self):
         for issue in ('01AUG1960', '01JAN1961', '01SEP1960', '29FEB2000', 'A1', 'I0'):
             self.assertTrue(validator.valid_manual_issue(issue), issue)
