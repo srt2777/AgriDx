@@ -2,19 +2,19 @@ import { spawn } from 'node:child_process';
 import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { availableParallelism, tmpdir, totalmem } from 'node:os';
-import { batchReaders, calculationReaders, catalogReaders, manualReaders } from './lib/manual-readers.mjs';
+import { batchReaders, calculationReaders, catalogReaders, manualReaders, sessionReaders } from './lib/manual-readers.mjs';
 import { appendSummary } from './lib/github-test-summary.mjs';
 import { isMain, rootDir } from './lib/process.mjs';
 
 export function testWorkers(files, isolated = false) {
   if (isolated) return files;
-  const readers = new Set([...manualReaders, ...batchReaders, ...catalogReaders, ...calculationReaders].map(name => path.join(rootDir, 'tests', name)));
-  if (readers.size !== manualReaders.length + batchReaders.length + catalogReaders.length + calculationReaders.length || [...readers].some(file => !files.includes(file))) {
+  const readers = new Set([...manualReaders, ...batchReaders, ...catalogReaders, ...calculationReaders, ...sessionReaders].map(name => path.join(rootDir, 'tests', name)));
+  if (readers.size !== manualReaders.length + batchReaders.length + catalogReaders.length + calculationReaders.length + sessionReaders.length || [...readers].some(file => !files.includes(file))) {
     throw new Error('只读手册测试清单有重复或缺失的文件，请核对 scripts/lib/manual-readers.mjs');
   }
   return [path.join(rootDir, 'scripts/test-manual-readers.mjs'), path.join(rootDir, 'scripts/test-batch-readers.mjs'),
     path.join(rootDir, 'scripts/test-catalog-readers.mjs'), path.join(rootDir, 'scripts/test-pure-readers.mjs'),
-    ...files.filter(file => !readers.has(file))];
+    path.join(rootDir, 'scripts/test-session-readers.mjs'), ...files.filter(file => !readers.has(file))];
 }
 
 // Node sorts the --test paths after expansion. Start the full browser
@@ -23,6 +23,10 @@ export function testWorkers(files, isolated = false) {
 export function scheduleWorkers(workers) {
   const early = new Map([
     ['dev-preview.test.ts', 'test-browser-preview.mjs'],
+    // Start the other long full-archive checks before the short API tail.
+    ['archive-retrieval-tiers.test.ts', 'test-manual-tiers.mjs'],
+    ['knowledge-library.test.ts', 'test-manual-view.mjs'],
+    ['knowledge-catalog.test.ts', 'test-model-catalog.mjs'],
     ['knowledge-snapshot.test.ts', 'test-manual-snapshot.mjs'],
     ['knowledge-snapshot-version.test.ts', 'test-version-snapshot.mjs'],
   ].map(([file, entry]) => [path.join(rootDir, 'tests', file), path.join(rootDir, 'scripts', entry)]));
@@ -67,13 +71,17 @@ export function verificationPasses(workers, capacity) {
   const early = new Set(names.map(file => path.join(rootDir, 'scripts', file)));
   const files = workers.filter(file => early.has(file));
   if (files.length !== names.length || files.length === workers.length) return [normal];
-  // Both of these suites use synthetic fixtures only and fit in the
-  // remaining memory. Give them a single separate slot while the two
-  // independent archive readers run. Do not admit another full snapshot.
-  const small = new Set([path.join(rootDir, 'scripts/test-pure-readers.mjs'),
-    path.join(rootDir, 'tests/tencent-deploy.test.ts')]);
-  const fixtures = workers.filter(file => small.has(file));
-  const later = workers.filter(file => !early.has(file) && !small.has(file));
+  // Keep one serial slot for the low-memory tests while the browser and
+  // archive workers are live. Each file still gets its own process. Full
+  // snapshot readers and the two large build fixtures belong to pass 2.
+  const large = new Set([
+    'archive-validation.test.ts', 'build-identity.test.ts', 'knowledge-hybrid-retrieval.test.ts', 'literature-agent.test.ts',
+  ]);
+  const tests = path.join(rootDir, 'tests');
+  const small = file => file === path.join(rootDir, 'scripts/test-pure-readers.mjs') ||
+    path.dirname(file) === tests && !large.has(path.basename(file));
+  const fixtures = workers.filter(file => small(file));
+  const later = workers.filter(file => !early.has(file) && !small(file));
   if (!later.length) return [normal];
   return [{ files, fixtures, heap: ['--max-semi-space-size=48', '--v8-pool-size=2'], parallel: ['--test-concurrency=2'] },
     { ...normal, files: later }];
