@@ -209,7 +209,10 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
   // Reference tables have no diagnostic coverage. Only symptom/cause
   // fields and the heading can still affect their risk classification.
   const diagnostic = Boolean(chunk.entryId) && chunk.diagnosticEvidence !== false && !NON_DIAGNOSTIC_TYPES.has(chunk.entryType ?? '');
-  const fields = diagnostic || /现象|症状|原因/.test(chunk.text) ? diagnosticFields(chunk.text) : undefined;
+  // Only these field endings can match the readers below. Whitespace
+  // between a heading and the delimiter is allowed by diagnosticFields.
+  const fields = /(?:现象|症状|原因|选摘|步骤|方法|排查|核对|方向|变速配置|建议|边界)\s*[：:]/.test(chunk.text)
+    ? diagnosticFields(chunk.text) : undefined;
   const fieldText = (labels: RegExp) => fields ? [...fields].filter(([label]) => labels.test(label))
     .map(([, value]) => value).join('\n') : '';
   const symptom = fieldText(/^(?:故障现象|适用现象|现象|故障症状|症状)$/);
@@ -247,16 +250,27 @@ function searchText(view: IndexedChunk): string {
   return view.haystack;
 }
 
+function deferredHandbook(chunk: KnowledgeChunk) {
+  return chunk.entryType === '机型资料' || chunk.entryType === '操作/维护知识' || chunk.entryType === '安全操作';
+}
+
+// This is also the boundary for callers that read a row without ranking it.
+function materializeHandbook(chunk: KnowledgeChunk): KnowledgeChunk {
+  return !chunk.diagnosticMetadata && deferredHandbook(chunk)
+    ? { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) } : chunk;
+}
+
 function indexChunk(chunk: KnowledgeChunk, deferReference: boolean, subjects = tableSubjects): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
   const manualTopic = MANUAL_TOPIC.exec(chunk.text)?.[1];
   const { figures, required } = subjects(chunk.text);
   const boxes = !chunk.text.includes('- 查表答疑：') ? [] : [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
     match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
-  // Pure reference rows never contribute diagnostic coverage. Keep the
-  // frozen server row until selected. Public exports still include metadata.
-  const defer = deferReference && chunk.entryType === '机型资料' && !chunk.diagnosticMetadata &&
-    !chunk.faultCodes && !/现象|症状|原因/.test(chunk.text) && Object.isFrozen(chunk);
+  // Prepare published handbook rows on demand. A display-code projection
+  // or derived edition can change the input text; keep its original metadata.
+  // Compiled exports and mutable inputs still materialize the full record.
+  const defer = deferReference && deferredHandbook(chunk) && !chunk.diagnosticMetadata &&
+    !chunk.faultCodes && !chunk.trialSample && !chunk.spnFmiTable && Object.isFrozen(chunk);
   return { chunk: defer ? chunk : { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: defer ? '' : searchBody(chunk, heading),
     ...(manualTopic ? { manualTopic } : {}),
@@ -290,7 +304,7 @@ function cloneChunk(chunk: KnowledgeChunk): KnowledgeChunk {
     indexedReference: chunk.indexedReference ? Object.freeze({ ...chunk.indexedReference }) : undefined,
     diagnosticMetadata: chunk.diagnosticMetadata ? { ...chunk.diagnosticMetadata,
       coverage: { ...chunk.diagnosticMetadata.coverage } }
-      : chunk.entryType === '机型资料' ? deriveDiagnosticMetadata(chunk) : undefined,
+      : deferredHandbook(chunk) ? deriveDiagnosticMetadata(chunk) : undefined,
     relevance: chunk.relevance ? { ...chunk.relevance } : undefined,
     retrieval: chunk.retrieval ? { ...chunk.retrieval, basis: [...chunk.retrieval.basis] } : undefined,
   };
@@ -528,7 +542,10 @@ export function releaseCompiledIndex() {
 // scope, never an answer. Only cache an exact catalogue context with no
 // user observations. A serial, if present, must be the printed lower bound.
 // Keep ID width and every surrounding byte because parsing uses offsets.
-type CitationInput = { symptomText: string; scope: ResolvedScope };
+type CitationInput = { symptomText: string; scope: ResolvedScope; terms: ReturnType<typeof symptomTokens> };
+// Only a fully parsed public handbook citation may share identity-free
+// tokenization. Applicability and edition choice are always recomputed.
+const noChartSelectors = new Set<string>();
 const publicCitations = new Map<string, CitationInput>();
 const publicReference = /^(?:(?:北美版|欧洲版|英文出口版|澳大利亚版|日本版|简体中文出口版|中国版|美国版)，)?(?:版次 ([A-Z]\d{1,2}|\d{2}[A-Z]{3}\d{4})，)?(?:查阅|查看|查询) (KB-JD-[A-Z0-9-]+)(?:，随车手册 (OM[A-Z]+\d+[A-Z]?)(?: ([A-Z]\d{1,2}|\d{2}[A-Z]{3}\d{4}))?)?(?:，整机序列号 ([A-Z0-9]{6,17}))?$/;
 
@@ -549,7 +566,9 @@ function publicCitation(query: string, context: RetrievalContext, requested: Set
   if (!key) return;
   const prior = publicCitations.get(key);
   if (prior) return prior;
-  const parsed = { symptomText: queryWithoutIdentity(query), scope: resolveScope(query, context) };
+  const symptomText = queryWithoutIdentity(query);
+  const parsed = { symptomText, scope: resolveScope(query, context),
+    terms: symptomTokens(symptomText.replace(GENERIC_QUERY_WORDS, ' ')) };
   if (publicCitations.size >= 128) publicCitations.delete(publicCitations.keys().next().value!);
   publicCitations.set(key, parsed);
   return parsed;
@@ -864,9 +883,7 @@ export function manualEntryViews(entryId: string): KnowledgeChunk[] {
   if (!snapshot) return [];
   prepareSnapshot(snapshot);
   return positionsByEntryId.positions(entryId).flatMap(position =>
-    (editionsByPosition.get(position) ?? [index[position]]).map(({ chunk }) =>
-      chunk.entryType === '机型资料' && !chunk.diagnosticMetadata
-        ? { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) } : chunk));
+    (editionsByPosition.get(position) ?? [index[position]]).map(({ chunk }) => materializeHandbook(chunk)));
 }
 
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */
@@ -1148,8 +1165,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const requestedIds = requestedEntryIds(query);
   const citation = publicCitation(query, context, requestedIds);
   const symptomText = citation?.symptomText ?? queryWithoutIdentity(query);
-  const vectorQuery = symptomText.replace(GENERIC_QUERY_WORDS, ' ');
-  const { tokens: qTokens, groups } = symptomTokens(vectorQuery);
+  const vectorQuery = citation ? '' : symptomText.replace(GENERIC_QUERY_WORDS, ' ');
+  const { tokens: qTokens, groups } = citation?.terms ?? symptomTokens(vectorQuery);
   const scope = citation?.scope ?? resolveScope(query, context);
   if (!requestedIds.size && !context.faultCodes?.length && scope.manualNumbers?.length === 1) {
     const rows = engineTables.get(scope.manualNumbers[0]);
@@ -1166,22 +1183,27 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const organization = snapshot.retrievalOrganization;
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
   const subjectText = subjectQuery.replace(/\s/g, '');
-  const weightSubjects = weightChartSubjects(subjectQuery);
-  const wheelSubjects = wheelTableSubjects(query);
-  const pressureSubjects = wheelSubjects.size ? wheelSubjects : pressureChartSubjects(axleBook.test(query) ? query : subjectQuery);
-  const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
+  // An explicit ID cannot score a chart or win with a nearby reading.
+  // Preserve chart comparisons for editions corroborating web sources.
+  const directPosition = citation ? positionsByEntryId.first(requestedIds.values().next().value!) : undefined;
+  const plain = directPosition !== undefined && !index[directPosition].chunk.corroboratesWebSource &&
+    !editionsByPosition.get(directPosition)?.some(view => view.chunk.corroboratesWebSource);
+  const weightSubjects = plain ? noChartSelectors : weightChartSubjects(subjectQuery);
+  const wheelSubjects = plain ? noChartSelectors : wheelTableSubjects(query);
+  const pressureSubjects = plain || wheelSubjects.size ? wheelSubjects : pressureChartSubjects(axleBook.test(query) ? query : subjectQuery);
+  const { selectors: rearTread, tableOnly } = plain ? { selectors: noChartSelectors, tableOnly: false } : rearTreadLookup(subjectQuery);
   // A tyre suffix such as -I3 or -R4 can be mistaken for a model by
   // identity stripping. Use the original query for this bounded grammar.
-  const rimTread = rimTreadSubjects(query, scope.models.length === 1 ? scope.models[0] : undefined);
+  const rimTread = plain ? noChartSelectors : rimTreadSubjects(query, scope.models.length === 1 ? scope.models[0] : undefined);
   const fenderField = rimTread.size ? fenderColumn(query) : undefined;
   const fenderPositions: KnowledgeChunk[] = [];
-  const treadSubjects = rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
+  const treadSubjects = plain || rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
   // Read the unstripped question. B1 in a gear context would otherwise
   // have been removed as a possible second tractor model.
-  const sri = sriSpeedSubjects(query);
-  const speeds = sri.size ? sri : groundSpeedSubjects(subjectQuery);
-  const mountingFigures = masseyMountingFigures(query);
-  const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
+  const sri = plain ? noChartSelectors : sriSpeedSubjects(query);
+  const speeds = plain || sri.size ? sri : groundSpeedSubjects(subjectQuery);
+  const mountingFigures = requestedIds.size ? [] : masseyMountingFigures(query);
+  const requestedBoxes = requestedIds.size ? [] : [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
   const scopedMasseyFigure = /\bTL\d{3,4}\b/i.test(subjectQuery);
   const figureMatches = (view: IndexedChunk, subject = subjectText) => view.figureSubjects?.some(groups =>
     groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subject, term, weightSubjects, pressureSubjects, treadSubjects, speeds))) &&
@@ -1190,13 +1212,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
   const asksForPrintedManual = /(?:纸本|纸质|印刷版|PDF(?:版)?)(?:使用保养|使用|维修|操作)?(?:说明书|手册)|(?:说明书|手册)(?:的)?(?:纸本|纸质版|PDF版)/i.test(query);
   const normalizedSourceQuery = query.normalize('NFKC').toLowerCase().replace(/\s/g, '');
-  const manualValueLookup = !!context.model && !context.faultCodes?.length &&
+  const manualValueLookup = !requestedIds.size && !!context.model && !context.faultCodes?.length &&
     (!context.engineModel || scope.manualNumbers?.length === 1) && isManualValueLookup(query);
   const airFilterLookup = manualValueLookup && isAirFilterManualLookup(query);
   const masseyTransmissionLookup = manualValueLookup && isMasseyTransmissionLookup(query);
-  const manualDirectoryLookup = !!context.model && !context.faultCodes?.length && isManualDirectoryLookup(query);
+  const manualDirectoryLookup = !requestedIds.size && !!context.model && !context.faultCodes?.length && isManualDirectoryLookup(query);
   const symptomPhrases = /手册|原表|原因|为何|为什么|怎么回事/.test(symptomText) ? faultSymptomPhrases(symptomText) : [];
-  const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
+  const symptomMatches = requestedIds.size ? [] : organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
   const generalAllowed = scope.tractorArchive && !scope.electric && !scope.identityConflict && !scope.ambiguous;
   const labelQuery = !requestedIds.size && figureLabelQuery(query, scope.models[0]);
@@ -1431,7 +1453,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const termMatch = term && query.includes(term) ? term.length * 10 : 0;
     // Within the user's named publication, each figure group identifies a required part, symptom or circuit.
     // The figure may match even when a different word in the question triggers a generic symptom group.
-    const figureMatch = applicability === 'matched' && figureMatches(indexed) && (
+    const figureMatch = !requestedIds.size && applicability === 'matched' && figureMatches(indexed) && (
       (scope.manualNumbers?.length === 1 && publicationIdsIn(c.version ?? '').includes(scope.manualNumbers[0])) ||
       (c.corroboratesWebSource && !asksForWebArticle));
     const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
@@ -1446,7 +1468,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // Short specification names such as “低怠速” lack a second group.
     // In an identified publication, prefer the verified table cell over a
     // cover page repeating the machine name and starting serial number.
-    const exactSpec = applicability === 'matched' && scope.machineSerial && scope.models.length === 1 &&
+    const exactSpec = !requestedIds.size && applicability === 'matched' && scope.machineSerial && scope.models.length === 1 &&
       scope.manualNumbers?.length === 1 && c.requiredManualNumber === scope.manualNumbers[0] &&
       scope.manualIssues?.length === 1 && c.requiredManualIssue === scope.manualIssues[0] &&
       (c.entryType === '机型资料' || c.entryType === '资料核验') &&
@@ -1510,17 +1532,21 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const preferredField = options.preferManualField;
   if (preferredField && archived.length > 1) {
     const preferred = new Set(archived.filter(row => row.applicability === 'matched' &&
-      hasIndexedReference(row) && referenceVerification(row.status) === 'verified' && preferredField(row)));
+      hasIndexedReference(row) && referenceVerification(row.status) === 'verified' && preferredField(materializeHandbook(row))));
     if (preferred.size) archived.sort((a, b) => Number(preferred.has(b)) - Number(preferred.has(a)));
   }
   const vectorArchived = scored.filter(chunk => chunk.retrieval?.recall === 'vector' && chunk.entryId && chunk.entryType !== '通识学习');
   const vectorLearning = scored.filter(chunk => chunk.retrieval?.recall === 'vector' && chunk.entryType === '通识学习');
   const archivedAll = [...archived, ...vectorArchived];
   const learningAll = [...learning, ...vectorLearning];
-  const requiredCoverage = requiredDiagnosticCoverage(query);
-  const topicCovered = archived.some(chunk => !NON_DIAGNOSTIC_TYPES.has(chunk.entryType ?? '') &&
-    chunk.applicability === 'matched' && referenceVerification(chunk.status) === 'verified' &&
-    requiredCoverage.every(key => chunk.diagnosticMetadata?.coverage[key] === true));
+  const requiredCoverage = requestedIds.size ? [] : requiredDiagnosticCoverage(query);
+  const topicCovered = !requestedIds.size && namedScope && archived.some(chunk => {
+    if (NON_DIAGNOSTIC_TYPES.has(chunk.entryType ?? '') || chunk.applicability !== 'matched' ||
+        referenceVerification(chunk.status) !== 'verified') return false;
+    if (!requiredCoverage.length) return true;
+    const { diagnosticMetadata } = materializeHandbook(chunk);
+    return requiredCoverage.every(key => diagnosticMetadata?.coverage[key] === true);
+  });
   // Supplement real content gaps, not just empty results. Structural references
   // preserve exact/declared-series order and can never cross a scope boundary.
   const trialLookup = /样机|试验|报告/.test(query) && archived.some(chunk => chunk.trialSample && chunk.applicability === 'matched');

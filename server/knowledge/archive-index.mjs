@@ -103,8 +103,9 @@ export function readArchiveHierarchy(indexDirectory, read = name =>
     }
     latest = part.updated_at > latest ? part.updated_at : latest;
     // Same indent as an unsplit hierarchy. Serialize only the new links.
-    blocks.push(JSON.stringify({ entries: part.entries }, null, 2)
-      .slice('{\n  "entries": [\n'.length, -'\n  ]\n}'.length).replace(/\n/g, lf));
+    const serialized = JSON.stringify({ entries: part.entries }, null, 2)
+      .slice('{\n  "entries": [\n'.length, -'\n  ]\n}'.length);
+    blocks.push(lf === '\n' ? serialized : serialized.replace(/\n/g, lf));
   }
   const body = base.slice(0, end).trimEnd();
   const stamp = date.index + date[0].lastIndexOf(date[1]);

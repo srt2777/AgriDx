@@ -5,6 +5,8 @@ import {
   deriveDiagnosticMetadata,
   formatForPrompt,
   loadKnowledgeBase,
+  manualEntryViews,
+  prepareChunk,
   retrievalStats,
   retrieve,
   selectPromptChunks,
@@ -24,7 +26,6 @@ function card(text: string, heading = 'KB-TEST-001｜灯光不亮'): KnowledgeCh
 }
 
 before(() => loadKnowledgeBase());
-const loadedChunks = () => peekKnowledgeSnapshot()!.chunks.map((chunk) => ({ ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) }));
 
 test('relevance retains the raw lexical score and never claims calibration or diagnostic accuracy', () => {
   const found = retrieve(starterQuery, 5, context);
@@ -86,9 +87,9 @@ test('generic information collection and background entries cannot qualify as di
   }
   assert.deepEqual(deriveDiagnosticMetadata({ source: 'generic.md', heading: '灯光故障', text }).coverage, noCoverage);
   // 2026-10-22: open questions now rank archive + 通识 first, so read the generic hint from the index.
-  const generic = loadedChunks().find((chunk) => !chunk.entryId && chunk.heading.includes('启动'));
+  const generic = peekKnowledgeSnapshot()!.chunks.find((chunk) => !chunk.entryId && chunk.heading.includes('启动'));
   assert.ok(generic && !generic.entryId);
-  assert.deepEqual(generic.diagnosticMetadata?.coverage, noCoverage);
+  assert.deepEqual(deriveDiagnosticMetadata(generic).coverage, noCoverage);
 });
 
 test('fault heading and substantive causes retain high-risk labels without consulting footer warnings', () => {
@@ -181,4 +182,20 @@ test('pre-retrieved prompts search zero times and report the actual context sele
   assert.match(prompt.message.content, /NH-WM25-003/);
   assert.equal(buildSystemPrompt({ query: starterQuery, ...context, retrieved: [] }).retrieved.length, 0);
   assert.equal(retrievalStats().requests, before.requests);
+});
+
+test('查阅条目按需返回与预编译相同的安全风险和诊断字段，不遗漏旧选摘', () => {
+  const cause = card('- 可能原因选摘 ：高压共轨油管泄漏。');
+  const fields = deriveDiagnosticMetadata(cause);
+  assert.equal(fields.coverage.causes, true);
+  assert.equal(fields.riskLevel, 'high');
+  const snapshot = peekKnowledgeSnapshot()!;
+  for (const kind of ['机型资料', '操作/维护知识', '安全操作']) {
+    const raw = snapshot.chunks.find(row => row.entryType === kind && row.indexedReference && !row.editionEvidence);
+    assert.ok(raw?.entryId);
+    const direct = manualEntryViews(raw.entryId);
+    assert.equal(direct.length, 1);
+    assert.deepEqual(direct[0].diagnosticMetadata, prepareChunk(raw).chunk.diagnosticMetadata);
+    assert.equal(direct[0].text, raw.text);
+  }
 });
