@@ -49,7 +49,10 @@ export function* knowledgeIdTokens(searchable: string) {
   }
 }
 
-export function librarySearchText(entry: LibraryEntry) {
+export type LibrarySearchFields = Pick<LibraryEntry, 'entryId' | 'title' | 'entryType' | 'content'> &
+  ({ collection: 'archive'; brand: string; models: string[]; sourceId: string } | { collection: 'learning'; topic: string });
+
+export function librarySearchText(entry: LibrarySearchFields) {
   return normalizeSearch([
     entry.entryId, entry.title, entry.entryType, entry.content,
     ...(entry.collection === 'archive' ? [entry.brand, ...entry.models, entry.sourceId] : [entry.topic]),
