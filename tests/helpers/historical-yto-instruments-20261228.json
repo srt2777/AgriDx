@@ -1,0 +1,23 @@
+{
+  "baselineBlob": "e648d1d2d98897d4d475f6cb391ad148b456f1e2",
+  "reviewedBlob": "48c028349595f122c7ef4ae45a578be572ecc2c4",
+  "marker": "组合仪表、表针和指示灯正文核对 21 项。仅文字段，不含图中读数。",
+  "records": {
+    "SRC-YTO-LF-MANUAL": {
+      "reviewedSha256": "271a5a9f2961b54a7a8190884169d6884be235862622416822c262dfc7e9ea52",
+      "originalSha256": "d489354f6d3109dd7dfb1f91017a5a34afe0176efc811eb88fd76618af89a55f",
+      "changes": [
+        {
+          "line": 16,
+          "reviewedLines": 1,
+          "original": "    \"status\": \"原有知识保留；2026-10-13第二批再增80条，当前该来源102条；已核本批引用文字及记录所列表格／配置图像，未全书、厂家或实车验证。；2026-12-28 核对本轮引用原件选页及行列，新增 180 条机型资料。保留既有核验范围，未作全书审校或实车验证。\",\n"
+        },
+        {
+          "line": 70,
+          "reviewedLines": 7,
+          "original": "      \"4-5\": \"目录已渲染供核验\"\n"
+        }
+      ]
+    }
+  }
+}
