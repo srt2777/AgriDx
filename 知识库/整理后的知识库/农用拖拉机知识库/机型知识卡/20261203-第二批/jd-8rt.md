@@ -3589,3 +3589,143 @@
 - 汇总条目：KB-JD-8RT-242。
 - 证据：SRC-JD-8RT-OMTA28802。PDF物理第195页。附件定位；证据：履带—总论（Tracks—General Information）—General Track Use Guidelines / Maximizing Track Life；印刷页80-1；PDF物理第195页。
 - 状态：证据页文本已核验。已审选页的独立分项，本次按原摘要、物理页与机型自动复核通过。
+
+## KB-JD-8RT-121-LEGEND-P78-C｜导航 Generation 4 CommandCenter · 标号 C · 旋钮
+
+- 手册要点：本页标记 C 指“旋钮”。见《导航 Generation 4 CommandCenter》。
+- 标记原文：旋钮（C）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-121。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第78页。附件定位；证据：CommandCenter—Navigate Generation 4 CommandCenter；印刷页30C-3；PDF物理第78页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-151-LEGEND-P101-A｜液压挂车制动（若配备） · 标号 A · 液压挂车制动联接器
+
+- 手册要点：本页标记 A 指“液压挂车制动联接器”。见《液压挂车制动（若配备）》。
+- 标记原文：液压挂车制动联接器（A）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-151。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第101页。附件定位；证据：制动（Brakes）—Hydraulic Trailer Brakes (If Equipped)；印刷页50A-5；PDF物理第101页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-196-LEGEND-P148-A｜后 PTO 护罩 · 标号 A · PTO 护罩
+
+- 手册要点：本页标记 A 指“PTO 护罩”。见《后 PTO 护罩》。
+- 标记原文：PTO 护罩（A）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-196。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第148页。附件定位；证据：后 PTO（Rear PTO）—Rear PTO Shield；印刷页60C-1；PDF物理第148页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-218-LEGEND-P166-A｜调整牵引杆长度 · 标号 A · 牵引杆
+
+- 手册要点：本页标记 A 指“牵引杆”。见《调整牵引杆长度》。
+- 标记原文：牵引杆（A）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-218。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第166页。附件定位；证据：牵引杆（Drawbar）—Adjust Drawbar / Adjust Drawbar Side-To-Side；印刷页60F-3；PDF物理第166页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-218-LEGEND-P166-B｜调整牵引杆长度 · 标号 B · 牵引杆盖形螺钉
+
+- 手册要点：本页标记 B 指“牵引杆盖形螺钉”。见《调整牵引杆长度》。
+- 标记原文：牵引杆盖形螺钉（B）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-218。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第166页。附件定位；证据：牵引杆（Drawbar）—Adjust Drawbar / Adjust Drawbar Side-To-Side；印刷页60F-3；PDF物理第166页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-218-LEGEND-P166-C｜调整牵引杆长度 · 标号 C · 固定销
+
+- 手册要点：本页标记 C 指“固定销”。见《调整牵引杆长度》。
+- 标记原文：固定销（C）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-218。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第166页。附件定位；证据：牵引杆（Drawbar）—Adjust Drawbar / Adjust Drawbar Side-To-Side；印刷页60F-3；PDF物理第166页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-218-LEGEND-P166-D｜调整牵引杆长度 · 标号 D · 锁定销
+
+- 手册要点：本页标记 D 指“锁定销”。见《调整牵引杆长度》。
+- 标记原文：锁定销（D）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-218。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第166页。附件定位；证据：牵引杆（Drawbar）—Adjust Drawbar / Adjust Drawbar Side-To-Side；印刷页60F-3；PDF物理第166页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-291-LEGEND-P257-C｜维修与连接 STC（快接）接头 · 标号 C · 固定环
+
+- 手册要点：本页标记 C 指“固定环”。见《维修与连接 STC（快接）接头》。
+- 标记原文：固定环（C）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-291。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第257页。附件定位；证据：维修—总论（Service—General Information）—Service and Connect STC (Snap-to-Connect) Fittings / High-Pressure Washer Use / Do Not Modify Fuel System；印刷页210-5；PDF物理第257页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-291-LEGEND-P257-E｜维修与连接 STC（快接）接头 · 标号 E · O 形圈
+
+- 手册要点：本页标记 E 指“O 形圈”。见《维修与连接 STC（快接）接头》。
+- 标记原文：O 形圈（E）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-291。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第257页。附件定位；证据：维修—总论（Service—General Information）—Service and Connect STC (Snap-to-Connect) Fittings / High-Pressure Washer Use / Do Not Modify Fuel System；印刷页210-5；PDF物理第257页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-292-LEGEND-P258-A｜排放燃油系统 · 标号 A · 标准盖形螺钉
+
+- 手册要点：本页标记 A 指“标准盖形螺钉”。见《排放燃油系统》。
+- 标记原文：标准盖形螺钉（A）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-292。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第258页。附件定位；证据：维修—总论（Service—General Information）—Bleed Fuel System / Identify Zinc-Flake Coated Fasteners；印刷页210-6；PDF物理第258页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-292-LEGEND-P258-B｜排放燃油系统 · 标号 B · 镀锌盖形螺钉
+
+- 手册要点：本页标记 B 指“镀锌盖形螺钉”。见《排放燃油系统》。
+- 标记原文：镀锌盖形螺钉（B）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-292。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第258页。附件定位；证据：维修—总论（Service—General Information）—Bleed Fuel System / Identify Zinc-Flake Coated Fasteners；印刷页210-6；PDF物理第258页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-292-LEGEND-P258-C｜排放燃油系统 · 标号 C · 锌片涂层盖形螺钉
+
+- 手册要点：本页标记 C 指“锌片涂层盖形螺钉”。见《排放燃油系统》。
+- 标记原文：锌片涂层盖形螺钉（C）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-292。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第258页。附件定位；证据：维修—总论（Service—General Information）—Bleed Fuel System / Identify Zinc-Flake Coated Fasteners；印刷页210-6；PDF物理第258页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-298-LEGEND-P267-A｜接触 DEF 油箱排放塞 · 标号 A · 排放塞
+
+- 手册要点：本页标记 A 指“排放塞”。见《接触 DEF 油箱排放塞》。
+- 标记原文：排放塞（A）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-298。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第267页。附件定位；证据：维修—清洁（Service—Clean）—Access DEF Tank Drain Plug / Cleaning Diesel Exhaust Fluid (DEF) Tank；印刷页220A-1；PDF物理第267页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-8RT-330-LEGEND-P317-C｜润滑后悬挂 · 标号 C · 提升连杆
+
+- 手册要点：本页标记 C 指“提升连杆”。见《润滑后悬挂》。
+- 标记原文：提升连杆（C）
+- 适用范围：8RT 310、8RT 340、8RT 370、8RT 410（欧洲版 OMTA28802 H2，Serial No. 929001-）。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-8RT-330。
+- 证据：SRC-JD-8RT-OMTA28802。PDF物理第317页。附件定位；证据：维修—润滑（Service—Lubricate）—Rear Hitch / Draft Link Support Shaft Bushing / Track Tension Cylinder Fittings；印刷页220E-1；PDF物理第317页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。

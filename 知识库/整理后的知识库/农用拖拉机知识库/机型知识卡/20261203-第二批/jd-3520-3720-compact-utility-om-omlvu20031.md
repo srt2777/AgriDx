@@ -3937,3 +3937,113 @@
 - 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-260。
 - 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第80页。附件定位；证据：技术参数（Specifications）—Fuel System；印刷页80；PDF物理第80页。
 - 状态：证据页文本已核验。已审选页的独立分项，本次按原摘要、物理页与机型自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-007-LEGEND-P3-A｜产品识别号段 · 标号 A · 产品识别号
+
+- 手册要点：本页标记 A 指“产品识别号”。见《产品识别号段》。
+- 标记原文：产品识别号（A）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-007。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第3页。附件定位；证据：产品识别（Product Identification）—Record Identification Numbers；PDF物理第3页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-007-LEGEND-P3-B｜产品识别号段 · 标号 B · 发动机序列号
+
+- 手册要点：本页标记 B 指“发动机序列号”。见《产品识别号段》。
+- 标记原文：发动机序列号（B）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-007。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第3页。附件定位；证据：产品识别（Product Identification）—Record Identification Numbers；PDF物理第3页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-062-LEGEND-P21-A｜使用制动踏板 · 标号 A · 制动踏板
+
+- 手册要点：本页标记 A 指“制动踏板”。见《使用制动踏板》。
+- 标记原文：制动踏板（A）
+- 适用范围：全部 3520/3720 操作者。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-062。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第21页。附件定位；证据：操作（Operating）—Using Brake Pedal；印刷页21；PDF物理第21页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-137-LEGEND-P44-C｜润滑三点悬挂 · 标号 C · 牵引杆
+
+- 手册要点：本页标记 C 指“牵引杆”。见《润滑三点悬挂》。
+- 标记原文：牵引杆（C）
+- 适用范围：全部 3520/3720 三点悬挂作业。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-137。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第44页。附件定位；证据：润滑保养（Service Lubrication）—Lubricating 3 Point Hitch；印刷页44；PDF物理第44页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-145-LEGEND-P47-B｜保养空气滤清器主滤芯 · 标号 B · 空气滤清器罐盖
+
+- 手册要点：本页标记 B 指“空气滤清器罐盖”。见《保养空气滤清器主滤芯》。
+- 标记原文：空气滤清器罐盖（B）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-145。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第47页。附件定位；证据：发动机保养（Service Engine）—Servicing Air Filter Element，Servicing Primary Element；印刷页47；PDF物理第47页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-145-LEGEND-P47-C｜保养空气滤清器主滤芯 · 标号 C · 主滤芯
+
+- 手册要点：本页标记 C 指“主滤芯”。见《保养空气滤清器主滤芯》。
+- 标记原文：主滤芯（C）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-145。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第47页。附件定位；证据：发动机保养（Service Engine）—Servicing Air Filter Element，Servicing Primary Element；印刷页47；PDF物理第47页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-147-LEGEND-P48-B｜检查空气滤清器软管 · 标号 B · 下进气软管
+
+- 手册要点：本页标记 B 指“下进气软管”。见《检查空气滤清器软管》。
+- 标记原文：下进气软管（B）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-147。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第48页。附件定位；证据：发动机保养（Service Engine）—Checking Air Filter Hose；印刷页48；PDF物理第48页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-147-LEGEND-P48-C｜检查空气滤清器软管 · 标号 C · 软管卡箍
+
+- 手册要点：本页标记 C 指“软管卡箍”。见《检查空气滤清器软管》。
+- 标记原文：软管卡箍（C）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-147。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第48页。附件定位；证据：发动机保养（Service Engine）—Checking Air Filter Hose；印刷页48；PDF物理第48页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-174-LEGEND-P60-G｜清洁管路液压滤清器 · 标号 G · 滤清器
+
+- 手册要点：本页标记 G 指“滤清器”。见《清洁管路液压滤清器》。
+- 标记原文：滤清器（G）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-174。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第60页。附件定位；证据：变速箱保养（Service Transmission）—Changing Transmission Oil and Hydraulic Suction Oil Filter；印刷页60；PDF物理第60页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-174-LEGEND-P60-H｜清洁管路液压滤清器 · 标号 H · 螺母
+
+- 手册要点：本页标记 H 指“螺母”。见《清洁管路液压滤清器》。
+- 标记原文：螺母（H）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-174。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第60页。附件定位；证据：变速箱保养（Service Transmission）—Changing Transmission Oil and Hydraulic Suction Oil Filter；印刷页60；PDF物理第60页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-190-LEGEND-P68-A｜升降发动机罩 · 标号 A · 发动机罩释放杆
+
+- 手册要点：本页标记 A 指“发动机罩释放杆”。见《升降发动机罩》。
+- 标记原文：发动机罩释放杆（A）
+- 适用范围：全部 3520/3720。限随车手册 OMLVU20031 L8 和所列配置。
+- 整理边界：仅说明该版手册本页标记与名称的对应关系。选装件按实车核对，操作和维修须查看完整原段。
+- 汇总条目：KB-JD-3520-3720-COMPACT-UTILITY-OMLVU20031-190。
+- 证据：SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031。PDF物理第68页。附件定位；证据：杂项保养（Service Miscellaneous）—Raising and Lowering Hood；印刷页68；PDF物理第68页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。

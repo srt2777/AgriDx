@@ -1657,3 +1657,34 @@ test('滑转率百分比显示保留选装雷达限制，极湿工况的黄油�
   const miss = await diagnose({ history: [user(question)], ...machine, diagnosisMode: 'auto' });
   assert.ok(!miss.knowledgeSources.some(row => row.entryId === task));
 });
+
+test('手册文字标记区分印刷页和 PDF 物理页，查名称、反查标号并排除错版与不适用车辆', async () => {
+  const machine = { brand: '约翰迪尔', model: '4020', machineType: '拖拉机' };
+  const id = 'KB-JD-4020-OM-OMR41754-026-LEGEND-P6-L';
+  const prefix = '随车手册 OMR41754 E9，';
+  const forward = prefix + 'PDF 物理第 6 页图中 L 指什么？';
+  const reverse = prefix + '印刷第 4 页图中“燃油表”是哪个标号？';
+  const lookup = (q: string, model = machine.model) =>
+    retrieve(q, 4, { ...machine, model }, { vectorRecall: false }).some(row => row.entryId === id);
+  assert.ok(lookup(forward));
+  assert.ok(lookup(reverse));
+  assert.ok(!lookup(forward.replace('E9', 'E8')));
+  assert.ok(!lookup(forward, '3020'));
+  assert.ok(!lookup(forward.replace('PDF 物理', '印刷')));
+  assert.ok(!lookup(reverse.replace('印刷', 'PDF 物理')));
+  assert.ok(!lookup(forward + '还要怎么拆？'));
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(forward)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /标记 L 指“燃油表”/);
+  assert.match(answer.choices[0].message.content, /OMR41754 E9/);
+
+  const q = '随车手册 OMRE579770 J5，整机序列号 080001，PDF 物理第 56 页图中 E 指什么？';
+  const fender = 'KB-JD-7R-082-LEGEND-P56-E';
+  const seven = (question: string) => retrieve(question, 4, { ...machine, model: '7210R' },
+    { vectorRecall: false }).find(row => row.entryId === fender);
+  assert.ok(seven(q)?.text.includes('挡泥板开关仅限配备后挡泥板加长件的机型'));
+  assert.ok(!seven(q.replace('080001', '079999')));
+});
