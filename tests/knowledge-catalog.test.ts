@@ -333,3 +333,19 @@ test('pasted knowledge IDs preserve substring matches, ordering and mixed editio
     assert.deepEqual(result.entries.map(entry => entry.entryId), reference.slice((page - 1) * 20, page * 20));
   }
 });
+
+test('跨机型只复用同一条冻结证据，所选型号、组件与零件仍分别筛选', () => {
+  const details = (model: string) => getKnowledgeCatalog({ brand: '东方红', model,
+    component: 'electrical', part: 'starter' }).selected!;
+  const first = details('LF804S');
+  const next = details('LF904S');
+  const shared = next.entries.find(row => first.entries.some(prior => prior === row));
+  assert.ok(shared && Object.isFrozen(shared));
+  assert.equal(first.model, 'LF804S');
+  assert.equal(next.model, 'LF904S');
+  assert.notEqual(first.entries, next.entries);
+  assert.equal(details('LF804S').entries.find(row => row === shared), shared);
+  const radiator = getKnowledgeCatalog({ brand: '纽荷兰', model: 'WORKMASTER25',
+    component: 'cooling', part: 'radiator' }).selected!;
+  assert.ok(!radiator.entries.some(row => row.sourceId === shared.sourceId));
+});
