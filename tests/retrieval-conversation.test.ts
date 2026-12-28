@@ -2047,3 +2047,28 @@ test('SCV 单作用油缸的接头查阅保留原项号、配置、警告与原�
   const other = await service({ history: [user(query)], ...machine, model: '6145M', diagnosisMode: 'auto' });
   assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
 });
+
+test('国行分项分别定位磨合期检查和轻负荷限速，保留印次及适用机型', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const cases = [
+    ['JD5-754-2', 'KB-JD-JD5-OMSJ16405-E5-CN-050-CLAUSE-002', 'SRC-JD-JD5-OMSJ16405-E5-CN',
+      /磨合期 50 工作小时.*检查风扇皮带张紧度/, /OMSJ16405 E5/, /PDF物理第50页/, /紧固进气软管卡箍/],
+    ['8R-2704(G4)', 'KB-JD-8RG4-OMTA30801-G3-CN-079-CLAUSE-001', 'SRC-JD-8RG4-OMTA30801-G3-CN',
+      /轻负荷.*1100—2150 转\/分/, /OMTA30801 G3/, /PDF物理第35页/, /074001至075000/],
+  ] as const;
+  for (const [model, id, source, point, book, page, scope] of cases) {
+    const query = '查阅手册条目 ' + id + ' · ' + source;
+    const request = { history: [user(query)], machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode: 'auto' as const };
+    const answer = await service(request);
+    const content = answer.choices[0].message.content;
+    assert.match(content.split('\n')[0], point);
+    for (const expected of [book, page, scope]) assert.match(content, expected);
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+    assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+    const other = await service({ ...request, model: '6145M' });
+    assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+  }
+});

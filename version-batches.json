@@ -4851,6 +4851,13 @@
       "base": "4.1.546",
       "version": "4.1.547",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-cn-service-points-20261228",
+      "kind": "knowledge",
+      "base": "4.1.547",
+      "version": "4.1.548",
+      "date": "2026-12-28"
     }
   ]
 }
