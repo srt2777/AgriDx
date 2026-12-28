@@ -1735,3 +1735,37 @@ test('历史印次保留完整书号后缀和封面日期，世纪闰年遵守�
   const id = 'KB-JD-3010-OMR28873R-081-FEATURE-002';
   assert.ok(!retrieve(query.replace('1960', '1961'), 6, tractor, { vectorRecall: false }).some(hit => hit.entryId === id));
 });
+
+test('4640 远光指示位置附会车要求，6E 含硫条件与禁用上限同时返回', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '4640' };
+  const opts = { vectorRecall: false };
+  const id = 'KB-JD-4640-AND-4840-OM-OMR65463-167-DETAIL-003';
+  const lights = '随车手册 OMR65463 E1，前灯的变光开关是脚踏式吗，远光指示灯在哪？';
+  const lamp = retrieve(lights, 10, machine, opts).find(hit => hit.entryId === id);
+  assert.ok(lamp?.text.includes('远光指示灯在转速表内'));
+  assert.ok(lamp?.text.includes('会车前务必调暗灯光'));
+  assert.match(lamp?.locator ?? '', /PDF物理第76页/);
+  assert.ok(!retrieve(lights.replace('E1', 'E3'), 10, machine, opts).some(hit => hit.entryId === id));
+  const source = 'SRC-JD-6E-OMSU65193';
+  const entry = 'KB-JD-6E-231-DETAIL-008';
+  const query = '随车手册 OMSU65193 L3，柴油机机油，柴油硫含量大于 5000 ppm 时保养间隔怎么变？';
+  const tractor = { ...machine, model: '6110E' };
+  const lookup = (question: string) => retrieve(question, 12, tractor, opts).find(hit => hit.entryId === entry);
+  const oil = lookup(query);
+  assert.equal(oil?.sourceId, source);
+  assert.ok(oil?.text.includes('保养间隔减少 50%'));
+  assert.ok(oil?.text.includes('不得使用硫含量大于 10 000 mg/kg'));
+  for (const edition of ['Tier 2', 'Tier 4', 'Stage IIIB', 'Stage V', '并非 Tier 1']) {
+    assert.ok(!lookup(edition + '，' + query), edition);
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const request = '查阅手册条目 ' + entry + ' · ' + source;
+  const answer = await diagnose({ history: [user(request)], ...tractor, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, entry);
+  assert.match(answer.choices[0].message.content, /保养间隔减少 50%/);
+  assert.match(answer.choices[0].message.content, /不得使用硫含量大于 10 000 mg\/kg/);
+  const miss = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!miss.knowledgeSources.some(hit => hit.entryId === entry));
+});

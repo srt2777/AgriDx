@@ -967,6 +967,7 @@ export interface ResolvedScope {
   engineBrand?: '上柴' | '东方红';
   engineFuels?: NonNullable<KnowledgeChunk['requiredEngineFuel']>[];
   cabExcluded?: boolean;
+  excludesFirstTierOil?: boolean;
   frontLoader?: boolean;
   frontPto?: boolean;
   frontAxleSuspension?: boolean;
@@ -1179,6 +1180,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const brandConflict = Boolean(explicitBrand && queryBrands.some((queryBrand) => queryBrand !== brand));
   const emissionText = normalizeNationalEmissions([queryIdentity, explicitModel].filter(Boolean).join(' '));
   const emissions = ['国三', '国四'].filter((stage) => emissionText.includes(stage));
+  // A later or disclaimed engine certification must never inherit an early
+  // engine's fuel-sulphur rule merely because the model number is shared.
+  const excludesFirstTierOil = /(?:Tier|Stage)\s*[-‐]?\s*(?:[2-5]|II|III|IV|V)(?:[AB])?(?![A-Z0-9])|\b(?:IT4|FT4)\b|(?:不是|并非|排除|不属于|不符合|不确定|未确认)\s*(?:Tier|Stage)\s*[-‐]?\s*(?:I|1)(?![A-Z0-9])/i.test(emissionText);
   const configurationText = [queryIdentity, explicitModel].filter(Boolean).join(' ');
   const configurations: ('CAB' | 'ROPS')[] = [];
   const cabExcluded = /(?:没有|没装|未装|不带|无|拆除)\s*(?:封闭式)?驾驶室|\b(?:no|without)\s+(?:a\s+)?cab\b/i.test(configurationText);
@@ -1964,7 +1968,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
   if (j5 && models.length === 1) serviceOptions.push(...j5SpecificationOptions(configurationText, models[0]));
-  return { ...(trial && { trial }), ...(customBuild && { customBuild }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, incompatibleChinaEdition, incompatibleDtcExport, confirmedExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), ...(customBuild && { customBuild }), brand, models, emissions, configurations, cabExcluded, ...(excludesFirstTierOil && { excludesFirstTierOil }), driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, incompatibleChinaEdition, incompatibleDtcExport, confirmedExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -2016,6 +2020,7 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
       !scope.manualNumbers?.length && (scope.europeanEdition || scope.japaneseEdition || scope.otherMarketEdition))) return undefined;
   if (!scope.brand && (chunk.requiresBrand || scope.models.some(name => ambiguousNumericModels.has(name)))) return undefined;
   if (chunk.configuration === 'CAB' && scope.cabExcluded) return undefined;
+  if (scope.excludesFirstTierOil && chunk.scopeBoundary?.includes('非排放认证与 Tier 1/Stage I 认证发动机')) return undefined;
   if (scope.electric && brand !== '鸿鹄' && brand !== '千寻位置') return undefined;
   const engine = chunk.engineModel?.toUpperCase();
   if (!engine && scope.engineModels?.length && chunk.entryId?.includes('-SRI-P') &&
