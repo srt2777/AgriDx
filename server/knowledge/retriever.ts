@@ -1,3 +1,4 @@
+import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
 import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-selection';
 import { engineRequest, engineRows, isEngineRow } from './engine-trouble';
 import { isWheelTable, wheelTableKeys, wheelTableSubjects } from './wheel-table';
@@ -47,13 +48,13 @@ const HIGH_PRESSURE_FUEL = /高压(?:燃油|柴油|喷射|喷油)|high[\s‐‑�
 let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
 let editionsByPosition = new Map<number, IndexedChunk[]>();
-let positionsByEntryId = new Map<string, number[]>();
+let positionsByEntryId = new PositionIndex();
 // Per-edition legend keys are intentionally separate from symptom recall.
 // null records a non-unique key: never resolve ambiguity by document order.
 let engineTables = new Map<string, KnowledgeChunk[]>();
 let selectedCells = new Map<string, KnowledgeChunk | null>();
 let figureLabels = new Map<string, IndexedChunk | null>();
-let positionsByExactCell = new Map<string, number[]>();
+let positionsByExactCell = new PositionIndex();
 let sriChartManuals = new Set<string>();
 let rimChartManuals = new Set<string>();
 let wheelTableManuals = new Set<string>();
@@ -61,11 +62,10 @@ let axleChartManuals = new Set<string>();
 // Keep the original snapshot offsets for both vector ranking and citations.
 // A row requiring a direct reference or a full table lookup can never be
 // admitted by the broad question path. Mixed editions still need ranking.
-let exactOnly = new Uint8Array(0);
 let generalPositions: number[] = [];
-let positionsByBrand = new Map<string, number[]>();
-let positionsByModel = new Map<string, number[]>();
-let seriesPendingPositions: number[] = [];
+let positionsByBrand = new Map<string, ScopePosting>();
+let positionsByModel = new Map<string, ScopePosting>();
+let seriesPendingPositions = new ScopePosting();
 let learningPositions: number[] = [];
 let generation = 0;
 let preparedSnapshot: RetrievalData | undefined;
@@ -290,8 +290,8 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   chunksByFaultNumber = new Map();
   faultRangeViews = [];
   spnFmiTables = [];
-  positionsByEntryId = new Map();
-  positionsByExactCell = new Map();
+  positionsByEntryId = new PositionIndex();
+  positionsByExactCell = new PositionIndex();
   engineTables = new Map();
   selectedCells = new Map();
   figureLabels = new Map();
@@ -299,11 +299,10 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   rimChartManuals = new Set();
   wheelTableManuals = new Set();
   axleChartManuals = new Set();
-  exactOnly = new Uint8Array(nextIndex.length);
   generalPositions = [];
   positionsByBrand = new Map();
   positionsByModel = new Map();
-  seriesPendingPositions = [];
+  seriesPendingPositions = new ScopePosting();
   learningPositions = [];
   const displayScopes = new Map<string, KnowledgeChunk>();
   const threeFieldScopes = new Map<string, KnowledgeChunk>();
@@ -339,9 +338,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     if (!keys) return;
     (rim ? rimChartManuals : axle ? axleChartManuals : wheels ? wheelTableManuals : sriChartManuals).add(manual);
     for (const key of keys) {
-      const matches = positionsByExactCell.get(key) ?? [];
-      if (matches.at(-1) !== position) matches.push(position);
-      positionsByExactCell.set(key, matches);
+      positionsByExactCell.add(key, position);
     }
   };
   for (const [position, { chunk }] of nextIndex.entries()) {
@@ -358,32 +355,23 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     if (chartViews) {
       for (const view of chartViews) indexChart(view, position);
     } else if (chunk.requiredManualNumber) indexChart(nextIndex[position], position);
-    if (chunk.singleFaultRow || isFigureLabel(chunk) ||
-        (chartViews ? chartViews.every(requiresDirectLookup) : requiresDirectLookup(nextIndex[position]))) {
-      exactOnly[position] = 1;
-    } else {
-      generalPositions.push(position);
-    }
-    if (chunk.entryId) {
-      const positions = positionsByEntryId.get(chunk.entryId) ?? [];
-      positions.push(position);
-      positionsByEntryId.set(chunk.entryId, positions);
-    }
+    const direct = !!(chunk.singleFaultRow || isFigureLabel(chunk) ||
+      (chartViews ? chartViews.every(requiresDirectLookup) : requiresDirectLookup(nextIndex[position])));
+    if (!direct) generalPositions.push(position);
+    if (chunk.entryId) positionsByEntryId.add(chunk.entryId, position);
     if (chunk.entryType === '通识学习' && chunk.diagnosticEvidence === false) {
-      learningPositions.push(position);
+      if (!direct) learningPositions.push(position);
       continue;
     }
     if (!chunk.entryId) continue;
     const views = editions.get(position)?.map(view => view.chunk) ?? [chunk];
-    if (views.some(view => view.model === '具体系列待核实')) seriesPendingPositions.push(position);
+    if (views.some(view => view.model === '具体系列待核实')) seriesPendingPositions.add(position, direct);
     const brands = new Set(views.map(view => brandKey(view.brand)));
     const models = new Set(views.flatMap(archiveModelKeys));
     for (const [keys, positions] of [[brands, positionsByBrand], [models, positionsByModel]] as const) {
       for (const key of keys) {
         if (!key) continue;
-        const matches = positions.get(key) ?? [];
-        matches.push(position);
-        positions.set(key, matches);
+        addToScope(positions, key, position, direct);
       }
     }
   }
@@ -451,7 +439,7 @@ function publicCitation(query: string, context: RetrievalContext, requested: Set
   if (!match || !requested.has(match[2])) return;
   const version = referenceVocabulary(match[2]);
   if (version === undefined) return;
-  const record = chunks[positionsByEntryId.get(match[2])?.[0] ?? -1];
+  const record = chunks[positionsByEntryId.first(match[2]) ?? -1];
   if (!record || record.brand !== context.brand || !record.models?.includes(context.model) ||
       (match[1] && match[1] !== record.requiredManualIssue) ||
       (match[3] && match[3] !== record.requiredManualNumber) ||
@@ -775,7 +763,7 @@ export function manualEntryViews(entryId: string): KnowledgeChunk[] {
   const snapshot = peekRetrievalData();
   if (!snapshot) return [];
   prepareSnapshot(snapshot);
-  return (positionsByEntryId.get(entryId) ?? []).flatMap(position =>
+  return positionsByEntryId.positions(entryId).flatMap(position =>
     (editionsByPosition.get(position) ?? [index[position]]).map(view => view.chunk));
 }
 
@@ -931,20 +919,8 @@ function symptomTokens(text: string): { tokens: Map<string, number>; groups: rea
 function scopedPositions(scope: ResolvedScope, includeLearning: boolean): Iterable<number> {
   const models = scope.models.filter(model => model !== '国三' && model !== '国四');
   if (!scope.brand && models.length === 0) return generalPositions;
-  const byBrand = scope.brand ? positionsByBrand.get(scope.brand) ?? [] : undefined;
-  let candidates = byBrand;
-  for (const model of models) {
-    const exact = positionsByModel.get(model) ?? [];
-    if (!candidates || exact.length + seriesPendingPositions.length < candidates.length) {
-      candidates = [...exact, ...seriesPendingPositions];
-    }
-  }
-  // Choose the same shortest posting list as before. Filter only after
-  // that decision, without removing a single exact lookup from its index.
-  const result = new Set<number>();
-  for (const position of candidates ?? []) if (!exactOnly[position]) result.add(position);
-  if (includeLearning) for (const position of learningPositions) if (!exactOnly[position]) result.add(position);
-  return [...result].sort((a, b) => a - b);
+  return scopePositions(scope.brand, models, positionsByBrand, positionsByModel,
+    seriesPendingPositions, includeLearning ? learningPositions : []);
 }
 
 /**
@@ -1202,9 +1178,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     !subjectQuery.replace(/查阅|查找|查看|查询|摘录|解释|解读|学习|北美版|欧洲版|英文出口版|随车|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, '');
   const exactCell = exactRimCell || exactSriCell || exactAxleCell || exactWheelCell;
   const positions = requestedIds.size
-    ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
+    ? [...requestedIds].flatMap(id => positionsByEntryId.positions(id)).sort((a, b) => a - b)
     : exactCell
-      ? positionsByExactCell.get([...(exactRimCell ? rimTread : (exactAxleCell || exactWheelCell) ? pressureSubjects : sri)].join('＋')) ?? []
+      ? positionsByExactCell.positions([...(exactRimCell ? rimTread : (exactAxleCell || exactWheelCell) ? pressureSubjects : sri)].join('＋'))
       : scopedPositions(scope, generalAllowed && namedScope);
   for (const position of positions) {
     let indexed = index[position];
