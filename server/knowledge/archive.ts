@@ -311,14 +311,14 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     throw new Error(`知识条目终止整机序列号超出来源范围：${entry.entry_id}`);
   }
   let faultCodes = documentedFaultCodes(text);
-  if (/-OMV-(?:WD|TC)-/.test(entry.entry_id)) {
+  if (/-OMV-(?:WD|TC|FS)-/.test(entry.entry_id)) {
     const links = wheelLinks(text);
     const chapters = source.verified_html_chapters;
     if (!entry.models?.length || !chapters || links.length !== entry.models.length ||
         new Set(links.map(link => link.model)).size !== links.length ||
         links.some(({ model, locator, sourceUrl }) => !entry.models?.includes(model) ||
           !locator.endsWith('（' + model + '）') || chapters[locator]?.url !== sourceUrl)) {
-      throw new Error('轮胎或轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
+      throw new Error('轮胎、挡泥板或轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
     }
   }
   const pages = parsePages(entry.locator);
