@@ -3,11 +3,11 @@ import type { KnowledgeChunk } from './types';
 // Only applications with a lower limit on the cover require an explicit
 // tractor serial. A tyre index, engine number or manual date cannot supply it.
 const startSerial = new Map([
-  ['OMAR177989', '40001'], ['OMAR172276', '30001'], ['OMAR189660', '50001'],
+  ['OMAR172268', '30001'], ['OMAR177989', '40001'], ['OMAR172276', '30001'], ['OMAR189660', '50001'],
 ]);
 
-const webAxles = /^(?:OMAR(?:177989|172276|178078|232106|224650|189660|152156|188670|183678|283044))$/;
-const column = /^(?:两驱|机械前驱)?(?:前轮或后轮|前轮|后轮)?(?:第\d{2}组)?(?:斜交|子午线)?(?:单胎|双胎|三胎)?(?:IF)?\d{1,3}(?:\.\d{1,2})?L?(?:\/\d{2})?(?:-|R)\d{2}(?:\.\d)?(?:\d{3}A8(?:或\d{3}B)?|\d{1,2}PR|[1-4]星(?:\(R1(?:或R2|W)\))?)?$/;
+const webAxles = /^(?:OMAR(?:172268|177989|172276|178078|232106|224650|189660|152156|188670|183678|283044))$/;
+const column = /^(?:两驱|机械前驱)?(?:前轮或后轮|前轮|后轮)?(?:第\d{2}组)?(?:斜交|子午线)?(?:单胎|双胎|三胎)?(?:IF)?\d{1,3}(?:\.\d{1,2})?L?(?:\/\d{2})?(?:-|R)\d{2}(?:\.\d)?(?:148A82星|\d{3}A8(?:或\d{3}B)?|\d{1,2}PR|[1-4]星(?:\(R1(?:或R2|W)\))?)?$/;
 
 export function isWebAxle(row: KnowledgeChunk) {
   const pub = row.requiredManualNumber;

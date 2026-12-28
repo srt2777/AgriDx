@@ -524,6 +524,10 @@ export function referenceVerification(status?: string): ReferenceVerification {
   if (hasFailedVerification(status)) return 'failed';
   if (/未核验|未核对|未经核验|未经验证|未验证|未完成.*核验|未逐条完成|核验未完成|核对未完成|未全部核验/.test(status)) return 'unverified';
   if (/待核验|待核对|待核实|待确认|部分核验|部分核对|尚未完成/.test(status)) return 'pending';
+  // These two complete review records attest only to the printed code
+  // and its meaning. The generic automatic-review prefix alone never does.
+  if (status === '自动复核通过。已核对原厂电子手册控制器、完整报码、指示灯栏和表内含义。仅用于核对显示，不是实车诊断。' ||
+      status === '自动复核通过。按原厂电子手册核对控制器、完整报码和原表说明。用于理解显示，不代替现场诊断。') return 'verified';
   // An affirmative, complete clause is required. "计划已核验" and "已核验？"
   // must not be accepted just because they contain the same substring.
   const completeVerification = /(?:^|[；;。])\s*(?:原文(?:文本及页面图像|文本|图像)?|证据页(?:文本(?:及图像)?)?)?已核验\s*(?:$|[；;。])/;

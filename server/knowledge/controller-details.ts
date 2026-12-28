@@ -7,6 +7,10 @@ const equipment: Partial<Record<ServiceOption | 'front_hitch' | 'front_axle_susp
   deere_dtc_scu: '选择控制阀控制单元 SCU',
   deere_dtc_hydraulic: '附加液压控制单元 SCO',
   deere_dtc_roof: '车顶照明控制单元',
+  deere_omv_powrquad: 'PowrQuad 变速箱',
+  deere_omv_climatrak: 'ClimaTrak 自动空调',
+  deere_omv_eicv: 'E-ICV 电控阀',
+  deere_omv_escv: 'E-SCV 电控阀',
   deere_dtc_cab_suspension: '驾驶室悬架',
   deere_dtc_air_brakes: '气制动系统',
   deere_dtc_power_quad: 'PowrQuad Plus 变速箱',
@@ -85,4 +89,8 @@ export function controllerDetailAnswer(raw: string, code: string, previous?: str
   if (prompt?.includes(serialQuestion) && /^(?:好像|大概|看着|可能|估计|不确定|应该)(?:是|是不是)?\s*\d{6}(?:吧)?$/.test(text)) {
     return { field: 'serial', value: '', declined: true } as const;
   }
+}
+
+export function electronicCodeManual(manual?: string): boolean {
+  return !!manual && /^(?:OMAL152775|OMAL152844|OMAL152760|OMAL161979|OMAL162071|OMAR232106|OMAR224650|OMAR283044)$/.test(manual);
 }

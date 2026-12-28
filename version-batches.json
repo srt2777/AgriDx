@@ -4592,6 +4592,62 @@
       "base": "4.1.509",
       "version": "4.1.510",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-omview-controller-cn-20261228",
+      "kind": "knowledge",
+      "base": "4.1.510",
+      "version": "4.1.511",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-omview-rear-bias-20261228",
+      "kind": "knowledge",
+      "base": "4.1.511",
+      "version": "4.1.512",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-omview-narrow-drive-20261228",
+      "kind": "knowledge",
+      "base": "4.1.512",
+      "version": "4.1.513",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-card-scanner-20261228",
+      "kind": "maintenance",
+      "base": "4.1.513",
+      "version": "4.1.514",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-chinese-tractor-specs-20261228",
+      "kind": "knowledge",
+      "base": "4.1.514",
+      "version": "4.1.515",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-direct-postings-20261228",
+      "kind": "maintenance",
+      "base": "4.1.515",
+      "version": "4.1.516",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-deere-7x20-9x30-code-tables-20261228",
+      "kind": "knowledge",
+      "base": "4.1.516",
+      "version": "4.1.517",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-reuse-normalized-subjects-20261228",
+      "kind": "maintenance",
+      "base": "4.1.517",
+      "version": "4.1.518",
+      "date": "2026-12-28"
     }
   ]
 }

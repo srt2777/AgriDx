@@ -82,10 +82,16 @@ def reference_verification(status):
         return 'unspecified'
     if re.search(r'核验失败|核对失败|验证失败|证据不符|与原文不符|来源错误|资料不实|资料伪造|(?:^|[；;。])\s*(?:failed|(?:verification|review)[ _-]+failed|invalid source|rejected)\b', status, re.I):
         return 'failed'
-    if re.search(r'未核验|未核对|未经核验|未经验证|未验证|未完成.*核验|核验未完成|核对未完成|未全部核验', status):
+    if re.search(r'未核验|未核对|未经核验|未经验证|未验证|未完成.*核验|未逐条完成|核验未完成|核对未完成|未全部核验', status):
         return 'unverified'
     if re.search(r'待核验|待核对|待核实|待确认|部分核验|部分核对|尚未完成', status):
         return 'pending'
+    # Mirror only the two complete controller display reviews in evidence.ts.
+    if status in (
+        '自动复核通过。已核对原厂电子手册控制器、完整报码、指示灯栏和表内含义。仅用于核对显示，不是实车诊断。',
+        '自动复核通过。按原厂电子手册核对控制器、完整报码和原表说明。用于理解显示，不代替现场诊断。',
+    ):
+        return 'verified'
     complete = r'(?:^|[；;。])\s*(?:原文(?:文本及页面图像|文本|图像)?|证据页(?:文本(?:及图像)?)?)?已核验\s*(?:$|[；;。])'
     cited = r'(?:^|[；;。])\s*(?:已(?:核对|目视核对|目视对照)(?:引用页原文|原文|文本|证据页|所列|扫描证据页)|已对照网页正文|已同时阅读可提取文字和对应PDF图像|原件图像目视核验|新增证据页已核对条目|指定正文已完成文本及图像核对|(?:所列证据页|指定正文页文本及图像|证据选页文本\/原图及实际印刷页|证据页渲染\+OCR|证据页\d+dpi完整渲染目视核对|引用选页)[^；;。？?]*已(?:核验|核对|复核)|\d{4}-\d{2}-\d{2}按对应PDF页文本及图像逐条核对)(?:[^；;。？?]*)(?:$|[；;。])'
     return 'verified' if re.search(complete, status) or re.search(cited, status) else 'unspecified'

@@ -35,6 +35,7 @@ const incompleteFaultCodePattern = new RegExp(`^${partialThreeFieldCode}(?![a-z0
 
 /** Only an explicit documentary field assigns a code to the card. */
 export function documentedFaultCodes(body: string): string[] {
+  if (!body.includes('故障码')) return [];
   const codes = new Set<string>();
   for (const field of body.matchAll(/^[-*]\s+(?:故障码|诊断故障码)[：:]([^\r\n]+)$/gm)) {
     for (const value of field[1].split(/[、，,；;]/)) {

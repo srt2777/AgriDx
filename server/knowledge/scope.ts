@@ -7,7 +7,7 @@ import { sriModelEngines } from './sri-engines';
 import { MANUAL_TOPIC } from './manual-topic';
 import { manualRevisionToken } from './manual-issue';
 import { j5SpecificationOptions } from './j5-specifications';
-import { equipmentObservation } from './controller-details';
+import { electronicCodeManual, equipmentObservation } from './controller-details';
 import { groundSpeedConfiguration } from './ground-speed';
 import { configureCompactControllerCodes, displayFaultCodePattern, readCompactControllerCodes, threeFieldFaultCodePattern } from './fault-codes';
 import type { KnowledgeChunk } from './retriever';
@@ -1281,16 +1281,17 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // A guess, a question about an option, or a quoted manual heading does
   // not establish that this tractor has the assembly. The fault attached
   // to a confirmed assembly (e.g. "前制动器没反应") is not a denial.
-  const observed = pairedChineseManual ? equipmentObservation(configurationText) : configurationText;
+  const electronicController = brand === '约翰迪尔' && manualNumbers.length === 1 && electronicCodeManual(manualNumbers[0]);
+  const observed = pairedChineseManual || electronicController ? equipmentObservation(configurationText) : configurationText;
   const installed = (name: RegExp) => {
     if (!equipmentMentioned(observed, name)) return false;
-    if (!pairedChineseManual) return true;
+    if (!pairedChineseManual && !electronicController) return true;
     const option = '(?:' + name.source + ')';
     return !new RegExp('(?:不清楚|不确定|不太确定|可能|也许|大概|好像|似乎|不知道|不晓得|记不清|没看清|未确认|无法确认|未核对|假设|如果|是不是|不是|并非|是否|有没有|装没装|配没配|猜的|说不准|好像是|应该是)[^，,。！？?!；;]{0,16}' + option +
       '|' + option + '\\s*(?:吗|么|呢[？?]|有没有|装没装|配没配|是否配备|不确定|不清楚|记不清|未确认|没装|没配|[?？])', 'i').test(observed);
   };
   const onChineseDiagnosticBook = (name: RegExp) => pairedChineseManual && installed(name);
-  const frontPto = controllerBook ? installed(frontPtoName) : equipmentMentioned(configurationText, frontPtoName);
+  const frontPto = controllerBook || electronicController ? installed(frontPtoName) : equipmentMentioned(configurationText, frontPtoName);
   const frontAxleSuspension = installed(
     /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
   const frontHitch = installed(/前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
@@ -1901,20 +1902,27 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_l3_trailer_brakes', onChineseDiagnosticBook(/(?:挂车|拖车)(?:气压|气|液压)?制动(?:器|系统)?|\btrailer brakes?\b/i)],
     ['deere_l3_trailer_lights', onChineseDiagnosticBook(/(?:挂车|拖车)(?:照明|灯具|灯光|泛光灯|制动灯)|\btrailer lights?\b/i)],
     ['deere_l3_itec', onChineseDiagnosticBook(/\biTEC\b/i)],
-    ['deere_l3_joystick', onChineseDiagnosticBook(/单手柄控制|\bjoystick\b/i)],
+    ['deere_l3_joystick', (pairedChineseManual || electronicController && manualNumbers[0] === 'OMAR283044') && installed(/单手柄控制|\bjoystick\b/i)],
     ['deere_l3_filter', onChineseDiagnosticBook(/排气滤清器|\bexhaust filter\b/i)],
     ['deere_l3_rtk', onChineseDiagnosticBook(/\bRTK\b/i) && onChineseDiagnosticBook(deereStarFire)],
     ['deere_l3_manual', onChineseDiagnosticBook(/手动换[档挡]变速箱|\bmanual transmission\b/i) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     // A controller prefix printed before a number is not an equipment declaration.
-    ['deere_sco', manualNumbers[0] === 'OMAR291051' && onChineseDiagnosticBook(/辅助液压控制单元(?:\s*SCO\b)?/i)],
-    ['deere_scu', manualNumbers[0] === 'OMAR291051' && onChineseDiagnosticBook(/豪华液压控制单元(?:\s*SCU\b)?/i)],
-    ['deere_autopowr', manualNumbers[0] === 'OMAR287624' && onChineseDiagnosticBook(/\bAutoPowr\b(?:\s*变速箱)?/i) &&
+    ['deere_sco', (manualNumbers[0] === 'OMAR291051' && pairedChineseManual ||
+      manualNumbers[0] === 'OMAR283044' && electronicController) && installed(/辅助液压控制单元(?:\s*SCO\b)?/i)],
+    ['deere_scu', (manualNumbers[0] === 'OMAR291051' && pairedChineseManual ||
+      manualNumbers[0] === 'OMAR283044' && electronicController) && installed(/豪华液压控制单元(?:\s*SCU\b)?/i)],
+    ['deere_autopowr', ((manualNumbers[0] === 'OMAR287624' && pairedChineseManual) || electronicController) && installed(/\bAutoPowr\b(?:\s*变速箱)?/i) &&
       !/(?:全)?动力换[挡档]变速箱|手动换[档挡]变速箱|\b(?:PowerShift|e23|e[ -]?19|PowrQuad|AutoQuad|CommandQuad)\b/i.test(configurationText)],
     ['deere_dtc_sco', controllerBook && installed(/选装(?:的)?选择控制阀控制单元\s*SCO\b/i)],
     ['deere_dtc_scu', controllerBook && installed(/选择控制阀控制单元\s*SCU\b/i)],
     ['deere_dtc_hydraulic', controllerBook && installed(/附加液压控制单元\s*SCO\b/i)],
     ['deere_dtc_roof', controllerBook && installed(/车顶照明控制单元/)],
-    ['deere_dtc_cab_suspension', controllerBook && installed(/驾驶室悬[架挂]/)],
+    ['deere_omv_powrquad', electronicController && installed(f5PowrQuad) && !deniedOption(f5PowrQuad) &&
+      !f5OtherQuad.test(configurationText) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
+    ['deere_omv_climatrak', electronicController && installed(/\bClimaTrak\b/i) && !deniedOption(/\bClimaTrak\b|空调/i)],
+    ['deere_omv_eicv', electronicController && installed(/\bE[- ]?ICV\b/i) && !deniedOption(/\bE[- ]?ICV\b/i)],
+    ['deere_omv_escv', electronicController && installed(/\bE[- ]?SCV\b/i) && !deniedOption(/\bE[- ]?SCV\b/i)],
+    ['deere_dtc_cab_suspension', (controllerBook || electronicController) && installed(/驾驶室悬[架挂]/)],
     ['deere_dtc_air_brakes', controllerBook && installed(/气(?:压)?制动(?:系统)?|气刹/)],
     ['deere_dtc_power_quad', dtcQuad && installed(powrQuad) && !autoQuad.test(configurationText)],
     ['deere_dtc_auto_quad', dtcQuad && installed(powrQuad) !== installed(autoQuad) &&
@@ -1966,6 +1974,8 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   const market = chunk.requiredMarket;
   if (market === 'CN' && (!chunk.requiredManualNumber || !scope.manualNumbers?.includes(chunk.requiredManualNumber) ||
       scope.incompatibleChinaEdition || scope.customBuild)) return undefined;
+  if (chunk.controllerRow && electronicCodeManual(chunk.requiredManualNumber) &&
+      (scope.nonEnglishManual || scope.regionalManualMarket || scope.manualIssues?.length || scope.engineModels?.length)) return undefined;
   if (chunk.controllerRow && (scope.customBuild || scope.models.length !== 1 || scope.manualNumbers?.length !== 1 ||
       market === 'EXPORT' && scope.incompatibleDtcExport)) return undefined;
   if ((market === 'AR' || market === 'MX' || market === 'SA') &&

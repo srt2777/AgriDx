@@ -1,3 +1,4 @@
+import { electronicCodeManual } from './controller-details';
 import { validManualIssue } from './manual-issue';
 import fs from 'node:fs';
 import { isRimTreadEntry, rimPageParts } from './rim-tread';
@@ -180,14 +181,23 @@ function requireStrings(value: unknown, fields: string[], label: string): void {
 
 export function parseArchiveSections(text: string) {
   const sections = new Map<string, { heading: string; text: string }>();
-  // Normalize once. Per-section replace on a CRLF checkout otherwise leaves
-  // hundreds of thousands of rope fragments alive through the cached chunks.
+  // A lazy wildcard plus a lookahead tests for a heading at every character
+  // of the body. Scan for the next marker once, keeping empty sections,
+  // malformed trailing markers and duplicate detection byte-compatible.
   const normalized = text.replace(/\r\n/g, '\n');
-  for (const match of normalized.matchAll(/^##\s+([^\r\n]+)\n([\s\S]*?)(?=^##\s+|(?![\s\S]))/gm)) {
+  const header = /^##\s+([^\r\n]+)\n/gm;
+  const boundary = /^##\s+/gm;
+  let match: RegExpExecArray | null;
+  while ((match = header.exec(normalized))) {
     const heading = match[1].trim();
-    const key = heading.split('｜')[0].trim();
-    if (sections.has(key)) throw new Error(`知识章节重复：${key}`);
-    sections.set(key, { heading, text: match[2].trim() });
+    const bar = heading.indexOf('｜');
+    const key = (bar === -1 ? heading : heading.slice(0, bar)).trim();
+    if (sections.has(key)) throw new Error('知识章节重复：' + key);
+    const start = header.lastIndex;
+    boundary.lastIndex = start;
+    const end = boundary.exec(normalized)?.index ?? normalized.length;
+    sections.set(key, { heading, text: normalized.slice(start, end).trim() });
+    header.lastIndex = end;
   }
   return sections;
 }
@@ -262,6 +272,28 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
   }
 }
 
+/** An online controller cell has a chapter revision and table position
+ * instead of a PDF page. Validate the registered original, including the
+ * segment suffix, before assigning the same direct-lookup semantics. */
+function verifiedControllerChapter(entry: ArchiveEntry, source: ArchiveSource, codes: unknown, point: string | undefined) {
+  const book = entry.required_manual_number;
+  const chapter = source.verified_html_chapters?.[entry.locator];
+  if (!chapter || !book || !electronicCodeManual(book) || source.source_id !== 'SRC-JD-' + book + '-19-OMVIEW' ||
+      source.url !== 'https://manuals.deere.com/omview/' + book + '_19' || source.brand !== '约翰迪尔' ||
+      source.manual_pdf_pages !== undefined || source.pdf_pages !== undefined || entry.required_manual_issue ||
+      entry.required_market || source.required_market || source.required_manual_issue || source.allow_reference_without_machine_serial ||
+      !/^KB-JD-OM(?:AL|AR)\d{6}-OMV-DC-/.test(entry.entry_id) || !isControllerCell(codes) ||
+      !codes.every(code => /^[A-Z]{3} \d{6}\.\d{2}$/.test(code)) || !point) return false;
+  if (book.startsWith('OMAL')) {
+    if (codes.length !== 1 || !entry.entry_id.startsWith('KB-JD-OMAL') ||
+        !/”。(?:原表灯色为(?:红色|黄色|蓝色)|灯色栏为横线，未注明颜色)。/.test(point)) return false;
+  } else if (!entry.entry_id.startsWith('KB-JD-' + book + '-OMV-DC-') ||
+      !point.endsWith('仅解释本册原表，不凭报码确诊。')) return false;
+  const position = /^电子手册第 [1-9]\d* 节，([A-Z0-9]+),([A-Z0-9]+) -19-(\d{2}[A-Z]{3}\d{2})-([1-9]\d*)\/([1-9]\d*)，网页 ([1-9]\d*)，表 [1-9]\d*，第 [1-9]\d* 行$/.exec(entry.locator);
+  return !!position && Number(position[4]) <= Number(position[5]) &&
+    chapter.url === source.url + '/' + position[1] + '_' + position[2] + '_19_' + position[3] + '_' + position[6] + '.htm';
+}
+
 function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
   if (entry.maximum_machine_serial !== undefined &&
       (!source.minimum_machine_serial || !isManualMinimumSerial(entry.maximum_machine_serial) ||
@@ -282,17 +314,18 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     const codes = entry.controller_row_codes;
     const points = text.split('\n').filter(line => line.startsWith('- 手册要点：'));
     const labels = text.split('\n').filter(line => /^[-*]\s+(?:诊断)?故障码[：:]/.test(line));
+    const digital = verifiedControllerChapter(entry, source, codes, points[0]);
     if (!isControllerCell(codes) || entry.same_row_codes !== undefined || rows.length ||
         entry.entry_type !== '维护/故障知识' || !entry.models?.length || !entry.required_manual_number ||
-        !entry.required_manual_issue || entry.required_manual_issue !== source.required_manual_issue ||
+        (!digital && (!entry.required_manual_issue || entry.required_manual_issue !== source.required_manual_issue ||
         !source.minimum_machine_serial || source.allow_reference_without_machine_serial ||
         !source.required_market || !['CN', 'EXPORT'].includes(source.required_market) ||
         !source.manual_pdf_pages || !pages?.printed || !pages.pdf || !source.verified_pdf_pages?.[pages.pdf] ||
-        !/^PDF物理第[1-9]\d*页，印刷第\d+-\d+页$/.test(entry.locator) ||
+        !/^PDF物理第[1-9]\d*页，印刷第\d+-\d+页$/.test(entry.locator))) ||
         labels.length !== 1 || labels[0] !== '- 故障码：' + codes.join('、') ||
         points.length !== 1 || !points[0].startsWith('- 手册要点：' + (codes.length === 1 ? codes[0] : '本栏各码') + ' 对应“') ||
         faultCodes.length !== codes.length || faultCodes.some((code, i) => code !== codes[i])) {
-      throw new Error('控制器码栏须逐码对应同一原表行、版次和已核页码：' + entry.entry_id);
+      throw new Error('控制器码栏须逐码对应同一原表行、版次和已核页码或电子章节：' + entry.entry_id);
     }
   }
   if (entry.same_row_codes !== undefined) {
@@ -339,7 +372,9 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     emissionStage: entry.emission_stage ?? source.emission_stage,
     emissionStageUnknown: source.emission_stage_unknown,
     requiresBrand: source.require_explicit_brand,
-    sourceUrl: source.url,
+    // The registry keeps the manual root. A citation opens the chapter
+    // whose link and locator were validated for this exact edition.
+    sourceUrl: source.verified_html_chapters?.[entry.locator]?.url ?? source.url,
     originalPath: source.path,
     locator: entry.locator,
     version: source.version,
