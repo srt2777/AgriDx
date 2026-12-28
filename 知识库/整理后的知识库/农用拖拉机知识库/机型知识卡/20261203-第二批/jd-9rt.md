@@ -10101,3 +10101,273 @@
 - 汇总条目：KB-JD-9RT-609。
 - 证据：SRC-JD-9RT-OMTR118847。PDF物理第342页。附件定位；证据：交付前（Predelivery）—Delivery Confirmation；印刷页700-4；PDF物理第342页。
 - 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-115-LEGEND-P73-D｜导航第 4 代 CommandCenter · 标号 D · 快捷键
+
+- 手册要点：本页标记 D 指“快捷键”。见《导航第 4 代 CommandCenter》。
+- 标记原文：D—快捷键
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-115。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第73页。附件定位；证据：CommandCenter—导航第 4 代 CommandCenter（Navigate Generation 4 CommandCenter™）；印刷页30C-3；PDF物理第73页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-A｜后悬挂部件 · 标号 A · 提升臂
+
+- 手册要点：本页标记 A 指“提升臂”。见《后悬挂部件》。
+- 标记原文：A—提升臂
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-B｜后悬挂部件 · 标号 B · 提升连杆
+
+- 手册要点：本页标记 B 指“提升连杆”。见《后悬挂部件》。
+- 标记原文：B—提升连杆
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-C｜后悬挂部件 · 标号 C · 外部悬挂开关（如配备）
+
+- 手册要点：本页标记 C 指“外部悬挂开关（如配备）”。见《后悬挂部件》。
+- 标记原文：C—外部悬挂开关（如配备）
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-D｜后悬挂部件 · 标号 D · 快换悬挂
+
+- 手册要点：本页标记 D 指“快换悬挂”。见《后悬挂部件》。
+- 标记原文：D—快换悬挂
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-E｜后悬挂部件 · 标号 E · 牵引连杆
+
+- 手册要点：本页标记 E 指“牵引连杆”。见《后悬挂部件》。
+- 标记原文：E—牵引连杆
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-F｜后悬挂部件 · 标号 F · 中心连杆
+
+- 手册要点：本页标记 F 指“中心连杆”。见《后悬挂部件》。
+- 标记原文：F—中心连杆
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-G｜后悬挂部件 · 标号 G · 提升缸
+
+- 手册要点：本页标记 G 指“提升缸”。见《后悬挂部件》。
+- 标记原文：G—提升缸
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-186-LEGEND-P119-H｜后悬挂部件 · 标号 H · 快换悬挂手柄
+
+- 手册要点：本页标记 H 指“快换悬挂手柄”。见《后悬挂部件》。
+- 标记原文：H—快换悬挂手柄
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-186。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第119页。附件定位；证据：后悬挂（Rear Hitch [Ag]）—Rear Hitch Components；印刷页60E-8；PDF物理第119页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-226-LEGEND-P144-F｜液压连接—SCV 接头部件识别与位置 · 标号 F · SCV 液压软管释放杆
+
+- 手册要点：本页标记 F 指“SCV 液压软管释放杆”。见《液压连接—SCV 接头部件识别与位置》。
+- 标记原文：F—SCV 液压软管释放杆
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-226。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第144页。附件定位；证据：液压连接（Hydraulic Connections）—SCV Coupler Component Identification and Location；印刷页70B-1；PDF物理第144页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-240-LEGEND-P155-A｜液压连接—机具连接示例 [Ag] · 标号 A · 伸出接头管路
+
+- 手册要点：本页标记 A 指“伸出接头管路”。见《液压连接—机具连接示例 [Ag]》。
+- 标记原文：A—伸出接头管路
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-240。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第155页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Ag]: Pressure Control Valve Applications—Less Hitch (Grain Drills or Air Seeders with Constant Down-Pressure System)；印刷页70B-12；PDF物理第155页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-240-LEGEND-P155-B｜液压连接—机具连接示例 [Ag] · 标号 B · 缩回接头管路
+
+- 手册要点：本页标记 B 指“缩回接头管路”。见《液压连接—机具连接示例 [Ag]》。
+- 标记原文：B—缩回接头管路
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-240。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第155页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Ag]: Pressure Control Valve Applications—Less Hitch (Grain Drills or Air Seeders with Constant Down-Pressure System)；印刷页70B-12；PDF物理第155页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-240-LEGEND-P155-C｜液压连接—机具连接示例 [Ag] · 标号 C · 选择阀
+
+- 手册要点：本页标记 C 指“选择阀”。见《液压连接—机具连接示例 [Ag]》。
+- 标记原文：C—选择阀
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-240。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第155页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Ag]: Pressure Control Valve Applications—Less Hitch (Grain Drills or Air Seeders with Constant Down-Pressure System)；印刷页70B-12；PDF物理第155页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-240-LEGEND-P155-D｜液压连接—机具连接示例 [Ag] · 标号 D · 压力控制阀
+
+- 手册要点：本页标记 D 指“压力控制阀”。见《液压连接—机具连接示例 [Ag]》。
+- 标记原文：D—压力控制阀
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-240。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第155页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Ag]: Pressure Control Valve Applications—Less Hitch (Grain Drills or Air Seeders with Constant Down-Pressure System)；印刷页70B-12；PDF物理第155页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-240-LEGEND-P155-E｜液压连接—机具连接示例 [Ag] · 标号 E · 运输锁定阀
+
+- 手册要点：本页标记 E 指“运输锁定阀”。见《液压连接—机具连接示例 [Ag]》。
+- 标记原文：E—运输锁定阀
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-240。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第155页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Ag]: Pressure Control Valve Applications—Less Hitch (Grain Drills or Air Seeders with Constant Down-Pressure System)；印刷页70B-12；PDF物理第155页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-240-LEGEND-P155-F｜液压连接—机具连接示例 [Ag] · 标号 F · 压力管路
+
+- 手册要点：本页标记 F 指“压力管路”。见《液压连接—机具连接示例 [Ag]》。
+- 标记原文：F—压力管路
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-240。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第155页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Ag]: Pressure Control Valve Applications—Less Hitch (Grain Drills or Air Seeders with Constant Down-Pressure System)；印刷页70B-12；PDF物理第155页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-240-LEGEND-P155-H｜液压连接—机具连接示例 [Ag] · 标号 H · 特殊软管接头
+
+- 手册要点：本页标记 H 指“特殊软管接头”。见《液压连接—机具连接示例 [Ag]》。
+- 标记原文：H—特殊软管接头
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-240。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第155页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Ag]: Pressure Control Valve Applications—Less Hitch (Grain Drills or Air Seeders with Constant Down-Pressure System)；印刷页70B-12；PDF物理第155页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-241-LEGEND-P156-C｜液压连接—机具连接示例—高流量液压 [Ag] · 标号 C · 变速驱动（动力输出压力接头）
+
+- 手册要点：本页标记 C 指“变速驱动（动力输出压力接头）”。见《液压连接—机具连接示例—高流量液压 [Ag]》。
+- 标记原文：C—变速驱动（动力输出压力接头）
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-241。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第156页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example—High-Flow Hydraulics [Ag]: Implement Control Valves—Less Hitch；印刷页70B-13；PDF物理第156页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-241-LEGEND-P156-D｜液压连接—机具连接示例—高流量液压 [Ag] · 标号 D · 动力输出负载传感管路
+
+- 手册要点：本页标记 D 指“动力输出负载传感管路”。见《液压连接—机具连接示例—高流量液压 [Ag]》。
+- 标记原文：D—动力输出负载传感管路
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-241。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第156页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example—High-Flow Hydraulics [Ag]: Implement Control Valves—Less Hitch；印刷页70B-13；PDF物理第156页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-241-LEGEND-P156-E｜液压连接—机具连接示例—高流量液压 [Ag] · 标号 E · 回油软管接头
+
+- 手册要点：本页标记 E 指“回油软管接头”。见《液压连接—机具连接示例—高流量液压 [Ag]》。
+- 标记原文：E—回油软管接头
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-241。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第156页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example—High-Flow Hydraulics [Ag]: Implement Control Valves—Less Hitch；印刷页70B-13；PDF物理第156页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-245-LEGEND-P158-A｜液压连接—机具连接示例 [Scraper] · 标号 A · 刮板 1
+
+- 手册要点：本页标记 A 指“刮板 1”。见《液压连接—机具连接示例 [Scraper]》。
+- 标记原文：A—刮板 1
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-245。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第158页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-15；PDF物理第158页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-245-LEGEND-P158-B｜液压连接—机具连接示例 [Scraper] · 标号 B · SCV 1（升降油缸）
+
+- 手册要点：本页标记 B 指“SCV 1（升降油缸）”。见《液压连接—机具连接示例 [Scraper]》。
+- 标记原文：B—SCV 1（升降油缸）
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-245。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第158页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-15；PDF物理第158页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-245-LEGEND-P158-D｜液压连接—机具连接示例 [Scraper] · 标号 D · 刮板 2
+
+- 手册要点：本页标记 D 指“刮板 2”。见《液压连接—机具连接示例 [Scraper]》。
+- 标记原文：D—刮板 2
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-245。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第158页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-15；PDF物理第158页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-245-LEGEND-P158-E｜液压连接—机具连接示例 [Scraper] · 标号 E · SCV 3（升降油缸）
+
+- 手册要点：本页标记 E 指“SCV 3（升降油缸）”。见《液压连接—机具连接示例 [Scraper]》。
+- 标记原文：E—SCV 3（升降油缸）
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-245。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第158页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-15；PDF物理第158页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-245-LEGEND-P158-G｜液压连接—机具连接示例 [Scraper] · 标号 G · 刮板 3
+
+- 手册要点：本页标记 G 指“刮板 3”。见《液压连接—机具连接示例 [Scraper]》。
+- 标记原文：G—刮板 3
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-245。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第158页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-15；PDF物理第158页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-245-LEGEND-P158-H｜液压连接—机具连接示例 [Scraper] · 标号 H · SCV 5（升降油缸）
+
+- 手册要点：本页标记 H 指“SCV 5（升降油缸）”。见《液压连接—机具连接示例 [Scraper]》。
+- 标记原文：H—SCV 5（升降油缸）
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-245。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第158页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-15；PDF物理第158页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RT-486-LEGEND-P298-KE｜电气 · 标号 KE · 继电器
+
+- 手册要点：本页标记 KE 指“继电器”。见《电气》。
+- 标记原文：KE—继电器
+- 适用范围：9RT 470、9RT 520、9RT 570（出口版 OMTR118847 I1，Serial No. 925011-）。
+- 整理边界：本条仅适用于索引中的 9RT 470、9RT 520、9RT 570 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RT-486。
+- 证据：SRC-JD-9RT-OMTR118847。PDF物理第298页。附件定位；证据：保养—电气（Service—Electrical）—Front Load Center—Relay/Fuse Identification；印刷页220F-5；PDF物理第298页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。

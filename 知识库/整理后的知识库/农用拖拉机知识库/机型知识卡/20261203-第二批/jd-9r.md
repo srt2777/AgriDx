@@ -6650,3 +6650,53 @@
 - 汇总条目：KB-JD-9R-410。
 - 证据：SRC-JD-9R-OMTR138000。PDF物理第384页。附件定位；证据：服务文献（John Deere Service Literature Available）—Technical Information；印刷页SLIT-1；PDF物理第384页。
 - 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9R-217-LEGEND-P160-D｜机具连接示例—高流量液压 [Ag] · 标号 D · 动力超越负载感应管路
+
+- 手册要点：本页标记 D 指“动力超越负载感应管路”。见《机具连接示例—高流量液压 [Ag]》。
+- 标记原文：D—动力超越负载感应管路
+- 适用范围：9R 390、9R 440、9R 490、9R 540、9R 590、9R 640（出口版 OMTR138000 I4，Serial No. 090001-）。
+- 整理边界：本条仅适用于索引中的 9R 390、9R 440、9R 490、9R 540、9R 590、9R 640 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9R-217。
+- 证据：SRC-JD-9R-OMTR138000。PDF物理第160页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example—High-Flow Hydraulics [Ag]: Implement Control Valves—Less Hitch；印刷页70B-11；PDF物理第160页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9R-217-LEGEND-P160-E｜机具连接示例—高流量液压 [Ag] · 标号 E · 回油软管接头
+
+- 手册要点：本页标记 E 指“回油软管接头”。见《机具连接示例—高流量液压 [Ag]》。
+- 标记原文：E—回油软管接头
+- 适用范围：9R 390、9R 440、9R 490、9R 540、9R 590、9R 640（出口版 OMTR138000 I4，Serial No. 090001-）。
+- 整理边界：本条仅适用于索引中的 9R 390、9R 440、9R 490、9R 540、9R 590、9R 640 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9R-217。
+- 证据：SRC-JD-9R-OMTR138000。PDF物理第160页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example—High-Flow Hydraulics [Ag]: Implement Control Valves—Less Hitch；印刷页70B-11；PDF物理第160页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9R-217-LEGEND-P160-J｜机具连接示例—高流量液压 [Ag] · 标号 J · 动力超越压力管路
+
+- 手册要点：本页标记 J 指“动力超越压力管路”。见《机具连接示例—高流量液压 [Ag]》。
+- 标记原文：J—动力超越压力管路
+- 适用范围：9R 390、9R 440、9R 490、9R 540、9R 590、9R 640（出口版 OMTR138000 I4，Serial No. 090001-）。
+- 整理边界：本条仅适用于索引中的 9R 390、9R 440、9R 490、9R 540、9R 590、9R 640 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9R-217。
+- 证据：SRC-JD-9R-OMTR138000。PDF物理第160页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example—High-Flow Hydraulics [Ag]: Implement Control Valves—Less Hitch；印刷页70B-11；PDF物理第160页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9R-217-LEGEND-P160-K｜机具连接示例—高流量液压 [Ag] · 标号 K · 动力超越回油管路
+
+- 手册要点：本页标记 K 指“动力超越回油管路”。见《机具连接示例—高流量液压 [Ag]》。
+- 标记原文：K—动力超越回油管路
+- 适用范围：9R 390、9R 440、9R 490、9R 540、9R 590、9R 640（出口版 OMTR138000 I4，Serial No. 090001-）。
+- 整理边界：本条仅适用于索引中的 9R 390、9R 440、9R 490、9R 540、9R 590、9R 640 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9R-217。
+- 证据：SRC-JD-9R-OMTR138000。PDF物理第160页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example—High-Flow Hydraulics [Ag]: Implement Control Valves—Less Hitch；印刷页70B-11；PDF物理第160页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9R-219-LEGEND-P162-A｜机具连接示例 [刮板机] · 标号 A · 刮板 1
+
+- 手册要点：本页标记 A 指“刮板 1”。见《机具连接示例 [刮板机]》。
+- 标记原文：A—刮板 1
+- 适用范围：9R 390、9R 440、9R 490、9R 540、9R 590、9R 640（出口版 OMTR138000 I4，Serial No. 090001-）。
+- 整理边界：本条仅适用于索引中的 9R 390、9R 440、9R 490、9R 540、9R 590、9R 640 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9R-219。
+- 证据：SRC-JD-9R-OMTR138000。PDF物理第162页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-13；PDF物理第162页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。

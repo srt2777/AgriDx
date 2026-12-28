@@ -34,14 +34,19 @@ function markOf(chunk: KnowledgeChunk): Mark | undefined {
   // number from the PDF offset or interpret an arbitrary "(A)" as artwork.
   if (chunk.locator?.includes('。附件定位；')) {
     const location = /^PDF物理第([1-9]\d{0,3})页。附件定位；证据：/.exec(chunk.locator);
-    const id = /-LEGEND-P([1-9]\d{0,3})-([A-Z])$/.exec(chunk.entryId ?? '');
-    const row = /^- 手册要点：(本页标记 ([A-Z]) 指“([^“”\r\n｜]+?)”。见《[^《》\r\n｜]+》。)$/m.exec(chunk.text);
+    const id = /-LEGEND-P([1-9]\d{0,3})-([A-Z]{1,2})$/.exec(chunk.entryId ?? '');
+    const row = /^- 手册要点：(本页标记 ([A-Z]{1,2}) 指“([^“”\r\n｜]+?)”。见《[^《》\r\n｜]+》。)$/m.exec(chunk.text);
     if (!location || !id || !row || !chunk.sourceId || !chunk.requiredManualNumber || !chunk.requiredManualIssue ||
         id[1] !== location[1] || id[2] !== row[2]) return;
     const fields = chunk.text.split('\n');
-    const mark = '- 标记原文：' + row[3];
-    if (!fields.includes('- 证据：' + chunk.sourceId + '。' + chunk.locator) ||
-        !(fields.includes(mark + '（' + row[2] + '）') || fields.includes(mark + '(' + row[2] + ')'))) return;
+    const marks = fields.filter(line => line.startsWith('- 标记原文：'));
+    if (marks.length !== 1 || !fields.includes('- 证据：' + chunk.sourceId + '。' + chunk.locator)) return;
+    const mark = marks[0].slice('- 标记原文：'.length);
+    const [, , slot, name] = row;
+    const afterName = mark === name + '（' + slot + '）' || mark === name + '(' + slot + ')';
+    // Also accept the literal leading key of a reviewed legend list. Do
+    // not strip the separator, since A and AA can coexist on one page.
+    if (!afterName && ![' ', ' 为', ' 为 ', ' 指', '—', '–'].some(sep => mark === slot + sep + name)) return;
     const printed = /；印刷页(?:第)?([1-9]\d{0,3}|[0-9]{1,3}[A-Z]?-\d{1,3})(?:页)?[；。]/.exec(chunk.locator);
     return { slot: row[2], printed: printed?.[1] ?? '', physical: location[1], name: row[3], text: row[1] };
   }

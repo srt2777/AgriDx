@@ -4427,3 +4427,73 @@
 - 汇总条目：KB-JD-9RX-239。
 - 证据：SRC-JD-9RX-OMTA40195。PDF物理第205页。附件定位；证据：其他润滑剂（Other Lubricants）—Transmission and Hydraulic Oil / Transmission and Hydraulic Oil Use / Multipurpose Extreme Pressure (EP) Grease；印刷页200E-1；PDF物理第205页。
 - 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RX-180-LEGEND-P132-A｜机具连接示例 [Scraper] · 标号 A · 刮板 1
+
+- 手册要点：本页标记 A 指“刮板 1”。见《机具连接示例 [Scraper]》。
+- 标记原文：A—刮板 1
+- 适用范围：9RX 710、9RX 770、9RX 830（出口版 OMTA40195 I4，Serial No. 700221-）。
+- 整理边界：本条仅适用于索引中的 9RX 710、9RX 770、9RX 830 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RX-180。
+- 证据：SRC-JD-9RX-OMTA40195。PDF物理第132页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-13；PDF物理第132页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RX-180-LEGEND-P132-B｜机具连接示例 [Scraper] · 标号 B · SCV 1（升降油缸）（2 个）
+
+- 手册要点：本页标记 B 指“SCV 1（升降油缸）（2 个）”。见《机具连接示例 [Scraper]》。
+- 标记原文：B—SCV 1（升降油缸）（2 个）
+- 适用范围：9RX 710、9RX 770、9RX 830（出口版 OMTA40195 I4，Serial No. 700221-）。
+- 整理边界：本条仅适用于索引中的 9RX 710、9RX 770、9RX 830 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RX-180。
+- 证据：SRC-JD-9RX-OMTA40195。PDF物理第132页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-13；PDF物理第132页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RX-180-LEGEND-P132-D｜机具连接示例 [Scraper] · 标号 D · 刮板 2
+
+- 手册要点：本页标记 D 指“刮板 2”。见《机具连接示例 [Scraper]》。
+- 标记原文：D—刮板 2
+- 适用范围：9RX 710、9RX 770、9RX 830（出口版 OMTA40195 I4，Serial No. 700221-）。
+- 整理边界：本条仅适用于索引中的 9RX 710、9RX 770、9RX 830 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RX-180。
+- 证据：SRC-JD-9RX-OMTA40195。PDF物理第132页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-13；PDF物理第132页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RX-180-LEGEND-P132-E｜机具连接示例 [Scraper] · 标号 E · SCV 3（升降油缸）（2 个）
+
+- 手册要点：本页标记 E 指“SCV 3（升降油缸）（2 个）”。见《机具连接示例 [Scraper]》。
+- 标记原文：E—SCV 3（升降油缸）（2 个）
+- 适用范围：9RX 710、9RX 770、9RX 830（出口版 OMTA40195 I4，Serial No. 700221-）。
+- 整理边界：本条仅适用于索引中的 9RX 710、9RX 770、9RX 830 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RX-180。
+- 证据：SRC-JD-9RX-OMTA40195。PDF物理第132页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-13；PDF物理第132页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RX-180-LEGEND-P132-G｜机具连接示例 [Scraper] · 标号 G · 刮板 3
+
+- 手册要点：本页标记 G 指“刮板 3”。见《机具连接示例 [Scraper]》。
+- 标记原文：G—刮板 3
+- 适用范围：9RX 710、9RX 770、9RX 830（出口版 OMTA40195 I4，Serial No. 700221-）。
+- 整理边界：本条仅适用于索引中的 9RX 710、9RX 770、9RX 830 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RX-180。
+- 证据：SRC-JD-9RX-OMTA40195。PDF物理第132页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-13；PDF物理第132页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RX-180-LEGEND-P132-H｜机具连接示例 [Scraper] · 标号 H · SCV 5（升降油缸）（2 个）
+
+- 手册要点：本页标记 H 指“SCV 5（升降油缸）（2 个）”。见《机具连接示例 [Scraper]》。
+- 标记原文：H—SCV 5（升降油缸）（2 个）
+- 适用范围：9RX 710、9RX 770、9RX 830（出口版 OMTA40195 I4，Serial No. 700221-）。
+- 整理边界：本条仅适用于索引中的 9RX 710、9RX 770、9RX 830 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RX-180。
+- 证据：SRC-JD-9RX-OMTA40195。PDF物理第132页。附件定位；证据：液压连接（Hydraulic Connections）—Implement Connection Example [Scraper]: Pulling 1, 2, and 3 Scrapers；印刷页70B-13；PDF物理第132页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。
+
+## KB-JD-9RX-187-LEGEND-P138-E｜作业循环自动化 · 标号 E · 刮板宽度
+
+- 手册要点：本页标记 E 指“刮板宽度”。见《作业循环自动化》。
+- 标记原文：E—刮板宽度
+- 适用范围：9RX 710、9RX 770、9RX 830（出口版 OMTA40195 I4，Serial No. 700221-）。
+- 整理边界：本条仅适用于索引中的 9RX 710、9RX 770、9RX 830 及所列配置。只解释本图标记，不说明车辆已安装全部图示选件。操作和维修须回查原段。
+- 汇总条目：KB-JD-9RX-187。
+- 证据：SRC-JD-9RX-OMTA40195。PDF物理第138页。附件定位；证据：刮板信息（Scraper Information [Scraper]）—Working Cycle Automation / Loading Sequence / Connect AutoLoad Harness；印刷页70E-3；PDF物理第138页。
+- 状态：证据页文本已核验。已审手册选页分项，按原摘要、机型、版次及物理页自动复核通过。

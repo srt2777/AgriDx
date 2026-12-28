@@ -4781,6 +4781,13 @@
       "base": "4.1.536",
       "version": "4.1.537",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-control-diagrams-20261228",
+      "kind": "knowledge",
+      "base": "4.1.537",
+      "version": "4.1.538",
+      "date": "2026-12-28"
     }
   ]
 }

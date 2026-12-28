@@ -1769,3 +1769,20 @@ test('4640 远光指示位置附会车要求，6E 含硫条件与禁用上限同
   const miss = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
   assert.ok(!miss.knowledgeSources.some(hit => hit.entryId === entry));
 });
+
+test('3320 带驾驶室的操纵台图例依书号、印次和页码区分 AA 与 A', () => {
+  const tractor = { machineType: '拖拉机', brand: '约翰迪尔', model: '3320' };
+  const first = 'KB-JD-3320-3520-3720-OMLVU23878-058-LEGEND-P18-AA';
+  const second = 'KB-JD-3320-3520-3720-OMLVU26141-075-LEGEND-P25-AA';
+  const lookup = (query: string, model = tractor.model) =>
+    retrieve(query, 5, { ...tractor, model }, { vectorRecall: false });
+  const a = '随车手册 OMLVU23878 I0，PDF 物理第 18 页图中 AA 指什么？';
+  const b = '随车手册 OMLVU26141 A4，PDF 物理第 25 页图中 AA 指什么？';
+  assert.ok(lookup(a).some(hit => hit.entryId === first && hit.text.includes('变速箱挡位换挡杆')));
+  assert.ok(lookup(b).some(hit => hit.entryId === second && hit.text.includes('左转弯制动踏板')));
+  assert.ok(lookup('随车手册 OMLVU26141 A4，印刷第 20 页图中“左转弯制动踏板”是哪个标号？').some(hit => hit.entryId === second));
+  for (const q of [a, b.replace('A4', 'A5'), b.replace('25', '24'), b.replace(' AA ', ' A ')]) {
+    assert.ok(!lookup(q).some(hit => hit.entryId === second));
+  }
+  assert.ok(!lookup(b, '4020').some(hit => hit.entryId === second));
+});
