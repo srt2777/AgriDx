@@ -55,12 +55,27 @@ def normalize(value):
     return _normalize_line(text)
 
 
+@lru_cache(maxsize=1)
+def _presentation_run():
+    # Compile the same Unicode table for the overwhelmingly BMP manual text.
+    # Keep the full map for astral characters and the fast ASCII translate path.
+    chars = ''.join(chr(index) for index in presentation_character_map() if index <= 0xffff)
+    return re.compile('[' + re.escape(chars) + ']+')
+
+
+_ASTRAL = re.compile(r'[\U00010000-\U0010ffff]')
+_NUMERIC_PUNCTUATION = re.compile(r'[.,]')
+
+
 @lru_cache(maxsize=8192)
 def _normalize_line(text):
     text = unicodedata.normalize('NFKC', text).lower()
     text = text.replace('–', '-').replace('—', '-').replace('−', '-').replace('～', '~')
     # Numeric commas can be decimal or grouping separators. Leave both intact.
-    return re.sub(r'[.,]', retain_numeric_separator, text).translate(presentation_character_map())
+    text = _NUMERIC_PUNCTUATION.sub(retain_numeric_separator, text)
+    if text.isascii() or _ASTRAL.search(text):
+        return text.translate(presentation_character_map())
+    return _presentation_run().sub('', text)
 
 
 def canonical(value):

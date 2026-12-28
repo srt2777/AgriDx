@@ -4,6 +4,7 @@ import argparse
 import collections
 import datetime
 import hashlib
+import functools
 import json
 from pathlib import Path
 import re
@@ -429,9 +430,14 @@ def check_single_row(view, point):
 
 
 def manual_numbers(source):
-    normalized = unicodedata.normalize('NFKC', source.get('version', '')).upper()
+    return _publication_numbers(source.get('version', ''))
+
+
+@functools.lru_cache(maxsize=4096)
+def _publication_numbers(version):
+    normalized = unicodedata.normalize('NFKC', version).upper()
     normalized = re.sub(r'\b(1856)[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b', r'\1-\2-\3', normalized)
-    return set(MANUAL_NUMBER_RE.findall(normalized))
+    return frozenset(MANUAL_NUMBER_RE.findall(normalized))
 
 
 def edition_model_key(model):
