@@ -6,7 +6,7 @@ import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
-import { createKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
+import { historicalBrowser as browser } from './helpers/historical-browser-batches';
 import { readBeforeNovemberEditionReview } from './helpers/historical-manual-editions-20261122';
 
 const index = '知识库/整理后的知识库/农用拖拉机知识库';
@@ -120,12 +120,10 @@ test('each new fact retains an explicit source, original page, scope and truthfu
 });
 
 test('browser snapshots carry the same 2000 fact bodies as server retrieval', () => {
-  const snapshot = createKnowledgeSnapshot();
-  const browser = selectBatch(file => snapshot[`/${index}/${file}`]);
   assert.equal(browser.total, total);
   assert.deepEqual(browser.rows, batch);
   for (const path of new Set(batch.map((e) => e.knowledge_path))) {
-    assert.equal(snapshot[`/${path}`], fs.readFileSync(path, 'utf8'), path);
+    assert.equal(browser.cards.get(path), fs.readFileSync(path, 'utf8'), path);
   }
 });
 
