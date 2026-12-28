@@ -365,11 +365,17 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     // An unchanged server document retains object identity only after every
     // input has been checked again. Reuse just lexical metadata, never query
     // results, filters, model registries or a browser's compiled shard.
-    if (!snapshot.prepared && preparedSnapshot && !preparedSnapshot.prepared &&
-        chunk === preparedSnapshot.chunks[position] && Object.isFrozen(chunk) && index[position]) {
-      const views = editionsByPosition.get(position);
-      if (views) editions.set(position, views);
-      return index[position];
+    if (!snapshot.prepared && preparedSnapshot && !preparedSnapshot.prepared && Object.isFrozen(chunk)) {
+      // An insertion in an early shard can move every later entry. The ID
+      // is only a hint to find the old offset. Require the exact immutable
+      // instance again, including its evidence editions, before reusing it.
+      const prior = chunk === preparedSnapshot.chunks[position] ? position :
+        chunk.entryId ? positionsByEntryId.first(chunk.entryId) : undefined;
+      if (prior !== undefined && chunk === preparedSnapshot.chunks[prior] && index[prior]) {
+        const views = editionsByPosition.get(prior);
+        if (views) editions.set(position, views);
+        return index[prior];
+      }
     }
     if (!chunk.editionEvidence) return prepare(chunk);
     const evidence = evidenceEditions(chunk);
