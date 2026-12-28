@@ -7,7 +7,7 @@ import { referenceVerification } from '../server/knowledge/evidence';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { archiveApplicability, resolveScope } from '../server/knowledge/scope';
 import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
-import { evidenceEditions, type KnowledgeChunk } from '../server/knowledge/types';
+import { archiveRecords, evidenceEditions, type KnowledgeChunk } from '../server/knowledge/types';
 import { marketContext, equipmentContext, serviceOptionContext } from '../scripts/knowledge-review/manual-query-context';
 
 const attachmentQuestions: Partial<Record<NonNullable<KnowledgeChunk['requiredAttachment']>, string>> = {
@@ -151,4 +151,23 @@ test('card scanner preserves boundaries, exact bodies, CRLF and duplicate reject
   assert.throws(() => parseArchiveSections('## A｜图\n一\n## A｜表\n二'), /知识章节重复：A/);
   const long = '△#🛠'.repeat(50000);
   assert.equal(parseArchiveSections('## K\n' + long + '\n## J\n末').get('K')?.text, long);
+});
+
+test('同条的目录读取按主册和分册顺序展开，对外证据独立且不携带相邻手册', () => {
+  const row = (entryId: string, sourceId: string, text: string): KnowledgeChunk =>
+    ({ entryId, sourceId, text, heading: entryId, source: sourceId });
+  const first = row('A', 'primary', '原表');
+  const second = row('A', 'edition', '补充表');
+  const other = row('B', 'another', '不同的资料');
+  first.editionEvidence = [second];
+  Object.freeze(first);
+  const input = [first, other];
+  const records = archiveRecords(input);
+  assert.equal(records[0], first);
+  assert.equal(records[1], second);
+  assert.equal(records[2], other);
+  const publicRows = input.flatMap(evidenceEditions);
+  assert.deepEqual(records.map(({ entryId, sourceId, text }) => [entryId, sourceId, text]),
+    publicRows.map(({ entryId, sourceId, text }) => [entryId, sourceId, text]));
+  for (const item of publicRows) assert.equal(item.editionEvidence, undefined);
 });

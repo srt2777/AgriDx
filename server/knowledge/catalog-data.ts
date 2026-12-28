@@ -5,7 +5,7 @@ import type {
 } from '../../shared/knowledge-catalog';
 import { canonicalCatalogBrand, KNOWLEDGE_ROLES } from '../../shared/knowledge-catalog';
 import type { ArchiveSource } from './archive';
-import { evidenceEditions, type KnowledgeChunk } from './types';
+import { archiveRecords, evidenceEditions, type KnowledgeChunk } from './types';
 import { buildCommonFramework, linksForSource, validateCommonDefinition,
   type HierarchyLink, type HierarchyRecord } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
@@ -71,18 +71,29 @@ function organizeLibrary(archived: KnowledgeChunk[], learning: LearningEntry[]):
 // Count a fact once even when two manuals give it different roles or
 // applicability. Preserve the first reviewed risk, taking the union of
 // roles across all editions. No arrays of filtered copies per directory.
-function counts(chunks: KnowledgeChunk[]): CatalogCounts {
+function countDirectory(chunks: KnowledgeChunk[], contiguous: boolean): CatalogCounts {
   const riskCoverage: RiskCoverage = { high: 0, medium: 0, low: 0, reviewed: 0, unreviewed: 0 };
   const roleCoverage: RoleCoverage = { symptom: 0, cause: 0, check: 0, action: 0, retest: 0, tagged: 0, untagged: 0 };
   const sources = new Set<string>();
   const types = new Set<string>();
-  const flags = new Map<string, number>();
+  // Validated snapshots list a fact directly before its other editions.
+  // Filtering by brand, model, component or part preserves that order.
+  // Standalone catalogs can also receive noncontiguous test or legacy rows.
+  const flags = contiguous ? undefined : new Map<string, number>();
+  let previous: string | undefined;
+  let lastBits = 0, total = 0;
   const fault = 1, substantive = 2, tagged = 4, eligible = 8, reviewed = 16;
   let faultCount = 0;
   for (const chunk of chunks) {
     const id = chunk.entryId!;
     const type = chunk.entryType!;
-    let bits = flags.get(id) ?? 0;
+    if (flags) lastBits = flags.get(id) ?? 0;
+    else if (previous !== id) {
+      total++;
+      lastBits = 0;
+      previous = id;
+    }
+    let bits = lastBits;
     sources.add(chunk.sourceId!);
     if (type) types.add(type);
     if (type === '维护/故障知识' && !(bits & fault)) {
@@ -118,9 +129,10 @@ function counts(chunks: KnowledgeChunk[]): CatalogCounts {
         mask *= 2;
       }
     }
-    flags.set(id, bits);
+    if (flags) flags.set(id, bits);
+    else lastBits = bits;
   }
-  return { roleCoverage, riskCoverage, entryCount: flags.size, faultCount, sourceCount: sources.size,
+  return { roleCoverage, riskCoverage, entryCount: flags?.size ?? total, faultCount, sourceCount: sources.size,
     entryTypes: [...types].sort((a, b) => a.localeCompare(b, 'zh-CN')) };
 }
 
@@ -172,7 +184,7 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
           !chunk.editionEvidence?.some(view => view.sourceId === id) || !Array.isArray(items) || !items.length))) {
       throw new Error(`分册导航须有对应分册证据及组件：${record.entry_id}`);
     }
-    for (const view of evidenceEditions(chunk)) {
+    for (const view of chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk]) {
       const parts = linksForSource(record, view.sourceId!);
       const seen = parts.length > 1 ? new Set<string>() : undefined;
       let text: string | undefined;
@@ -229,7 +241,12 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   // strings remain independent so names shared across manufacturers cannot mix.
   const chunksByBrand = new Map<string, KnowledgeChunk[]>();
   const chunksByModel = new Map<string, Map<string, KnowledgeChunk[]>>();
-  const views = chunks.flatMap(evidenceEditions);
+  const contiguous = links.size === chunks.length && chunks.every(chunk =>
+    chunk.entryId && (!chunk.editionEvidence || chunk.editionEvidence.every(view => view.entryId === chunk.entryId)));
+  const counts = (rows: KnowledgeChunk[]) => countDirectory(rows, contiguous);
+  // selectKnowledgeCatalog projects fields explicitly and never exposes the
+  // records themselves. Retain independent copies for mutable callers.
+  const views = Object.isFrozen(chunks) ? archiveRecords(chunks) : chunks.flatMap(evidenceEditions);
   for (const chunk of views) {
     const brand = chunk.brand!;
     const brandChunks = chunksByBrand.get(brand) ?? [];

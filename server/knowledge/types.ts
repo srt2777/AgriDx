@@ -226,3 +226,15 @@ export function evidenceEditions(chunk: KnowledgeChunk): KnowledgeChunk[] {
   const { editionEvidence, ...primary } = chunk;
   return [primary, ...editionEvidence];
 }
+
+/** Internal indexes only. The original record retains its sibling list.
+ * Never return this projection as evidence or attach it to an answer.
+ * Order is the validated fact, then all its editions in printed order. */
+export function archiveRecords(chunks: readonly KnowledgeChunk[]): KnowledgeChunk[] {
+  const rows: KnowledgeChunk[] = [];
+  for (const chunk of chunks) {
+    rows.push(chunk);
+    if (chunk.editionEvidence) for (const edition of chunk.editionEvidence) rows.push(edition);
+  }
+  return rows;
+}

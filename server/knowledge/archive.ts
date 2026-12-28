@@ -8,7 +8,7 @@ export { parsePages } from './pages';
 import { archiveEntryFiles, readArchiveEntryParts } from './archive-index.mjs';
 import { hashArchiveParts, hashKnowledgeSnapshotInput } from './snapshot-sha';
 import path from 'node:path';
-import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
+import { archiveRecords, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn, serialIsInEdition } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes, documentedSpnFmiRows, isControllerCell } from './fault-codes';
@@ -451,8 +451,23 @@ function rimPages(view: { locator: string; models?: string[] }, source: ArchiveS
   return result;
 }
 
+// Keep one parsed publication URL per source object, never its page
+// references. Parse an updated URL again even when the object is reused.
+const sourceLinks = new WeakMap<ArchiveSource, { url: string; root: string; pdf: boolean; href: string }>();
+function sourceLink(source: ArchiveSource) {
+  const prior = sourceLinks.get(source);
+  if (prior?.url === source.url) return prior;
+  const root = source.url.replace(/\/$/, '');
+  const link = new URL(root);
+  const pdf = /\.pdf$/i.test(link.pathname);
+  link.hash = '';
+  const current = { url: source.url, root, pdf, href: link.href };
+  sourceLinks.set(source, current);
+  return current;
+}
+
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
-  heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[]): KnowledgeChunk[] {
+  modelKey: (model: string) => string, heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[]): KnowledgeChunk[] {
   const editions = entry.edition_evidence;
   const primaryModels = entry.models ?? primary.models;
   if (!primaryModels?.length || !Array.isArray(editions) || !editions.length || editions.length !== citations.length) {
@@ -501,7 +516,11 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     troubleshooting.set(sid, labels.map((label, index) => `- ${label}：${values[index]}`));
   }
   const sourceIds = new Set([entry.source_id]);
-  const modelEditions = new Map(primaryModels.map(model => [archiveModelKey(model), new Set(sourceManuals(primary))]));
+  // Most cells have a single second edition. Compare immutable manual
+  // references directly without building a new Set for every model.
+  const modelEditions = new Map<string, readonly string[]>();
+  const originalNumbers = sourceManuals(primary);
+  for (const model of primaryModels) modelEditions.set(modelKey(model), originalNumbers);
   return editions.map(edition => {
     requireStrings(edition, ['source_id', 'summary', 'scope_boundary', 'locator'], entry.entry_id);
     const source = sources.get(edition.source_id);
@@ -532,13 +551,13 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
       }
     }
     for (const model of edition.models) {
-      const key = archiveModelKey(model);
+      const key = modelKey(model);
       const previous = modelEditions.get(key);
       const numbers = sourceManuals(source);
-      if (previous && !webSupplement && (!edition.required_manual_number || !previous.size || numbers.some(number => previous.has(number)))) {
+      if (previous && !webSupplement && (!edition.required_manual_number || !previous.length || numbers.some(number => previous.includes(number)))) {
         throw new Error(`同型号的补充分册须以独立手册编号区分：${entry.entry_id}/${model}`);
       }
-      modelEditions.set(key, new Set([...(previous ?? []), ...numbers]));
+      modelEditions.set(key, previous?.length ? previous.concat(numbers) : numbers);
     }
     sourceIds.add(edition.source_id);
     // Enumerate physical and printed pages in matching order. Every page must have a recorded review.
@@ -556,14 +575,11 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     const citation = citations.find(line => line === prefix || line.startsWith(prefix + '｜'));
     if (!citation) throw new Error(`知识卡缺少对应的分册依据及准确页码：${entry.entry_id}/${edition.source_id}`);
     if (source.verified_html_chapters) validateElectronicCitation(source, edition.locator, citation, entry.entry_id);
-    const root = source.url.replace(/\/$/, '');
-    const pdfUrl = new URL(root);
-    const pdf = /\.pdf$/i.test(pdfUrl.pathname);
-    pdfUrl.hash = '';
+    const { root, pdf, href } = sourceLink(source);
     const links = [...citation.matchAll(/\]\(([^)]+)\)/g)].map(match => match[1]);
-    if (links.some(url => pdf ? !pages.some(page => url === pdfUrl.href + '#page=' + page)
+    if (links.some(url => pdf ? !pages.some(page => url === href + '#page=' + page)
       : url !== root && !url.startsWith(root + '/')) || (pdf && !links.length) ||
-        (webSupplement && pages.some(page => !links.includes(pdfUrl.href + '#page=' + page)))) {
+        (webSupplement && pages.some(page => !links.includes(href + '#page=' + page)))) {
       throw new Error(`分册章节链接不属于所引手册：${entry.entry_id}/${edition.source_id}`);
     }
     const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
@@ -649,7 +665,7 @@ function documentReader(archiveRoot: string) {
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
   const inputs = archiveInputs(archiveRoot, readArchiveEntryParts);
   const result = validateArchive(inputs, documentReader(archiveRoot));
-  if (options.configureModels !== false) configureIndexedModels(result.chunks.flatMap(evidenceEditions), result.sources);
+  if (options.configureModels !== false) configureIndexedModels(archiveRecords(result.chunks), result.sources);
   return { ...result, indexTexts: {
     'sources.json': inputs.sourcesText,
     get 'entries.jsonl'() { return inputs.parts.join(''); },
@@ -884,6 +900,15 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   if (snapshot) for (const [id, source] of sourceMap) {
     sourceDigests.set(id, hashKnowledgeSnapshotInput(JSON.stringify(source)));
   }
+  const modelKeys = new Map<string, string>();
+  function modelKey(name: string) {
+    let key = modelKeys.get(name);
+    if (key === undefined) {
+      key = archiveModelKey(name);
+      modelKeys.set(name, key);
+    }
+    return key;
+  }
   const sidecar = parseRoleSidecar(rolesText);
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
@@ -993,7 +1018,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
     const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
     if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
-      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting, primaryText,
+      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
         primary.faultCodes ?? []);
     }
     if (share) {

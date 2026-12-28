@@ -4718,6 +4718,13 @@
       "base": "4.1.527",
       "version": "4.1.528",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-archive-edition-scan-20261228",
+      "kind": "maintenance",
+      "base": "4.1.528",
+      "version": "4.1.529",
+      "date": "2026-12-28"
     }
   ]
 }
