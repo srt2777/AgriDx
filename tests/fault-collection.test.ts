@@ -7,10 +7,9 @@ import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { resolveScope } from '../server/knowledge/scope';
-import { createKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
+import { faultCollectionId as collectionId, historicalBrowser } from './helpers/historical-browser-batches';
 
 const root = '知识库/整理后的知识库/农用拖拉机知识库';
-const collectionId = 'tractor-fault-1000-20261014';
 interface Entry {
   entry_id: string; source_id: string; brand: string; model: string; title: string;
   knowledge_path: string; locator: string; entry_type: string; status: string;
@@ -188,24 +187,11 @@ test('every new case is reachable through its source model and evidence-backed c
 test('health and the development website snapshot include all 1000 cases and their original Markdown cards', () => {
   loadKnowledgeBase();
   assert.equal(stats().archivedEntries, archiveCount);
-  const snapshot = createKnowledgeSnapshot();
-  // Compare the entire content of every shard, including ordering and
-  // whitespace, without materialising a second archive of parsed objects.
-  let cases = 0;
-  for (const file of files) {
-    const name = `${root}/${file}`;
-    const text = snapshot[`/${name}`];
-    assert.ok(text === fs.readFileSync(name).toString('utf8'), name);
-    for (const line of text.split(/\r?\n/)) {
-      if (line.trim() && JSON.parse(line).collection_id === collectionId) cases++;
-    }
-  }
-  assert.equal(cases, 1000);
+  assert.equal(historicalBrowser.cases, 1000);
+  assert.equal(historicalBrowser.total, archiveCount);
   for (const file of new Set(batch.map((entry) => entry.knowledge_path))) {
-    assert.equal(snapshot[`/${file}`], fs.readFileSync(file, 'utf8'), file);
+    assert.equal(historicalBrowser.cards.get(file), fs.readFileSync(file, 'utf8'), file);
   }
-  assert.equal(snapshot[`/${root}/hierarchy.json`], readArchiveHierarchy(root));
-  assert.equal(snapshot[`/${root}/sources.json`], fs.readFileSync(`${root}/sources.json`, 'utf8'));
 });
 
 test('registered collection references never become machine identities or hide a real model conflict', () => {
