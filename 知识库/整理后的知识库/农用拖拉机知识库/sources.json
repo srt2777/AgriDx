@@ -112061,5 +112061,610 @@
       "5065E",
       "5075E"
     ]
+  },
+  {
+    "source_id": "SRC-JD-OMRE224589-19-OMVIEW",
+    "brand": "约翰迪尔",
+    "model": "5325N、5425N、5525N",
+    "models": [
+      "5325N",
+      "5425N",
+      "5525N"
+    ],
+    "title": "5325N, 5425N and 5525N Narrow Tractors",
+    "title_status": "已核对",
+    "title_evidence": "原厂目录及引用章节标题",
+    "document_type": "拖拉机整机操作说明书电子章节",
+    "language": "英文",
+    "url": "https://manuals.deere.com/omview/OMRE224589_19",
+    "version": "OMRE224589 英文原厂电子手册，目录标识 OMRE224589_19，修订见章节页脚",
+    "scope_boundary": "限 5325N、5425N、5525N 窄型拖拉机，按随车手册编号及引用章节核实。独立印刷日期、排放阶段与市场待核实。",
+    "source_level": "约翰迪尔原厂在线整机操作说明书",
+    "role": "说明书",
+    "collected_at": "2026-12-28",
+    "storage_type": "link_and_html_source_record",
+    "path": "知识库/原始农机说明书/约翰迪尔/OMRE224589-19-电子手册/来源记录.md",
+    "sha256": "c89eed684910e1e3cff1ea4935e999adf7b1b2e290aafb0642c07d7cc16824e9",
+    "bytes": 1971,
+    "hash_scope": "sha256 为本地来源记录。章节 sha256 为采集时 TinyFish 提取的原厂 HTML 正文 UTF-8 哈希，另存保留行列与跨列信息的 table 选择结果摘要。",
+    "verified_html_chapters": {
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB3 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB3_19_16SEP04_1.htm",
+        "sha256": "8129abed24407f5105d91e125d58cdfef614f609d8dc09451f3431d6f1dd23a8"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 3 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 4 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 5 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 6 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 7 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 8 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 9 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 10 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 11 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 12 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 13 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 14 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 15 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 15 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 15 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 15 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 16 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 16 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 16 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 16 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 17 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 17 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 17 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 17 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 18 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 18 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 18 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 18 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 19 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 19 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 19 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 19 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 20 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 20 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 20 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 20 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 21 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 21 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 21 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 21 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 22 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 22 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 22 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 22 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 23 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 23 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 23 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 24 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 24 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 24 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 24 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 25 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 25 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 25 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 25 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 26 行第 2 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 26 行第 2 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 26 行第 4 列，1600 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      },
+      "电子手册第 45 节，OUMX005,0001AB4 -19-16SEP04-1/1，网页 1，表 2，第 26 行第 4 列，2400 rpm": {
+        "url": "https://manuals.deere.com/omview/OMRE224589_19/OUMX005_0001AB4_19_16SEP04_1.htm",
+        "sha256": "c9f5e5f5fa0a4c3f61ec355311b0c98b9da451a228ed7f7761209118c5840c14"
+      }
+    },
+    "model_ids": [
+      "5325N",
+      "5425N",
+      "5525N"
+    ]
   }
 ]

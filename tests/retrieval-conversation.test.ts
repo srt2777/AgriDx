@@ -761,3 +761,41 @@ test('同为 7610、7710、7810 仍须凭本册型号、星级和荷重档读表
     assert.ok(answer.diagnosticReply?.sourceNote.includes(sample.entry_id));
   }
 });
+
+test('窄型机按转速、方向和高低挡读表，未核实的 C-3L 项不补值', async () => {
+  const records: ElectronicCase[] = readFileSync('知识库/改动记录/2026-12-28-约翰迪尔窄型机两挡转速与方向/查值复核.jsonl', 'utf8')
+    .trim().split(/\r?\n/).map(line => JSON.parse(line));
+  const unique = new Set<string>();
+  const columns = new Map<string, ElectronicCase>();
+  for (const item of records) {
+    const key = directionRequest(item.question)?.key;
+    assert.ok(key && !unique.has(key), item.entry_id);
+    unique.add(key);
+    columns.set(selectionBand(key), item);
+  }
+  assert.equal(unique.size, 143);
+  assert.equal(columns.size, 4);
+  for (const item of columns.values()) {
+    const found = retrieve(item.question, 3, {}, { vectorRecall: false });
+    assert.equal(found.length, 1, item.question);
+    assert.equal(found[0].entryId, item.entry_id);
+    assert.ok(directionReading(item.question, found[0])?.text.includes(item.expected), item.question);
+  }
+  const sample = records.find(item => item.question.includes('C3L 挡前进') && item.question.includes('1600 rpm'))!;
+  const question = sample.question;
+  assert.equal(retrieve(question.replace('C3L 挡', 'C-3L 档'), 1)[0]?.entryId, sample.entry_id);
+  for (const query of [
+    question.replace('1600', '2400'), question.replace('1600', '2000'), question.replace('1600 rpm', ''),
+    question.replace('5325N', '5325'), question.replace('12.4-24', '12.4-28'),
+    question.replace(' Hi/Lo', ''), question.replace('前进', ''), question + '，挂挡有异响',
+  ]) assert.ok(!retrieve(query, 3, {}, { vectorRecall: false }).some(isDirectionCell), query);
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+    const answer = await diagnose({ history: [user(question.replace('5325N', '5525N'))], diagnosisMode });
+    assert.equal(answer.knowledgeSources[0]?.entryId, sample.entry_id);
+    assert.ok(answer.diagnosticReply?.understanding.includes(sample.expected));
+    assert.ok(answer.diagnosticReply?.sourceNote.includes(sample.entry_id));
+  }
+});
