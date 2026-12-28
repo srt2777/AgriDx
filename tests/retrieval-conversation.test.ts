@@ -1786,3 +1786,42 @@ test('3320 带驾驶室的操纵台图例依书号、印次和页码区分 AA �
   }
   assert.ok(!lookup(b, '4020').some(hit => hit.entryId === second));
 });
+
+test('前装载机单星、超过作业范围和未标推荐分别检索，混合星号及缺项不推断', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6110R' };
+  const options = { vectorRecall: false };
+  const base = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 ';
+  const lookup = (key: string) => base + key + '，这是前装载机推荐轮距吗？';
+  const prefix = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-';
+  const star = lookup('10.5/80-18-R4，SRI 425，前轮距 176 厘米（69.2 英寸）');
+  const out = lookup('270/80R36，SRI 650，前轮距 155 厘米（61.1 英寸）');
+  const plain = lookup('270/80R36，SRI 650，前轮距 175 厘米（68.8 英寸）');
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [question, cell, meaning] of [
+    [star, '001', '原表单星表示交付轮距，也是前装载机推荐轮距'],
+    [out, '002', '超出前装载机作业的 175–185 cm 范围'],
+    [plain, '006', '本行未标为前装载机推荐轮距'],
+  ] as const) {
+    const id = prefix + cell + '-LDR';
+    const result = retrieve(question, 4, machine, options);
+    assert.deepEqual(result.map(hit => hit.entryId), [id]);
+    assert.ok(result[0].text.includes(meaning));
+    assert.equal(result[0].sourceId, 'SRC-JD-OMAL225902-L1-EU');
+    assert.match(result[0].locator ?? '', /PDF物理第428页/);
+    const answer = await diagnose({ history: [user(question)], diagnosisMode: 'auto' });
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.ok(answer.diagnosticReply?.understanding?.includes(meaning), question);
+  }
+  const alternate = star.replace('OMAL225902 L1', 'OMAL225932 L4');
+  const other = retrieve(alternate, 3, machine, options);
+  assert.equal(other[0]?.sourceId, 'SRC-JD-OMAL225932-L4-NA');
+  assert.match(other[0]?.locator ?? '', /PDF物理第419页/);
+  for (const q of [star.replace('SRI 425', ''), star.replace('L1', 'L2'),
+    star.replace('固定式', ''), star + '加了配重能用吗？', star + '顺便讲下怎么调整转向限位']) {
+    assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId?.endsWith('-LDR')));
+  }
+  const mixed = '约翰迪尔 6135R，随车手册 OMAL225902 L1，三段式前桥版本 2 750，固定式挡泥板，前胎 16.9R30-R2，SRI 725，前轮距 184 cm（72.5 英寸），前装载机推荐轮距标记？';
+  assert.ok(!retrieve(mixed, 5, { ...machine, model: '6135R' }, options).some(hit => hit.entryId?.endsWith('-LDR')));
+});

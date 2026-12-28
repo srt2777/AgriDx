@@ -2,12 +2,20 @@
 // marking (including suffix), SRI, two axle selectors, fender and tread.
 // Preserve the printed inch column. It can disambiguate two equal cm labels.
 export const fenderBook = /^OMAL(?:225(?:902|926|932|960|966|969)|226(?:005|029|045|049|089|282)|23287[03])$/i;
-export const fenderHint = /(?:档|挡)泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?/;
+// A recommendation mark is a lookup, never an approval to install.
+const loaderQuestion = /(?:这(?:个|一)?(?:前)?轮距|这一行|本行|这行|表中|原表)?(?:是|算|是否为|是不是|有没有|有|标了|在|属于|有没有标为|有没)?前装载机(?:的)?(?:推荐(?:的)?轮距(?:标记)?|轮距标记|(?:作业)?(?:轮距)?范围(?:内)?|单星标记)(?:是什么|是啥|是多少|吗|么|没有|没|呢)?/;
+const asksColumn = /转向(?:限位|止动)|位置|板宽|板长|板型|代码|[挡档]泥[板瓦]的?尺寸/;
+
+export const fenderHint = /前装载机的?(?:推荐|轮距标记|作业范围|单星标记)|(?:档|挡)泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?/;
 export const fenderModel = /^6\d{3}[mr]c?$/i;
 
 export function fenderFields(text: string, model?: string) {
   let q = text.normalize('NFKC').toLowerCase();
   if (q.length > 1100 || !fenderHint.test(q)) return;
+  if (loaderQuestion.test(q)) {
+    if (asksColumn.test(q)) return;
+    q = q.replace(loaderQuestion, ' ');
+  }
   let conflict = false;
   function take(re: RegExp, read: (m: RegExpExecArray) => string = m => m[1]) {
     const found = new Set(Array.from(q.matchAll(re), read));
@@ -61,6 +69,7 @@ export function fenderIndexKeys(groups?: readonly (readonly string[])[]) {
 // requests just the stop, not the position. A position query may also
 // request both columns on the same manual row.
 export function fenderColumn(text: string) {
+  if (loaderQuestion.test(text.normalize('NFKC'))) return 'loader';
   const stop = /转向(?:限位|止动)/.test(text);
   const position = /位置|板宽|板长|板型|代码|[挡档]泥[板瓦]的?尺寸/.test(text);
   return stop ? position ? 'both' : 'stop' : 'position';

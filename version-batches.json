@@ -4788,6 +4788,13 @@
       "base": "4.1.537",
       "version": "4.1.538",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-fender-loader-use-20261228",
+      "kind": "knowledge",
+      "base": "4.1.538",
+      "version": "4.1.539",
+      "date": "2026-12-28"
     }
   ]
 }

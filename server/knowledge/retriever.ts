@@ -1299,9 +1299,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
           applicabilityFor(indexed) !== 'matched' || !indexed.requiredSubjects ||
           (!standaloneById && !indexed.requiredSubjects.every(group =>
             group.some(term => rimTread.has(term.toLowerCase())))))) continue;
-    // Only these fourteen publications split the two columns. Both pass
-    // the same complete chart and edition filters before a paired readout.
+    // The loader recommendation is independent of the screw setting
+    // and position group. Require the same exact chart and edition.
     if (exactRimCell && c.entryId?.includes('-RIM-FND-') && fenderBook.test(c.requiredManualNumber ?? '')) {
+      if (c.entryId.endsWith('-LDR') !== (fenderField === 'loader')) continue;
       const positionColumn = c.entryId.endsWith('-POS');
       if (positionColumn && fenderField === 'both') fenderPositions.push(c);
       if (positionColumn !== (fenderField === 'position')) continue;

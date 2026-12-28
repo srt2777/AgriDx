@@ -445,7 +445,7 @@ def check_electronic_citation(source, locator, body):
     require(chapter.get('url') in links, 'entry.evidence', '电子手册章节或原文链接未登记', 'locator')
 
 
-RIM_ID = re.compile(r'KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-POS)?|P\d+-\d+)')
+RIM_ID = re.compile(r'KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-(?:POS|LDR))?|P\d+-\d+)')
 RIM_PAGE = re.compile(r'PDF物理第([1-9]\d*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*)页（([^（）]+)）')
 
 
