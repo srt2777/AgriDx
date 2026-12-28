@@ -1,3 +1,4 @@
+import { electronicCodeManual } from '../knowledge/controller-details';
 import { cellReading, isIndexedCell } from '../knowledge/table-selection';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/types';
@@ -28,6 +29,32 @@ function printedWarning(question: string) {
 // usual paths. A topic marker by itself is never proof of review.
 export function manualPoint(question: string, chunks: readonly KnowledgeChunk[], resolved: ResolvedScope):
     { chunk: KnowledgeChunk; fact: string; bookOnly: boolean; citation?: string; tableCondition?: string } | undefined {
+  // A code definition from an electronic manual is a book lookup. The
+  // publication date/market may be unknown, so never promote it to a
+  // diagnosis. Let reports, fixes, and questions with extra symptoms use
+  // the normal guarded path.
+  if (chunks.length === 1 && chunks[0].controllerRow) {
+    const row = chunks[0];
+    const book = row.requiredManualNumber;
+    const questionText = question.normalize('NFKC').toUpperCase().replace(/\s+/g, '');
+    const match = /^(?:请问|帮我查一下|查一下)?(?:约翰迪尔|迪尔|JD|JOHNDEERE)?(\d{4}[LS]?),?(?:随车手册|手册)?(OM(?:AL|AR)\d{6}),?(?:整机(?:序列)?号\d{6},?)?(?:实车配备[^,。！？?!]{1,50},)?(?:仪表报码|仪表显示|故障码|报码)?([A-Z]{2,6}\d?)(\d{6}\.\d\d)(?:是?什么意思|的?含义是?什么|怎么解释|代表什么|啥意思)[?。!]*$/.exec(questionText);
+    if (!match || !book || !electronicCodeManual(book) || match[2] !== book || row.sourceId !== 'SRC-JD-' + book + '-19-OMVIEW' ||
+        !row.entryId?.includes('-OMV-DC-') || !row.singleFaultRow || !row.models?.includes(match[1]) ||
+        !row.requiresExactModel || !row.locator || !row.version || !row.scopeBoundary ||
+        !row.sourceUrl?.startsWith('https://manuals.deere.com/omview/' + book + '_19/') ||
+        !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified' ||
+        row.retrieval?.referenceOnly || row.retrieval?.recall !== 'keyword' || row.applicability !== 'matched' ||
+        !resolved.brand || resolved.ambiguous || resolved.identityConflict || resolved.customBuild || resolved.engineModels?.length ||
+        resolved.models.length !== 1 || resolved.manualNumbers?.length !== 1 || resolved.manualNumbers[0] !== book ||
+        archiveApplicability(row, resolved) !== 'matched' || assessSuggestedAction(question).restricted) return;
+    const code = match[3] + ' ' + match[4];
+    if (!row.faultCodes?.includes(code)) return;
+    const fact = /^- 手册要点：([^\r\n]+)$/m.exec(row.text)?.[1];
+    if (!fact || !fact.includes('对应“') || assessSuggestedAction(fact).restricted) return;
+    return { chunk: row, fact: fact.startsWith(code) ? fact : code + '，' + fact, bookOnly: true,
+      citation: [match[1], book, row.locator].join(' · '),
+      tableCondition: row.scopeBoundary.split('\n').at(-1)?.trim() };
+  }
   // A validated table lookup can report only the published value. A
   // series label or a cover identifier never confirms an actual tractor.
   if (chunks.length === 1 && isIndexedCell(chunks[0])) {

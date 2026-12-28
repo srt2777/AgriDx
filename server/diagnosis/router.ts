@@ -131,7 +131,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   const only = input.retrieved.length === 1 ? input.retrieved[0] : undefined;
   const point = !isAssisted && !tyreField && !input.reportedDanger && !input.clarificationNeeded && !input.faultCodeClarification &&
     !input.scope.faultCodes?.length && !input.scope.engineModel &&
-    (cellRequest(input.currentQuery) || !requestedFaultCodes(input.currentQuery, []).length)
+    (only?.controllerRow || cellRequest(input.currentQuery) || !requestedFaultCodes(input.currentQuery, []).length)
     ? manualPoint(input.currentQuery, input.retrieved, resolved) : undefined;
   const wheel = only && isWheelTable(only) && !input.reportedDanger && !input.clarificationNeeded &&
     !input.faultCodeClarification && !input.scope.engineModel && wheelTableSubjects(input.currentQuery).size === 3;

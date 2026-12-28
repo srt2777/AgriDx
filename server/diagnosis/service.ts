@@ -476,9 +476,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       (coordination.route !== 'safe' || coordination.reason === 'high_risk_insufficient_evidence') && !planner?.questions?.length && !faultCodeClarification &&
       !faultCodeAmbiguity.length && admissible.length === 1 && admissible[0].entryId === target && coordination.route !== 'clarify'
       ? guidanceReply(admissible[0]) : undefined;
-    const point = !prior && !chart && !controller && !telemetrySummary && !stopReason && !faultCodeAmbiguity.length &&
+    const displayLookup = history.length === 1 && !scope.engineModel && !scope.faultCodes?.length &&
+      admissible.length === 1 && admissible[0].controllerRow && admissible[0].entryId?.includes('-OMV-DC-');
+    const point = !prior && !chart && (!controller || displayLookup) && !telemetrySummary && !stopReason && !faultCodeAmbiguity.length &&
       !faultCodeClarification && !clarificationNeeded && !fieldDanger(report) && !askFirst && !planner?.questions?.length &&
-      (edition?.question || exactCellRequest && admissible.some(isIndexedCell) || admissible.some(row => row.text.includes('- 检索主题：'))) && coordination.effectiveMode !== 'ai_assisted' &&
+      (displayLookup || edition?.question || exactCellRequest && admissible.some(isIndexedCell) || admissible.some(row => row.text.includes('- 检索主题：'))) && coordination.effectiveMode !== 'ai_assisted' &&
       (coordination.route === 'local' || coordination.route === 'safe' && coordination.reason !== 'unknown_operation_risk')
       ? manualPoint(lookupQuestion, admissible, resolveScope(query, scope)) : undefined;
     const selectedPoint = point && (point.bookOnly ? !coordination.directEligibleIds?.length &&
