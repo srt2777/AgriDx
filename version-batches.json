@@ -4746,6 +4746,13 @@
       "base": "4.1.531",
       "version": "4.1.532",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-safety-checkpoints-20261228",
+      "kind": "knowledge",
+      "base": "4.1.532",
+      "version": "4.1.533",
+      "date": "2026-12-28"
     }
   ]
 }

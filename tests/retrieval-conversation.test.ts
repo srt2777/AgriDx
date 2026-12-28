@@ -1610,3 +1610,28 @@ test('已核单页分项按型号、版次和问题取证，首保与定保不�
     assert.match(res[0].locator!, /PDF物理第46页/);
   }
 });
+
+test('三点悬挂口语症状对应原表检查项，牵引安全条目按编号限定手册和机型', async () => {
+  const machine = { brand: '约翰迪尔', model: '2320', machineType: '拖拉机' };
+  const options = { vectorRecall: false };
+  const query = '随车手册 OMLVU20931 A4，三点悬挂升不起来，要检查下降速率阀关闭吗？';
+  const id = 'KB-JD-2320-238-VERIFY-002';
+  const hits = retrieve(query, 8, machine, options);
+  const check = hits.find(row => row.entryId === id);
+  assert.ok(check, query);
+  assert.ok(check.text.includes('原表可能原因：下降速率阀关闭'), query);
+  assert.ok(check.text.includes('不能据此确诊'));
+  assert.equal(check.sourceId, 'SRC-JD-2320-OMLVU20931');
+  assert.match(check.locator!, /物理第66页.*印刷页62/);
+  assert.ok(!retrieve(query.replace('A4', 'A5'), 8, machine, options).some(row => row.entryId === id));
+  const safety = 'KB-JD-1023E-036-RISK-002';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const request = '查阅手册条目 ' + safety + ' · SRC-JD-1023E-OMLVU25251';
+  const answer = await diagnose({ history: [user(request)], ...machine, model: '1026R', diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, safety);
+  assert.match(answer.choices[0].message.content, /牵引负载过重或牵引过快可导致失控，不论牵引负载有无制动/);
+  const wrong = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!wrong.knowledgeSources.some(source => source.entryId === safety));
+});
