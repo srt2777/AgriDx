@@ -12,7 +12,7 @@ npm run knowledge:graph:check
 npm run knowledge:handoff -- /data/snapshots/kb-001
 ~~~
 
-命令核对内容版本和图谱输入，复用与 Agent 相同的归档加载器。清单最后写入，输出目录已存在会停止。单独保存输出中的 `manifestSha256` 和 Git 提交。交付三个数据文件，并附带相同工具版本的 `scripts/knowledge-handoff/reader.py`。清单哈希要通过可信记录核对，不能只信来历不明的压缩包里自带的哈希。
+命令核对内容版本和图谱输入，复用与 Agent 相同的归档加载器。读入后按已校验的分片依次计算整库摘要并导出，保留原顺序、空分片及分隔换行规则，兼容超过单字符串长度上限的索引。清单最后写入，输出目录已存在会停止。单独保存输出中的 `manifestSha256` 和 Git 提交。交付三个数据文件，并附带相同工具版本的 `scripts/knowledge-handoff/reader.py`。清单哈希要通过可信记录核对，不能只信来历不明的压缩包里自带的哈希。
 
 | 文件 | 用法 |
 | --- | --- |

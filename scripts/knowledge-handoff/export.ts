@@ -7,14 +7,14 @@ import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { createGzip } from 'node:zlib';
 import { loadArchive, type ArchiveSource, type ArchiveEntry } from '../../server/knowledge/archive';
-import { computeSnapshotSha256FromContents } from '../../server/knowledge/snapshot-sha';
+import { hashArchiveParts, snapshotSha256FromDigests } from '../../server/knowledge/snapshot-sha';
 import { KB_ROOT, KB_VERSION_FILE, computeKbState, validateKbVersion } from '../kb-version.mjs';
 import { projectEntry, sha, type Part } from './records';
 
 const git = (...args: string[]) => execFileSync('git', args, { encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }).trim();
 const read = (file: string) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 const pretty = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
-const dataPaths = ['知识库', 'docs/tractor-knowledge', 'server/knowledge', 'shared', 'scripts/kb-version.mjs'];
+const dataPaths = ['知识库', 'docs/tractor-knowledge', 'server/knowledge', 'shared', 'scripts/kb-version.mjs', 'scripts/knowledge-handoff'];
 
 function revision() {
   if (git('status', '--porcelain', '--untracked-files=all', '--', ...dataPaths))
@@ -82,10 +82,17 @@ async function main() {
   const base = revision();
   const kb = JSON.parse(read(KB_VERSION_FILE));
   validateKbVersion(kb, computeKbState());
-  const { chunks, sources, indexTexts } = loadArchive(undefined, { configureModels: false });
+  const { chunks, sources, indexTexts, iterateEntryParts } = loadArchive(undefined, { configureModels: false });
   const hierarchy = readArchiveHierarchy(KB_ROOT).replace(/\r\n/g, '\n');
-  const snapshot = computeSnapshotSha256FromContents({ 'hierarchy.json': hierarchy,
-    'entries.jsonl': indexTexts['entries.jsonl'].replace(/\r\n/g, '\n'), 'sources.json': indexTexts['sources.json'].replace(/\r\n/g, '\n') });
+  // Each non-empty, non-final part already ends with LF. Never concatenate
+  // the index or reopen it between digest and row projection.
+  function* normalizedParts() {
+    for (const part of iterateEntryParts()) yield part.replace(/\r\n/g, '\n');
+  }
+  const snapshot = snapshotSha256FromDigests({
+    'hierarchy.json': sha(hierarchy), 'entries.jsonl': hashArchiveParts(normalizedParts()),
+    'sources.json': sha(indexTexts['sources.json'].replace(/\r\n/g, '\n')),
+  });
   const navigation = JSON.parse(hierarchy);
   const components = new Map<string, Part[]>(navigation.entries.map((x: {entry_id: string; components: Part[]}) => [x.entry_id, x.components]));
   if (!snapshot || components.size !== chunks.length || navigation.entries.length !== chunks.length ||
@@ -95,10 +102,14 @@ async function main() {
   const counts = { formal: chunks.length, sources: sources.length, views: 0,
     entriesWithVerifiedEvidence: 0, entriesWithReviewLinks: review.byId.size, codedViews: 0,
     byLane: { quarantine: 0, evidence: 0, reference: 0 }, byVerification: {} as Record<string, number> };
+  function* entryLines() {
+    for (const part of normalizedParts()) {
+      for (const line of part.split('\n')) if (line.trim()) yield line;
+    }
+  }
   function* records() {
     let i = 0;
-    for (const line of indexTexts['entries.jsonl'].split(/\r?\n/)) {
-      if (!line.trim()) continue;
+    for (const line of entryLines()) {
       const entry: ArchiveEntry = JSON.parse(line);
       const record = projectEntry(entry, chunks[i++], catalog, components.get(entry.entry_id) ?? [], review.byId.get(entry.entry_id) ?? []);
       if (record.views.some(x => x.lane === 'evidence')) counts.entriesWithVerifiedEvidence++;
