@@ -634,23 +634,25 @@ function readCardBytes(file: string): string | Buffer {
   return typeof bytes === 'string' || validUtf8?.(bytes) ? bytes : bytes.toString('utf8');
 }
 
-function snapshotParts(directory: string, singlePartPerFile = false) {
+function* snapshotPartStream(directory: string, singlePartPerFile = false) {
   const files = archiveEntryFiles(directory);
-  const parts: (string | Buffer)[] = [];
   for (const [i, file] of files.entries()) {
     const raw = readCardBytes(path.join(directory, file));
     const separator = raw.length > 0 && i + 1 < files.length &&
       (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10);
-    if (separator && singlePartPerFile) parts.push(raw.toString() + '\n');
+    if (separator && singlePartPerFile) yield raw.toString() + '\n';
     else {
-      parts.push(raw);
-      if (separator) parts.push('\n');
+      yield raw;
+      if (separator) yield '\n';
     }
   }
-  return parts;
 }
 
-function archiveInputs<T extends (string | Buffer)[]>(archiveRoot: string, readParts: (directory: string) => T) {
+function snapshotParts(directory: string, singlePartPerFile = false) {
+  return Array.from(snapshotPartStream(directory, singlePartPerFile));
+}
+
+function archiveInputs<T extends Iterable<string | Buffer>>(archiveRoot: string, readParts: (directory: string) => T) {
   const index = path.join(archiveRoot, '农用拖拉机知识库');
   return {
     sourcesText: fs.readFileSync(path.join(index, 'sources.json'), 'utf8'),
@@ -720,10 +722,24 @@ interface SnapshotArchive extends ReturnType<typeof validateArchive> {
  * are checked again before every read, even if the content is identical.
  * On a changed body, validate the exact bytes just read, never a second read. */
 export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive {
-  const inputs = archiveInputs(ARCHIVE_ROOT, snapshotParts);
+  // A cold server can hash, validate and release each index shard before
+  // reading the next. Reloads still compare every byte to the published
+  // generation first. The preview has no built-in hash and uses its own
+  // exact, portable digest. Never open an input twice for the same read.
+  const coldHash = !previous && typeof process !== 'undefined'
+    ? process.getBuiltinModule?.('node:crypto')?.createHash('sha256') : undefined;
+  const ranges: ArchiveRange[] = [];
+  function* coldParts(directory: string) {
+    for (const part of snapshotPartStream(directory)) {
+      coldHash!.update(part);
+      ranges.push({ digest: hashKnowledgeSnapshotInput(part), start: 0, end: 0, files: new Set() });
+      yield part;
+    }
+  }
+  const inputs = archiveInputs(ARCHIVE_ROOT, directory => coldHash ? coldParts(directory) : snapshotParts(directory));
   const indexDigests = {
     'sources.json': hashKnowledgeSnapshotInput(inputs.sourcesText),
-    'entries.jsonl': hashArchiveParts(inputs.parts),
+    'entries.jsonl': coldHash ? '' : hashArchiveParts(inputs.parts),
   };
   // For parsed JSON/JSONL only, CRLF and LF are the same separator.
   // Newlines inside a valid JSON string are escaped, so these replacements
@@ -739,7 +755,6 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const prior = previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
     Object.isFrozen(previous.chunks) ? previous : undefined;
   const sameIndex = prior && indexDigests['entries.jsonl'] === prior.indexDigests['entries.jsonl'];
-  const ranges: ArchiveRange[] = [];
   const matches: (ArchiveRange | undefined)[] = [];
   if (prior) {
     const sameSources = sourceDataDigest === prior.sourceDataDigest;
@@ -799,7 +814,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
         ? prior : { ...prior, indexDigests };
     }
   }
-  if (!ranges.length) for (const part of inputs.parts) {
+  if (!coldHash && !ranges.length) for (const part of inputs.parts) {
     const digest = hashKnowledgeSnapshotInput(part);
     // Equal concatenated bytes do not imply equal shard boundaries.
     const samePart = prior?.ranges[ranges.length];
@@ -812,6 +827,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
     documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body), dependencies: new Map() });
     return body;
   }, { prior, ranges, matches, documents, sameIndex });
+  if (coldHash) indexDigests['entries.jsonl'] = coldHash.digest('hex');
   return { ...data, fileCount: documents.size, indexDigests, rolesDigest, sourceDataDigest, ranges, documents, cwd };
 }
 
@@ -1008,6 +1024,9 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   }
   for (const part of parts) {
     partIndex++;
+    // A reload owns its buffer list after the digest and range checks.
+    // Standalone exports keep all raw parts for indexTexts and entryParts.
+    if (snapshot && Array.isArray(parts)) parts[partIndex] = '';
     const range = snapshot?.ranges[partIndex];
     if (range) range.start = chunks.length;
     const match = snapshot?.matches[partIndex];

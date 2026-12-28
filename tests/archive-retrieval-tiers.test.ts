@@ -138,15 +138,26 @@ test('diagnostics distinguish a known manual with no topic result from an unavai
   assert.deepEqual(archive(absent.chunks), []);
 });
 
-test('a shared fault number requires its controller prefix before retrieving exact manual evidence', async t => {
+// A controller tuple, an instrument code and a three-field display may
+// coexist in the same book. Inject the three disjoint sets together so
+// each negative query must also reject the other two families. Read
+// and restore the full archive once for this fixture.
+test('exact display formats coexist in one LF1504 manual', async t => {
   const cards = loadKnowledgeSnapshot().chunks.filter(chunk =>
     chunk.sourceId === lfSource && chunk.entryType === '维护/故障知识' && chunk.entryId && chunk.heading.includes('｜'));
-  const [powerShift, autoPowr] = cards;
+  const [powerShift, autoPowr, instrument, target, differentSystem, conflicting, duplicate] = cards;
   assert.ok(powerShift && autoPowr);
+  assert.ok(instrument);
+  assert.ok(target && differentSystem && conflicting && duplicate);
+  const relevant = [[powerShift, 'PTP 000177.17、P242F'], [autoPowr, 'PTI 177.17'],
+    [instrument, 'ERROR-8、ERROR-ENG、ERROR-41'], [target, '1 / 013 / 01'], [differentSystem, '2/013/01'],
+    [conflicting, '3/204/05'], [duplicate, '3/204/05']] as const;
+  const files = new Set(relevant.map(([card]) => path.resolve(card.source)));
+  assert.equal(new Set(relevant.map(([card]) => card.entryId)).size, relevant.length);
   const original = fs.readFileSync;
   const mock = observeSnapshotReads(t, (...args) => {
     const data = original(...args);
-    const relevant = [[powerShift, 'PTP 000177.17、P242F'], [autoPowr, 'PTI 177.17']] as const;
+    if (!files.has(String(args[0]))) return data;
     return relevant.filter(([card]) => String(args[0]) === path.resolve(card.source))
       .reduce<string | Buffer>((text, [card, code]) => {
         const input = String(text);
@@ -157,104 +168,73 @@ test('a shared fault number requires its controller prefix before retrieving exa
   });
   t.after(() => { mock.mock.restore(); reloadKnowledgeSnapshot(); });
   const untouched = loadKnowledgeSnapshot().chunks.find(card =>
-    card.entryId && card.sourceId && card.source !== powerShift.source && card.source !== autoPowr.source)!;
+    card.entryId && card.sourceId && !files.has(path.resolve(card.source)))!;
   const refreshed = reloadKnowledgeSnapshot();
   assert.equal(refreshed.getEntry(untouched.entryId!), untouched);
   assert.notEqual(refreshed.getEntry(powerShift.entryId!), powerShift);
   assert.ok(refreshed.getEntry(powerShift.entryId!)?.text.includes('PTP 000177.17'));
   assert.ok(!powerShift.text.includes('PTP 000177.17'));
 
-  const executor = new ToolExecutor(buildContextRegistry());
-  const ambiguous = await executor.execute('search_knowledge', { query: '故障码 177.17 是什么', context: lf, limit: 1 });
-  const ambiguousBody = JSON.parse(ambiguous.content);
-  assert.deepEqual(ambiguousBody.chunks, []);
-  assert.deepEqual(ambiguousBody.faultCodeAmbiguity, [{ number: '177.17', controllers: ['PTI', 'PTP'] }]);
-  assert.deepEqual(retrieve('177.17', 6, lf), []);
-  const diagnose = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw new Error('ambiguous code invoked provider'); } },
-    { config: { logDecisions: false } });
-  const reply = await diagnose({ ...lf, history: [{ role: 'user', content: '故障码 177.17 是什么' }], diagnosisMode: 'ai_assisted' });
-  assert.equal(reply.diagnosisTrace?.aiAttempts, 0);
-  assert.deepEqual(reply.diagnosticReply?.questions, [{ text: '请核对仪表上 177.17 前面的控制器前缀。', options: ['PTI', 'PTP'] }]);
+  await t.test('a shared fault number requires its controller prefix before retrieving exact manual evidence', async () => {
+    const executor = new ToolExecutor(buildContextRegistry());
+    const ambiguous = await executor.execute('search_knowledge', { query: '故障码 177.17 是什么', context: lf, limit: 1 });
+    const ambiguousBody = JSON.parse(ambiguous.content);
+    assert.deepEqual(ambiguousBody.chunks, []);
+    assert.deepEqual(ambiguousBody.faultCodeAmbiguity, [{ number: '177.17', controllers: ['PTI', 'PTP'] }]);
+    assert.deepEqual(retrieve('177.17', 6, lf), []);
+    const diagnose = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw new Error('ambiguous code invoked provider'); } },
+      { config: { logDecisions: false } });
+    const reply = await diagnose({ ...lf, history: [{ role: 'user', content: '故障码 177.17 是什么' }], diagnosisMode: 'ai_assisted' });
+    assert.equal(reply.diagnosisTrace?.aiAttempts, 0);
+    assert.deepEqual(reply.diagnosticReply?.questions, [{ text: '请核对仪表上 177.17 前面的控制器前缀。', options: ['PTI', 'PTP'] }]);
 
-  for (const [query, card] of [['PTP 177.17', powerShift], ['故障码 pti 177.17 是什么意思', autoPowr]] as const) {
-    assert.deepEqual(retrieve(query, 5, lf).map(chunk => chunk.entryId), [card.entryId]);
-  }
-  const powertrain = retrieve('P242F', 5, lf);
-  assert.deepEqual(powertrain.map(chunk => chunk.entryId), [powerShift.entryId]);
-  assert.deepEqual(powertrain[0].faultCodes, ['PTP 000177.17', 'P242F']);
-  assert.deepEqual(retrieve('如何排查？', 5, { ...lf, faultCodes: ['PTI 177.17'] }).map(chunk => chunk.entryId), [autoPowr.entryId]);
-  assert.deepEqual(retrieve('故障码 ECU 177.17', 5, lf), []);
-  assert.deepEqual(retrieve('故障码 177.18', 5, lf), []);
-  assert.deepEqual(retrieve('PTP 177.17', 5, { ...lf, model: 'LF99999' }), []);
-  assert.ok(retrieve('水温过高 177.17 摄氏度', 5, lf).length);
-});
-
-test('instrument display codes use their precise model table and retain legacy text search', t => {
-  const card = loadKnowledgeSnapshot().chunks.find(chunk =>
-    chunk.sourceId === lfSource && chunk.entryType === '维护/故障知识' && chunk.entryId && chunk.heading.includes('｜'));
-  assert.ok(card);
-  const original = fs.readFileSync;
-  const mock = observeSnapshotReads(t, (...args) => {
-    const data = original(...args);
-    if (String(args[0]) !== path.resolve(card.source)) return data;
-    const input = String(data);
-    const newline = input.includes('\r\n') ? '\r\n' : '\n';
-    const heading = `## ${card.heading}${newline}`;
-    return input.replace(heading, `${heading}${newline}- 故障码：ERROR-8、ERROR-ENG、ERROR-41${newline}`);
+    for (const [query, card] of [['PTP 177.17', powerShift], ['故障码 pti 177.17 是什么意思', autoPowr]] as const) {
+      assert.deepEqual(retrieve(query, 5, lf).map(chunk => chunk.entryId), [card.entryId]);
+    }
+    const powertrain = retrieve('P242F', 5, lf);
+    assert.deepEqual(powertrain.map(chunk => chunk.entryId), [powerShift.entryId]);
+    assert.deepEqual(powertrain[0].faultCodes, ['PTP 000177.17', 'P242F']);
+    assert.deepEqual(retrieve('如何排查？', 5, { ...lf, faultCodes: ['PTI 177.17'] }).map(chunk => chunk.entryId), [autoPowr.entryId]);
+    assert.deepEqual(retrieve('故障码 ECU 177.17', 5, lf), []);
+    assert.deepEqual(retrieve('故障码 177.18', 5, lf), []);
+    assert.deepEqual(retrieve('PTP 177.17', 5, { ...lf, model: 'LF99999' }), []);
+    assert.ok(retrieve('水温过高 177.17 摄氏度', 5, lf).length);
   });
-  t.after(() => { mock.mock.restore(); reloadKnowledgeSnapshot(); });
-  reloadKnowledgeSnapshot();
-  for (const query of ['东方红 LF1504 显示 error‑8', '故障码 ERROR-41 是什么', 'ERROR-ENG']) {
-    assert.deepEqual(retrieve(query, 5, lf).map(chunk => chunk.entryId), [card.entryId]);
-  }
-  assert.deepEqual(retrieve('仪表故障怎么查', 5, { ...lf, faultCodes: ['ERROR-41'] })
-    .map(chunk => chunk.entryId), [card.entryId]);
-  assert.deepEqual(retrieve('故障码 ERROR-88', 5, lf), []);
-  assert.ok(!archive(retrieve('ERROR-8', 5, { ...lf, model: 'LF99999' })).some(chunk => chunk.entryId === card.entryId));
-  const legacy = retrieve('ERROR-ENG', 12, { brand: '久保田', model: 'M5-091' });
-  assert.ok(legacy.some(chunk => chunk.entryId === 'KB-KB-M5-20261016-108'));
-});
 
-test('three-field displays preserve zeros and require a unique card for the exact model', async t => {
-  const cards = loadKnowledgeSnapshot().chunks.filter(chunk =>
-    chunk.sourceId === lfSource && chunk.entryType === '维护/故障知识' && chunk.entryId && chunk.heading.includes('｜'));
-  const [target, differentSystem, conflicting, duplicate] = cards;
-  assert.ok(target && differentSystem && conflicting && duplicate);
-  const original = fs.readFileSync;
-  const codes = [[target, '1 / 013 / 01'], [differentSystem, '2/013/01'],
-    [conflicting, '3/204/05'], [duplicate, '3/204/05']] as const;
-  const mock = observeSnapshotReads(t, (...args) => {
-    const data = original(...args);
-    return codes.filter(([card]) => String(args[0]) === path.resolve(card.source))
-      .reduce<string | Buffer>((text, [card, code]) => {
-        const input = String(text);
-        const newline = input.includes('\r\n') ? '\r\n' : '\n';
-        const heading = `## ${card.heading}${newline}`;
-        return input.replace(heading, `${heading}${newline}- 故障码：${code}${newline}`);
-      }, data);
+  await t.test('instrument display codes use their precise model table and retain legacy text search', () => {
+    const card = instrument;
+    for (const query of ['东方红 LF1504 显示 error‑8', '故障码 ERROR-41 是什么', 'ERROR-ENG']) {
+      assert.deepEqual(retrieve(query, 5, lf).map(chunk => chunk.entryId), [card.entryId]);
+    }
+    assert.deepEqual(retrieve('仪表故障怎么查', 5, { ...lf, faultCodes: ['ERROR-41'] })
+      .map(chunk => chunk.entryId), [card.entryId]);
+    assert.deepEqual(retrieve('故障码 ERROR-88', 5, lf), []);
+    assert.ok(!archive(retrieve('ERROR-8', 5, { ...lf, model: 'LF99999' })).some(chunk => chunk.entryId === card.entryId));
+    const legacy = retrieve('ERROR-ENG', 12, { brand: '久保田', model: 'M5-091' });
+    assert.ok(legacy.some(chunk => chunk.entryId === 'KB-KB-M5-20261016-108'));
   });
-  t.after(() => { mock.mock.restore(); reloadKnowledgeSnapshot(); });
-  reloadKnowledgeSnapshot();
 
-  const executor = new ToolExecutor(buildContextRegistry());
-  const response = await executor.execute('search_knowledge', {
-    query: '东方红 LF1504 仪表跳出 1 ／ 013 ／ 01 是什么', context: lf, limit: 5,
+  await t.test('three-field displays preserve zeros and require a unique card for the exact model', async () => {
+    const executor = new ToolExecutor(buildContextRegistry());
+    const response = await executor.execute('search_knowledge', {
+      query: '东方红 LF1504 仪表跳出 1 ／ 013 ／ 01 是什么', context: lf, limit: 5,
+    });
+    assert.equal(response.ok, true);
+    const hits = JSON.parse(response.content).chunks;
+    assert.deepEqual(hits.map((chunk: KnowledgeChunk) => [chunk.entryId, chunk.faultCodes, chunk.applicability]),
+      [[target.entryId, ['1/013/01'], 'matched']]);
+    assert.deepEqual(retrieve('如何处理仪表报警？', 5, { ...lf, faultCodes: ['2 / 013 / 01'] }).map(chunk => chunk.entryId),
+      [differentSystem.entryId]);
+    for (const query of ['故障码 1/013/02 是什么', '3/204/05', '013/01', '1/013',
+      '故障码 013/01 是什么意思', '故障码 1/013 是什么意思', '故障码 1/13/01', '故障码 1/013/1']) {
+      assert.deepEqual(retrieve(query, 5, lf), [], query);
+    }
+    assert.deepEqual(retrieve('1/013/01', 5), []);
+    assert.deepEqual(retrieve('1/013/01', 5, { ...lf, model: 'LF99999' }), []);
+    assert.deepEqual(retrieve('怎么查？', 5, { ...lf, faultCodes: ['1 / 013'] }), []);
+    assert.ok(retrieve('东方红 LF1504 水温过高，原单号 1/999/99', 5, lf).length);
+    assert.equal(resolveScope('井关 TJW1233 故障码 3/204/05', { brand: 'ISEKI', model: 'TJW1233' }).identityConflict, false);
   });
-  assert.equal(response.ok, true);
-  const hits = JSON.parse(response.content).chunks;
-  assert.deepEqual(hits.map((chunk: KnowledgeChunk) => [chunk.entryId, chunk.faultCodes, chunk.applicability]),
-    [[target.entryId, ['1/013/01'], 'matched']]);
-  assert.deepEqual(retrieve('如何处理仪表报警？', 5, { ...lf, faultCodes: ['2 / 013 / 01'] }).map(chunk => chunk.entryId),
-    [differentSystem.entryId]);
-  for (const query of ['故障码 1/013/02 是什么', '3/204/05', '013/01', '1/013',
-    '故障码 013/01 是什么意思', '故障码 1/013 是什么意思', '故障码 1/13/01', '故障码 1/013/1']) {
-    assert.deepEqual(retrieve(query, 5, lf), [], query);
-  }
-  assert.deepEqual(retrieve('1/013/01', 5), []);
-  assert.deepEqual(retrieve('1/013/01', 5, { ...lf, model: 'LF99999' }), []);
-  assert.deepEqual(retrieve('怎么查？', 5, { ...lf, faultCodes: ['1 / 013'] }), []);
-  assert.ok(retrieve('东方红 LF1504 水温过高，原单号 1/999/99', 5, lf).length);
-  assert.equal(resolveScope('井关 TJW1233 故障码 3/204/05', { brand: 'ISEKI', model: 'TJW1233' }).identityConflict, false);
 });
 
 test('hydraulic test-port labels remain in the query without conflicting with tractor identity', () => {
