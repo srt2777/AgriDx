@@ -4879,6 +4879,34 @@
       "base": "4.1.550",
       "version": "4.1.551",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-manual-focus-20261228",
+      "kind": "knowledge",
+      "base": "4.1.551",
+      "version": "4.1.552",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-loader-stop-length-20261228",
+      "kind": "knowledge",
+      "base": "4.1.552",
+      "version": "4.1.553",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-rim-safety-marks-20261228",
+      "kind": "knowledge",
+      "base": "4.1.553",
+      "version": "4.1.554",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-kioti-branch-recovery-20261228",
+      "kind": "knowledge",
+      "base": "4.1.554",
+      "version": "4.1.555",
+      "date": "2026-12-28"
     }
   ]
 }

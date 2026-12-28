@@ -1,5 +1,5 @@
 import type { ChatKnowledgeSource, ChatResponse } from '../../shared/chat';
-import { manualReferenceType, type parseManualReference } from '../../shared/manual-reference';
+import { manualFocusAnswer, manualReferenceType, type parseManualReference } from '../../shared/manual-reference';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { archiveModelKey, archiveModelKeys, canonicalBrand } from '../knowledge/scope';
 import { isRimTreadEntry, rimTreadLocator, rimTreadReference } from '../knowledge/rim-tread';
@@ -52,7 +52,8 @@ export function manualReferenceReply(ref: Reference, candidates: KnowledgeChunk[
   const locator = isRimTreadEntry(row.entryId) ? rimTreadLocator(row.locator, model) : row.locator;
   const lines = row.text.split(/\r?\n/);
   const facts = lines.filter(line => line.startsWith('- 手册要点：'));
-  const point = facts.length === 1 ? facts[0].replace(/^- 手册要点：/, '').trim() : '';
+  const point = /^KB-JD-[A-Z0-9-]+-FOCUS-\d{3}$/.test(row.entryId ?? '') ? manualFocusAnswer(row.text)
+    : facts.length === 1 ? facts[0].replace(/^- 手册要点：/, '').trim() : '';
   if (!point || !locator) {
     return response(t('该页需结合原表阅读，请在机型目录展开原条目。', 'Open the entry in the model directory to consult the original table.'));
   }

@@ -129,3 +129,22 @@ test('轮距问题与现场晃动、松动同报时先处置车轮风险，否�
     assert.notEqual(observeTurn(undefined, q)?.family, 'wheelIssue');
   }
 });
+
+test('同一轮辋位置按指定脚注查阅，追问保留脚注，禁止把双星当成解除禁令', () => {
+  const small = front.replace('320/85R28', '420/85R28').replace('AL242146', 'AL242156').replace('位置 1', '位置 8');
+  for (const [row, note, suffix] of [
+    [front, '单星表示什么', 'wide'], [small, '双星是什么意思', 'kit'], [small, '单胎禁用条件是什么', 'ban'],
+  ] as const) {
+    const q = row.replace('表列多少', note);
+    const fields = clusterFields(q);
+    assert.ok(fields);
+    assert.equal(fields.note, suffix);
+    assert.equal(standaloneCluster(q, tractor)?.question, q);
+    const original = selector(row);
+    assert.deepEqual(selector(q), [original[0] + suffix, ...original.slice(1)]);
+    assert.deepEqual(selector(clusterQuestion(fields)!), selector(q));
+    assert.deepEqual(selector(q.replace(note, '双星和单星表示什么')), []);
+    assert.deepEqual(selector(q.replace(note, note + '，怎么调')), []);
+    assert.deepEqual(selector(q.replace('WF8X1', '')), []);
+  }
+});

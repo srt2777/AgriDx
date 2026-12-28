@@ -2139,3 +2139,75 @@ test('东方红 LF 的驾驶室工作灯查阅保留总开关联锁、印刷页�
     assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
   }
 });
+
+test('6145R 便携燃油容器的独立要点按原顺序还原相邻加注条件，禁用错配机型', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const id = 'KB-JD-6145R-6155R-6175R-6195R-6215R-015-FOCUS-011';
+  const source = 'SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  const ask = (model: string) => service({ history: [user(query)], machineType: '拖拉机',
+    brand: '约翰迪尔', model, diagnosisMode: 'auto' });
+  const answer = await ask('6145R');
+  const content = answer.choices[0].message.content;
+  assert.match(content, /不得在带塑料衬垫.*加油前务必将容器置于地面.*〔加注时保持枪嘴与容器入口接触〕/);
+  assert.match(content, /OMAL225936 L1.*PDF物理第19页/);
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  assert.equal((await ask('6145M')).knowledgeSources.length, 0);
+});
+
+test('6110R 同一轮距可按装载机状态单查限位长度，保留原表限制和证据', async () => {
+  const base = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 10.5/80-18-R4，SRI 425，前轮距 176 厘米（69.2 英寸），';
+  const model = { machineType: '拖拉机', brand: '约翰迪尔', model: '6110R' };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [state, column, expected, excluded] of [
+    ['无前装载机时', '0', '30 mm（1.18 in.）', '45 mm'],
+    ['有前装载机时', '1', '45 mm（1.77 in.）', '30 mm'],
+  ] as const) {
+    const q = base + state + '转向限位多长？';
+    const id = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001-STOP' + column;
+    const hits = retrieve(q, 5, model, { vectorRecall: false });
+    assert.deepEqual(hits.map(row => row.entryId), [id]);
+    assert.match(hits[0].locator!, /物理第428/);
+    const ans = await diagnose({ history: [user(q)], diagnosisMode: 'auto' });
+    assert.equal(ans.knowledgeSources[0]?.entryId, id);
+    const text = ans.diagnosticReply?.understanding ?? '';
+    assert.ok(text.includes(expected) && !text.includes(excluded), text);
+    assert.match(text, /旋入深度至少 10 mm/);
+    const mismatched = retrieve(q.replace('L1', 'L4'), 3, model, { vectorRecall: false });
+    assert.ok(mismatched.every(row => row.entryId !== id));
+  }
+});
+
+test('6135M 轮辋表车宽、限位件和单胎运行限制分开选取，双星仍保留禁令', async () => {
+  const base = '约翰迪尔 6135M，随车手册 OMAL232873 J5，MW05 车架，三段式前桥版本 2，8 位标准轮辋，前胎 ';
+  const narrow = base + '420/85R28，零件号 AL242156，图组 WF8X1 位置 8，前轮距';
+  const wide = base + '320/85R28，零件号 AL242146，图组 WF8X1 位置 1，前轮距';
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6135M' };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [q, suffix, target] of [
+    [wide + '单星表示什么？', '001-WIDE', '须查当地道路法规'],
+    [narrow + '双星是什么意思？', '040-KIT', 'AL225331'],
+    [narrow + '单胎禁用条件是什么？', '040-BAN', '单胎禁止运行'],
+  ] as const) {
+    const id = 'KB-JD-6M-OMAL232873-J5-RIM-P199-' + suffix;
+    const hits = retrieve(q, 4, machine, { vectorRecall: false });
+    assert.deepEqual(hits.map(row => row.entryId), [id], q);
+    assert.match(hits[0].locator!, /物理第199/);
+    assert.ok(hits[0].text.includes(target));
+    if (suffix === '040-KIT') {
+      const ans = await diagnose({ history: [user(q)], diagnosisMode: 'auto' });
+      assert.equal(ans.knowledgeSources[0]?.entryId, id);
+      const text = ans.diagnosticReply?.understanding ?? '';
+      assert.ok(text.includes(target) && text.includes('单胎禁止运行'), text);
+    }
+  }
+  const missing = retrieve(wide + '双星是什么意思？', 3, machine, { vectorRecall: false });
+  assert.ok(missing.every(row => !row.entryId?.includes('-RIM-')));
+});

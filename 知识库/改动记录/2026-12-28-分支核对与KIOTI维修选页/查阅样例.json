@@ -1,0 +1,262 @@
+[
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-012",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "静液压传动油封漏油，壳体压力上限是多少？",
+    "expected": "0.1 MPa",
+    "pdf": 225,
+    "printed": "5-24",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-015",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "差速器小齿轮和半轴齿轮的侧隙是多少？",
+    "expected": "0.15 至 0.30 mm",
+    "pdf": 244,
+    "printed": "6-7",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-016",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "后桥螺旋锥齿轮的齿侧隙是多少？",
+    "expected": "0.13 至 0.18 mm",
+    "pdf": 244,
+    "printed": "6-7",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-017",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "后桥齿面接触面积要超过多少？",
+    "expected": "35%",
+    "pdf": 245,
+    "printed": "6-8",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-018",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "齿面接触过深时图里哪一号是齿圈侧垫片？",
+    "expected": "2 号",
+    "pdf": 246,
+    "printed": "6-9",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-033",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "选装双作用阀不出油，手册说先查哪些地方？",
+    "expected": "阀芯元件",
+    "pdf": 351,
+    "printed": "10-26",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-034",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "选装双作用阀出油少，手册列了哪些检查项？",
+    "expected": "液压快换接头",
+    "pdf": 351,
+    "printed": "10-26",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-035",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "工时表断线，手册对应哪个输入？",
+    "expected": "HRS_EN B14",
+    "pdf": 421,
+    "printed": "11-48",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-036",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "TMU 收不到仪表报文，来源地址是多少？",
+    "expected": "来源地址为 14",
+    "pdf": 421,
+    "printed": "11-48",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P479-043",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "巡航接不上，巡航保险丝是多少安？",
+    "expected": "15 A",
+    "pdf": 479,
+    "printed": "11-106",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P479-044",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "驾驶室空调不工作，哪些保险丝要核对？",
+    "expected": "冷凝器 15 A",
+    "pdf": 479,
+    "printed": "11-106",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P78-045",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "暖机后气缸压缩压力的标准范围是多少？",
+    "expected": "2.62 MPa",
+    "pdf": 78,
+    "printed": "3-37",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P78-046",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "风扇皮带用 BTG-2 测张力是多少？",
+    "expected": "25 至 35 kgf",
+    "pdf": 78,
+    "printed": "3-37",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P79-047",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "这台三缸发动机气门间隙规格是多少？",
+    "expected": "0.15 mm",
+    "pdf": 79,
+    "printed": "3-38",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P106-048",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "正时惰轮对曲轴齿轮的侧隙是多少？",
+    "expected": "0.056 至 0.183 mm",
+    "pdf": 106,
+    "printed": "3-65",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P229-049",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "飞轮减振盘图里的 M6 螺栓扭矩是多少？",
+    "expected": "10.79 至 11.28 N·m",
+    "pdf": 229,
+    "printed": "5-28",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P261-050",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "刹车踏板顶部量的自由行程是多少？",
+    "expected": "25 至 30 mm",
+    "pdf": 261,
+    "printed": "7-4",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P262-051",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "制动凸轮杠杆端部的自由行程是多少？",
+    "expected": "20 至 30 mm",
+    "pdf": 262,
+    "printed": "7-5",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P262-052",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "制动踏板回到初始位置时制动开关压入量是多少？",
+    "expected": "2 至 4 mm",
+    "pdf": 262,
+    "printed": "7-5",
+    "wrong_model": "CS2220H"
+  },
+  {
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P353-053",
+    "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+    "models": [
+      "CS2530CH",
+      "CS2530CH-EU"
+    ],
+    "question": "动力输出轴调制阀 G 测试口的压力是多少？",
+    "expected": "19 至 21 kgf/cm²",
+    "pdf": 353,
+    "printed": "10-28",
+    "wrong_model": "CS2220H"
+  }
+]

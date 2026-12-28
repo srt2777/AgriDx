@@ -1,0 +1,1023 @@
+{
+  "schema": 1,
+  "prior": "8d953ca0d1a82422ea7e069e7a82a251e5aacc03",
+  "zip_blob": "e672e95564445db58fa168a9361ad44e09c90d66",
+  "max_cumulative_entries": 2354,
+  "before": "d787dd5c24bf8707529c3142a888a582c7b8800f",
+  "same_ids": 1289,
+  "same_sections": 1204,
+  "same_section_id_list_sha256": "652fa93c01df899342667511208204c22f2fa5583ee500d444219b458e5967fa",
+  "body_changed": [
+    {
+      "entry_id": "KB-BRANSON-3620-4820-5520-B20W-202009-001",
+      "old_body_sha256": "f5fa45208ae5c3c3617891debac241dfd95d4559e83febb7d88101a98a460340",
+      "main_body_sha256": "ffb59e2e00279881cdde20ed015e7f2b161c9b64d44f994b8666922067145896",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-BRANSON-K68-K72-K78-7845-K72W-201504-001",
+      "old_body_sha256": "b01d55c7ab380a3428ab4906464ea016a8dd8b537d71f89946ac7834af827046",
+      "main_body_sha256": "baa5708aa12dc965e5e4e5423d8f28f21218b59572aac09443fe7b20d7d54dbc",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-BRANSON-K68-K72-K78-7845-K72W-201504-003",
+      "old_body_sha256": "a80ea4130e917d473cdcaa8058710acb381ed2e8a5c74c67fed0924344893680",
+      "main_body_sha256": "798d3d8c73f5db7e67e17d2d9248d19ca4356288806e4021999269101593be37",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-BRANSON-K68-K72-K78-7845-K72W-201504-006",
+      "old_body_sha256": "6407b49af6bfa041df9ea91371ffe5819d00ca66731d62e8e8756ce8c2202419",
+      "main_body_sha256": "460594588aa3c252a73b628264430cea5f27d9cb549202023f0f475c8e0b0442",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "old_body_sha256": "c7fa1ae2bc05b2e285b8c392a966c7083fa47b7ceeabf2141af95e93bf4e152a",
+      "main_body_sha256": "131f0f8eaa24d9db8f210fd8ceab820e28e6d5517d6ded02ff58719c53b0eac9",
+      "changed_lines": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "entry_id": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "old_body_sha256": "22588e0ed254ac5a055d12e152cb8bd3d6f1728292c06e0052240d2466597820",
+      "main_body_sha256": "fdaac359753b09869e760e64ed4db2ca5d5c18dab949f4eb5025e02f15cd2905",
+      "changed_lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "old_body_sha256": "345cee83c8ce25afc786b8da78d2a8f89d7fa19393cd98c7f0f67ee07ed1c66c",
+      "main_body_sha256": "549af0a043be3ae588561c86a942bf4945546e6eafe5de2c614d12a009f94e4f",
+      "changed_lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-001",
+      "old_body_sha256": "cb1a5f7eabec4dc1874acdd9a8d340f10ce4b62be30169473800a152f602517e",
+      "main_body_sha256": "2f10c674e9da82c88d6a4ba05c4991812c6fd9bf1d0a7926a928fe8c361e139c",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-002",
+      "old_body_sha256": "31da7a02948af10982561eb41995f545edce87de99941d9bd1a3b8962502d469",
+      "main_body_sha256": "0873f34802ae103df5502dbc47645f73f9e0d4ab3ad1d0f94db44d0b286cfd06",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-003",
+      "old_body_sha256": "cf2146f6a3749e6702ff2fba786c332bf45ba78d69bc74605c904f9cc4f042be",
+      "main_body_sha256": "ace5f046aa0fbbc326e244fef7e692bbca3ccba9c121538cd121c9efae86ba4a",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-004",
+      "old_body_sha256": "590e53e44b9d8544ed00c9c685b270fb36795e3e87926f9c2006ecc4936f417c",
+      "main_body_sha256": "df8968a8be43ce33f272126fc265560e7d3511927d1ea0c2b35883767e00ee35",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-005",
+      "old_body_sha256": "7166cc0119ce2eabf8841eb2311bca102971facadd7f7d42eb66b91747c2c894",
+      "main_body_sha256": "1964c61819346d5e92448a06a6c479a47dcdb6abd955288d16643913d82d6380",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-006",
+      "old_body_sha256": "60b3d92ca31e63c611992537248d1fa6c54a91d20a1e4d6fb4488ea1a89e0a1b",
+      "main_body_sha256": "608394341cb77770ac3c7376a081bad855b46add7c895bedf0811b61047f8037",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-007",
+      "old_body_sha256": "660f2a8161b9c63bf79d28fb19fbe13afd4e40e26821bf6f6786efc6fc945da3",
+      "main_body_sha256": "06c2cb31e47ce67cc0944358b3ba42a129b62b8e1824d8f9295e42d0bff891f1",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-008",
+      "old_body_sha256": "9067bbc8bebc514af88c1b0b59f64555fdd2ca3d628faf58bb56de2f1694579f",
+      "main_body_sha256": "2415c2461fe76559a64f4f4b233f8c021b5596c33ecba88874990f8682ee595e",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-009",
+      "old_body_sha256": "eadc8d38b89725b586c3aa2bf28acb4a74ea97ed020453df07e1dafa332c0790",
+      "main_body_sha256": "214b5dd43d55a5fa7faf6239f22aef92923453df0be633f75f0b1373a2b9a3ad",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-010",
+      "old_body_sha256": "3b74b0265dbdb2ef34dbed12d6dd1689a7a8a7c13779201e7174ce5285dc4742",
+      "main_body_sha256": "e3f43f18bd08fcbf2959a0b0891b327720033340c76efce4bacd3afecf3b762c",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-011",
+      "old_body_sha256": "665a1c670a0aca34d98fd53794574c8718cfc1f1f8e23d5951e4915c31853832",
+      "main_body_sha256": "e291ff740c025bb21a9280ef711f93e7e0e180eefe4aba0d6fa0ba35a8f432f9",
+      "changed_lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-012",
+      "old_body_sha256": "2d66c2df46cb3c5f26d62593bf663b2ecc3fe9f8c9f92df29d33cdde1a77d7fd",
+      "main_body_sha256": "915dc0b769ba7bd610f2c04fd58fa76705400f2cb215def5ee324743755c580a",
+      "changed_lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-013",
+      "old_body_sha256": "d7b6d429a472aebfa7b56d0c6f796c2d1067ff6ff993f001aaa5c546f09d037d",
+      "main_body_sha256": "4faae6eda0b37ee82aabaafd09150e17449f385bba5dc94bf664b28a281d95d2",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-014",
+      "old_body_sha256": "ca2be64715a53258d762edff40bb4a7826a89689980ac70e5d34e807189fe9f9",
+      "main_body_sha256": "b39a8abaf0b79dfeefb0ba2c66506f7bd4712ab907d45a218be8b2429ff052f3",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-015",
+      "old_body_sha256": "776f756861fa84185eee4bcbf8dfdad4dfaf369b49788dfbca39dbdee004c219",
+      "main_body_sha256": "bb4f6efeb83ac080f91923e0d87acf73feaeb370498737ceb6f97cf81adf5262",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-016",
+      "old_body_sha256": "e3bdcb7654584084141b4fc5becdd167b9b1d6f8b3b80e9942fcca8a3dec69c8",
+      "main_body_sha256": "255203f78bc75d8c43bc4970f051bf5f76bbcc0fb4c889cc01394e52c3ad1393",
+      "changed_lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-017",
+      "old_body_sha256": "edb4f6a281bc146a9aef528e69bf55d5d26292cbc5b868d086f9ddad2ec32567",
+      "main_body_sha256": "508e6833d22572eb37edeb865260ff951caaecadd0344937218100c47601773f",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-018",
+      "old_body_sha256": "e1840b65d6e00ae0eb5313715af1bf29f6fd4b5155d0d4f4697117ba44199a90",
+      "main_body_sha256": "2ccbbf980eb698229d0ab9a9729c416a6fef3b277b3bea88534fcbdacdc96823",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-019",
+      "old_body_sha256": "df2ab251ba5a6bdd444f8b68cc06da603c40049f8ea98a391d7d4bf457bf1f3d",
+      "main_body_sha256": "ae0a8df290758bd22f0100e19f5ed86a9c2a44a00990c2d9aeadb8da40c6da7c",
+      "changed_lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-020",
+      "old_body_sha256": "59cc96e7d1e8d9abcae30987b6fb1207783f483d389b703a9d153efd4210921e",
+      "main_body_sha256": "924bbbc006557491bee3710d5a20cc760ff77ea4c7e67a2b983fe6709c409a16",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-021",
+      "old_body_sha256": "e0c2872caf99541527e92e6e4bc6240808cdce2e0133a1e5623ceed56abade71",
+      "main_body_sha256": "b7e0d764148bcba6f35456448a5ad08dc22c5c14c14155dbbaabe2464f38e391",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-022",
+      "old_body_sha256": "ca11f48ba32e51cef88764471668d868045abc6854182ac10c40824b8e64eeab",
+      "main_body_sha256": "2e23c675c23b4f26793eb1bd3b5c1a83b282a09544e2061eb505516dc9f2d6e9",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-B2301-B2601-9Y11111560-023",
+      "old_body_sha256": "ea6816559b7923e5b025eb73f655333daa078c277f5315157e44fe3ccb4197d4",
+      "main_body_sha256": "857fec23dcf3448940733fa6ebed929866a96d8cd4cb53a4e6d6b234770381aa",
+      "changed_lines": [
+        4
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2501-9Y11111210-001",
+      "old_body_sha256": "9c21fef7a880b65ddbeee64c9bfcf8f6068f4bcae0e68fd976097c7174cee956",
+      "main_body_sha256": "555dbdae9e6b193e2482bfe85967711e726a7c346e72a0f0b12798b30215588b",
+      "changed_lines": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2501-9Y11111210-004",
+      "old_body_sha256": "f5d2b89e0dbecc195d4b2e276ae783aab5da625e6dec9c5ba1377c113cb20d09",
+      "main_body_sha256": "7ecf25a21af2b8b30f6eb95ec2e83417d7bb167a14e49a15253b9026b6a85ae9",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2501-9Y11111210-011",
+      "old_body_sha256": "cefc419c066d9a1cbb00508e9a68c1c5d3edade274c86220ab8e3143ddea24e5",
+      "main_body_sha256": "4f93a368fb81b8250361757a74c04ab3e3b235da42d45c0708061ddf4c2e0f3d",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-YANMAR-EF494T-TM201106-006",
+      "old_body_sha256": "de4e330d698d5c5a1d34e456ad691137d7cb13a514c61c11ee83554402e72b1d",
+      "main_body_sha256": "646f93732ae0b5db0bee73bba80e9a3fdda74ccd535f5575526b2e78f0829406",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-YANMAR-EF494T-TM201106-037",
+      "old_body_sha256": "a4270b05f9abdd57a88943caa2464c9849ab8f777b35ae8eae1a55df61d5bf8c",
+      "main_body_sha256": "3cf365d8fe520bf10f8067e573cfa2b79b0381ed0702030ff5f1f5cf79aa4651",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-YANMAR-EF494T-TM201106-039",
+      "old_body_sha256": "0eaf00b9788d381867cf8e442befe468365663242d6791aa47d501892445614b",
+      "main_body_sha256": "ccbeb54612b8f131d57b8e8bd2d1dbfd215f36d3c77a586f666931c3c5c72f48",
+      "changed_lines": [
+        3
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1002-CASE202103050-001",
+      "old_body_sha256": "2fe2422f9744760ec8a449353f0e3ffe0ecb87500dfcb772e143ab90deed25e6",
+      "main_body_sha256": "5a2b82c4066c505854968a0bb68b6fc865202c2bead0a66023f9573007be5f77",
+      "changed_lines": [
+        3,
+        4
+      ]
+    }
+  ],
+  "metadata_changed": [
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-043",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "行驶巡航不能接合的控制电路检查",
+      "old_locator": "PDF物理第479页；印刷第11-106页；第11章电气系统诊断",
+      "used_by": "曲轴梯形框架法兰螺栓与主轴承螺栓扭矩",
+      "used_at": "PDF物理第110页；印刷第3-69页；第3章 曲轴装配图 EL1W410A",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P479-043",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-044",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "驾驶室空调不工作时区分供电与制冷回路",
+      "old_locator": "PDF物理第479页；印刷第11-106页；第11章电气系统诊断",
+      "used_by": "发动机飞轮固定螺栓扭矩",
+      "used_at": "PDF物理第111页；印刷第3-70页；第3章 飞轮装配",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P479-044",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-045",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "气缸压缩压力的测量条件和合格范围",
+      "old_locator": "PDF物理第78页；印刷第3-37页；6.3 气缸压缩压力测量",
+      "used_by": "发动机连杆盖螺栓涂油后的扭矩",
+      "used_at": "PDF物理第112页；印刷第3-71页；第3章 活塞装入缸体后的连杆盖装配",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P78-045",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-046",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "发电机与风扇带轮间的皮带张力测点",
+      "old_locator": "PDF物理第78页；印刷第3-37页；6.2 调整风扇皮带张力",
+      "used_by": "曲轴弯曲检查的中间轴颈偏心度与限值",
+      "used_at": "PDF物理第113页；印刷第3-72页；第3章 7.21.1 曲轴偏心度",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P78-046",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-047",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "用一缸两个上止点检查三缸发动机气门间隙",
+      "old_locator": "PDF物理第79页；印刷第3-38页；6.4 气门间隙",
+      "used_by": "曲轴主轴颈与第2主轴瓦的油隙",
+      "used_at": "PDF物理第113页；印刷第3-72页；第3章 7.21.2 主轴颈与第2轴瓦机油间隙",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P79-047",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-048",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "正时惰轮与曲轴及两组凸轮轴齿轮侧隙测量",
+      "old_locator": "PDF物理第106页；印刷第3-65页；7.16.2 正时齿轮侧隙",
+      "used_by": "曲柄销与连杆大头瓦的油隙及磨损限值",
+      "used_at": "PDF物理第114页；印刷第3-73页；第3章 7.21.3 曲柄销与连杆大头轴承机油间隙",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P106-048",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-049",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "飞轮减振盘装配的方向和紧固参数",
+      "old_locator": "PDF物理第229页；印刷第5-28页；7.1 减振盘安装",
+      "used_by": "摇臂支座螺栓扭矩及摇臂轴槽方向",
+      "used_at": "PDF物理第114页；印刷第3-73页；第3章 7.22.1 摇臂支座装配",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P229-049",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-050",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "制动踏板自由行程及制动拉杆锁紧扭矩",
+      "old_locator": "PDF物理第261页；印刷第7-4页；4.1 制动踏板自由行程",
+      "used_by": "摇臂与摇臂轴配合间隙及使用限值",
+      "used_at": "PDF物理第115页；印刷第3-74页；第3章 7.22.2 摇臂组件检查",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P261-050",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-051",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "制动凸轮杠杆端部自由行程的检查",
+      "old_locator": "PDF物理第262页；印刷第7-5页；4.3 制动凸轮杠杆自由行程",
+      "used_by": "进排气门拆装时气门杆油封是否复用",
+      "used_at": "PDF物理第116页；印刷第3-75页；第3章 7.22.3 进排气门拆装说明",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P262-051",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-052",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "制动踏板回初始位置时制动开关的预压调整",
+      "old_locator": "PDF物理第262页；印刷第7-5页；4.2 制动开关调整",
+      "used_by": "气门弹簧自由高度与最短使用限值",
+      "used_at": "PDF物理第116页；印刷第3-75页；第3章 7.22.4 气门弹簧自由长度",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P262-052",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-053",
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "old_title": "动力输出轴调制溢流阀压力检查",
+      "old_locator": "PDF物理第353页；印刷第10-28页；4.4 调制溢流阀",
+      "used_by": "气门弹簧压至规定长度时的弹力下限",
+      "used_at": "PDF物理第116页；印刷第3-75页；第3章 7.22.4 气门弹簧压缩试验",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P353-053",
+      "decision": "collision_restore_with_new_id"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-001",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "转到起动位置时起动机不转",
+      "old_locator": "PDF物理第191页；印刷第8-1页；第 8 章故障排查／发动机",
+      "used_by": "钥匙拧到启动位但起动机不转",
+      "used_at": "PDF物理第191页，印刷第8-1页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-001",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-002",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "起动机转动但发动机不起动",
+      "old_locator": "PDF物理第191页；印刷第8-1页；第 8 章故障排查／发动机",
+      "used_by": "起动机转动但发动机打不着",
+      "used_at": "PDF物理第191页，印刷第8-1页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-002",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-003",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "发动机转速不稳定",
+      "old_locator": "PDF物理第191页；印刷第8-1页；第 8 章故障排查／发动机",
+      "used_by": "发动机转速忽高忽低时的燃油排查",
+      "used_at": "PDF物理第191页，印刷第8-1页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-003",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-004",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "工作中发动机突然停机",
+      "old_locator": "PDF物理第191页；印刷第8-1页；第 8 章故障排查／发动机",
+      "used_by": "拖拉机作业中发动机突然停机",
+      "used_at": "PDF物理第191页，印刷第8-1页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-004",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-005",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "发动机超过最高额定空载转速",
+      "old_locator": "PDF物理第191页；印刷第8-1页；第 8 章故障排查／发动机",
+      "used_by": "发动机超过额定最高空载转速",
+      "used_at": "PDF物理第191页，印刷第8-1页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-005",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-006",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "发动机低转速熄火",
+      "old_locator": "PDF物理第191页；印刷第8-1页；第 8 章故障排查／发动机",
+      "used_by": "发动机低转速时熄火",
+      "used_at": "PDF物理第191页，印刷第8-1页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-006",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-007",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "发动机动力不足",
+      "old_locator": "PDF物理第191页；印刷第8-1页；第 8 章故障排查／发动机（原表跨页，续见 PDF 物理第192页、印刷第8-2页）",
+      "used_by": "发动机掉动力时检查进气供油与气门",
+      "used_at": "PDF物理第191页，印刷第8-1页；PDF物理第192页，印刷第8-2页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-007",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-008",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "排气呈白色",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／发动机",
+      "used_by": "排气管冒白烟时区分冷机和油液进入",
+      "used_at": "PDF物理第192页，印刷第8-2页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-008",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-009",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "排气呈黑色",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／发动机",
+      "used_by": "排气冒黑烟时先查空气滤芯",
+      "used_at": "PDF物理第192页，印刷第8-2页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-009",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-010",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "工作时机油压力警告灯点亮",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／润滑",
+      "used_by": "运行中仪表机油压力灯亮",
+      "used_at": "PDF物理第192页，印刷第8-2页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-010",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-011",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "工作时充电警告灯点亮",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／电气",
+      "used_by": "运行中充电灯亮或蓄电池不充电",
+      "used_at": "PDF物理第192页，印刷第8-2页；PDF物理第194页，印刷第8-4页；第8章故障排查，发动机与电气",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-011",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-012",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "发动机过热",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／冷却",
+      "used_by": "发动机水温过高时检查散热器网和皮带",
+      "used_at": "PDF物理第192页，印刷第8-2页；第8章故障排查，发动机",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-012",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-013",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "踩下后制动踏板不回位",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／制动",
+      "used_by": "制动踏板踩下之后不回位",
+      "used_at": "PDF物理第192页，印刷第8-2页；第8章故障排查，制动",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-013",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-014",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "制动力不足或只一侧制动",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／制动",
+      "used_by": "制动失效或只有一侧有制动",
+      "used_at": "PDF物理第192页，印刷第8-2页；第8章故障排查，制动",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-014",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-015",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "三点悬挂不能上升",
+      "old_locator": "PDF物理第192页；印刷第8-2页；第 8 章故障排查／液压",
+      "used_by": "三点悬挂升不起来时的油液和负载检查",
+      "used_at": "PDF物理第192页，印刷第8-2页；第8章故障排查，三点悬挂液压",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-015",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-016",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "下降指令下三点悬挂不降",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／液压",
+      "used_by": "三点悬挂降不下时核对下降速度阀状态",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，三点悬挂液压",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-016",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-017",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "液压回路外部漏油",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／液压",
+      "used_by": "三点悬挂液压漏油时区分接头和油封",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，三点悬挂液压",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-017",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-018",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "液压转向不工作",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／转向",
+      "used_by": "液压助力转向不工作",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，转向",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-018",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-019",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "转方向盘过于费力",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／转向",
+      "used_by": "方向盘很重时区分前桥载荷及助力",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，转向",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-019",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-020",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "转向缸动作与方向盘不同步",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／转向",
+      "used_by": "方向盘转动顺畅但转向油缸动作顿挫",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，转向",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-020",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-021",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "转向泵或转向器或油缸渗漏",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／转向",
+      "used_by": "转向泵、转向器或转向油缸漏油",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，转向",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-021",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-022",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "转向系统异常噪声",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／转向",
+      "used_by": "助力转向有异响时检查液位和吸油",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，转向",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-022",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-023",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "踩 HST 踏板后整机不走",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／传动",
+      "used_by": "HST 前进或后退踏板踩下拖拉机不走",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，HST",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-023",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-024",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "HST 踏板回中仍有行驶趋势",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／传动",
+      "used_by": "HST 踏板回到空挡机器仍移动",
+      "used_at": "PDF物理第193页，印刷第8-3页；第8章故障排查，HST",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-024",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-025",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "HST 驱动无力",
+      "old_locator": "PDF物理第193页；印刷第8-3页；第 8 章故障排查／传动（原表跨页，续见 PDF 物理第194页、印刷第8-4页）",
+      "used_by": "HST 有行驶但动力不足的负载与供油检查",
+      "used_at": "PDF物理第193页，印刷第8-3页；PDF物理第194页，印刷第8-4页；第8章故障排查，HST",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-025",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-026",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "HST 传动异常噪声",
+      "old_locator": "PDF物理第194页；印刷第8-4页；第 8 章故障排查／传动",
+      "used_by": "HST 传动异响的油温和油量检查",
+      "used_at": "PDF物理第194页，印刷第8-4页；第8章故障排查，HST",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-026",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-027",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "前照灯亮度不足",
+      "old_locator": "PDF物理第194页；印刷第8-4页；第 8 章故障排查／电气",
+      "used_by": "前照灯能亮但照度偏暗",
+      "used_at": "PDF物理第194页，印刷第8-4页；第8章故障排查，电气",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-027",
+      "decision": "keep_main_regional_scope"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-028",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "蓄电池无法充电",
+      "old_locator": "PDF物理第194页；印刷第8-4页；第 8 章故障排查／电气",
+      "used_by": "前照灯完全不亮时检查灯泡和开关",
+      "used_at": "PDF物理第194页，印刷第8-4页；第8章故障排查，电气",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-011",
+      "decision": "same_subject_different_id"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-029",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "前照灯不亮",
+      "old_locator": "PDF物理第194页；印刷第8-4页；第 8 章故障排查／电气",
+      "used_by": "转向灯不亮时检查灯泡、线路和开关",
+      "used_at": "PDF物理第194页，印刷第8-4页；第8章故障排查，电气",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-028",
+      "decision": "same_subject_different_id"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-030",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "转向信号灯不工作",
+      "old_locator": "PDF物理第194页；印刷第8-4页；第 8 章故障排查／电气",
+      "used_by": "冷启动辅助装置不起作用",
+      "used_at": "PDF物理第194页，印刷第8-4页；第8章故障排查，电气",
+      "changes": [
+        "title",
+        "locator"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-029",
+      "decision": "same_subject_different_id"
+    },
+    {
+      "prior_id": "KB-NH-WORKMASTER25S-92157405-031",
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "old_title": "冷起动辅助装置不工作",
+      "old_locator": "PDF物理第194页；印刷第8-4页；第 8 章故障排查／电气",
+      "used_by": "更换机油与滤芯的容量及正常和重载工时",
+      "used_at": "PDF物理第153页，印刷第7-13页；PDF物理第167页，印刷第7-27页；第7章 发动机机油与滤芯容量和周期",
+      "changes": [
+        "title",
+        "locator",
+        "entry_type"
+      ],
+      "target": "KB-NH-WORKMASTER25S-92157405-030",
+      "decision": "same_subject_different_id"
+    },
+    {
+      "prior_id": "KB-M7040SU-3C34199711-001",
+      "source_id": "SRC-KB-M7040SU-3C34199711",
+      "old_title": "发动机难启动或无法启动",
+      "old_locator": "发动机故障排查；PDF物理第89页；印刷第71页",
+      "used_by": "发动机难启动或无法启动",
+      "used_at": "PDF物理第89页，正文印刷第71页。另见PDF物理第68页，正文印刷第50页。另见PDF物理第85页，正文印刷第67页。另见PDF物理第86页，正文印刷第68页。另见PDF物理第75页，正文印刷第57页。另见PDF物理第76页，正文印刷第58页。另见PDF物理第65页，正文印刷第47页。另见PDF物理第90页，正文印刷第72页",
+      "changes": [
+        "locator"
+      ],
+      "target": "KB-M7040SU-3C34199711-001",
+      "decision": "keep_main_expanded_locator"
+    },
+    {
+      "prior_id": "KB-M7040SU-3C34199711-002",
+      "source_id": "SRC-KB-M7040SU-3C34199711",
+      "old_title": "发动机动力不足",
+      "old_locator": "发动机故障排查；PDF物理第89页；印刷第71页",
+      "used_by": "发动机动力不足",
+      "used_at": "PDF物理第89页，正文印刷第71页。另见PDF物理第68页，正文印刷第50页。另见PDF物理第73页，正文印刷第55页",
+      "changes": [
+        "locator"
+      ],
+      "target": "KB-M7040SU-3C34199711-002",
+      "decision": "keep_main_expanded_locator"
+    },
+    {
+      "prior_id": "KB-M7040SU-3C34199711-003",
+      "source_id": "SRC-KB-M7040SU-3C34199711",
+      "old_title": "发动机突然停机",
+      "old_locator": "发动机故障排查；PDF物理第89页；印刷第71页",
+      "used_by": "发动机突然停机",
+      "used_at": "PDF物理第89页，正文印刷第71页。另见PDF物理第68页，正文印刷第50页。另见PDF物理第85页，正文印刷第67页",
+      "changes": [
+        "locator"
+      ],
+      "target": "KB-M7040SU-3C34199711-003",
+      "decision": "keep_main_expanded_locator"
+    },
+    {
+      "prior_id": "KB-M7040SU-3C34199711-004",
+      "source_id": "SRC-KB-M7040SU-3C34199711",
+      "old_title": "排气冒黑烟",
+      "old_locator": "发动机故障排查；PDF物理第89页；印刷第71页",
+      "used_by": "排气冒黑烟",
+      "used_at": "PDF物理第89页，正文印刷第71页。另见PDF物理第68页，正文印刷第50页。另见PDF物理第69页，正文印刷第51页。另见PDF物理第73页，正文印刷第55页。另见PDF物理第81页，正文印刷第63页",
+      "changes": [
+        "locator"
+      ],
+      "target": "KB-M7040SU-3C34199711-004",
+      "decision": "keep_main_expanded_locator"
+    },
+    {
+      "prior_id": "KB-M7040SU-3C34199711-005",
+      "source_id": "SRC-KB-M7040SU-3C34199711",
+      "old_title": "排气呈蓝白色",
+      "old_locator": "发动机故障排查；PDF物理第89页；印刷第71页",
+      "used_by": "排气呈蓝白色",
+      "used_at": "PDF物理第89页，正文印刷第71页。另见PDF物理第83页，正文印刷第65页。另见PDF物理第81页，正文印刷第63页",
+      "changes": [
+        "locator"
+      ],
+      "target": "KB-M7040SU-3C34199711-005",
+      "decision": "keep_main_expanded_locator"
+    },
+    {
+      "prior_id": "KB-M7040SU-3C34199711-006",
+      "source_id": "SRC-KB-M7040SU-3C34199711",
+      "old_title": "发动机过热",
+      "old_locator": "发动机故障排查；PDF物理第89页；印刷第71页",
+      "used_by": "发动机过热",
+      "used_at": "PDF物理第89页，正文印刷第71页。另见PDF物理第77页，正文印刷第59页。另见PDF物理第69页，正文印刷第51页。另见PDF物理第70页，正文印刷第52页。另见PDF物理第73页，正文印刷第55页。另见PDF物理第84页，正文印刷第66页",
+      "changes": [
+        "locator"
+      ],
+      "target": "KB-M7040SU-3C34199711-006",
+      "decision": "keep_main_expanded_locator"
+    }
+  ],
+  "queue_summary": [
+    {
+      "file": "deere-30-35hp-a6-faults.jsonl",
+      "records": 26,
+      "same_id": 26,
+      "different_id": 0
+    },
+    {
+      "file": "deere-7m-cleaning-candidates.jsonl",
+      "records": 8,
+      "same_id": 8,
+      "different_id": 0
+    },
+    {
+      "file": "pending.jsonl",
+      "records": 1113,
+      "same_id": 48,
+      "different_id": 1065
+    },
+    {
+      "file": "scoped-manual-candidates.jsonl",
+      "records": 404,
+      "same_id": 226,
+      "different_id": 178
+    }
+  ],
+  "different_id_decisions": {
+    "source_review": 1106,
+    "source_alias": 14,
+    "held_configuration": 30,
+    "wiper_conflict": 1,
+    "restore": 9,
+    "scope_review": 81,
+    "covered": 2
+  }
+}

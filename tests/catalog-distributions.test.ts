@@ -133,16 +133,20 @@ test('charts render separate loading, failure and empty states with text alterna
   assert.match(render({ lang: 'en', failed: true }), /Could not load risk distribution/);
 });
 
-test('current archive has no reviewed risk or retest labels; frontend parser and distribution stay truthful', () => {
+test('KIOTI repairs carry ten reviewed high-risk labels; the remaining archive stays unreviewed', () => {
   const catalog = loadKnowledgeCatalog();
   assert.doesNotThrow(() => parseKnowledgeCatalog(catalog));
   const distribution = catalogDistributions(catalog);
   assert.equal(distribution.roles?.retest, 0);
   assert.ok(distribution.roles!.tagged > 0);
-  assert.equal(distribution.risk?.reviewed, 0);
+  assert.equal(distribution.risk?.reviewed, 10);
+  assert.equal(distribution.risk?.high, 10);
+  assert.equal(distribution.risk?.medium, 0);
   assert.equal(distribution.risk?.low, 0);
   assert.ok(distribution.risk!.unreviewed > 0);
+  assert.ok(distribution.risk!.unreviewed < catalog.totals.archivedEntries - 10);
   const html = render(distribution);
-  assert.match(html, /暂无已核对风险标注/);
-  assert.equal((html.match(/distribution-fill/g) ?? []).length, 4);
+  assert.match(html, /已核对 10 条风险标注/);
+  assert.doesNotMatch(html, /暂无已核对风险标注/);
+  assert.equal((html.match(/distribution-fill/g) ?? []).length, 5);
 });

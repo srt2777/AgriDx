@@ -1,0 +1,352 @@
+[
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-012",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-012",
+    "decision": "restore",
+    "title": "静液压传动油封漏油时检查壳体压力和回油",
+    "locator": "PDF物理第225页；印刷第5-24页；第5章静液压传动故障排查",
+    "old_section_sha256": "2231a134b01e74794a3844504af37894ecda9cd930c116fdef6d6c9ac17d2d9d",
+    "new_section_sha256": "dd7e4e54b892f9c76b6e206a708adc79f5f5d62b757144b979b51f650a670b94",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-015",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-015",
+    "decision": "restore",
+    "title": "后桥差速器小齿轮与半轴齿轮侧隙测量",
+    "locator": "PDF物理第244页；印刷第6-7页；第6章后桥诊断和调整",
+    "old_section_sha256": "911e33cd794dc2c2b8ae3cfbd02efa65a3a1b7c4960f0ea588080c4efe8b87f4",
+    "new_section_sha256": "3ebb4c90922dd8e312e5d8c64757a95a510d9f91ea660863d241d509d37e3077",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-016",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-016",
+    "decision": "restore",
+    "title": "后桥螺旋锥齿轮主从动齿侧隙测量",
+    "locator": "PDF物理第244页；印刷第6-7页；第6章后桥诊断和调整",
+    "old_section_sha256": "2c44700b36f36784681fc361e844dc43a8c526043a92cb436549e5db80391b49",
+    "new_section_sha256": "d4fae96a23427e11e995d84f228cc3a5587c2981bb4771cdf4e89ef5fcb7bdae",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-017",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-017",
+    "decision": "restore",
+    "title": "后桥螺旋锥齿轮齿面接触斑点检查",
+    "locator": "PDF物理第245页；印刷第6-8页；第6章后桥诊断和调整",
+    "old_section_sha256": "62a8bcea09fd7cbf70b39b5de7e11525eb8cdeff6ef0d4371ebf704142d48ee4",
+    "new_section_sha256": "1e52ae6076451979a4c35a0e5bdbaf3e2a2d3c93e03e60bda9b7658e7d5d1296",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-018",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-018",
+    "decision": "restore",
+    "title": "后桥螺旋锥齿轮接触斑点过深或靠齿顶的调整",
+    "locator": "PDF物理第246页；印刷第6-9页；第6章后桥诊断和调整",
+    "old_section_sha256": "8058941ce97a5678ac50b2aa0b5786ebed8cbd14e30fc2dd9aae9e55a6527c10",
+    "new_section_sha256": "0a4952e7540223ad28a6287220172f64ef45edd1f3829149c5e0f57f426651cb",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-033",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-033",
+    "decision": "restore",
+    "title": "选装双作用阀端无出油时核对装配和管路",
+    "locator": "PDF物理第351页；印刷第10-26页；第10章液压系统故障排查",
+    "old_section_sha256": "e51ff82e185f417db9b7824d0a6caa13e86c6ea08e2ffbee55797a5cac7c417c",
+    "new_section_sha256": "9408b2d4d6b677079d4b10aa38aaafd77bb52b3948ccf7728ab0aada02ac851e",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": [
+          "hydraulic-valve"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-034",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-034",
+    "decision": "restore",
+    "title": "选装双作用阀出油流量不足时的检查",
+    "locator": "PDF物理第351页；印刷第10-26页；第10章液压系统故障排查",
+    "old_section_sha256": "ac8d50affce1e254016fb28df835fb2943d2dc5988e263a4067320295f095d46",
+    "new_section_sha256": "7d322fa16e6c45de04f7ad0376db17489c9f7169f5a69a7e9b6f8a2b819d9e3c",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": [
+          "hydraulic-valve"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-035",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-035",
+    "decision": "restore",
+    "title": "仪表显示工时表断线故障时检查输入状态",
+    "locator": "PDF物理第421页；印刷第11-48页；第11章电气系统诊断 §4.2.16",
+    "old_section_sha256": "4630e887c56b4e954f7aace9d0691d248c47b475c5b103f4c3edd94b23834075",
+    "new_section_sha256": "c89d0b13ebfced2014a549a349699e7ee5b9ee2d1a01e1433f620d0f2b098b3a",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-036",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-036",
+    "decision": "restore",
+    "title": "远程通信单元无仪表报文时识别隐式故障",
+    "locator": "PDF物理第421页；印刷第11-48页；第11章电气系统诊断 §4.2.16",
+    "old_section_sha256": "92ca327e1b3d1fb8cdd413c9444801a1c342c2479ffe72c328e5419bd6336645",
+    "new_section_sha256": "aa2f148d91c51ec747caf94370ed5cc387c98618d72621a5ba816f7f883d36cd",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-043",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P479-043",
+    "decision": "collision_assign_new_id",
+    "title": "行驶巡航不能接合的控制电路检查",
+    "locator": "PDF物理第479页；印刷第11-106页；第11章电气系统诊断",
+    "old_section_sha256": "175b0baee5eeb5e71856422bcab968a5393083a5c58b79cd71d4a3fc4bcad48c",
+    "new_section_sha256": "0b4baf1a6ad9639c57837ca1307852dc3f1277289a40a08b0cfb5b01e6b6c960",
+    "retained_title": "曲轴梯形框架法兰螺栓与主轴承螺栓扭矩",
+    "retained_locator": "PDF物理第110页；印刷第3-69页；第3章 曲轴装配图 EL1W410A",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": [
+          "relay",
+          "fuse"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-044",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P479-044",
+    "decision": "collision_assign_new_id",
+    "title": "驾驶室空调不工作时区分供电与制冷回路",
+    "locator": "PDF物理第479页；印刷第11-106页；第11章电气系统诊断",
+    "old_section_sha256": "7d2162ad3a76e06614363f18609fb9a74891938601a6b0ab7acb2533e89cffca",
+    "new_section_sha256": "0561e52fa5fba2426389f3190abbb12c5b1504829f2439af7ba8eae84e71cb57",
+    "retained_title": "发动机飞轮固定螺栓扭矩",
+    "retained_locator": "PDF物理第111页；印刷第3-70页；第3章 飞轮装配",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": [
+          "air-conditioning-system"
+        ]
+      },
+      {
+        "component_id": "electrical",
+        "part_ids": [
+          "fuse",
+          "relay"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-045",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P78-045",
+    "decision": "collision_assign_new_id",
+    "title": "气缸压缩压力的测量条件和合格范围",
+    "locator": "PDF物理第78页；印刷第3-37页；6.3 气缸压缩压力测量",
+    "old_section_sha256": "b6423fc6459c8fc23fbcfd30fcf44983d26bd5575350cb61581ea1d5d1b70ecb",
+    "new_section_sha256": "e9ce553a29a0c8814b3ffbe4e484ca144f3c1c330c0817a5e60de2e19b05db9b",
+    "retained_title": "发动机连杆盖螺栓涂油后的扭矩",
+    "retained_locator": "PDF物理第112页；印刷第3-71页；第3章 活塞装入缸体后的连杆盖装配",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-046",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P78-046",
+    "decision": "collision_assign_new_id",
+    "title": "发电机与风扇带轮间的皮带张力测点",
+    "locator": "PDF物理第78页；印刷第3-37页；6.2 调整风扇皮带张力",
+    "old_section_sha256": "523d3f8161283d9cc63ddd770fb6cc3edbb8918d5394d755886bfa308a555a0f",
+    "new_section_sha256": "65e4eb5e727a9b54d540b59b24cbe3369791fc0687e971c48851e5ebf237bde5",
+    "retained_title": "曲轴弯曲检查的中间轴颈偏心度与限值",
+    "retained_locator": "PDF物理第113页；印刷第3-72页；第3章 7.21.1 曲轴偏心度",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": [
+          "fan-belt"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-047",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P79-047",
+    "decision": "collision_assign_new_id",
+    "title": "用一缸两个上止点检查三缸发动机气门间隙",
+    "locator": "PDF物理第79页；印刷第3-38页；6.4 气门间隙",
+    "old_section_sha256": "37c37227a717cf2e13d3cfb6acc254d623a303bf16c02eaf810cce5ed8228eda",
+    "new_section_sha256": "09ef44a9abaf9c22a05881f277c5af5c0e3ee57f2a8f2dab582b89db2501b1c5",
+    "retained_title": "曲轴主轴颈与第2主轴瓦的油隙",
+    "retained_locator": "PDF物理第113页；印刷第3-72页；第3章 7.21.2 主轴颈与第2轴瓦机油间隙",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": [
+          "engine-valve"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-048",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P106-048",
+    "decision": "collision_assign_new_id",
+    "title": "正时惰轮与曲轴及两组凸轮轴齿轮侧隙测量",
+    "locator": "PDF物理第106页；印刷第3-65页；7.16.2 正时齿轮侧隙",
+    "old_section_sha256": "59c1c0b7ed1bfbe264b3cda5f7b32d43e62f56daf9532f8b8ae15144d98de2fd",
+    "new_section_sha256": "03206e5ee50c9f9af8afc062e44879e0fa7d0de22c263444941a8e692033f313",
+    "retained_title": "曲柄销与连杆大头瓦的油隙及磨损限值",
+    "retained_locator": "PDF物理第114页；印刷第3-73页；第3章 7.21.3 曲柄销与连杆大头轴承机油间隙",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-049",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P229-049",
+    "decision": "collision_assign_new_id",
+    "title": "飞轮减振盘装配的方向和紧固参数",
+    "locator": "PDF物理第229页；印刷第5-28页；7.1 减振盘安装",
+    "old_section_sha256": "ab0bbb03023fce7b5608c5fdb3129cc84a7a44c2c87baeb96e05fa85526b9a6a",
+    "new_section_sha256": "a3a7fe967394bb4c8fc9fcb3492b32e61683e559c8f3fa5a7d41f8fe6307dd85",
+    "retained_title": "摇臂支座螺栓扭矩及摇臂轴槽方向",
+    "retained_locator": "PDF物理第114页；印刷第3-73页；第3章 7.22.1 摇臂支座装配",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-050",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P261-050",
+    "decision": "collision_assign_new_id",
+    "title": "制动踏板自由行程及制动拉杆锁紧扭矩",
+    "locator": "PDF物理第261页；印刷第7-4页；4.1 制动踏板自由行程",
+    "old_section_sha256": "3f5e18f6623af98f2e4a49348087a383119c04e40d4c336e14fbd6ec0d6d5142",
+    "new_section_sha256": "9cfe698804f6fdadf04490a98c5a060d236ce389d05cb9548447f843744b800e",
+    "retained_title": "摇臂与摇臂轴配合间隙及使用限值",
+    "retained_locator": "PDF物理第115页；印刷第3-74页；第3章 7.22.2 摇臂组件检查",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": [
+          "brake-pedal"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-051",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P262-051",
+    "decision": "collision_assign_new_id",
+    "title": "制动凸轮杠杆端部自由行程的检查",
+    "locator": "PDF物理第262页；印刷第7-5页；4.3 制动凸轮杠杆自由行程",
+    "old_section_sha256": "325901b13a2e59cdfce8594c5aa7061959b83027f19a7ef2bacb94c7adfef00a",
+    "new_section_sha256": "985cf1f141ceb54ccb87c3c1b90f4b2d4e9b84d0d101f5fb7544edfd4ab183af",
+    "retained_title": "进排气门拆装时气门杆油封是否复用",
+    "retained_locator": "PDF物理第116页；印刷第3-75页；第3章 7.22.3 进排气门拆装说明",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-052",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P262-052",
+    "decision": "collision_assign_new_id",
+    "title": "制动踏板回初始位置时制动开关的预压调整",
+    "locator": "PDF物理第262页；印刷第7-5页；4.2 制动开关调整",
+    "old_section_sha256": "fc5cf5e366959cf9e652fbd0f61720868031a1f3cf3f2a8dcc520d2276b9ebae",
+    "new_section_sha256": "699d2c3666c40873df5e9bdf72a633844f5b65d246a52c1fe4e57aae7763eb5c",
+    "retained_title": "气门弹簧自由高度与最短使用限值",
+    "retained_locator": "PDF物理第116页；印刷第3-75页；第3章 7.22.4 气门弹簧自由长度",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      },
+      {
+        "component_id": "brakes",
+        "part_ids": [
+          "brake-pedal"
+        ]
+      }
+    ]
+  },
+  {
+    "prior": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-053",
+    "entry_id": "KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-WSM-P353-053",
+    "decision": "collision_assign_new_id",
+    "title": "动力输出轴调制溢流阀压力检查",
+    "locator": "PDF物理第353页；印刷第10-28页；4.4 调制溢流阀",
+    "old_section_sha256": "22b13c20d038397e6e38f7324ee870daf8b2a20ca5abdf84a548b9d86043ff12",
+    "new_section_sha256": "797a87a48a51c3fbe91dc15804ef2e421f06827ad845bf5d782d6b0c88c271bc",
+    "retained_title": "气门弹簧压至规定长度时的弹力下限",
+    "retained_locator": "PDF物理第116页；印刷第3-75页；第3章 7.22.4 气门弹簧压缩试验",
+    "components": [
+      {
+        "component_id": "pto",
+        "part_ids": []
+      }
+    ]
+  }
+]

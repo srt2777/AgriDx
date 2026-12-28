@@ -107,6 +107,9 @@ export const batchReaders = Object.freeze([
 // live in private temporary directories. Keep the reports and graph cache
 // separate from retrieval and from the historical archive reader.
 export const catalogReaders = Object.freeze([
+  // Read the independent expected hierarchy before the first snapshot.
+  // Finish HTTP teardown before the read-only graph suites share it.
+  'knowledge-catalog.test.ts',
   // The full Graphify export reads only the immutable catalog snapshot.
   // Avoid retaining all model links alongside the loaded query index.
   'graphify-catalog.test.ts',

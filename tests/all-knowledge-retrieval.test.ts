@@ -1,3 +1,4 @@
+import { diagramReference } from '../server/diagnosis/reply';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { loadKnowledgeBase, retrieve, describeSource, deriveDiagnosticMetadata } from '../server/knowledge/retriever';
@@ -259,4 +260,52 @@ test('泵压、热盖和胎侧切口的口语问法优先安全停用，保留�
     assert.match(d.choices[0].message.content, match, content);
   }
   assert.equal(attempts, 0);
+});
+
+test('KIOTI GMW-0117 旧包 20 条按题意选择原页，保留现库同号异义项，排除其他型号', () => {
+  const prefix = 'KB-KIOTI-CS2530CH-CS2530CH-EU-GMW0117-';
+  const checks = [
+    ['012', '静液压传动油封漏油，壳体压力上限是多少？', '0.1 MPa', '225'],
+    ['015', '差速器小齿轮和半轴齿轮的侧隙是多少？', '0.15 至 0.30 mm', '244'],
+    ['016', '后桥螺旋锥齿轮的齿侧隙是多少？', '0.13 至 0.18 mm', '244'],
+    ['017', '后桥齿面接触面积要超过多少？', '35%', '245'],
+    ['018', '齿面接触过深时图里哪一号是齿圈侧垫片？', '2 号', '246'],
+    ['033', '选装双作用阀不出油，手册说先查哪些地方？', '阀芯元件', '351'],
+    ['034', '选装双作用阀出油少，手册列了哪些检查项？', '液压快换接头', '351'],
+    ['035', '工时表断线，手册对应哪个输入？', 'HRS_EN B14', '421'],
+    ['036', 'TMU 收不到仪表报文，来源地址是多少？', '来源地址为 14', '421'],
+    ['WSM-P479-043', '巡航接不上，巡航保险丝是多少安？', '15 A', '479'],
+    ['WSM-P479-044', '驾驶室空调不工作，哪些保险丝要核对？', '冷凝器 15 A', '479'],
+    ['WSM-P78-045', '暖机后气缸压缩压力的标准范围是多少？', '2.62 MPa', '78'],
+    ['WSM-P78-046', '风扇皮带用 BTG-2 测张力是多少？', '25 至 35 kgf', '78'],
+    ['WSM-P79-047', '这台三缸发动机气门间隙规格是多少？', '0.15 mm', '79'],
+    ['WSM-P106-048', '正时惰轮对曲轴齿轮的侧隙是多少？', '0.056 至 0.183 mm', '106'],
+    ['WSM-P229-049', '飞轮减振盘图里的 M6 螺栓扭矩是多少？', '10.79 至 11.28 N·m', '229'],
+    ['WSM-P261-050', '刹车踏板顶部量的自由行程是多少？', '25 至 30 mm', '261'],
+    ['WSM-P262-051', '制动凸轮杠杆端部的自由行程是多少？', '20 至 30 mm', '262'],
+    ['WSM-P262-052', '制动踏板回到初始位置时制动开关压入量是多少？', '2 至 4 mm', '262'],
+    ['WSM-P353-053', '动力输出轴调制阀 G 测试口的压力是多少？', '19 至 21 kgf/cm²', '353'],
+  ] as const;
+  const selected = checks.map(([suffix, , , page]) => {
+    const id = prefix + suffix;
+    const rows = ['CS2530CH', 'CS2530CH-EU'].map(model => retrieve(id, 6, { brand: 'KIOTI', model })[0]);
+    for (const row of rows) {
+      assert.equal(row?.entryId, id);
+      assert.equal(row.sourceId, 'SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117');
+      assert.equal(row.pages?.pdf, page);
+      assert.equal(referenceVerification(row.status), 'verified');
+      assert.equal(hasIndexedReference(row), true);
+    }
+    assert.deepEqual(retrieve(id, 6, { brand: 'KIOTI', model: 'CS2220H' }), []);
+    return rows[0];
+  });
+  for (const [suffix, question, expected] of checks) {
+    const result = diagramReference(question, selected, 'CS2530CH');
+    assert.equal(result?.chunk.entryId, prefix + suffix, question);
+    assert.ok(result?.text.includes(expected), question);
+  }
+  const before = retrieve(prefix + '043', 6, { brand: 'KIOTI', model: 'CS2530CH' })[0];
+  assert.equal(before.pages?.pdf, '110');
+  assert.match(before.text, /主轴承/);
+  assert.equal(diagramReference('巡航保险丝多少安，怎么短接？', selected, 'CS2530CH'), undefined);
 });
