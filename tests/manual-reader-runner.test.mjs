@@ -51,7 +51,10 @@ test('前置预览和重载测试仍各自隔离，入口逐一映射，不漏�
   assert.equal(new Set(scheduled).size, workers.length);
   assert.equal(scheduled.length, workers.length);
   const changed = scheduled.filter((file, i) => file !== workers[i]);
-  assert.equal(changed.length, 6);
+  assert.deepEqual(changed.map(file => path.basename(file)).sort(), [
+    'test-browser-preview.mjs', 'test-manual-snapshot.mjs', 'test-manual-tiers.mjs',
+    'test-manual-view.mjs', 'test-version-snapshot.mjs',
+  ]);
   for (const [index, file] of scheduled.entries()) {
     if (file === workers[index]) continue;
     assert.equal(path.dirname(file), path.join(rootDir, 'scripts'));
@@ -89,13 +92,15 @@ test('内存受限的 Linux 执行机分开验证浏览器和其他大目录，�
   const passes = verificationPasses(workers, runner);
   assert.equal(passes.length, 2);
   assert.deepEqual(passes.flatMap(pass => [...pass.files, ...(pass.fixtures ?? [])]).sort(), [...workers].sort());
+  assert.equal(catalogReaders[0], 'knowledge-catalog.test.ts');
+  assert.ok(!workers.includes(path.join(tests, catalogReaders[0])));
   const light = passes[0].fixtures.map(file => path.basename(file));
   for (const name of ['tencent-deploy.test.ts', 'test-pure-readers.mjs', 'dep-security-body-parser.test.ts']) {
     assert.ok(light.includes(name), name);
   }
   for (const name of ['test-manual-readers.mjs', 'test-catalog-readers.mjs', 'test-session-readers.mjs',
     'test-version-snapshot.mjs', 'test-manual-tiers.mjs', 'build-identity.test.ts',
-    'test-model-catalog.mjs', 'knowledge-hybrid-retrieval.test.ts', 'test-manual-view.mjs',
+    'knowledge-hybrid-retrieval.test.ts', 'test-manual-view.mjs',
     'literature-agent.test.ts']) {
     assert.ok(passes[1].files.some(file => path.basename(file) === name), name);
     assert.ok(!light.includes(name), name);
