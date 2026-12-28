@@ -22,13 +22,19 @@ type Tree = { bytes: Buffer; head?: { prefix: string; hash: Hash; size: number }
 /** Express represents a HEAD as the size and validator for exactly the GET
  * bytes. Keep one SHA-1 prefix state per immutable brand tree. Selections and
  * even changes to fields before the tree must still affect the result. */
-function representation(tree: Tree, prefix: string, tail: string, isWeak: boolean) {
+function representation(tree: Tree, prefix: string, tail: Iterable<string | Buffer>, isWeak: boolean) {
   if (tree.head?.prefix !== prefix) {
     tree.head = { prefix, hash: createHash('sha1').update(prefix).update(tree.bytes),
       size: Buffer.byteLength(prefix) + tree.bytes.length };
   }
-  const size = tree.head.size + Buffer.byteLength(tail);
-  const digest = tree.head.hash.copy().update(tail).digest('base64').slice(0, 27);
+  let size = tree.head.size;
+  const state = tree.head.hash.copy();
+  for (const chunk of tail) {
+    const bytes = typeof chunk === 'string' ? Buffer.from(chunk) : chunk;
+    size += bytes.byteLength;
+    state.update(bytes);
+  }
+  const digest = state.digest('base64').slice(0, 27);
   return { size, tag: (isWeak ? 'W/' : '') + '"' + size.toString(16) + '-' + digest + '"' };
 }
 
@@ -157,13 +163,16 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], get
         encodedBrandTrees.set(catalog.brands, tree);
       }
       const parts = catalogJsonParts(catalog, tree.bytes);
-      const [prefix, , tail] = parts;
       const generator = req.app.get('etag fn');
       res.type('application/json; charset=utf-8');
       if (req.method === 'HEAD' && res.statusCode === 200 && !res.get('ETag') &&
-          (generator === strong || generator === weak) && parts.length === 3 &&
-          typeof prefix === 'string' && typeof tail === 'string') {
-        const { size, tag } = representation(tree, prefix, tail, generator === weak);
+          (generator === strong || generator === weak)) {
+        const prefix = parts.next().value;
+        if (typeof prefix !== 'string' || parts.next().value !== tree.bytes) {
+          res.json(catalog);
+          return;
+        }
+        const { size, tag } = representation(tree, prefix, parts, generator === weak);
         res.set('ETag', tag);
         if (req.fresh) {
           res.status(304).removeHeader('Content-Type');
@@ -175,7 +184,7 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], get
         res.end();
         return;
       }
-      res.send(Buffer.concat(parts.map(part => typeof part === 'string' ? Buffer.from(part) : part)));
+      res.send(Buffer.concat(Array.from(parts, part => typeof part === 'string' ? Buffer.from(part) : part)));
     } catch (error) {
       if (error instanceof RangeError) {
         res.status(404).json({ error: error.message, code: 'knowledge_not_found' });
