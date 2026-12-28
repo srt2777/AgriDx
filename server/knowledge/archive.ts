@@ -706,7 +706,7 @@ interface VerifiedDocument {
 }
 // The logical order lives in chunks. Check each full shard and every
 // card and source dependency before reusing a range of frozen records.
-interface ArchiveRange { digest: string; start: number; end: number }
+interface ArchiveRange { digest: string; start: number; end: number; files: Set<string> }
 interface SnapshotArchive extends ReturnType<typeof validateArchive> {
   indexDigests: { 'sources.json': string; 'entries.jsonl': string };
   rolesDigest: string;
@@ -766,7 +766,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
       for (const part of inputs.parts) {
         const digest = hashKnowledgeSnapshotInput(part);
         const range = priorRanges.get(digest);
-        ranges.push({ digest, start: 0, end: 0 });
+        ranges.push({ digest, start: 0, end: 0, files: new Set() });
         matches.push(range);
         if (range) {
           for (let i = range.start; i < range.end; i++) {
@@ -801,7 +801,11 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
     }
   }
   if (!ranges.length) for (const part of inputs.parts) {
-    ranges.push({ digest: hashKnowledgeSnapshotInput(part), start: 0, end: 0 });
+    const digest = hashKnowledgeSnapshotInput(part);
+    // Equal concatenated bytes do not imply equal shard boundaries.
+    const samePart = prior?.ranges[ranges.length];
+    matches.push(samePart?.digest === digest ? samePart : undefined);
+    ranges.push({ digest, start: 0, end: 0, files: new Set() });
   }
   const data = validateArchive(inputs, (file, id) => {
     const body = bodies.get(file) ?? read(file, id);
@@ -975,12 +979,13 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   // Most adjacent cells come from the same page. Never cache a mutable caller's result.
   const pageCache = new Map<string, ReturnType<typeof parsePages>>();
   const pagesOf = (locator: string) => {
-    if (!snapshot) return parsePages(locator);
-    if (pageCache.has(locator)) return pageCache.get(locator);
-    const parsed = parsePages(locator);
-    if (pageCache.size >= 8192) pageCache.clear();
-    pageCache.set(locator, parsed && Object.freeze(parsed));
-    return parsed;
+    if (!pageCache.has(locator)) {
+      const parsed = parsePages(locator);
+      if (pageCache.size >= 8192) pageCache.clear();
+      pageCache.set(locator, parsed && Object.freeze(parsed));
+    }
+    const parsed = pageCache.get(locator);
+    return snapshot || !parsed ? parsed : { ...parsed };
   };
   let partIndex = -1;
   const paths = new Map<string, string>();
@@ -998,6 +1003,23 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     const range = snapshot?.ranges[partIndex];
     if (range) range.start = chunks.length;
     const match = snapshot?.matches[partIndex];
+    // A body-only edit normally affects a small minority of shards. The
+    // digest fixes row order, and retained document identity attests to
+    // every byte, source dependency, sidecar and path check above.
+    const priorArchive = snapshot?.prior;
+    if (match && range && snapshot && priorArchive &&
+        [...match.files].every(file => snapshot.documents.has(file) &&
+          snapshot.documents.get(file) === priorArchive.documents.get(file))) {
+      for (let i = match.start; i < match.end; i++) {
+        const row = priorArchive.chunks[i];
+        if (ids.has(row.entryId!)) throw new Error('知识条目编号重复：' + row.entryId);
+        ids.add(row.entryId!);
+        chunks.push(row);
+      }
+      range.files = match.files;
+      range.end = chunks.length;
+      continue;
+    }
     let offset = snapshot?.sameIndex ? chunks.length : match?.start;
     for (const raw of offset !== undefined && typeof part !== 'string'
       ? unchangedIndexLines(part) : part.toString().split(/\r?\n/)) {
@@ -1005,6 +1027,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       const prior = offset === undefined ? undefined : snapshot?.prior?.chunks[offset++];
       if (prior && snapshot?.prior) {
         const file = resolveCard(prior.source);
+        range?.files.add(file);
         if (snapshot.documents.has(file) && snapshot.documents.get(file) === snapshot.prior.documents.get(file)) {
           if (ids.has(prior.entryId!)) throw new Error('知识条目编号重复：' + prior.entryId);
           ids.add(prior.entryId!);
@@ -1037,6 +1060,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       validateEvidenceScope(entry, source, entry.entry_id);
       if (isRimTreadEntry(entry.entry_id)) rimPages(entry, source, entry.entry_id);
       const file = resolveCard(entry.knowledge_path);
+      range?.files.add(file);
       let document = documents.get(file);
       if (!document) {
         const sections = parseArchiveSections(read(file, entry.entry_id).toString());

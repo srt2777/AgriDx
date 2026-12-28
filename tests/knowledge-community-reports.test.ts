@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { sha256Hex } from '../shared/sha256';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
-import { evidenceEditions, type KnowledgeChunk } from '../server/knowledge/types';
+import type { KnowledgeChunk } from '../server/knowledge/types';
 import {
   buildCommunityReports,
   checkCommunityReportSet,
@@ -50,7 +50,7 @@ function checkSources(set: CommunityReportSet, chunks: Map<string, KnowledgeChun
         sources++;
         const fact = chunks.get(source.entry_id);
         assert.ok(fact, `unknown entry_id ${source.entry_id} in ${report.id}`);
-        const chunk = evidenceEditions(fact).find(view => view.sourceId === source.source_id);
+        const chunk = fact.sourceId === source.source_id ? fact : fact.editionEvidence?.find(view => view.sourceId === source.source_id);
         assert.ok(chunk, `unknown manual ${source.entry_id}/${source.source_id} in ${report.id}`);
         assert.equal(source.source_id, chunk.sourceId, `source_id mismatch for ${source.entry_id}`);
         assert.deepEqual(source.pages, chunk.pages ?? null, `pages mismatch for ${source.entry_id}`);
@@ -138,7 +138,7 @@ test('report counts are consistent with the cited entries', () => {
     for (const sentence of report.sentences.filter((sentence) => sentence.kind === 'role')) {
       for (const source of sentence.sources) {
         const fact = chunks.get(source.entry_id)!;
-        const chunk = evidenceEditions(fact).find(view => view.sourceId === source.source_id);
+        const chunk = fact.sourceId === source.source_id ? fact : fact.editionEvidence?.find(view => view.sourceId === source.source_id);
         assert.ok(chunk?.roles?.length, `role sentence cites untagged manual ${source.entry_id}/${source.source_id}`);
       }
     }

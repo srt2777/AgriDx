@@ -11,7 +11,7 @@ import {
   type CommunityReportSet,
   type CommunityReportSource,
 } from '../../shared/knowledge-community-reports';
-import { evidenceEditions, type KnowledgeChunk } from './types';
+import type { KnowledgeChunk } from './types';
 import { componentsForEvidence, distinctFactCount } from './common';
 import { loadKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 
@@ -118,10 +118,13 @@ export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityRep
   for (const chunk of entries) {
     if (!chunk.brand || !chunk.sourceId) continue;
     if (chunk.brand === COMMUNITY_REPORT_EXCLUDED_BRAND) continue;
-    for (const view of evidenceEditions(chunk)) {
+    // Internal grouping only. sourceFor projects the four citation
+    // fields; no edition list or internal object is sent to the reader.
+    for (const view of chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk]) {
+      const components = componentsForEvidence(snapshot.retrievalOrganization, view);
       const models = view.models ?? snapshot.entryModels.get(chunk.entryId!) ?? [];
       for (const model of models) {
-        for (const component of componentsForEvidence(snapshot.retrievalOrganization, view)) {
+        for (const component of components) {
           const key = JSON.stringify([chunk.brand, model, component]);
           const list = grouped.get(key) ?? [];
           list.push(view);
