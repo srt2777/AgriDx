@@ -213,7 +213,7 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
   // The hierarchy contains no card content. Keep one immutable parse
   // across card-only updates, but validate all links against the new rows.
   const { hierarchyInput, hierarchy, hierarchyDigest } = navigation;
-  const commonData: unknown = JSON.parse(commonText);
+  const commonData: unknown = freezeData(JSON.parse(commonText));
   const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
   // buildKnowledgeCatalog already validates both structures. Reuse that generation,
   // without additional disk reads or an independent hierarchy/alias registry.

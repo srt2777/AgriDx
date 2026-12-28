@@ -265,6 +265,23 @@ test('unified library HTTP serves both original learning batches and archive evi
   }
 });
 
+test('按机型复用未关联的通用框架时不复用条目、症状或整库状态', () => {
+  const filters = { brand: '东方红', model: 'LF804S', emissionStage: '国四' as const };
+  const one = getKnowledgeCatalog(filters);
+  const two = getKnowledgeCatalog(filters);
+  assert.equal(one.common?.linkedEntries, 0);
+  assert.ok(Object.isFrozen(one.common) && Object.isFrozen(one.common!.cells));
+  assert.equal(one.common, two.common);
+  assert.notEqual(one.selected, two.selected);
+  const scoped = getKnowledgeCatalog({ ...filters, symptom: 'starter-stopped' });
+  assert.equal(scoped.common?.selectedSymptom, 'starter-stopped');
+  assert.notEqual(scoped.common, one.common);
+  const full = getKnowledgeCatalog({ brand: filters.brand, model: filters.model });
+  assert.ok(full.common!.linkedEntries > 0);
+  assert.notEqual(full.common, one.common);
+  assert.equal(getKnowledgeCatalog().common!.scope, 'archive');
+});
+
 test('通用表现HTTP入口不返回维修正文，完整型号查询与未知配置保留原范围', async () => {
   const generic = await requestCatalog('symptom=starter-stopped');
   assert.equal(generic.status, 200);

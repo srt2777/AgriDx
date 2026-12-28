@@ -3,7 +3,7 @@ import { cabRimBook } from './cab-rims';
 import { clusterBook } from './rim-cluster';
 import { hasIndexedReference, referenceVerification } from './evidence';
 import { customBuildMentioned, matchingCompactEngine } from './compact-pump';
-import { sriModelEngines } from './sri-engines';
+import { indexedTableEngines, sriModelEngines } from './sri-engines';
 import { MANUAL_TOPIC } from './manual-topic';
 import { manualRevisionToken } from './manual-issue';
 import { j5SpecificationOptions } from './j5-specifications';
@@ -324,6 +324,7 @@ const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+
 /** Compute the complete identity vocabulary once, independent of which body
  * parts a preview query requests. Order matters for equal-length model names. */
 export function collectIndexedModels(chunks: KnowledgeChunk[]) {
+  const tableEngines = indexedTableEngines();
   // Only registered manual numbers are references; dotted model suffixes remain identities.
   // Preserve first occurrence order while parsing each edition only once.
   // Preserve first-seen order without allocating several complete
@@ -340,7 +341,7 @@ export function collectIndexedModels(chunks: KnowledgeChunk[]) {
     if (chunk.sourceId) ids.add(chunk.sourceId);
     if (chunk.engineModel) engines.add(chunk.engineModel.toUpperCase());
     else {
-      const byModel = sriModelEngines(chunk);
+      const byModel = tableEngines(chunk);
       if (byModel) for (const names of Object.values(byModel)) for (const name of names) engines.add(name);
     }
     for (const model of declaredModels(chunk)) models.add(model);
