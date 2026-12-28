@@ -175,3 +175,13 @@ export const calculationReaders = Object.freeze([
   'workbench-data.test.ts',
   'world-navigation.test.ts',
 ]);
+
+// Ordered in their own process. A failed AGROVOC reload restores its
+// fixture before retrieval rechecks invalidation. Only then do the HTTP
+// tests start their independent servers. The temporary store closes last.
+export const sessionReaders = Object.freeze([
+  'knowledge-agrovoc-20261029.test.ts',
+  'retrieval-metadata.test.ts',
+  'chat-api.test.ts',
+  'memory-api.test.ts',
+]);

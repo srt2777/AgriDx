@@ -2,11 +2,11 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
-import { batchReaders, calculationReaders, catalogReaders, manualReaders } from '../scripts/lib/manual-readers.mjs';
+import { batchReaders, calculationReaders, catalogReaders, manualReaders, sessionReaders } from '../scripts/lib/manual-readers.mjs';
 import { rootDir } from '../scripts/lib/process.mjs';
 import { verificationPasses, scheduleWorkers, testHeapOptions, testParallelism, testWorkers } from '../scripts/run-tests.mjs';
 
-const readerFiles = [...manualReaders, ...batchReaders, ...catalogReaders, ...calculationReaders].map((name) => path.join(rootDir, 'tests', name));
+const readerFiles = [...manualReaders, ...batchReaders, ...catalogReaders, ...calculationReaders, ...sessionReaders].map((name) => path.join(rootDir, 'tests', name));
 
 test('只读手册测试分组覆盖原清单一次，其他文件和新增文件默认单独运行', () => {
   const files = readdirSync(path.join(rootDir, 'tests'))
@@ -19,9 +19,12 @@ test('只读手册测试分组覆盖原清单一次，其他文件和新增文�
   assert.equal(workers[1], path.join(rootDir, 'scripts/test-batch-readers.mjs'));
   assert.equal(workers[2], path.join(rootDir, 'scripts/test-catalog-readers.mjs'));
   assert.equal(workers[3], path.join(rootDir, 'scripts/test-pure-readers.mjs'));
+  assert.equal(workers[4], path.join(rootDir, 'scripts/test-session-readers.mjs'));
+  assert.deepEqual(sessionReaders, ['knowledge-agrovoc-20261029.test.ts', 'retrieval-metadata.test.ts',
+    'chat-api.test.ts', 'memory-api.test.ts']);
   assert.equal(workers.at(-1), added);
   assert.equal(new Set(readerFiles).size, readerFiles.length);
-  assert.deepEqual([...readerFiles, ...workers.slice(4)].sort(), [...complete].sort());
+  assert.deepEqual([...readerFiles, ...workers.slice(5)].sort(), [...complete].sort());
   assert.deepEqual(testWorkers(complete, true), complete);
 });
 
@@ -37,7 +40,7 @@ test('重新加载、冷启动和修改全局配置的测试保留进程隔离',
     'knowledge-library.test.ts', 'dep-security-body-parser.test.ts', 'dev-preview.test.ts', 'literature-agent.test.ts',
   ].map(name => path.join(rootDir, 'tests', name));
   const workers = testWorkers([...readerFiles, ...isolated]);
-  assert.deepEqual(workers.slice(4), isolated);
+  assert.deepEqual(workers.slice(5), isolated);
 });
 
 test('前置预览和重载测试仍各自隔离，入口逐一映射，不漏跑或重复任何文件', () => {
@@ -48,7 +51,7 @@ test('前置预览和重载测试仍各自隔离，入口逐一映射，不漏�
   assert.equal(new Set(scheduled).size, workers.length);
   assert.equal(scheduled.length, workers.length);
   const changed = scheduled.filter((file, i) => file !== workers[i]);
-  assert.equal(changed.length, 3);
+  assert.equal(changed.length, 6);
   for (const [index, file] of scheduled.entries()) {
     if (file === workers[index]) continue;
     assert.equal(path.dirname(file), path.join(rootDir, 'scripts'));
@@ -86,8 +89,17 @@ test('内存受限的 Linux 执行机分开验证浏览器和其他大目录，�
   const passes = verificationPasses(workers, runner);
   assert.equal(passes.length, 2);
   assert.deepEqual(passes.flatMap(pass => [...pass.files, ...(pass.fixtures ?? [])]).sort(), [...workers].sort());
-  assert.deepEqual(passes[0].fixtures.map(file => path.basename(file)).sort(),
-    ['tencent-deploy.test.ts', 'test-pure-readers.mjs']);
+  const light = passes[0].fixtures.map(file => path.basename(file));
+  for (const name of ['tencent-deploy.test.ts', 'test-pure-readers.mjs', 'dep-security-body-parser.test.ts']) {
+    assert.ok(light.includes(name), name);
+  }
+  for (const name of ['test-manual-readers.mjs', 'test-catalog-readers.mjs', 'test-session-readers.mjs',
+    'test-version-snapshot.mjs', 'test-manual-tiers.mjs', 'build-identity.test.ts',
+    'test-model-catalog.mjs', 'knowledge-hybrid-retrieval.test.ts', 'test-manual-view.mjs',
+    'literature-agent.test.ts']) {
+    assert.ok(passes[1].files.some(file => path.basename(file) === name), name);
+    assert.ok(!light.includes(name), name);
+  }
   assert.equal(passes[1].fixtures, undefined);
   assert.deepEqual(passes[0].files.map(file => path.basename(file)).sort(),
     ['test-batch-readers.mjs', 'test-browser-preview.mjs', 'test-manual-snapshot.mjs']);
