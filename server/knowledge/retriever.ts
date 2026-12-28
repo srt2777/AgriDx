@@ -89,7 +89,11 @@ let scoringPasses = 0;
 const retrievalCache = new Map<string, { expiresAt: number; chunks: KnowledgeChunk[] }>();
 const manualAvailabilityCache = new Map<string, { available: boolean | undefined }>();
 /** 检索选项：vectorRecall 缺省开启；关掉只用于加向量前后的对照验收。 */
-export interface RetrieveOptions { vectorRecall?: boolean; }
+export interface RetrieveOptions {
+  vectorRecall?: boolean;
+  /** Local, request-specific edition reader. Used only to order eligible hits. */
+  preferManualField?: (row: KnowledgeChunk) => boolean;
+}
 /** 向量索引按快照 generation 缓存；快照切换时重建，不跨代复用。 */
 let vectorIndex: VectorIndex | undefined;
 let vectorIndexGeneration = -1;
@@ -1071,7 +1075,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // retain question text or weaken the digest used by the server's shared cache.
   // The vector-recall flag participates: on/off 对照不得共用缓存。
   const vectorEnabled = options.vectorRecall !== false;
-  const cacheKey = typeof crypto.createHash === 'function' ? crypto.createHash('sha256').update(JSON.stringify({ query, limit, generation,
+  // A predicate is local to the resolved conversation. It cannot share
+  // the cache for a plain query with the same visible words.
+  const cacheKey = !options.preferManualField && typeof crypto.createHash === 'function' ? crypto.createHash('sha256').update(JSON.stringify({ query, limit, generation,
     machineType: context.machineType ?? '', brand: context.brand ?? '', model: context.model ?? '',
     engineModel: context.engineModel ?? '', faultCodes: context.faultCodes ?? [],
     permission: 'public-knowledge', vectorRecall: vectorEnabled,
@@ -1448,6 +1454,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // 主路的主题覆盖判定与 primary 选择，不挤掉无编号通用片段。
   const learning = scored.filter(chunk => chunk.entryType === '通识学习' && chunk.relevance!.score > 0).sort(byScore);
   const archived = scored.filter(chunk => chunk.entryId && chunk.entryType !== '通识学习' && chunk.relevance!.score > 0).sort(byScore);
+  const preferredField = options.preferManualField;
+  if (preferredField && archived.length > 1) {
+    const preferred = new Set(archived.filter(row => row.applicability === 'matched' &&
+      hasIndexedReference(row) && referenceVerification(row.status) === 'verified' && preferredField(row)));
+    if (preferred.size) archived.sort((a, b) => Number(preferred.has(b)) - Number(preferred.has(a)));
+  }
   const vectorArchived = scored.filter(chunk => chunk.retrieval?.recall === 'vector' && chunk.entryId && chunk.entryType !== '通识学习');
   const vectorLearning = scored.filter(chunk => chunk.retrieval?.recall === 'vector' && chunk.entryType === '通识学习');
   const archivedAll = [...archived, ...vectorArchived];
