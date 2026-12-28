@@ -29,7 +29,7 @@ import { sriModelEngines } from './sri-engines';
 import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
 import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
-import { fenderIndexKeys } from './fender-chart';
+import { fenderBook, fenderColumn, fenderIndexKeys, pairedFenderText } from './fender-chart';
 import { rimTreadIndexKey, rimTreadLocator, rimTreadSubjects } from './rim-tread';
 import { rearTreadLookup } from './rear-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
@@ -1079,6 +1079,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // A tyre suffix such as -I3 or -R4 can be mistaken for a model by
   // identity stripping. Use the original query for this bounded grammar.
   const rimTread = rimTreadSubjects(query, scope.models.length === 1 ? scope.models[0] : undefined);
+  const fenderField = rimTread.size ? fenderColumn(query) : undefined;
+  const fenderPositions: KnowledgeChunk[] = [];
   const treadSubjects = rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
   // Read the unstripped question. B1 in a gear context would otherwise
   // have been removed as a possible second tractor model.
@@ -1260,6 +1262,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
           applicabilityFor(indexed) !== 'matched' || !indexed.requiredSubjects ||
           (!standaloneById && !indexed.requiredSubjects.every(group =>
             group.some(term => rimTread.has(term.toLowerCase())))))) continue;
+    // Only these fourteen publications split the two columns. Both pass
+    // the same complete chart and edition filters before a paired readout.
+    if (exactRimCell && c.entryId?.includes('-RIM-FND-') && fenderBook.test(c.requiredManualNumber ?? '')) {
+      const positionColumn = c.entryId.endsWith('-POS');
+      if (positionColumn && fenderField === 'both') fenderPositions.push(c);
+      if (positionColumn !== (fenderField === 'position')) continue;
+    }
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
         (!exactRimCell || !scope.brand || scope.nonEnglishManual || scope.manualIssues?.length !== 1 ||
@@ -1470,7 +1479,18 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     result = result.flatMap(chunk => {
       const locator = rimTreadLocator(chunk.locator, scope.models[0]);
       if (!locator || !chunk.locator) return [];
-      return [{ ...chunk, locator, pages: parsePages(locator), text: chunk.text.replace(chunk.locator, locator) }];
+      let text = chunk.text;
+      if (fenderField === 'both' && chunk.entryId?.includes('-RIM-FND-') && fenderBook.test(chunk.requiredManualNumber ?? '')) {
+        const matches = fenderPositions.filter(row => row.entryId === chunk.entryId + '-POS' &&
+          row.sourceId === chunk.sourceId && row.locator === chunk.locator && row.scopeBoundary === chunk.scopeBoundary &&
+          row.requiredManualNumber === chunk.requiredManualNumber && row.requiredManualIssue === chunk.requiredManualIssue &&
+          row.requiredMarket === chunk.requiredMarket && JSON.stringify(row.models) === JSON.stringify(chunk.models) &&
+          referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+        const combined = matches.length === 1 && pairedFenderText(text, matches[0].text);
+        if (!combined) return [];
+        text = combined + '\n- 同行位置编号：' + matches[0].entryId;
+      }
+      return [{ ...chunk, locator, pages: parsePages(locator), text: text.replace(chunk.locator, locator) }];
     });
   }
   if (cacheKey) retrievalCache.set(cacheKey, { expiresAt: now + CACHE_TTL_MS, chunks: result.map(cloneChunk) });

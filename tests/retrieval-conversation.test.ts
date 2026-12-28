@@ -1512,3 +1512,41 @@ test('755 前桥限位与位置分栏，固定和摆动式按本册、胎号、S
     assert.ok(!retrieve(miss, 3, {}, { vectorRecall: false }).some(isFenderCell), miss);
   }
 });
+
+test('六系同一行可分别查限位、位置，也能合并引用且不跨册', async () => {
+  const machine = { brand: '约翰迪尔', model: '6110R', machineType: '拖拉机' };
+  const both = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 10.5/80-18-R4，SRI 425，前轮距 176 厘米（69.2 英寸），转向限位和挡泥板位置表列多少？';
+  const plate = both.replace('转向限位和', '');
+  const stop = both.replace('和挡泥板位置', '');
+  const id = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001';
+  const options = { vectorRecall: false };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [query, key, length, position] of [
+    [plate, id + '-POS', false, true], [plate.replace('（69.2 英寸）', ''), id + '-POS', false, true],
+    [stop, id, true, false], [both, id, true, true],
+  ] as const) {
+    const result = retrieve(query, 3, machine, options);
+    assert.equal(result.length, 1, query);
+    const row = result[0];
+    assert.equal(row.entryId, key);
+    assert.equal(row.sourceId, 'SRC-JD-OMAL225902-L1-EU');
+    assert.match(row.locator!, /物理第428/);
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const answer = await diagnose({ history: [user(query)], diagnosisMode });
+      assert.equal(answer.knowledgeSources[0]?.entryId, key, query);
+      for (const text of [row.text, answer.diagnosticReply?.understanding ?? '']) {
+        assert.equal(text.includes('30 mm') && text.includes('45 mm'), length, text);
+        assert.equal(text.includes('D-2-OUT、B6-D3、TIRE、DOWN、IN'), position, text);
+      }
+    }
+  }
+  const alternate = retrieve(both.replace('OMAL225902 L1', 'OMAL225932 L4'), 1, machine, options)[0];
+  assert.equal(alternate?.sourceId, 'SRC-JD-OMAL225932-L4-NA');
+  assert.match(alternate.locator!, /物理第419/);
+  assert.ok(alternate.text.includes('D-2-OUT') && alternate.text.includes('30 mm'));
+  for (const miss of [plate.replace('69.2', '69.3'), both.replace('L1', 'L2'), both + '，转向失控']) {
+    assert.ok(!retrieve(miss, 3, machine, options).some(row => row.entryId?.startsWith(id)), miss);
+  }
+});
