@@ -83,6 +83,7 @@ export function selectCatalogScope<Row extends CatalogScopeRow>(
   catalog: KnowledgeCatalog, definition: CommonFrameworkDefinition, requested: CatalogFilters,
   rows: (brand?: string, model?: string) => readonly Row[],
   linked: (row: Row, component: string, part?: string) => boolean,
+  projectCommon: typeof buildCommonFramework = buildCommonFramework,
 ): { result: KnowledgeCatalog; selectedRows: Row[] } {
   const filters: CatalogFilters = requested.brand ? { ...requested, brand: canonicalCatalogBrand(requested.brand) } : requested;
   // An explicit condition requires matching metadata; unknown conditions stay a collection gap.
@@ -95,7 +96,7 @@ export function selectCatalogScope<Row extends CatalogScopeRow>(
     const scoped = filters.symptom || filters.brand || filters.configuration || filters.driveConfiguration || filters.emissionStage;
     const result = scoped ? {
       ...catalog,
-      common: buildCommonFramework(definition, rows().filter(x => (!filters.brand || x.brand === filters.brand) && applicable(x)),
+      common: projectCommon(definition, rows().filter(x => (!filters.brand || x.brand === filters.brand) && applicable(x)),
         'archive', filters.symptom),
     } : catalog;
     return { result, selectedRows: [] };
@@ -110,7 +111,7 @@ export function selectCatalogScope<Row extends CatalogScopeRow>(
   }
   const selectedChunks = rows(brand.name, model.name).filter((chunk) => applicable(chunk) && (!filters.component ||
       linked(chunk, filters.component, filters.part)));
-  const symptomChunks = selectedChunks.filter(chunk => !symptomIds || symptomIds.has(chunk.entryId!));
+  const symptomChunks = symptomIds ? selectedChunks.filter(chunk => symptomIds.has(chunk.entryId!)) : selectedChunks;
   const missing = model.components.filter((item) => !['documents', 'machine'].includes(item.id) && item.faultCount === 0);
   const gaps = [
     ...missing.map((item) => `${item.name}：当前没有归档的维护/故障类别条目，待补匹配资料。`),
@@ -125,7 +126,7 @@ export function selectCatalogScope<Row extends CatalogScopeRow>(
   ];
   const result = {
     ...catalog,
-    common: buildCommonFramework(definition, selectedChunks, 'model', filters.symptom),
+    common: projectCommon(definition, selectedChunks, 'model', filters.symptom),
     selected: {
       brand: brand.name, model: model.name, component: filters.component, part: filters.part,
       entries: [], gaps,

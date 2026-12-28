@@ -130,3 +130,29 @@ export function sriEngineDescription(engines?: readonly string[]) {
   return engines.map(name => (name.startsWith('6068') ? '6 缸 ' : '4 缸 ') + name +
     (needsNoAftertreatment(name) ? '，仅限无尾气净化系统' : '')).join(' 或 ');
 }
+
+// Thousands of rows can repeat one verified model/engine matrix. A build
+// owns its own short-lived cache. Reuse a matrix only with the same frozen
+// model list, manual, table family and exact scope statement. Retain just
+// the last statement for each model list and manual. No row text, lookup
+// result or mutable caller's model list is kept here.
+export function indexedTableEngines(): typeof sriModelEngines {
+  type Matrix = { scope?: string; table: string; rim: boolean; engines: ReturnType<typeof sriModelEngines> };
+  const recent = new WeakMap<NonNullable<SpeedScope['models']>, Map<string, Matrix>>();
+  return view => {
+    if (view.engineModel || !view.entryId) return;
+    const id = view.entryId;
+    const table = /-(RIM|SRI)-P\d+-\d+$/.exec(id)?.[1];
+    if (!table) return;
+    const models = view.models, book = view.requiredManualNumber;
+    if (!models?.length || !book || !Object.isFrozen(models)) return sriModelEngines(view);
+    const rim = id.includes('-RIM-P');
+    let books = recent.get(models);
+    if (!books) { books = new Map(); recent.set(models, books); }
+    const prior = books.get(book);
+    if (prior && prior.table === table && prior.rim === rim && prior.scope === view.scopeBoundary) return prior.engines;
+    const engines = sriModelEngines(view);
+    books.set(book, { scope: view.scopeBoundary, table, rim, engines });
+    return engines;
+  };
+}
