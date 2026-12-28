@@ -1,4 +1,4 @@
-import { firstSlot, loaderQuestion, slotCode } from './fender-chart';
+import { firstSlot, loaderQuestion, selectedFenderField, slotCode } from './fender-chart';
 
 /**
  * Front fender charts preceding the consolidated cm charts. A row can
@@ -16,8 +16,11 @@ const fifthReading = /(?<![a-z0-9./+-])(\d{1,3})\s*(?:毫米|mm\b)/;
 export function steeringFields(text: string, model?: string) {
   if (text.length > 1100) return;
   let s = text.normalize('NFKC').toLowerCase();
-  const target = firstSlot.test(s) ? 'i' : fifthSlot.test(s) ? 'v' : undefined;
-  let reverse: string | undefined;
+  const numeric = fifthSlot.test(s) && fifthReading.test(s);
+  const field = numeric ? undefined : selectedFenderField(s);
+  const target = firstSlot.test(s) ? 'i' : numeric ? 'v' : undefined;
+  if (field) s = field.text;
+  let reverse = field?.reverse;
   if (target) {
     const first = target === 'i';
     s = s.replace(first ? firstSlot : fifthSlot, ' ');
@@ -74,7 +77,7 @@ export function steeringFields(text: string, model?: string) {
   if (simple && (axle || version || category || style || stop) || !needsSri && sri ||
       axle && !versioned && version || !dual && inch && (simple || !!axle && (!versioned || !!version))) return;
   return { book, named, issue, market, axle, version, category, style, tyre, sri, width, inch,
-    simple, versioned, cm, dual, needsSri, stop, machine, loader, target, reverse };
+    simple, versioned, cm, dual, needsSri, stop, machine, loader, target, reverse, field };
 }
 
 export function steeringKeys(f: NonNullable<ReturnType<typeof steeringFields>>) {
@@ -104,6 +107,11 @@ export function steeringKeys(f: NonNullable<ReturnType<typeof steeringFields>>) 
       table = (f.cm ? 'a3' : 'f3') + style + category;
     }
   }
-  return new Set(['挡泥表型x' + table + (f.stop ? 's' : f.loader ? 'l' : f.target ?? 'p'),
+  // Six-column plates print millimetres at V. Five-column plates
+  // print a direction instead. Do not cross between the layouts.
+  const numericV = /^(?:ee|d2d|g2g)/.test(table);
+  if (f.target === 'v' && !numericV || numericV && f.field?.suffix === 'q5' && f.reverse) return;
+  const selected = numericV && f.field?.suffix === 'q5' ? 'v' : f.field?.suffix ?? f.target;
+  return new Set(['挡泥表型x' + table + (f.stop ? 's' : f.loader ? 'l' : selected ?? 'p'),
     '挡泥胎号' + tyre + (sri ? 's' + sri : ''), f.reverse ?? ('挡泥轮距' + width + (inch ? 'x' + inch : ''))]);
 }

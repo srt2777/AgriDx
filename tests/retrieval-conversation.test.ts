@@ -1970,3 +1970,34 @@ test('转向灯供电条件能查阅原页并保留相邻操作，不套用其�
     assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
   }
 });
+
+test('挡泥板各列按原表单列，方向代码与英寸标记保留各自含义', async () => {
+  const early = '约翰迪尔 6140R，随车手册 OMAL211531 L3，前胎 13.6R28，挡泥板，';
+  const plate = '约翰迪尔 6105M，随车手册 OMAL213126 L5，两段式前桥 730，随动式挡泥板，前胎 11.2R28，SRI 575，';
+  const later = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，前胎 10.5/80-18-R4，SRI 425，固定式挡泥板，';
+  const second = early + '前轮距 1714 mm，位置 Ⅱ 代码是什么？';
+  const reverse = later + '位置 V 代码 IN 对应哪些前轮距？';
+  const cases = [
+    [second, '6140R', 'KB-JD-6R-OMAL211531-L3-RIM-FND-P290-001-COL2', 'D3-E1', '1714 mm'],
+    [early + '第2个位置 代码 D3-E1 对应哪些前轮距？', '6140R', 'KB-JD-6R-OMAL211531-L3-RIM-FND-P290-001-COL2', 'D3-E1', '1818 mm'],
+    [plate + '前轮距 1524 mm，板宽与板长是多少？', '6105M', 'KB-JD-6M-OMAL213126-L5-RIM-FND-P216-001-DIM', '370 mm', '1280 mm'],
+    [later + '前轮距 176 cm（69.2 in.），位置 V 代码是什么？', '6110R', 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001-COL5', '代码为 IN', '69.2 in.'],
+    [reverse, '6110R', 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001-COL5', '代码为 IN', '176 cm'],
+  ] as const;
+  for (const [q, model, id, value, detail] of cases) {
+    const hits = retrieve(q, 5, { machineType: '拖拉机', brand: '约翰迪尔', model }, { vectorRecall: false });
+    assert.deepEqual(hits.map(row => row.entryId), [id], q);
+    assert.ok(hits[0].text.includes(value) && hits[0].text.includes(detail));
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(second)], diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, cases[0][2]);
+  assert.match(answer.diagnosticReply?.understanding ?? '', /D3-E1.*1714 mm/);
+  for (const q of [second.replace('1714', '1715'), second.replace('L3', 'K1'),
+    second + '还有位置 III', second + '调整', early + '位置 II 代码 D3-E1 对应哪些前轮距？前轮距 1714 mm']) {
+    const bad = retrieve(q, 5, { machineType: '拖拉机', brand: '约翰迪尔', model: '6140R' }, { vectorRecall: false });
+    assert.ok(!bad.some(row => row.entryId === cases[0][2]), q);
+  }
+});
