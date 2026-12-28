@@ -39,3 +39,29 @@ test('取消一次读取和改写已读字节均不破坏下一次请求或另�
   const second = fixture(1);
   assert.equal(await catalogResponse(second).text(), JSON.stringify(second));
 });
+
+test('读取方可以反复交回同一块存储，单字节、中途取消与多字节字符仍精确一致', async () => {
+  for (const capacity of [1, 3, 37, 1048576]) {
+    const sample = fixture(capacity > 100 ? 1600 : 1);
+    const expected = Buffer.from(JSON.stringify(sample));
+    const reader = catalogResponse(sample).body!.getReader({ mode: 'byob' });
+    let target = new Uint8Array(capacity);
+    let offset = 0;
+    while (true) {
+      const { done, value } = await reader.read(target);
+      if (done) break;
+      assert.ok(value && value.length);
+      assert.ok(Buffer.from(value).equals(expected.subarray(offset, offset + value.length)));
+      offset += value.length;
+      value.fill(0);
+      target = new Uint8Array(value.buffer);
+    }
+    assert.equal(offset, expected.length);
+    assert.equal(await catalogResponse(sample).text(), expected.toString());
+  }
+  const sample = fixture(500);
+  const reader = catalogResponse(sample).body!.getReader({ mode: 'byob' });
+  await reader.read(new Uint8Array(9));
+  await reader.cancel();
+  assert.equal(await catalogResponse(sample).text(), JSON.stringify(sample));
+});
