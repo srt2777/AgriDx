@@ -2026,3 +2026,24 @@ test('机具后部拖地与升起时上翘分开查阅，保留 5085M 的印次�
     }
   }
 });
+
+test('SCV 单作用油缸的接头查阅保留原项号、配置、警告与原文页号', async () => {
+  const machine = { brand: '约翰迪尔', model: '6145R', machineType: '拖拉机' };
+  const id = 'KB-JD-6145R-6155R-6175R-6195R-6215R-409-ACTION-003';
+  const source = 'SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+  const content = answer.choices[0].message.content;
+  assert.match(content.split('\n')[0], /第5项：若单作用油缸连接至 SCV，将软管插入伸出侧（F）/);
+  assert.match(content, /若软管连接反向/);
+  assert.match(content, /OMAL225936 L1/);
+  assert.match(content, /PDF物理第321页/);
+  assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  const other = await service({ history: [user(query)], ...machine, model: '6145M', diagnosisMode: 'auto' });
+  assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+});
