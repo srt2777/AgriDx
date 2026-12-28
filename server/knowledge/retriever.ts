@@ -98,7 +98,7 @@ export function getVectorIndex(): VectorIndex {
   if (!vectorIndex || vectorIndexGeneration !== generation) {
     // A multi-edition fact has one vector position. Its shared heading can recall it,
     // while its edition-specific body contributes only after the machine scope is known.
-    vectorIndex = buildVectorIndex(index.map((item, position) => editionsByPosition.has(position) ? item.heading : item.haystack));
+    vectorIndex = buildVectorIndex(index.map((item, position) => editionsByPosition.has(position) ? item.heading : searchText(item)));
     vectorIndexGeneration = generation;
   }
   return vectorIndex;
@@ -166,20 +166,31 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   return indexChunk(chunk, false);
 }
 
+function searchBody(chunk: KnowledgeChunk, heading: string) {
+  const body = chunk.entryId ? indexedBody(chunk.text) : chunk.text;
+  return (heading + '\n' + body).toLowerCase();
+}
+
+// A materialized search string always contains the heading separator. Only
+// private, frozen server rows use the empty marker. Serialization calls
+// prepareChunk, which always emits the complete lexical representation.
+function searchText(view: IndexedChunk): string {
+  if (!view.haystack) view.haystack = searchBody(view.chunk, view.heading);
+  return view.haystack;
+}
+
 function indexChunk(chunk: KnowledgeChunk, deferReference: boolean): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
   const manualTopic = MANUAL_TOPIC.exec(chunk.text)?.[1];
   const { figures, required } = tableSubjects(chunk.text);
   const boxes = !chunk.text.includes('- 查表答疑：') ? [] : [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
     match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
-  // Precompute lexical text once, keeping citations/identity from inflating symptom scores.
-  const body = chunk.entryId ? indexedBody(chunk.text) : chunk.text;
   // Pure reference rows never contribute diagnostic coverage. Keep the
   // frozen server row until selected. Public exports still include metadata.
   const defer = deferReference && chunk.entryType === '机型资料' && !chunk.diagnosticMetadata &&
     !chunk.faultCodes && !/现象|症状|原因/.test(chunk.text) && Object.isFrozen(chunk);
   return { chunk: defer ? chunk : { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
-    heading, haystack: `${heading}\n${body}`.toLowerCase(),
+    heading, haystack: defer ? '' : searchBody(chunk, heading),
     ...(manualTopic ? { manualTopic } : {}),
     figureSubjects: figures.length ? figures : undefined,
     tableBoxes: boxes.length ? boxes : undefined,
@@ -265,25 +276,37 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   chunks = nextIndex.map(item => item.chunk);
   preparedSnapshot = snapshot;
   const manualIds = new Set(snapshot?.manualSourceIds);
-  const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
+  const allViews = nextIndex.slice();
+  for (const views of editions.values()) {
+    for (let i = 1; i < views.length; i++) allViews.push(views[i]);
+  }
+  // Status is parsed solely from the exact review text, never from a
+  // neighboring entry, model or manual. Keep this cache local to the build.
+  const reviewStates = new Map<string | undefined, ReturnType<typeof referenceVerification>>();
+  function review(status?: string) {
+    const cached = reviewStates.get(status);
+    if (cached !== undefined) return cached;
+    const state = referenceVerification(status);
+    reviewStates.set(status, state);
+    return state;
+  }
   controllerBooks.clear();
   // Each edition has its own selector, scope, and original chapter.
   selectedCells = new Map();
   controllerModels.clear();
-  for (const { chunk } of allViews) {
+  singleRowViews = [];
+  const scopes = new Map<string, KnowledgeChunk>();
+  for (const { chunk, applicabilityKey } of allViews) {
+    if (chunk.sourceId && manualIds.has(chunk.sourceId)) scopes.set(applicabilityKey, chunk);
+    if (chunk.singleFaultRow && review(chunk.status) === 'verified') singleRowViews.push(chunk);
     const cell = indexedCell(chunk);
     if (cell) for (const key of cell.keys) {
       // A second claim to the same cell invalidates this lookup.
       selectedCells.set(key, selectedCells.has(key) ? null : chunk);
     }
-    if (!chunk.controllerRow || !chunk.requiredManualNumber || referenceVerification(chunk.status) !== 'verified') continue;
+    if (!chunk.controllerRow || !chunk.requiredManualNumber || review(chunk.status) !== 'verified') continue;
     controllerBooks.add(chunk.requiredManualNumber);
     for (const key of archiveModelKeys(chunk)) controllerModels.add(key);
-  }
-  singleRowViews = allViews.map(item => item.chunk).filter(chunk => chunk.singleFaultRow && referenceVerification(chunk.status) === 'verified');
-  const scopes = new Map<string, KnowledgeChunk>();
-  for (const item of allViews) {
-    if (item.chunk.sourceId && manualIds.has(item.chunk.sourceId)) scopes.set(item.applicabilityKey, item.chunk);
   }
   const manualScopes = [...scopes.values()];
   // Limit manual availability checks to scopes which could match the first
@@ -337,7 +360,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
       return;
     }
     if (isFigureLabel(view.chunk)) {
-      if (referenceVerification(view.chunk.status) !== 'verified' || !hasIndexedReference(view.chunk)) return;
+      if (review(view.chunk.status) !== 'verified' || !hasIndexedReference(view.chunk)) return;
       for (const term of figureLabelKeys(view.chunk)) {
         const key = manual + ':' + term;
         figureLabels.set(key, figureLabels.has(key) ? null : view);
@@ -395,13 +418,13 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     for (const key of models) addToScope(positionsByModel, key, position, direct);
   }
   for (const { chunk, applicabilityKey } of allViews) {
-    if (referenceVerification(chunk.status) === 'failed') continue;
-    if (chunk.entryType === '维护/故障知识' && chunk.requiredManualNumber && referenceVerification(chunk.status) === 'verified') {
+    if (review(chunk.status) === 'failed') continue;
+    if (chunk.entryType === '维护/故障知识' && chunk.requiredManualNumber && review(chunk.status) === 'verified') {
       const range = documentedFaultCodeRange(chunk.text);
       if (range) faultRangeViews.push({ range, chunk });
     }
     if (chunk.spnFmiTable) {
-      if (referenceVerification(chunk.status) !== 'verified') continue;
+      if (review(chunk.status) !== 'verified') continue;
       spnFmiTables.push(chunk);
       const source = chunk.text.split('\n').filter(line => !line.startsWith('- 报码释义：')).join('\n');
       for (const { code, meaning } of documentedSpnFmiRows(chunk.text)) {
@@ -962,8 +985,7 @@ const GENERIC_HEADING_TOKENS = new Set(['显示', '指示', '异常', '正常', 
  * 不能匹配机油压力表条目）。向量召回不用这道门——它的职责就是补回关键
  * 词打分为 0 的语义相关条目（见 headingSharesTopic 的另一条规则）。
  */
-function symptomGateBlocked(indexed: IndexedChunk, groups: readonly (readonly string[])[]): boolean {
-  const { heading, haystack } = indexed;
+function symptomGateBlocked(heading: string, haystack: string, groups: readonly (readonly string[])[]): boolean {
   // A shared component name or an incidental bigram does not establish that
   // a clearly stated symptom is covered (打不着 must not match 打不开).
   if (groups.length && !groups.some((group) => group.some((term) => haystack.includes(term)))) return true;
@@ -975,8 +997,9 @@ function symptomGateBlocked(indexed: IndexedChunk, groups: readonly (readonly st
 }
 
 function scoreChunk(indexed: IndexedChunk, queryTokens: Map<string, number>, groups: readonly (readonly string[])[], symptomPhrases: readonly string[] = []): number {
-  const { heading, haystack } = indexed;
-  if (symptomGateBlocked(indexed, groups)) return 0;
+  const { heading } = indexed;
+  const haystack = searchText(indexed);
+  if (symptomGateBlocked(heading, haystack, groups)) return 0;
   let score = 0;
   for (const [t, weight] of queryTokens) {
     if (haystack.includes(t)) {
@@ -1317,7 +1340,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (scope.trial?.sourceIds && !c.sourceId) continue;
     // Fuel filter and exhaust-smoke cards can share 燃油 with a common-rail line question.
     // Require evidence about the named high-pressure circuit before lexical and vector ranking.
-    if (commonRailService && !COMMON_RAIL.test(indexed.haystack) && !HIGH_PRESSURE_FUEL.test(indexed.haystack)) continue;
+    if (commonRailService) {
+      const text = searchText(indexed);
+      if (!COMMON_RAIL.test(text) && !HIGH_PRESSURE_FUEL.test(text)) continue;
+    }
     if (requestedIds.size && (!c.entryId || !requestedIds.has(c.entryId) || !mentionsEntryId(query, c.entryId))) continue;
     // The local file preamble describes editing the sample, not diagnostic evidence.
     if (!c.entryId && c.heading === '(概述)') continue;
