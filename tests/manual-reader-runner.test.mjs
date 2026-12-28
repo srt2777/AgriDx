@@ -69,10 +69,10 @@ test('全库验证仅在内存充足的 CI 上调整新生代，保留显式参�
 });
 
 test('只在内存充足的四核 CI 上使用四个独立测试进程', () => {
-  const runner = { ci: true, bytes: 16 * 1024 ** 3, cores: 4, flags: '', isolated: false, coverage: false };
+  const runner = { ci: true, bytes: 20 * 1024 ** 3, cores: 4, flags: '', isolated: false, coverage: false };
   assert.deepEqual(testParallelism(runner), ['--test-concurrency=4']);
   for (const patch of [
-    { ci: false }, { isolated: true }, { coverage: true }, { bytes: 13 * 1024 ** 3 }, { cores: 2 }, { cores: 8 },
+    { ci: false }, { isolated: true }, { coverage: true }, { bytes: 16 * 1024 ** 3 }, { cores: 2 }, { cores: 8 },
     { flags: '--test-concurrency=2' }, { flags: '--max_old_space_size=2048' }, { flags: '--experimental-test-coverage' },
   ]) assert.deepEqual(testParallelism({ ...runner, ...patch }), []);
 });
