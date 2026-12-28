@@ -4620,6 +4620,13 @@
       "base": "4.1.513",
       "version": "4.1.514",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-chinese-tractor-specs-20261228",
+      "kind": "knowledge",
+      "base": "4.1.514",
+      "version": "4.1.515",
+      "date": "2026-12-28"
     }
   ]
 }

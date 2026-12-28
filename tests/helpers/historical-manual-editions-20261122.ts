@@ -25,6 +25,8 @@ const lgReview = JSON.parse(readFileSync(new URL('./historical-lg-editions-20261
 const parameterReview = JSON.parse(readFileSync(new URL('./historical-tractor-parameters-20261228.json', import.meta.url), 'utf8')) as {
   marker: string; records: Record<string, Revision>;
 };
+// Replay the later specification page notes before the speed-table notes.
+const specifications = JSON.parse(readFileSync(new URL('./historical-jd-specifications-20261228.json', import.meta.url), 'utf8')) as typeof parameterReview;
 const sha = (text: string) => createHash('sha256').update(text).digest('hex');
 
 function restoreRecord(current: string, revision: Revision, id: string): string {
@@ -68,6 +70,7 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
     if (november >= 0) text = text.slice(0, november);
   }
   if (path.endsWith('/sources.json')) {
+    if (text.includes(specifications.marker)) text = restoreReviewedFile(path, text, specifications.records);
     if (text.includes(parameterReview.marker)) text = restoreReviewedFile(path, text, parameterReview.records);
     const kubotaM5 = /^ {2}\{\n {4}"source_id": "SRC-KB-M5-3B79199724",[\s\S]*?^ {2}\}/m;
     // The December glossary review added one independently verified page to this legacy source.

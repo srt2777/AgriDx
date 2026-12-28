@@ -54,6 +54,62 @@ const names: Record<string, string> = {
   前轮距: '前轮距范围和出厂值', 后轮距: '后轮距范围和出厂值',
   手刹型式: '停车制动器型式', 脚刹型式: '行驶制动器型式',
 };
+const specificationNames = new Set([
+  '整机长度', '整机宽度', '16.9-34后胎驾驶室顶高', '18.4-34后胎驾驶室顶高',
+  '18.4-38后胎驾驶室顶高', '20.8-38或520/85R38后胎驾驶室顶高', '14.9-24和18.4-38型R-2轮胎驾驶室顶高', '轴距',
+  '共用前轮距', '共用后轮距', 'DANAAG105桥12.4-24前胎差速器底部离地间隙', 'DANAAG105桥13.6-24前胎差速器底部离地间隙',
+  'DANAAG105桥14.9-24前胎差速器底部离地间隙', 'DANAAG105桥14.9-24R-2前胎差速器底部离地间隙', 'DANAAG105桥420/85R24或16.9-24前胎差速器底部离地间隙', 'DANA733桥12.4-24前胎差速器底部离地间隙',
+  'DANA733桥13.6-24前胎差速器底部离地间隙', 'DANA733桥14.9-24前胎差速器底部离地间隙', 'DANA733桥14.9-24R-2前胎差速器底部离地间隙', 'DANA733桥420/85R24或16.9-24前胎差速器底部离地间隙',
+  'SRI825后胎牵引板销底部离地间隙', '最小工作重量', '标准前配重', '标准后配重',
+  '分离制动器前驱开关关闭时最小转弯半径', '分离制动器前驱开关接通时最小转弯半径', '燃油箱容量', '含滤清器的曲轴箱容量',
+  '机械前轮驱动车桥壳体容量', '机械前轮驱动每侧轮毂容量', '冷却系统容量', '空调制冷剂规格和质量',
+  '发动机型式', '发动机型号', '发动机进气型式', '发动机冷却型式',
+  '气缸数', '缸径和冲程', '发动机排量', '额定转速时发动机功率',
+  '额定发动机转速', '发动机最大扭矩', '最大扭矩时的转速', '低怠速',
+  '高怠速', '空气滤清器型式', '电瓶电压', '转向系统型式',
+  '转向机构型式', '悬挂架型式', '悬挂架类别', '液压系统压力',
+  '液压输出装置', '610毫米位置的提升能力', '前后轮胎数量', '轮胎气压范围',
+  '选装件I动力输出轴外花键规格', '选装件I动力输出轴转速', '选装件I动力输出轴传动比', '选装件II动力输出轴外花键规格',
+  '选装件II动力输出轴转速', '选装件II动力输出轴传动比', '选装件III动力输出轴外花键规格', '选装件III动力输出轴转速',
+  '选装件III动力输出轴传动比', '选装件IV动力输出轴外花键规格', '选装件IV动力输出轴转速', '选装件IV动力输出轴传动比',
+  '选装件V动力输出轴外花键规格', '选装件V动力输出轴转速', '选装件V动力输出轴传动比', '动力输出轴输出功率下限',
+  '驾驶室式整机宽度', 'ROPS式整机宽度', '驾驶室顶部高度', 'ROPS顶部高度',
+  '前桥壳体底部离地间隙', '驾驶室式最小工作重量', 'ROPS式最小工作重量', '最大前配重',
+  '最大后配重', '最小转弯半径', '变速箱壳体容量', 'ROPS式牵引板最大力',
+  '驾驶室式牵引板最大力', '牵引板最大功率', '驾驶室式最大后配重', '安全起动型式',
+  '制动系统型式', '前进及倒退挡数', '液压系统型式', '液压油泵型式',
+  '液压控制模式', '动力输出轴型式', '动力输出轴外花键直径', '动力输出轴转速',
+  '动力输出轴传动比', '三点悬挂架类别', '下拉杆型式', '横向摆动控制',
+  '驾驶室式液压输出装置', 'ROPS式液压输出装置', '12.4-24前胎差速器底部离地间隙', '14.9-24前胎差速器底部离地间隙',
+  '16.9-34后胎牵引板销底部离地间隙', '18.4-34后胎牵引板销底部离地间隙', '18.4-38后胎牵引板销底部离地间隙', '牵引板最大力',
+  '转向泵型式', '选项1前进及倒退挡数', '选项2前进及倒退挡数', '选项3前进及倒退挡数',
+  '选项4前进及倒退挡数', '选项5前进及倒退挡数', '选项6前进及倒退挡数', '选项1液压控制模式',
+  '选项2液压控制模式', '提升油缸直径', '下压力选装范围', '动力输出轴外花键规格',
+  '选项1动力输出轴外花键规格', '选项1动力输出轴转速', '选项1动力输出轴传动比', '选项2动力输出轴外花键规格',
+  '选项2动力输出轴转速', '选项2动力输出轴传动比', '70毫米油缸在610毫米位置的提升能力', '80毫米油缸在610毫米位置的提升能力',
+  '牵引板型式',
+]);
+const specificationAliases: Record<string, string> = {
+  长度: '整机长度', 车长: '整机长度', 总长度: '整机长度', 宽度: '整机宽度', 车宽: '整机宽度', 总宽度: '整机宽度',
+  柴油箱: '燃油箱容量', 油箱: '燃油箱容量', 油箱容量: '燃油箱容量', 燃油箱: '燃油箱容量', 柴油箱容量: '燃油箱容量',
+  柴油机型号: '发动机型号', 排量: '发动机排量', 缸数: '气缸数', 发动机气缸数: '气缸数',
+  发动机额定转速: '额定发动机转速', 发动机额定功率: '额定转速时发动机功率', 额定功率: '额定转速时发动机功率',
+  发动机最大转矩: '发动机最大扭矩', 最大扭矩: '发动机最大扭矩', 最大转矩: '发动机最大扭矩',
+  发动机机油容量: '含滤清器的曲轴箱容量', 机油容量: '含滤清器的曲轴箱容量', 冷却液容量: '冷却系统容量',
+  电池电压: '电瓶电压', 蓄电池电压: '电瓶电压', 最小工作质量: '最小工作重量',
+  刹车型式: '制动系统型式', 发动机低怠速: '低怠速', 发动机高怠速: '高怠速',
+  发动机进气方式: '发动机进气型式', 发动机冷却方式: '发动机冷却型式', 液压泵型式: '液压油泵型式',
+};
+
+// Only a complete field caption or an explicit synonym can collapse a
+// question to table selectors. Never strip symptoms or conflicting values.
+function specificationName(text: string) {
+  const field = /^的?(.+?)(?:是?(?:多少(?:升|米|毫米|千瓦|伏|转|公斤)?|几升|几伏|多大|多长|多宽|多重|什么|哪种)|能装多少升|能加多少升|有多宽|有多长)$/.exec(text)?.[1];
+  if (!field) return;
+  const canonical = specificationAliases[field] ?? field;
+  if (specificationNames.has(canonical)) return canonical;
+}
+
 const speed = /^(?:挡的?|的)?(?:(?:表列|理论|行驶)?(?:行驶速度|车速|速度|表速|挡速)是?(?:多少|多快)|(?:理论上)?能跑多快|跑多快)$/;
 const id = (value: string) => value.replace(/[^a-z0-9]/gi, '').toLowerCase();
 
@@ -88,6 +144,17 @@ export function domesticRequest(query: string) {
     return;
   }
   const jd = q.replace(/^(?:约翰迪尔|迪尔)/, '');
+  const spec = /^(6E-?(\d{4}(?:-P?L|-P)?)(?:\(G4\)|G4|国四)OMTR115296D6|5E-?(\d{3,4})OMSJ34997D0)(.+)$/.exec(jd);
+  if (spec) {
+    const field = specificationName(spec[4]);
+    if (field && spec[2] && sixE.includes(spec[2])) {
+      return selector('6E-' + spec[2] + ' (G4)', 'OMTR115296 D6', '规6e' + sixE.indexOf(spec[2]) + field, '中国版 G4');
+    }
+    if (field && spec[3] && fiveE.includes(spec[3])) {
+      const drive = ['850', '1000', '1100', '1200'].includes(spec[3]) ? '两驱' : '机械前轮驱动';
+      return selector('5E-' + spec[3], 'OMSJ34997 D0', '规5e' + fiveE.indexOf(spec[3]) + field, drive);
+    }
+  }
   const e = /^6E-?(\d{4}(?:-P?L|-P)?)(?:\(G4\)|G4|国四)OMTR115296D6选项([IVX]{1,4})SRI(\d{3})(前进|倒车|倒退)(常规|爬行)挡([A-D][1-3][HL]?|R[A-D][1-3]?|C[AB][1-3])(.+)$/.exec(jd);
   if (e) {
     const [, type, option, sri, direction, range, gear, tail] = e;
@@ -111,6 +178,8 @@ export function domesticRequest(query: string) {
   if ((model === 'JD1404-A') !== !!engine || Number(serial) < firstSerial[index]) return;
   const read = (key: string, config: string) => selector(model, 'OMSU54855 L1', key,
     [config, engine && '发动机 ' + engine, '整机号自 ' + firstSerial[index] + ' 起'].filter(Boolean).join('、'), engine);
+  const field = specificationName(item);
+  if (field) return read('规6b' + index + field, '');
   const tyre = /^(前轮|后轮)(1\d\.\d-\d{2}(?:PR-1|R-2)?)([012](?:\.\d)?)BAR(?:表列)?最大(?:负荷|载荷|承载量)(?:是?多少)?$/.exec(item);
   if (tyre) {
     return read('载6b机' + index + tyre[1] + id(tyre[2]) + '压' + Math.round(Number(tyre[3]) * 10), '');
@@ -126,9 +195,9 @@ export function domesticRequest(query: string) {
 export function isDomesticEntry(row: KnowledgeChunk) {
   const entry = row.entryId ?? '';
   switch (row.sourceId) {
-    case 'SRC-JD-6E-G4-OMTR115296': return entry.startsWith('KB-JD-6E-OMTR115296-D6-SRI-P');
-    case 'SRC-JD-5E-D0-OMSJ34997': return entry.startsWith('KB-JD-5E-OMSJ34997-D0-SPD-P');
-    case 'SRC-JD-6B-L1-OMSU54855': return /^KB-JD-6B-OMSU54855-L1-(?:SPD|TYRE)-P/.test(entry);
+    case 'SRC-JD-6E-G4-OMTR115296': return /^KB-JD-6E-OMTR115296-D6-(?:SRI|SPEC)-P/.test(entry);
+    case 'SRC-JD-5E-D0-OMSJ34997': return /^KB-JD-5E-OMSJ34997-D0-(?:SPD|SPEC)-P/.test(entry);
+    case 'SRC-JD-6B-L1-OMSU54855': return /^KB-JD-6B-OMSU54855-L1-(?:SPD|TYRE|SPEC)-P/.test(entry);
     case 'SRC-YTO-LF-MANUAL': return entry.startsWith('KB-YTO-LF-1701-');
     default: return false;
   }
@@ -147,7 +216,8 @@ export function domesticReading(query: string, row: KnowledgeChunk) {
   const req = cell && domesticRequest(query);
   if (!req || !cell?.keys.includes(req.key) || row.brand !== req.brand || !row.models?.includes(req.model)) return;
   const factory = row.scopeBoundary?.match(/前后胎 [^。\n]+/)?.[0];
-  const condition = req.brand === '东方红' ? '限原厂配置，改款和改装车另核。'
+  const condition = row.entryId?.includes('-SPEC-P') ? '限本册列示配置，仅供查阅。规格值不能代替调整或加注程序。'
+    : req.brand === '东方红' ? '限原厂配置，改款和改装车另核。'
     : factory ? factory + '。请按实车配置核对，表速不代表实地速度。'
     : '对照原册查值，不据此判断排放阶段。';
   return { model: req.model, condition, text: (req.config ? req.config + '，' : '') + cell.value };

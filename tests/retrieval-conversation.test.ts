@@ -799,3 +799,56 @@ test('窄型机按转速、方向和高低挡读表，未核实的 C-3L 项不�
     assert.ok(answer.diagnosticReply?.sourceNote.includes(sample.entry_id));
   }
 });
+
+test('三册中文技术规格按机型和原页定位，共用数值不重复建档', () => {
+  const checks: { question: string; key: string; source_id: string; entry_id: string; expected: string; pdf: number }[] =
+    readFileSync('知识库/改动记录/2026-12-28-约翰迪尔三册中文整机技术规格/查值复核.jsonl', 'utf8').trim().split(/\r?\n/).map(line => JSON.parse(line));
+  const byId = new Set<string>();
+  const used = new Set<string>();
+  const misses: string[] = [];
+  for (const check of checks) {
+    const found = retrieve(check.question, 3, {}, { vectorRecall: false });
+    const row = found[0];
+    const field = row && domesticCell(row);
+    if (found.length !== 1 || row?.entryId !== check.entry_id || row.sourceId !== check.source_id ||
+        row.applicability !== 'matched' || !row.pages?.pdf?.split('、').includes(String(check.pdf)) ||
+        !field?.value.includes(check.expected) || !field.keys.includes(check.key) || used.has(check.key)) {
+      misses.push([check.question, check.entry_id, row?.entryId, row?.locator].join(' '));
+    }
+    used.add(check.key);
+    byId.add(check.entry_id);
+  }
+  assert.equal(used.size, 1481);
+  assert.equal(byId.size, 351);
+  assert.equal(misses.length, 0, [misses.length, ...misses.slice(0, 3)].join('\n'));
+});
+
+test('油箱能装多少升按原册和发动机区分，改装及型号条件缺失时不猜值', async () => {
+  const samples = [
+    ['约翰迪尔 6E-1204-P (G4) OMTR115296 D6 油箱能装多少升？','218 L（57.59 加仑）','KB-JD-6E-OMTR115296-D6-SPEC-P190-046'],
+    ['约翰迪尔 5E-1000 OMSJ34997 D0 油箱能装多少升？','140 L（36.98 加仑）','KB-JD-5E-OMSJ34997-D0-SPEC-P146-022'],
+    ['约翰迪尔 JD1404-A 整机号 512891 发动机 4045 OMSU54855 L1 油箱能装多少升？','220 L（58.12 加仑）','KB-JD-6B-OMSU54855-L1-SPEC-P173-033'],
+    ['约翰迪尔 JD1404-A 整机号 512911 发动机 6068 OMSU54855 L1 油箱能装多少升？','255 L（67.36 加仑）','KB-JD-6B-OMSU54855-L1-SPEC-P173-034'],
+  ];
+  let calls = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { calls++; throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [question, expected, id] of samples) {
+    for (const diagnosisMode of ['knowledge_only', 'auto'] as const) {
+      const reply = await diagnose({ history: [user(question)], diagnosisMode });
+      assert.equal(reply.knowledgeSources[0]?.entryId, id, question);
+      assert.ok(reply.diagnosticReply?.understanding.includes(expected), question);
+      assert.ok(reply.diagnosticReply?.sourceNote.includes(id), question);
+    }
+  }
+  assert.equal(calls, 0);
+  const q = samples[3][0];
+  for (const question of [
+    q.replace('512911', '512910'), q.replace('整机号 512911', ''), q.replace('发动机 6068', ''),
+    q.replace('L1', 'D0'), q + '，油箱漏油怎么办', q + '，已经改装',
+    samples[0][0].replace('(G4)', ''), samples[1][0].replace('OMSJ34997 D0', ''),
+    '约翰迪尔 JD1104 整机号 510023 OMSU54855 L1 的整机长度是多少？',
+    '约翰迪尔 6E-1004 (G4) OMTR115296 D6 的轴距是多少？',
+  ]) assert.ok(!retrieve(question, 4, {}, { vectorRecall: false }).some(isDomesticEntry), question);
+});
