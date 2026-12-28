@@ -7,7 +7,7 @@ import { collectIndexedModels, configureModelVocabulary } from './scope';
 import { loadLearningEntries, learningChunks } from './learning';
 import { buildRetrievalOrganization, linksForSource, type HierarchyRecord, type RetrievalOrganization } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
-import { evidenceEditions, type KnowledgeChunk } from './types';
+import { archiveRecords, type KnowledgeChunk } from './types';
 import { isManualCollectionStats, type CatalogFilters, type KnowledgeCatalog, type ManualCollectionStats } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
 import { hashKnowledgeSnapshotInput, hashKnowledgeSnapshotRows, snapshotSha256FromDigests } from './snapshot-sha';
@@ -175,7 +175,7 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
   // secondary editions. Keep its descriptors private and re-install them
   // on every reload, including after a standalone archive read.
   const vocabulary: ReturnType<typeof collectIndexedModels> = published?.archive === archive ? published.vocabulary :
-    collectIndexedModels(archive.chunks.flatMap(evidenceEditions));
+    collectIndexedModels(archiveRecords(archive.chunks));
   return { archive, vocabulary, hierarchy, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
     retrievalOrganization, manualSourceIds, reportDigest, snapshotSha256 };
 }
@@ -217,7 +217,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     for (const chunk of archive.chunks) {
       if (!chunk.entryId) continue;
       const models = new Set<string>();
-      for (const view of evidenceEditions(chunk)) {
+      for (const view of chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk]) {
         if (view.models) for (const model of view.models) models.add(model);
         else {
           const fallback = sourceModels.get(view.sourceId!);
@@ -233,7 +233,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     for (const chunk of archive.chunks) {
       if (!chunk.entryId || !chunk.brand || !chunk.sourceId) continue;
       const ids = new Set<string>();
-      for (const view of evidenceEditions(chunk)) {
+      for (const view of chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk]) {
         const links = linksForSource(byEntry.get(chunk.entryId)!, view.sourceId!);
         for (const model of view.models ?? [sourceModels.get(view.sourceId!)!]) for (const item of links) {
           const node = [chunk.brand, model, item.component_id];

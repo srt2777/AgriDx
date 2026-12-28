@@ -53,6 +53,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_omv_powrquad: '实车配备 PowrQuad 变速箱',
   deere_omv_climatrak: '实车配备 ClimaTrak 自动空调',
   deere_omv_eicv: '实车配备 E-ICV 电控阀',
+  deere_omv_commandquad: '实车配备 CommandQuad 变速箱',
+  deere_omv_e23: '实车配备 e23 变速箱',
   deere_omv_escv: '实车配备 E-SCV 电控阀',
   deere_dtc_cab_suspension: '实车配备 驾驶室悬架',
   deere_dtc_air_brakes: '实车配备 气制动系统',
