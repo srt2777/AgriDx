@@ -205,13 +205,19 @@ export function parseArchiveSections(text: string) {
 
 // Publication metadata is shared by many cells. Limit parsed numbers
 // to the lifetime of the source, including on reload or failed validation.
-const sourceNumbers = new WeakMap<ArchiveSource, { version: string; ids: readonly string[] }>();
-function sourceManuals(source: ArchiveSource) {
+const sourceNumbers = new WeakMap<ArchiveSource, { version: string; ids: readonly string[]; issues: ReadonlySet<string> }>();
+function sourceInfo(source: ArchiveSource) {
   const previous = sourceNumbers.get(source);
-  if (previous && previous.version === source.version) return previous.ids;
+  if (previous && previous.version === source.version) return previous;
   const ids = manualNumbersIn(source.version);
-  sourceNumbers.set(source, { version: source.version, ids });
-  return ids;
+  const issues = new Set(source.version.split(/[^A-Z0-9]+/i).filter(validManualIssue));
+  const info = { version: source.version, ids, issues };
+  sourceNumbers.set(source, info);
+  return info;
+}
+
+function sourceManuals(source: ArchiveSource) {
+  return sourceInfo(source).ids;
 }
 
 function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: string): void {
@@ -259,8 +265,7 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
   if (entry.required_engine_fuel !== undefined && !['diesel', 'gasoline', 'lpg'].includes(entry.required_engine_fuel)) {
     throw new Error(`发动机燃料限定无效：${id}`);
   }
-  if (entry.required_manual_issue !== undefined && (!validManualIssue(entry.required_manual_issue) ||
-      !source.version?.split(/[^A-Z0-9]+/i).includes(entry.required_manual_issue) ||
+  if (entry.required_manual_issue !== undefined && (!sourceInfo(source).issues.has(entry.required_manual_issue) ||
       source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
     throw new Error('条目指定版次与来源不符：' + id);
   }
@@ -304,24 +309,25 @@ function verifiedControllerChapter(entry: ArchiveEntry, source: ArchiveSource, c
     chapter.url === source.url + '/' + position[1] + '_' + position[2] + '_19_' + position[3] + '_' + position[6] + '.htm';
 }
 
-function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
+function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string,
+  pagesOf: typeof parsePages = parsePages): KnowledgeChunk {
   if (entry.maximum_machine_serial !== undefined &&
       (!source.minimum_machine_serial || !isManualMinimumSerial(entry.maximum_machine_serial) ||
        !serialIsInEdition(entry.maximum_machine_serial, source.minimum_machine_serial, source.maximum_machine_serial))) {
     throw new Error(`知识条目终止整机序列号超出来源范围：${entry.entry_id}`);
   }
   let faultCodes = documentedFaultCodes(text);
-  if (/-OMV-(?:WD|TC)-/.test(entry.entry_id)) {
+  if (/-OMV-(?:WD|TC|FS)-/.test(entry.entry_id)) {
     const links = wheelLinks(text);
     const chapters = source.verified_html_chapters;
     if (!entry.models?.length || !chapters || links.length !== entry.models.length ||
         new Set(links.map(link => link.model)).size !== links.length ||
         links.some(({ model, locator, sourceUrl }) => !entry.models?.includes(model) ||
           !locator.endsWith('（' + model + '）') || chapters[locator]?.url !== sourceUrl)) {
-      throw new Error('轮胎或轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
+      throw new Error('轮胎、挡泥板或轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
     }
   }
-  const pages = parsePages(entry.locator);
+  const pages = pagesOf(entry.locator);
   const rows = documentedSpnFmiRows(text);
   if (rows.length) {
     if (faultCodes.length || entry.same_row_codes || !entry.models?.length || !pages?.printed ||
@@ -355,7 +361,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
       i < parts.length - 1 && !/[a-z0-9_.-]$/i.test(left) && !/^[a-z0-9_.-]/i.test(parts[i + 1]));
     if (!Array.isArray(codes) || !entry.models?.length || !codes.length || codes.length > 2 ||
         codes.some(code => typeof code !== 'string' || !/^(?:[A-Z][A-Z0-9]{1,7} \d{1,7}\.\d{1,2}|P[A-F0-9]{4})$/.test(code) || !hasCode(code)) ||
-        codes.filter(code => code.includes('.')).length !== 1 || !parsePages(entry.locator)?.printed ||
+        codes.filter(code => code.includes('.')).length !== 1 || !pages?.printed ||
         faultCodes.some(code => !codes.includes(code))) throw new Error('同一原表行须列出已核完整报码、机型及页码：' + entry.entry_id);
     faultCodes = [...codes];
   }
@@ -467,7 +473,8 @@ function sourceLink(source: ArchiveSource) {
 }
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
-  modelKey: (model: string) => string, heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[]): KnowledgeChunk[] {
+  modelKey: (model: string) => string, heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[],
+  pagesOf: typeof parsePages): KnowledgeChunk[] {
   const editions = entry.edition_evidence;
   const primaryModels = entry.models ?? primary.models;
   if (!primaryModels?.length || !Array.isArray(editions) || !editions.length || editions.length !== citations.length) {
@@ -611,7 +618,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
       ...(comparisonCodes.length ? [`- 故障码：${comparisonCodes.join('、')}`] : []),
       ...(troubleshooting.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
       (sameCell ? prefix : citation).replace('- 分册依据：', '- 依据 ')].join('\n');
-    const view = evidenceChunk(projection, source, heading, text);
+    const view = evidenceChunk(projection, source, heading, text, undefined, pagesOf);
     if (webSupplement) view.corroboratesWebSource = true;
     return view;
   });
@@ -678,11 +685,14 @@ interface VerifiedDocument {
   // All primary and alternate sources used anywhere in this file.
   dependencies: Map<string, string>;
 }
+// The logical order lives in chunks. Check each full shard and every
+// card and source dependency before reusing a range of frozen records.
+interface ArchiveRange { digest: string; start: number; end: number }
 interface SnapshotArchive extends ReturnType<typeof validateArchive> {
   indexDigests: { 'sources.json': string; 'entries.jsonl': string };
   rolesDigest: string;
   sourceDataDigest: string;
-  rows: ReadonlyMap<string, KnowledgeChunk>;
+  ranges: readonly ArchiveRange[];
   documents: Map<string, VerifiedDocument>;
   cwd: string;
 }
@@ -708,13 +718,13 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const cwd = process.cwd();
   const bodies = new Map<string, string | Buffer>();
   const documents = new Map<string, VerifiedDocument>();
-  let sameIndex: SnapshotArchive | undefined;
-  if (previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
-      indexDigests['entries.jsonl'] === previous.indexDigests['entries.jsonl']) {
-    const sameSources = sourceDataDigest === previous.sourceDataDigest;
-    // A newly checked page or a revised manual need not reparse the
-    // unrelated cards. Always validate the entire source registry below
-    // if its bytes changed, even when no existing row uses the new source.
+  const prior = previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
+    Object.isFrozen(previous.chunks) ? previous : undefined;
+  const sameIndex = prior && indexDigests['entries.jsonl'] === prior.indexDigests['entries.jsonl'];
+  const ranges: ArchiveRange[] = [];
+  const matches: (ArchiveRange | undefined)[] = [];
+  if (prior) {
+    const sameSources = sourceDataDigest === prior.sourceDataDigest;
     const currentSources = new Map<string, string>();
     if (!sameSources) {
       const items: unknown = JSON.parse(inputs.sourcesText);
@@ -724,40 +734,70 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
         }
       }
     }
-    for (const [file, prior] of previous.documents) {
-      const body = read(file, prior.id);
-      const stable = sameSources || (prior.dependencies.size > 0 &&
-        [...prior.dependencies].every(([id, hash]) => currentSources.get(id) === hash));
-      if (stable && hashKnowledgeSnapshotInput(body) === prior.digest) documents.set(file, prior);
+    const retain = new Map<string, VerifiedDocument>();
+    if (sameIndex) {
+      for (const [file, document] of prior.documents) retain.set(file, document);
+    } else {
+      // A card may span several shards. Always revalidate it in full when
+      // a changed shard mentions it. Do not read removed files purely on
+      // behalf of the preceding generation.
+      const priorRanges = new Map(prior.ranges.map(range => [range.digest, range]));
+      const changed = new Set<string>();
+      const seen = new Set<string>();
+      for (const part of inputs.parts) {
+        const digest = hashKnowledgeSnapshotInput(part);
+        const range = priorRanges.get(digest);
+        ranges.push({ digest, start: 0, end: 0 });
+        matches.push(range);
+        if (range) {
+          for (let i = range.start; i < range.end; i++) {
+            const relative = prior.chunks[i].source;
+            if (seen.has(relative)) continue;
+            seen.add(relative);
+            const file = path.resolve(cwd, relative);
+            const document = prior.documents.get(file);
+            if (document) retain.set(file, document);
+          }
+        } else {
+          for (const line of part.toString().split(/\r?\n/)) {
+            if (!line.trim()) continue;
+            const value: unknown = JSON.parse(line);
+            if (value && typeof value === 'object' && 'knowledge_path' in value &&
+                typeof value.knowledge_path === 'string') changed.add(path.resolve(cwd, value.knowledge_path));
+          }
+        }
+      }
+      for (const file of changed) retain.delete(file);
+    }
+    for (const [file, previousDocument] of retain) {
+      const body = read(file, previousDocument.id);
+      const stable = sameSources || (previousDocument.dependencies.size > 0 &&
+        [...previousDocument.dependencies].every(([id, hash]) => currentSources.get(id) === hash));
+      if (stable && hashKnowledgeSnapshotInput(body) === previousDocument.digest) documents.set(file, previousDocument);
       else bodies.set(file, body);
     }
-    if (sameSources && !bodies.size) {
-      return indexDigests['sources.json'] === previous.indexDigests['sources.json']
-        ? previous : { ...previous, indexDigests };
+    if (sameIndex && sameSources && !bodies.size) {
+      return indexDigests['sources.json'] === prior.indexDigests['sources.json']
+        ? prior : { ...prior, indexDigests };
     }
-    // The logical row order and the role sidecar are identical.
-    // Reparse changed cards and every card linked to a changed source.
-    if (Object.isFrozen(previous.chunks)) sameIndex = previous;
   }
-  const rows = new Map<string, KnowledgeChunk>();
-  // A new publication can change a few records while readers still hold the
-  // entire preceding generation. Reuse a frozen row only if all its inputs,
-  // including every edition, match. Never reuse a computed result or ranking.
-  const reusable = previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest
-    ? previous.rows : undefined;
+  if (!ranges.length) for (const part of inputs.parts) {
+    ranges.push({ digest: hashKnowledgeSnapshotInput(part), start: 0, end: 0 });
+  }
   const data = validateArchive(inputs, (file, id) => {
     const body = bodies.get(file) ?? read(file, id);
     bodies.delete(file);
     documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body), dependencies: new Map() });
     return body;
-  }, { rows, reusable, documents, sameIndex });
-  return { ...data, fileCount: documents.size, indexDigests, rolesDigest, sourceDataDigest, rows, documents, cwd };
+  }, { prior, ranges, matches, documents, sameIndex });
+  return { ...data, fileCount: documents.size, indexDigests, rolesDigest, sourceDataDigest, ranges, documents, cwd };
 }
 
 interface SnapshotRows {
-  rows: Map<string, KnowledgeChunk>;
-  reusable?: ReadonlyMap<string, KnowledgeChunk>;
-  sameIndex?: SnapshotArchive;
+  ranges: ArchiveRange[];
+  matches: (ArchiveRange | undefined)[];
+  prior?: SnapshotArchive;
+  sameIndex?: boolean;
   documents: ReadonlyMap<string, VerifiedDocument>;
 }
 
@@ -835,8 +875,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     if (source.emission_stage !== undefined && !['国三', '国四'].includes(source.emission_stage)) {
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
     }
-    if (source.required_manual_issue !== undefined && (!validManualIssue(source.required_manual_issue) ||
-        !source.version.split(/[^A-Z0-9]+/i).includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
+    if (source.required_manual_issue !== undefined && !sourceInfo(source).issues.has(source.required_manual_issue)) throw new Error('手册版次与来源不符：' + source.source_id);
     if (source.required_market !== undefined) {
       const market = source.required_market;
       const exportLabel = source.version.includes('简体中文出口版') ? '简体中文出口版' : '英文出口版';
@@ -913,10 +952,18 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
-  // The previous map is in logical index order. Its keys include the
-  // full card digest, so a change anywhere in the card refreshes its rows.
   const share = snapshot && snapshotStrings();
-  const priorRows = snapshot?.sameIndex?.rows.entries();
+  // Most adjacent cells come from the same page. Never cache a mutable caller's result.
+  const pageCache = new Map<string, ReturnType<typeof parsePages>>();
+  const pagesOf = (locator: string) => {
+    if (!snapshot) return parsePages(locator);
+    if (pageCache.has(locator)) return pageCache.get(locator);
+    const parsed = parsePages(locator);
+    if (pageCache.size >= 8192) pageCache.clear();
+    pageCache.set(locator, parsed && Object.freeze(parsed));
+    return parsed;
+  };
+  let partIndex = -1;
   const paths = new Map<string, string>();
   const cwd = process.cwd();
   function resolveCard(relative: string) {
@@ -927,106 +974,97 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     }
     return absolute;
   }
-  for (const part of parts) for (const raw of priorRows && typeof part !== 'string'
-    ? unchangedIndexLines(part) : part.toString().split(/\r?\n/)) {
-    if (typeof raw === 'string' && !raw.trim()) continue;
-    const previous = priorRows?.next().value;
-    if (previous && snapshot?.sameIndex) {
-      const [fingerprint, prior] = previous;
-      const file = resolveCard(prior.source);
-      if (snapshot.documents.has(file) && snapshot.documents.get(file) === snapshot.sameIndex.documents.get(file)) {
-        ids.add(prior.entryId!);
-        snapshot.rows.set(fingerprint, prior);
-        chunks.push(prior);
-        continue;
+  for (const part of parts) {
+    partIndex++;
+    const range = snapshot?.ranges[partIndex];
+    if (range) range.start = chunks.length;
+    const match = snapshot?.matches[partIndex];
+    let offset = snapshot?.sameIndex ? chunks.length : match?.start;
+    for (const raw of offset !== undefined && typeof part !== 'string'
+      ? unchangedIndexLines(part) : part.toString().split(/\r?\n/)) {
+      if (typeof raw === 'string' && !raw.trim()) continue;
+      const prior = offset === undefined ? undefined : snapshot?.prior?.chunks[offset++];
+      if (prior && snapshot?.prior) {
+        const file = resolveCard(prior.source);
+        if (snapshot.documents.has(file) && snapshot.documents.get(file) === snapshot.prior.documents.get(file)) {
+          if (ids.has(prior.entryId!)) throw new Error('知识条目编号重复：' + prior.entryId);
+          ids.add(prior.entryId!);
+          chunks.push(prior);
+          continue;
+        }
       }
-    }
-    const line = raw.toString();
-    const value: unknown = JSON.parse(line);
-    requireStrings(value, ['entry_id', 'source_id', 'brand', 'model', 'title', 'knowledge_path', 'locator', 'status', 'entry_type'], 'entries.jsonl');
-    const entry = value as ArchiveEntry;
-    const tagged = sidecar.get((entry as { entry_id?: string }).entry_id ?? '');
-    if (tagged) {
-      const clash = Object.keys(tagged).filter((key) => key in entry);
-      if (clash.length) throw new Error(`entry-roles.jsonl与entries.jsonl重复填写：${entry.entry_id}`);
-      Object.assign(entry, tagged);
-    }
-    if (!isArchiveId(entry.entry_id) || !isArchiveId(entry.source_id)) throw new Error(`知识条目编号无效：${entry.entry_id}`);
-    if (!ENTRY_TYPES.includes(entry.entry_type!)) throw new Error(`知识条目类别无效：${entry.entry_id}`);
-    const roleError = entryRoleSchemaError(entry);
-    if (roleError) throw new Error(`知识条目角色/风险字段无效：${entry.entry_id}：${roleError}`);
-    if (ids.has(entry.entry_id)) throw new Error(`知识条目编号重复：${entry.entry_id}`);
-    ids.add(entry.entry_id);
-    const source = sourceMap.get(entry.source_id);
-    if (!source) throw new Error(`知识条目来源不存在：${entry.entry_id}`);
-    if (source.brand !== undefined && entry.brand !== source.brand && entry.brand !== source.brand_label) {
-      throw new Error(`知识条目品牌须与来源主品牌或原标签一致：${entry.entry_id}`);
-    }
+      const line = raw.toString();
+      const value: unknown = JSON.parse(line);
+      requireStrings(value, ['entry_id', 'source_id', 'brand', 'model', 'title', 'knowledge_path', 'locator', 'status', 'entry_type'], 'entries.jsonl');
+      const entry = value as ArchiveEntry;
+      const tagged = sidecar.get((entry as { entry_id?: string }).entry_id ?? '');
+      if (tagged) {
+        const clash = Object.keys(tagged).filter((key) => key in entry);
+        if (clash.length) throw new Error(`entry-roles.jsonl与entries.jsonl重复填写：${entry.entry_id}`);
+        Object.assign(entry, tagged);
+      }
+      if (!isArchiveId(entry.entry_id) || !isArchiveId(entry.source_id)) throw new Error(`知识条目编号无效：${entry.entry_id}`);
+      if (!ENTRY_TYPES.includes(entry.entry_type!)) throw new Error(`知识条目类别无效：${entry.entry_id}`);
+      const roleError = entryRoleSchemaError(entry);
+      if (roleError) throw new Error(`知识条目角色/风险字段无效：${entry.entry_id}：${roleError}`);
+      if (ids.has(entry.entry_id)) throw new Error(`知识条目编号重复：${entry.entry_id}`);
+      ids.add(entry.entry_id);
+      const source = sourceMap.get(entry.source_id);
+      if (!source) throw new Error(`知识条目来源不存在：${entry.entry_id}`);
+      if (source.brand !== undefined && entry.brand !== source.brand && entry.brand !== source.brand_label) {
+        throw new Error(`知识条目品牌须与来源主品牌或原标签一致：${entry.entry_id}`);
+      }
 
-    validateEvidenceScope(entry, source, entry.entry_id);
-    if (isRimTreadEntry(entry.entry_id)) rimPages(entry, source, entry.entry_id);
-    const file = resolveCard(entry.knowledge_path);
-    let document = documents.get(file);
-    if (!document) {
-      const sections = parseArchiveSections(read(file, entry.entry_id).toString());
-      // Every indexed section of this file uses the same checked path and introduction.
-      const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
-        .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
-      document = { sections, inheritedScope };
-      documents.set(file, document);
-    }
-    const section = document.sections.get(entry.entry_id);
-    if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
-    document.sections.delete(entry.entry_id);
-    let fingerprint: string | undefined;
-    if (snapshot) {
-      // Each digest has a fixed width. Raw index bytes cover locator, status,
-      // role overrides and edition order. The full document includes inherited
-      // applicability even if the individual heading did not change.
-      const editions = Array.isArray(entry.edition_evidence) ? entry.edition_evidence : [];
-      const document = snapshot.documents.get(file)!;
-      const primaryDigest = sourceDigests.get(entry.source_id)!;
-      document.dependencies.set(entry.source_id, primaryDigest);
-      const inputs = [document.digest, primaryDigest];
-      for (const view of editions) {
-        const digest = sourceDigests.get(view?.source_id) ?? '';
-        if (digest) document.dependencies.set(view.source_id, digest);
-        inputs.push(digest);
+      validateEvidenceScope(entry, source, entry.entry_id);
+      if (isRimTreadEntry(entry.entry_id)) rimPages(entry, source, entry.entry_id);
+      const file = resolveCard(entry.knowledge_path);
+      let document = documents.get(file);
+      if (!document) {
+        const sections = parseArchiveSections(read(file, entry.entry_id).toString());
+        // Every indexed section of this file uses the same checked path and introduction.
+        const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
+          .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
+        document = { sections, inheritedScope };
+        documents.set(file, document);
       }
-      fingerprint = hashKnowledgeSnapshotInput(inputs.join('') + '\n' + line);
-      const prior = snapshot.reusable?.get(fingerprint);
-      if (prior && Object.isFrozen(prior)) {
-        snapshot.rows.set(fingerprint, prior);
-        chunks.push(prior);
-        continue;
+      const section = document.sections.get(entry.entry_id);
+      if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
+      document.sections.delete(entry.entry_id);
+      if (snapshot) {
+        const document = snapshot.documents.get(file)!;
+        document.dependencies.set(entry.source_id, sourceDigests.get(entry.source_id)!);
+        if (Array.isArray(entry.edition_evidence)) for (const view of entry.edition_evidence) {
+          const digest = sourceDigests.get(view?.source_id);
+          if (digest) document.dependencies.set(view.source_id, digest);
+        }
       }
-    }
-    const citations: string[] = [];
-    const figures: string[] = [];
-    const troubleshooting: string[] = [];
-    let primaryText = section.text;
-    if (entry.edition_evidence !== undefined || primaryText.includes('- 分册')) {
-      const mainLines: string[] = [];
-      for (const line of primaryText.split('\n')) {
-        if (line.startsWith('- 分册依据：')) citations.push(line);
-        else if (/^- 分册图表(?:查值|边界)：/.test(line)) figures.push(line);
-        else if (line.startsWith('- 分册故障表：')) troubleshooting.push(line);
-        else mainLines.push(line);
+      const citations: string[] = [];
+      const figures: string[] = [];
+      const troubleshooting: string[] = [];
+      let primaryText = section.text;
+      if (entry.edition_evidence !== undefined || primaryText.includes('- 分册')) {
+        const mainLines: string[] = [];
+        for (const line of primaryText.split('\n')) {
+          if (line.startsWith('- 分册依据：')) citations.push(line);
+          else if (/^- 分册图表(?:查值|边界)：/.test(line)) figures.push(line);
+          else if (line.startsWith('- 分册故障表：')) troubleshooting.push(line);
+          else mainLines.push(line);
+        }
+        if (citations.length || figures.length || troubleshooting.length) primaryText = mainLines.join('\n').trim();
       }
-      if (citations.length || figures.length || troubleshooting.length) primaryText = mainLines.join('\n').trim();
+      if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
+      const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope, pagesOf);
+      if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
+        primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
+          primary.faultCodes ?? [], pagesOf);
+      }
+      if (share) {
+        share(primary);
+        primary.editionEvidence?.forEach(share);
+      }
+      chunks.push(primary);
     }
-    if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
-    const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
-    if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
-      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
-        primary.faultCodes ?? []);
-    }
-    if (share) {
-      share(primary);
-      primary.editionEvidence?.forEach(share);
-    }
-    if (fingerprint) snapshot!.rows.set(fingerprint, primary);
-    chunks.push(primary);
+    if (range) range.end = chunks.length;
   }
   for (const id of sidecar.keys()) if (!ids.has(id)) throw new Error(`entry-roles.jsonl引用的条目不存在：${id}`);
   return { chunks, fileCount: documents.size, sources: [...sourceMap.values()] };

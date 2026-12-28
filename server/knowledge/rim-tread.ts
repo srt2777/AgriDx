@@ -87,10 +87,11 @@ export function rimTreadLocator(locator: string | undefined, model: string) {
 }
 
 export function isRimTreadEntry(id: string | undefined) {
-  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:(?:OMAL\d{6}|OMETN\d{5})-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-)?P\d+-\d+$/.test(id);
+  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:(?:OMAL\d{6}|OMETN\d{5})-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-POS)?|P\d+-\d+)$/.test(id);
 }
 
 interface TreadReference {
+  text?: string;
   entryId?: string;
   requiredManualNumber?: string;
   requiredManualIssue?: string;
@@ -119,7 +120,8 @@ export function rimTreadReference(row: TreadReference, model?: string) {
     // diagram and applicability pages on the cited evidence object.
     const page = locator.split('；', 1)[0];
     if (!/^PDF物理第[1-9][0-9]*页，印刷第[0-9A-Z-]+页$/.test(page)) return;
-    return { conditions, citation: conditions + '英文手册 ' + manual + ' ' + issue + '，' + page + ' ' + entryId };
+    const pair = row.text?.includes('\n- 同行位置编号：' + entryId + '-POS') ? '、' + entryId + '-POS' : '';
+    return { conditions, citation: conditions + '英文手册 ' + manual + ' ' + issue + '，' + page + ' ' + entryId + pair };
   }
   const region = row.requiredMarket === 'EU'
     ? (scope?.includes('英文欧洲／出口版随车手册') ? '欧洲／出口版' : '欧洲版')

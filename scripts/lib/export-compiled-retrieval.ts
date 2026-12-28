@@ -17,6 +17,7 @@ import { causalEdgesForSnapshot } from '../../server/knowledge/causal';
 import type { KnowledgeChunk } from '../../server/knowledge/types';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import type { ArchiveSource } from '../../server/knowledge/archive';
+import { fenderIndexKeys } from '../../server/knowledge/fender-chart';
 import { rimTreadIndexKey } from '../../server/knowledge/rim-tread';
 import { axleIndexKeys } from '../../server/knowledge/axle-chart';
 import { sriSpeedIndexKeys } from '../../server/knowledge/sri-speed';
@@ -121,7 +122,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       // Secondary editions and the no-group query must reach every
       // matching shard. The ranker still requires an exact kg value.
       const axle = terms.requiredSubjects?.length === 4 ? axleIndexKeys(terms.requiredSubjects) : undefined;
-      const keys = rim ? [rim] : axle ?? wheelTableKeys(terms.requiredSubjects) ?? sriSpeedIndexKeys(terms.requiredSubjects);
+      const keys = rim ? fenderIndexKeys(terms.requiredSubjects) ?? [rim] : axle ?? wheelTableKeys(terms.requiredSubjects) ?? sriSpeedIndexKeys(terms.requiredSubjects);
       for (const key of keys ?? []) {
         const row = tableRowKey(manual, key);
         for (const label of rim ? [row, rimTyreKey(manual, key)] : [row]) {

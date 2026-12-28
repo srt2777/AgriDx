@@ -1,6 +1,6 @@
 import { engineGroup } from '../server/diagnosis/engine-inquiry';
 import { isEngineRow } from '../server/knowledge/engine-trouble';
-import { isWheelPair, isWheelWidth, wheelChapter, wheelReading, wheelRequest } from '../server/knowledge/electronic-width';
+import { isFenderCell, isWheelPair, isWheelWidth, wheelChapter, wheelReading, wheelRequest } from '../server/knowledge/electronic-width';
 import { isDirectionCell, directionReading, directionRequest } from '../server/knowledge/electronic-direction';
 import { isTravelCell, travelReading, travelRequest } from '../server/knowledge/electronic-speed';
 import { isWebAxle, webAxleRequest, webAxleReading } from '../server/knowledge/electronic-axle';
@@ -1453,6 +1453,101 @@ test('欧洲版 7R 依随车手册回答控制器含义，回避冲突行及错�
   assert.equal(retrieve(compact, 1, {}, { vectorRecall: false })[0]?.entryId, valve.entry_id);
   for (const missing of ['SCO 521473.01', 'SCO 523870.01', 'SCO 523871.01', 'SCO 523871.18']) {
     assert.ok(!european7RCodeRows.some(row => row.code === missing));
+  }
+});
+
+test('755 前桥限位与位置分栏，固定和摆动式按本册、胎号、SRI 及轮距选择', async () => {
+  const rows: ElectronicCase[] = readFileSync('知识库/改动记录/2026-12-28-六系755前桥限位与挡泥板/查值复核.jsonl', 'utf8')
+    .trim().split(/\r?\n/).map(line => JSON.parse(line));
+  const keys = new Set<string>();
+  const bands = new Set<string>();
+  const books = new Set<string>();
+  for (const row of rows) {
+    const req = wheelRequest(row.question);
+    assert.ok(req && !keys.has(req.key), row.question);
+    keys.add(req.key);
+    books.add(row.entry_id + '/' + row.source_id);
+    bands.add(selectionBand(req.key));
+    const views = manualEntryViews(row.entry_id).filter(v => v.sourceId === row.source_id);
+    assert.equal(views.length, 1, row.question);
+    const reading = wheelReading(row.question, views[0]);
+    assert.ok(reading?.text.includes(row.expected), row.question);
+    assert.ok(reading?.condition.includes('满舵间隙'));
+    const [, table, , line, col] = row.point;
+    const locator = wheelChapter(views[0], req.model)?.locator;
+    assert.ok(locator?.endsWith('表 ' + table + '，第 ' + line + ' 行第 ' + col + ' 列（' + req.model + '）'), row.question);
+  }
+  assert.equal(keys.size, 3726);
+  assert.equal(bands.size, 52);
+  assert.equal(books.size, 1192);
+  assert.equal(new Set(rows.map(row => row.entry_id)).size, 841);
+  const fixed = rows[0];
+  const pivoting = rows.find(v => v.question === fixed.question.replace('固定式', '摆动式'))!;
+  const blocked = rows.find(v => v.expected.includes('不得安装'))!;
+  const shared = rows.find(v => v.entry_id.includes('OMAL218255') && v.source_id.includes('OMAL217706'))!;
+  assert.match(fixed.expected, /95 mm/);
+  assert.match(pivoting.expected, /85 mm/);
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const row of [fixed, pivoting, blocked, shared]) {
+    const found = retrieve(row.question, 3, {}, { vectorRecall: false });
+    assert.equal(found.length, 1, row.question);
+    assert.equal(found[0].sourceId, row.source_id);
+    assert.equal(found[0].entryId, row.entry_id);
+    assert.ok(isFenderCell(found[0]));
+    const link = wheelChapter(found[0], wheelRequest(row.question)!.model)!;
+    assert.equal(found[0].locator, link.locator);
+    assert.equal(found[0].sourceUrl, link.sourceUrl);
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const answer = await diagnose({ history: [user(row.question)], diagnosisMode });
+      assert.equal(answer.knowledgeSources[0]?.entryId, row.entry_id, row.question);
+      assert.ok(answer.diagnosticReply?.understanding.includes(row.expected), row.question);
+      if (row === fixed || row === pivoting) assert.ok(answer.diagnosticReply?.understanding.includes('AL225331'));
+    }
+  }
+  const q = fixed.question;
+  for (const miss of [q.replace('755', '755HD'), q.replace('版本2', '版本1'), q.replace('SRI 725', 'SRI 675'),
+    q.replace('-R2', ''), q.replace('1569', '1568'), q + '前胎刮蹭怎么办', q.replace('OMAL218255', '')]) {
+    assert.ok(!retrieve(miss, 3, {}, { vectorRecall: false }).some(isFenderCell), miss);
+  }
+});
+
+test('六系同一行可分别查限位、位置，也能合并引用且不跨册', async () => {
+  const machine = { brand: '约翰迪尔', model: '6110R', machineType: '拖拉机' };
+  const both = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 10.5/80-18-R4，SRI 425，前轮距 176 厘米（69.2 英寸），转向限位和挡泥板位置表列多少？';
+  const plate = both.replace('转向限位和', '');
+  const stop = both.replace('和挡泥板位置', '');
+  const id = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001';
+  const options = { vectorRecall: false };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [query, key, length, position] of [
+    [plate, id + '-POS', false, true], [plate.replace('（69.2 英寸）', ''), id + '-POS', false, true],
+    [stop, id, true, false], [both, id, true, true],
+  ] as const) {
+    const result = retrieve(query, 3, machine, options);
+    assert.equal(result.length, 1, query);
+    const row = result[0];
+    assert.equal(row.entryId, key);
+    assert.equal(row.sourceId, 'SRC-JD-OMAL225902-L1-EU');
+    assert.match(row.locator!, /物理第428/);
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const answer = await diagnose({ history: [user(query)], diagnosisMode });
+      assert.equal(answer.knowledgeSources[0]?.entryId, key, query);
+      for (const text of [row.text, answer.diagnosticReply?.understanding ?? '']) {
+        assert.equal(text.includes('30 mm') && text.includes('45 mm'), length, text);
+        assert.equal(text.includes('D-2-OUT、B6-D3、TIRE、DOWN、IN'), position, text);
+      }
+    }
+  }
+  const alternate = retrieve(both.replace('OMAL225902 L1', 'OMAL225932 L4'), 1, machine, options)[0];
+  assert.equal(alternate?.sourceId, 'SRC-JD-OMAL225932-L4-NA');
+  assert.match(alternate.locator!, /物理第419/);
+  assert.ok(alternate.text.includes('D-2-OUT') && alternate.text.includes('30 mm'));
+  for (const miss of [plate.replace('69.2', '69.3'), both.replace('L1', 'L2'), both + '，转向失控']) {
+    assert.ok(!retrieve(miss, 3, machine, options).some(row => row.entryId?.startsWith(id)), miss);
   }
 });
 
