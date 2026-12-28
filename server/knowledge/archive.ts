@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import { isRimTreadEntry, rimPageParts } from './rim-tread';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
-import { archiveEntryFiles, readArchiveEntryParts } from './archive-index.mjs';
+import { archiveEntryFiles } from './archive-index.mjs';
 import { hashArchiveParts, hashKnowledgeSnapshotInput } from './snapshot-sha';
 import path from 'node:path';
 import { archiveRecords, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
@@ -639,14 +639,18 @@ function readCardBytes(file: string): string | Buffer {
   return typeof bytes === 'string' || validUtf8?.(bytes) ? bytes : bytes.toString('utf8');
 }
 
-function snapshotParts(directory: string) {
+function snapshotParts(directory: string, singlePartPerFile = false) {
   const files = archiveEntryFiles(directory);
   const parts: (string | Buffer)[] = [];
   for (const [i, file] of files.entries()) {
     const raw = readCardBytes(path.join(directory, file));
-    parts.push(raw);
-    if (raw.length && i + 1 < files.length &&
-        (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10)) parts.push('\n');
+    const separator = raw.length > 0 && i + 1 < files.length &&
+      (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10);
+    if (separator && singlePartPerFile) parts.push(raw.toString() + '\n');
+    else {
+      parts.push(raw);
+      if (separator) parts.push('\n');
+    }
   }
   return parts;
 }
@@ -675,13 +679,23 @@ function documentReader(archiveRoot: string) {
 /** Standalone readers still get independent records, including the original
  * index text on demand. Snapshot consumers never need to join every part. */
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
-  const inputs = archiveInputs(archiveRoot, readArchiveEntryParts);
+  // Keep the original bytes until an export actually requests the text.
+  // Validation decodes a shard at a time. No second read of a mutable file.
+  const inputs = archiveInputs(archiveRoot, directory => snapshotParts(directory, true));
+  let decoded: string[] | undefined;
+  function entryParts() {
+    if (!decoded) {
+      decoded = inputs.parts.map(part => part.toString());
+      inputs.parts.length = 0;
+    }
+    return decoded;
+  }
   const result = validateArchive(inputs, documentReader(archiveRoot));
   if (options.configureModels !== false) configureIndexedModels(archiveRecords(result.chunks), result.sources);
   return { ...result, indexTexts: {
     'sources.json': inputs.sourcesText,
-    get 'entries.jsonl'() { return inputs.parts.join(''); },
-  }, entryParts: inputs.parts };
+    get 'entries.jsonl'() { return entryParts().join(''); },
+  }, get entryParts() { return entryParts(); } };
 }
 
 interface VerifiedDocument {
@@ -807,9 +821,9 @@ interface SnapshotRows {
 }
 
 // A large manual repeats the same model lists and applicability text for
-// thousands of rows. Share exact values only inside a frozen generation.
-// Independent archive reads and validation of each row remain unchanged.
-function snapshotStrings() {
+// thousands of rows. Intern immutable strings within the current read only.
+// A standalone caller owns each mutable array, even for identical models.
+function archiveStrings(frozen: boolean) {
   const strings = new Map<string, string>();
   const lists = new Map<string, string[]>();
   function intern(value: string) {
@@ -823,7 +837,7 @@ function snapshotStrings() {
     if (row.model) row.model = intern(row.model);
     if (row.status) row.status = intern(row.status);
     if (row.scopeBoundary) row.scopeBoundary = intern(row.scopeBoundary);
-    if (row.models) {
+    if (frozen && row.models) {
       const key = JSON.stringify(row.models);
       const previous = lists.get(key);
       if (previous) row.models = previous;
@@ -957,7 +971,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
-  const share = snapshot && snapshotStrings();
+  const share = archiveStrings(!!snapshot);
   // Most adjacent cells come from the same page. Never cache a mutable caller's result.
   const pageCache = new Map<string, ReturnType<typeof parsePages>>();
   const pagesOf = (locator: string) => {
@@ -1063,10 +1077,8 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
         primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
           primary.faultCodes ?? [], pagesOf);
       }
-      if (share) {
-        share(primary);
-        primary.editionEvidence?.forEach(share);
-      }
+      share(primary);
+      primary.editionEvidence?.forEach(share);
       chunks.push(primary);
     }
     if (range) range.end = chunks.length;

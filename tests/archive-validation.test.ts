@@ -141,6 +141,19 @@ test('多分片逐份解析和增量哈希保留原有换行、顺序及跨分�
   assert.equal(hashArchiveParts(parts), hashKnowledgeSnapshotInput(readArchiveEntries(index)));
   const archive = loadArchive(f.root, { configureModels: false });
   assert.deepEqual(archive.chunks.map(e => e.entryId), ['TEST-001', 'TEST-002']);
+  // Delayed text must refer to the bytes validated above, including an
+  // empty shard, the inserted LF and the original CRLF. Never reopen it.
+  const before = readArchiveEntries(index);
+  const first = path.join(index, 'entries.jsonl');
+  const original = fs.readFileSync(first);
+  try {
+    fs.writeFileSync(first, '{}\n');
+    assert.deepEqual(archive.entryParts, parts);
+    assert.strictEqual(archive.entryParts, archive.entryParts);
+    assert.equal(archive.indexTexts['entries.jsonl'], before);
+  } finally {
+    fs.writeFileSync(first, original);
+  }
   assert.equal(archive.indexTexts['entries.jsonl'], readArchiveEntries(index));
   fs.writeFileSync(path.join(dir, 'part-000004.jsonl'), JSON.stringify(f.entry));
   assert.throws(() => loadArchive(f.root, { configureModels: false }), /编号重复/);
