@@ -1,4 +1,5 @@
 import { cellRequest } from './table-selection';
+import { isPublicationEntry } from '../../shared/manual-reference';
 import { cabRimBook } from './cab-rims';
 import { clusterBook } from './rim-cluster';
 import { hasIndexedReference, referenceVerification } from './evidence';
@@ -344,7 +345,12 @@ export function collectIndexedModels(chunks: KnowledgeChunk[]) {
       const byModel = tableEngines(chunk);
       if (byModel) for (const names of Object.values(byModel)) for (const name of names) engines.add(name);
     }
-    for (const model of declaredModels(chunk)) models.add(model);
+    // A publication's free-form cover can include transmissions, axle
+    // options and serial ranges. Only structured machine names may expand
+    // the tractor vocabulary. The original cover stays in its citation.
+    if (chunk.models?.length || !isPublicationEntry(chunk.entryId)) {
+      for (const model of declaredModels(chunk)) models.add(model);
+    }
     if (chunk.faultCodes) for (const code of chunk.faultCodes) codes.add(code);
     if (chunk.trialSample) trials.push({ trialSample: chunk.trialSample });
   }
@@ -638,9 +644,29 @@ function buildUnknownModelPatterns() {
   ];
 }
 
+// Preserve offsets and use the untouched input for configuration and serial
+// validation. New series like 3R and 6R must not turn reverse gears into
+// tractors. Likewise 4600 is both a tractor and a display generation.
+function withoutHardwareLabels(text: string): string {
+  const blank = (value: string) => ' '.repeat(value.length);
+  const labelled = (_match: string, prefix: string, value: string) => prefix + blank(value);
+  return text
+    .replace(/((?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:：=#]?\s*(?:为|是)?\s*)([A-Z]{1,2}\d{5,6})(?![a-z0-9._-])/gi, labelled)
+    .replace(/(?<![a-z0-9._-])\d{1,2}F\s*[x×*]\s*\d{1,2}R(?![a-z0-9._-])/gi, blank)
+    .replace(/(\bCommandCenter[ \t]+)(4600)(?![a-z0-9._-])/gi, labelled)
+    .replace(/((?:速度(?:级别|等级|符号|代号|级)|速级|速度标记|speed\s*(?:index|rating|symbol))\s*[:：=]?\s*)(A[1-8])(?![a-z0-9._-])/gi, labelled)
+    .replace(/(?<![a-z0-9._-])[A-Z]-\d-(?:IN|OUT)(?![a-z0-9._-])/gi,
+      (code: string, start: number, query: string) =>
+        /挡泥板|轮距|轮辋/.test(query) && !/(?:型号|机型|拖拉机|model)\s*[:：=]?\s*$/i.test(query.slice(0, start))
+          ? blank(code) : code)
+    .replace(/(?<![a-z0-9._-])(?:1150|1300|1500)(?=[ \t]*(?:系列[ \t]*)?(?:HD[ \t]+)?MFWD\b)/gi,
+      (code: string, start: number, query: string) =>
+        /(?:型号|机型|拖拉机|model)\s*[:：=]?\s*$/i.test(query.slice(0, start)) ? code : blank(code));
+}
+
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
-  const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean
+  const sourceText = withoutHardwareLabels(readTrialReportNumbers(withoutReferences(text), trialReports).clean)
     // Instrument labels in the ME manual aren't a second tractor. A code
     // explicitly presented as a vehicle keeps its normal identity checks.
     .replace(/(?<![a-z0-9./-])ZB106[AB](?![a-z0-9./-])/gi, (code: string, offset: number, query: string) => {
@@ -767,8 +793,6 @@ function modelMentions(text: string): ModelMention[] {
       })
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
     .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))
-    .replace(/((?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:：=#]?\s*(?:为|是)?\s*)([A-Z]\d{6})(?![a-z0-9._-])/gi,
-      (_match, label: string, serial: string) => label + ' '.repeat(serial.length))
     .replace(/\bTL108[01]\b/gi, (number, offset: number, query: string) =>
       /安装(?:点|图)|图号|平面图|示意图|图\s*TL108[01]/i.test(query) &&
       !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
@@ -921,6 +945,11 @@ function modelMentions(text: string): ModelMention[] {
   return sorted.filter((mention, index) => !sorted.slice(0, index).some((previous) =>
     previous.start <= mention.start && previous.end >= mention.end,
   ));
+}
+
+/** Family patterns also catch unknown variants. They are not a catalog hit. */
+export function isDeclaredModelKey(model: string) {
+  return indexedModels.includes(model);
 }
 
 function modelsIn(text: string): string[] {

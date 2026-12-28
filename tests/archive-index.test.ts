@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import { rawArchiveRows } from './helpers/raw-archive-rows';
+import { isPublicationEntry } from '../shared/manual-reference';
 import { referenceVerification } from '../server/knowledge/evidence';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { archiveApplicability, resolveScope } from '../server/knowledge/scope';
@@ -74,6 +75,22 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
       assert.deepEqual(retrieve(question + '，' + title, 3, context), [], entry_id);
       continue;
     }
+    if (isPublicationEntry(entry_id) && !record.models?.length) {
+      // A cover description (e.g. a range with options) is not an
+      // individual machine. The ID must open the source, never establish
+      // fit for a machine inferred from the cover.
+      const key = JSON.stringify([source_id, entry_type, exactModel]);
+      if (!checkedLookups.has(key)) {
+        const standalone = '查阅 ' + entry_id;
+        const [found] = retrieve(standalone, 1, { machineType: '拖拉机', brand });
+        assert.equal(found?.entryId, entry_id, entry_id);
+        assert.equal(found.retrieval?.referenceOnly, true, entry_id);
+        assert.equal(found.diagnosticEvidence, false, entry_id);
+        assert.deepEqual(retrieve(standalone, 1, context), [], entry_id);
+        checkedLookups.add(key);
+      }
+      continue;
+    }
     const scopeKey = JSON.stringify([brand, exactModel, market, equipment]);
     let scope = scopes.get(scopeKey);
     if (!scope) {
@@ -110,6 +127,18 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   assert.equal(stats().chunks, rowCount + stats().learningEntries + 9);
   assert.equal(archived.length, rowCount);
   assert.equal(archiveById.size, 0);
+});
+
+test('主机号与版次完整时可按编号打开中文轴荷表，附加查值问题不能绕过表格选择', () => {
+  loadKnowledgeBase();
+  const context = { machineType: '拖拉机', brand: '约翰迪尔', model: '7M-2204' };
+  const id = 'KB-JD-OMRE594847-G9-AXP-P165-001';
+  const query = '中国版，版次 G9，查阅 ' + id + '，随车手册 OMRE594847 G9，整机序列号 006416';
+  assert.equal(retrieve(query, 1, context)[0]?.entryId, id);
+  for (const q of [query + '，胎压是多少？', query.replace('中国版', '简体中文出口版'),
+    query.replace('006416', '006415'), query.replaceAll('G9', 'G8')]) {
+    assert.deepEqual(retrieve(q, 1, context), [], q);
+  }
 });
 
 test('6110M 查阅原编号时区分印次与实车型号，旧版次和未通过的摘要不出值', () => {

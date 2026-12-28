@@ -27,6 +27,10 @@ export function manualFocusAnswer(content: string) {
   return sentence[0] + '〔' + clause + '〕' + sentence[1];
 }
 
+export function isPublicationEntry(id: string | undefined) {
+  return /^KB-(?:TT50-|(?:JD-)?OG50-|JD-(?:EF50|SI50)-)/.test(id ?? '');
+}
+
 /** Individually sourced manual records have a complete, cited point instead
  * of a generated parent link. A prefix alone never establishes review. */
 export function handoffReferenceType(type: string | undefined, id: string | undefined, status: string | undefined, text: string) {
@@ -43,7 +47,7 @@ export function handoffReferenceType(type: string | undefined, id: string | unde
 
 /** Only explicitly reviewed manual excerpts share the reference-only path. */
 export function manualReferenceType(type: string | undefined, id: string | undefined, status: string | undefined, content: string) {
-  if (/^KB-(?:TT50-|(?:JD-)?OG50-|JD-(?:EF50|SI50)-)/.test(id ?? '')) {
+  if (isPublicationEntry(id)) {
     return handoffReferenceType(type, id, status, content);
   }
   // A focus is meaningful only inside the complete sentence. Reject a

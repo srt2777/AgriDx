@@ -9,6 +9,7 @@ import type { KnowledgeChunk } from './types';
 export type PublicationRequest = {
   kind: 'kit' | 'label' | 'passage' | 'id';
   id?: string;
+  printedHeading?: string;
   keys: string[];
   subject?: string;
   issue?: string;
@@ -32,6 +33,10 @@ export const publicationKey = (term: string) => '手册原条｜' + term;
 
 export function publicationRequest(text: string, selected: RetrievalContext = {}): PublicationRequest | undefined {
   if (!text || text.length > 360 || selected.faultCodes?.length || selected.engineModel) return;
+  // An index title can be pasted verbatim. It is a source lookup only
+  // when the whole string matches the published heading, including its ID.
+  const printed = /^(KB-(?:JD-(?:SI50|EF50|OG50)|OG50|TT50)-[A-Z0-9-]{4,132})｜[^\r\n]+$/.exec(text);
+  if (printed) return { kind: 'id', id: printed[1], keys: [], question: text, identity: '', printedHeading: text };
   const question = normalize(text);
   const id = idPattern.exec(question)?.[1];
   if (id) return { kind: 'id', id, keys: [], question, identity: '' };
@@ -43,6 +48,12 @@ export function publicationRequest(text: string, selected: RetrievalContext = {}
   const topic = /原文|原句|引文|手册(?:里|上|说|写|中|是怎么|怎么说)|说明书(?:里|上|说|写|中|是怎么|怎么说)|哪些灯|哪几(?:盏|个灯)|灯.*(?:亮|闪)/.test(question);
   const kind = marker ? 'label' : kitIntent.test(question) ? 'kit' : topic ? 'passage' : undefined;
   if (!kind) return;
+  // Machine serials, axle options and tyre readings belong to the
+  // dedicated chart/edition readers, even when a question also says
+  // “part number” or “in the manual”. A serial is never a kit number.
+  if (/(?:整机|发动机|拖拉机|车架)(?:序列号|编号|号)|(?:车架号|出厂号)|载荷指数|实测轴荷|轮辋|轮距|轮胎压力|胎压/.test(question)) return;
+  if (kind === 'passage' && /单位|垂直载荷|液压油型号|规格|参数|扭矩|(?:多少|几)(?:公斤|千克|升|毫米|小时)/.test(question) &&
+      !/原文|原句|引文/.test(question)) return;
   let identity = (marker ? question.replace(marker[0], ' ') : question).replace(pagePattern, ' ');
   const revisions = [...new Set(identity.match(issue) ?? [])];
   if (revisions.length > 1) return;
@@ -130,7 +141,8 @@ export function publicationMatches(request: PublicationRequest, records: Knowled
     // A list printed on a cover may describe a series, a serial range or
     // several markets. Only the reviewed, structured list confirms membership.
     if (model && (!row.models?.length || !archiveModelKeys(row).includes(model))) return false;
-    if (request.id) return row.entryId === request.id;
+    if (request.id) return row.entryId === request.id &&
+      (!request.printedHeading || row.heading === request.printedHeading);
     const terms = publicationTerms(row).map(publicationKey);
     if (request.keys.some(key => !terms.includes(key))) return false;
     if (request.issue && !normalize(row.version!).split(/[^A-Z0-9]+/).includes(request.issue)) return false;

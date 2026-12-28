@@ -1,3 +1,4 @@
+import { headingOverlap } from './heading-overlap';
 import { indexedBody, snapshotModelKeys } from './index-inputs';
 import { handoffKind, publicationKey, publicationMatches, publicationPositions, publicationRequest,
   publicationTerms, type PublicationRequest } from './publication-lookup';
@@ -1141,20 +1142,7 @@ function scoreChunk(indexed: IndexedChunk, queryTokens: Map<string, number>, gro
   return score;
 }
 
-/**
- * 标题主题重叠（仅用于向量召回准入）：条目标题与问题至少共享一个非通用
- * 词，才允许向量相似度把它补回。标题点名的是条目的主题；与问题只共享
- * “显示 / 正常”这类通用谓词时，它的向量相似只来自同源模板或通用表述，
- * 不是同一故障（2026-11-07 实测：水温问题上，机油压力表条目
- * KB-YTO-EBUY-LXFL-033 与问题只共享这两个通用词，却因与水温条目同源、
- * 同故障表样板而被向量召回补进结果）。反过来，标题点名同一部件/症状
- * 的条目不受影响：提升器调整条目之于提升器问题共享“提升 / 升器”，
- * 冷却液泄漏条目之于“水温过高 + 冷却液泄漏”问题共享“泄漏 / 检查”，
- * 混合检索的向量补位契约（仅向量命中只作参考、从不成为直接证据）保持不变。
- */
-function headingSharesTopic(indexed: IndexedChunk, queryTokens: Map<string, number>): boolean {
-  return tokenize(indexed.heading).some((token) => !GENERIC_HEADING_TOKENS.has(token) && queryTokens.has(token));
-}
+
 
 /**
  * 根据用户问题检索最相关的知识片段。
@@ -1370,6 +1358,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const standaloneById = requestedIds.size === 1 && scope.models.length === 1 && scope.manualNumbers?.length === 1 &&
     !subjectQuery.replace(/查阅|查找|查看|查询|摘录|解释|解读|学习|北美版|欧洲版|英文出口版|随车|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, '');
   const exactCell = exactRimCell || exactSriCell || exactAxleCell || exactWheelCell;
+  // Prepare the exact topic mask once. ID and table-cell requests never
+  // enter vector recall, even if the query also contains a symptom word.
+  const considerVectors = vectorEnabled && !requestedIds.size && qTokens.size > 0 && !exactCell;
+  const headingMatches = considerVectors && groups.length ? headingOverlap(qTokens.keys(), GENERIC_HEADING_TOKENS) : undefined;
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.positions(id)).sort((a, b) => a - b)
     : exactCell
@@ -1426,7 +1418,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
           standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial)))) continue;
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
-    if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand ||
+    // A fully specified, bare Chinese-language citation is also a request
+    // to read a row. Extra pressure, tyre or repair questions do not match
+    // this closed grammar. Edition, market and serial gates still apply.
+    const axleCitation = axle && requestedIds.size === 1 && scope.models.length === 1 &&
+      scope.manualNumbers?.length === 1 && /^(?:中国版|简体中文出口版)，/.test(query) && publicReference.test(query);
+    if (axle && ((!exactAxleCell && !standaloneById && !axleCitation) || !indexed.requiredSubjects || !scope.brand ||
         scope.customBuild || axleMarketConflict(c.requiredManualNumber, scope) ||
         axleNeedsSerial(c.requiredManualNumber) !== Boolean(scope.machineSerial) ||
         !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
@@ -1508,8 +1505,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
       : c.entryId ? !applicability : !scope.genericKnowledge) continue;
     // 问题点名了症状组时，标题与问题无主题重叠的条目不进向量召回
-    //（见 headingSharesTopic）；没点名症状组时不设这道门。
-    if (groups.length === 0 || headingSharesTopic(indexed, qTokens)) eligiblePositions.push(position);
+    // 仅共享“显示”“异常”等通用词不能让无关的仪表进入向量召回。
+    if (considerVectors && (!headingMatches || headingMatches(indexed.heading))) eligiblePositions.push(position);
     const term = c.learningKind === 'terminology' ? c.heading.split('｜')[1]?.split('（')[0] : undefined;
     const termMatch = term && query.includes(term) ? term.length * 10 : 0;
     // Within the user's named publication, each figure group identifies a required part, symptom or circuit.
@@ -1548,7 +1545,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
         relevance: { score: scoreChunk(indexed, qTokens, []), method: 'keyword-weighted-overlap', calibrated: false } });
       componentSources.add(c);
     }
-    keywordScoreByPosition.set(position, score);
+    if (considerVectors && score > 0) keywordScoreByPosition.set(position, score);
     if (score > 0) {
       const entry: KnowledgeChunk = { ...c, applicability, ...(learning && scope.openArchive && c.learningKind !== 'terminology' ? { generalEvidence: true as const } : {}),
         retrieval: learning || !c.entryId
@@ -1560,8 +1557,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
                 c.spnFmiTable ? '需提供同一条报码的 SPN 和 FMI 才能选定表行' : '具体机型或配置仍待核对'] : [])], referenceOnly: applicability !== 'matched', recall: 'keyword' },
         relevance: { score, method: 'keyword-weighted-overlap', calibrated: false } };
       scored.push(entry);
-      scoredByPosition.set(position, entry);
-      scoredSources.add(c);
+      if (considerVectors) {
+        scoredByPosition.set(position, entry);
+        scoredSources.add(c);
+      }
     }
   }
   // A scoped one-result query with an archived keyword hit cannot gain a result
@@ -1570,7 +1569,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     scored.some(chunk => chunk.entryId && chunk.entryType !== '通识学习');
   // A numeric column, label or exact identifier must never be replaced
   // by a similar value from another row when the requested one is absent.
-  if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit && !exactCell) {
+  if (considerVectors && !hasSingleManualHit) {
     applyVectorRecall({ vectorQuery, scope, scored, eligiblePositions, keywordScoreByPosition,
       scoredByPosition, scoredSources, componentSources, selectedEditions });
   }

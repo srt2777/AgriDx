@@ -12,6 +12,8 @@ import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 
 import { evidenceWindow, matchesMachineEvidence, INFORMATION_TYPES, isKnowledgeIdTerm, knowledgeIdTokens, libraryCitation, librarySearchText, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../shared/catalog-selection';
 
+import { indexSearchBlock, mayContain, searchProbes } from '../../shared/library-search-index';
+
 interface PartDefinition { id: string; name: string; evidence_terms: string[] }
 interface ComponentDefinition { id: string; name: string; parts: PartDefinition[] }
 interface HierarchyIndex {
@@ -24,11 +26,46 @@ interface SourceMetadata {
   model: string;
   document_type: string;
 }
-interface SearchableLibraryEntry { entry: LibraryEntry; searchable?: string }
+interface SearchableLibraryEntry {
+  entry?: LibraryEntry;
+  raw?: KnowledgeChunk;
+  models?: string[];
+  searchable?: string;
+}
+
+function titleOf(chunk: KnowledgeChunk) {
+  const divider = chunk.heading.indexOf('｜');
+  return divider < 0 ? '' : chunk.heading.slice(divider + 1);
+}
+
+// Frozen archive rows already own the source, roles and page data. A
+// broad query needs only the searchable fields, not 600k+ new objects
+// with duplicate role arrays, page ranges and applicable configurations.
+function displayEntry(row: SearchableLibraryEntry): LibraryEntry {
+  if (row.entry) return row.entry;
+  const chunk = row.raw!;
+  // Page views are short lived. Caching each rendered card here would
+  // retain a duplicate of the archive after an export or a full traversal.
+  return { ...asEntry(chunk), collection: 'archive', brand: chunk.brand!, models: row.models! };
+}
+function normalizedRow(row: SearchableLibraryEntry) {
+  if (row.entry) return librarySearchText(row.entry);
+  const chunk = row.raw!;
+  return librarySearchText({ entryId: chunk.entryId!, title: titleOf(chunk), entryType: chunk.entryType!,
+    content: chunk.text, collection: 'archive', brand: chunk.brand!, models: row.models!, sourceId: chunk.sourceId! });
+}
+function rowId(row: SearchableLibraryEntry) {
+  return row.entry?.entryId ?? row.raw!.entryId!;
+}
+function filterFields(row: SearchableLibraryEntry) {
+  if (row.entry) return row.entry;
+  const chunk = row.raw!;
+  return { collection: 'archive' as const, brand: chunk.brand!, models: row.models!, entryType: chunk.entryType!, roles: chunk.roles };
+}
 // Avoid retaining a second copy of every body on catalogue, graph and
 // citation-only requests. The normalized text is local to this generation.
 function searchableText(row: SearchableLibraryEntry) {
-  return row.searchable ??= librarySearchText(row.entry);
+  return row.searchable ??= normalizedRow(row);
 }
 type LibraryRow = SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] };
 interface CatalogState {
@@ -411,8 +448,12 @@ function catalogLibrary(chunks: KnowledgeChunk[], learning: LearningEntry[], sou
   const entries: LibraryRow[] = [];
   let complete = false;
   let positions: Map<string, number> | undefined;
-  const archiveEntry = (chunk: KnowledgeChunk): LibraryEntry => ({ ...asEntry(chunk), collection: 'archive',
-    brand: chunk.brand!, models: modelsOf(chunk, sources) });
+  const immutable = Object.isFrozen(chunks) && Object.isFrozen(learning);
+  function archiveRow(raw: KnowledgeChunk): LibraryRow {
+    const row = { raw, models: modelsOf(raw, sources) };
+    if (!immutable) return { entry: displayEntry(row) };
+    return row;
+  }
   function sourceAt(position: number): KnowledgeChunk | LearningEntry {
     if (position < pairs * 2) {
       const index = Math.floor(position / 2);
@@ -423,10 +464,8 @@ function catalogLibrary(chunks: KnowledgeChunk[], learning: LearningEntry[], sou
   function project(position: number, keep: boolean): LibraryRow {
     if (entries[position]) return entries[position];
     const item = sourceAt(position);
-    const row: LibraryRow = 'collection' in item ? { entry: item } : {
-      entry: archiveEntry(item),
-      editions: keep ? item.editionEvidence?.map(view => ({ entry: archiveEntry(view) })) : undefined,
-    };
+    const row: LibraryRow = 'collection' in item ? { entry: item } : archiveRow(item);
+    if (keep && !('collection' in item) && item.editionEvidence) row.editions = item.editionEvidence.map(archiveRow);
     // Plain pages expose only the primary row. Do not retain a partial
     // projection that could hide alternate editions from later searches.
     if (keep) entries[position] = row;
@@ -447,7 +486,7 @@ function catalogLibrary(chunks: KnowledgeChunk[], learning: LearningEntry[], sou
     if (!positions) {
       positions = new Map<string, number>();
       for (let position = 0; position < total; position++) {
-        positions.set(entries[position]?.entry.entryId ?? sourceAt(position).entryId!, position);
+        positions.set(entries[position] ? rowId(entries[position]) : sourceAt(position).entryId!, position);
       }
     }
     const position = positions.get(id);
@@ -456,13 +495,13 @@ function catalogLibrary(chunks: KnowledgeChunk[], learning: LearningEntry[], sou
   function page(start: number, end: number) {
     const selected: LibraryEntry[] = [];
     for (let position = start; position < Math.min(total, end); position++) {
-      selected.push(project(position, false).entry);
+      selected.push(displayEntry(project(position, false)));
     }
     return selected;
   }
   // Standalone callers can pass mutable arrays. Preserve their original
   // eager projection. Published snapshot arrays are frozen before selection.
-  if (!Object.isFrozen(chunks) || !Object.isFrozen(learning)) all();
+  if (!immutable) all();
   return { all, get, page, total, learningOnly };
 }
 
@@ -486,6 +525,37 @@ function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?:
   return candidates;
 }
 
+// For a corpus-wide text search, retain a compact negative filter per
+// block, never a second copy of all normalized paragraphs. A positive
+// probe still needs all terms in one edition. Folded filter bytes are
+// copied so sparse blocks do not keep the 64 KiB scratch buffer alive.
+const textBlocks = new WeakMap<readonly LibraryRow[], Uint8Array[]>();
+function* broadSearch(rows: readonly LibraryRow[], terms: string[], matches: (row: SearchableLibraryEntry) => boolean) {
+  const probes = searchProbes(terms);
+  const blockSize = 384;
+  let blocks = textBlocks.get(rows);
+  if (!blocks) textBlocks.set(rows, blocks = []);
+  for (let i = 0; i < rows.length; i += blockSize) {
+    const at = i / blockSize;
+    if (blocks[at] && !mayContain(blocks[at], probes)) continue;
+    const collect: string[] | undefined = blocks[at] ? undefined : [];
+    for (let j = i; j < Math.min(i + blockSize, rows.length); j++) {
+      const row = rows[j];
+      let found: SearchableLibraryEntry | undefined;
+      for (const candidate of row.editions ? [row, ...row.editions] : [row]) {
+        const text = candidate.searchable ?? normalizedRow(candidate);
+        collect?.push(text);
+        if (!found && terms.every(term => text.includes(term)) && matches(candidate)) {
+          found = candidate;
+          if (!collect) break;
+        }
+      }
+      if (found) yield found;
+    }
+    if (collect) blocks[at] = indexSearchBlock(collect).slice();
+  }
+}
+
 // A pasted knowledge ID is also a substring search. Index every occurrence,
 // including references in the body and alternate editions, not just the row ID.
 // The array identity ties the index to the current immutable snapshot and model.
@@ -503,8 +573,8 @@ function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string
         // Reading a pasted ID must not populate the full-text cache for
         // the entire collection. A RegExp match can also hold its parent
         // string in V8. Keep only the independent, short ASCII identifier.
-        const text = candidate.searchable ?? librarySearchText(candidate.entry);
-        const id = candidate.entry.entryId.toLowerCase();
+        const text = candidate.searchable ?? normalizedRow(candidate);
+        const id = rowId(candidate).toLowerCase();
         for (const token of knowledgeIdTokens(text)) {
           occurrences.push({ token: token === id ? id : token.split('').join(''), position });
         }
@@ -533,9 +603,11 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const terms = libraryTerms(query);
   const citation = libraryCitation(terms);
   const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
-  const matchesView = (row: SearchableLibraryEntry) =>
-    (!filters.entry || row.entry.entryId === filters.entry) && matchesLibraryFilters(row.entry, filters, brand) &&
-    (citation ? row.entry.collection === 'archive' && row.entry.entryId === citation.entry && row.entry.sourceId === citation.source
+  const matchesScope = (row: SearchableLibraryEntry) =>
+    (!filters.entry || rowId(row) === filters.entry) && matchesLibraryFilters(filterFields(row), filters, brand);
+  const matchesView = (row: SearchableLibraryEntry) => matchesScope(row) &&
+    (citation ? rowId(row) === citation.entry && (row.entry ? row.entry.collection === 'archive'
+      && row.entry.sourceId === citation.source : row.raw!.sourceId === citation.source)
       : terms.every(term => searchableText(row).includes(term)));
   const unfiltered = collection === 'all' && !filters.model && !filters.kind && !filters.topic &&
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
@@ -547,11 +619,14 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const listing = prior && prior.collection === collection && prior.kind === filters.kind ? prior.matches : undefined;
   const matches = listing ?? [];
   if (!unfiltered && !listing) {
-    const candidates = citation ? libraryCandidates(state, { entry: citation.entry })
-      : narrowByKnowledgeId(libraryCandidates(state, filters, brand), terms);
-    for (const row of candidates) {
-      const match = matchesView(row) ? row : row.editions?.find(matchesView);
-      if (match) matches.push(match);
+    const rows = citation ? libraryCandidates(state, { entry: citation.entry }) : libraryCandidates(state, filters, brand);
+    if (rows.length > 8192 && terms.length && !filters.model) {
+      for (const hit of broadSearch(rows, terms, matchesScope)) matches.push(hit);
+    } else {
+      for (const row of narrowByKnowledgeId(rows, terms)) {
+        const match = matchesView(row) ? row : row.editions?.find(matchesView);
+        if (match) matches.push(match);
+      }
     }
     if (category) state.categoryPage = { kind: filters.kind, collection, matches };
   }
@@ -561,12 +636,12 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const page = Math.min(Number.isSafeInteger(requested) && requested > 0 ? requested : 1, Math.max(1, Math.ceil(total / pageSize)));
   const start = (page - 1) * pageSize;
   return { collection, query, page, pageSize, total,
-    entries: unfiltered ? state.library.page(start, start + pageSize) : matches.slice(start, start + pageSize).map(item => item.entry) };
+    entries: unfiltered ? state.library.page(start, start + pageSize) : matches.slice(start, start + pageSize).map(displayEntry) };
 }
 
 export function asEntry(chunk: KnowledgeChunk): CatalogEntry {
   return {
-    entryId: chunk.entryId!, title: chunk.heading.split('｜').slice(1).join('｜'),
+    entryId: chunk.entryId!, title: titleOf(chunk),
     entryType: chunk.entryType!, content: chunk.text, sourceId: chunk.sourceId!,
     sourceUrl: chunk.sourceUrl!, locator: chunk.locator!, version: chunk.version!,
     scopeBoundary: chunk.scopeBoundary!, status: chunk.status!, knowledgePath: chunk.source,
