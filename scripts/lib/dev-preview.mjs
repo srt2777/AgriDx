@@ -9,9 +9,11 @@ import { archiveEntryFiles, readArchiveHierarchy } from '../../server/knowledge/
 export function createKnowledgeSnapshot(root = rootDir) {
   const index = '知识库/整理后的知识库/农用拖拉机知识库';
   const snapshot = {};
+  const resolveFile = process.platform === 'win32' ? realpathSync.native ?? realpathSync : realpathSync;
+  const directory = resolveFile(root);
   const read = (relative) => {
-    const file = realpathSync(path.resolve(root, relative));
-    const boundary = path.relative(realpathSync(root), file);
+    const file = resolveFile(path.resolve(root, relative));
+    const boundary = path.relative(directory, file);
     if (boundary.startsWith(`..${path.sep}`) || boundary === '..' || path.isAbsolute(boundary)) {
       throw new Error(`Knowledge snapshot escapes the checkout: ${relative}`);
     }
@@ -29,7 +31,7 @@ export function createKnowledgeSnapshot(root = rootDir) {
   }
   const documents = new Set();
   for (const file of entryFiles) {
-    for (const line of snapshot[`/${file}`].split(/\r?\n/)) {
+    for (const line of snapshot[`/${file}`].split('\n')) {
       if (line.trim()) documents.add(JSON.parse(line).knowledge_path);
     }
   }

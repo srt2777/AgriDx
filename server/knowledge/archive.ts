@@ -78,7 +78,7 @@ export interface ArchiveEntry extends EvidenceScope {
 
 /** Mirrors 校验索引.py check_roles structure; the validator also checks explicit Markdown markers. */
 export function entryRoleSchemaError(entry: ArchiveEntry): string | undefined {
-  const tagged = ['roles', 'role_basis', 'risk_level', 'risk_basis'].some((field) => field in entry);
+  const tagged = 'roles' in entry || 'role_basis' in entry || 'risk_level' in entry || 'risk_basis' in entry;
   if (!tagged) return undefined;
   if (NON_DIAGNOSTIC_ENTRY_TYPES.includes(entry.entry_type ?? '')) return '资料信息类条目不标注角色或风险等级';
   if (entry.roles !== undefined || entry.role_basis !== undefined) {
@@ -186,7 +186,7 @@ export function parseArchiveSections(text: string) {
   // A lazy wildcard plus a lookahead tests for a heading at every character
   // of the body. Scan for the next marker once, keeping empty sections,
   // malformed trailing markers and duplicate detection byte-compatible.
-  const normalized = text.replace(/\r\n/g, '\n');
+  const normalized = text.includes('\r\n') ? text.replace(/\r\n/g, '\n') : text;
   const header = /^##\s+([^\r\n]+)\n/gm;
   const boundary = /^##\s+/gm;
   let match: RegExpExecArray | null;
@@ -665,10 +665,14 @@ function archiveInputs<T extends (string | Buffer)[]>(archiveRoot: string, readP
 }
 
 function documentReader(archiveRoot: string) {
-  const realArchiveRoot = fs.realpathSync(archiveRoot);
+  // On Windows, ask the OS to resolve the whole path instead of stat-ing
+  // each ancestor in JS. Check both the logical and resolved containment.
+  const real = typeof process !== 'undefined' && process.platform === 'win32'
+    ? fs.realpathSync.native ?? fs.realpathSync : fs.realpathSync;
+  const realArchiveRoot = real(archiveRoot);
   return (file: string, id: string) => {
     const relative = path.relative(archiveRoot, file);
-    const realRelative = path.relative(realArchiveRoot, fs.realpathSync(file));
+    const realRelative = path.relative(realArchiveRoot, real(file));
     if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
       throw new Error(`知识文档必须位于整理后的知识库内：${id}`);
     }
@@ -778,7 +782,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
             if (document) retain.set(file, document);
           }
         } else {
-          for (const line of part.toString().split(/\r?\n/)) {
+          for (const line of part.toString().split('\n')) {
             if (!line.trim()) continue;
             const value: unknown = JSON.parse(line);
             if (value && typeof value === 'object' && 'knowledge_path' in value &&
@@ -830,6 +834,7 @@ interface SnapshotRows {
 function archiveStrings(frozen: boolean) {
   const strings = new Map<string, string>();
   const lists = new Map<string, string[]>();
+  let lastModels: string[] | undefined;
   function intern(value: string) {
     const seen = strings.get(value);
     if (seen !== undefined) return seen;
@@ -842,6 +847,13 @@ function archiveStrings(frozen: boolean) {
     if (row.status) row.status = intern(row.status);
     if (row.scopeBoundary) row.scopeBoundary = intern(row.scopeBoundary);
     if (frozen && row.models) {
+      // Consecutive cells of a table commonly share every model. Compare
+      // the full ordered list, including aliases, before reusing it.
+      if (lastModels && lastModels.length === row.models.length &&
+          row.models.every((model, i) => model === lastModels![i])) {
+        row.models = lastModels;
+        return;
+      }
       const key = JSON.stringify(row.models);
       const previous = lists.get(key);
       if (previous) row.models = previous;
@@ -849,6 +861,7 @@ function archiveStrings(frozen: boolean) {
         Object.freeze(row.models);
         lists.set(key, row.models);
       }
+      lastModels = row.models;
     }
   }
   return share;
@@ -1022,7 +1035,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     }
     let offset = snapshot?.sameIndex ? chunks.length : match?.start;
     for (const raw of offset !== undefined && typeof part !== 'string'
-      ? unchangedIndexLines(part) : part.toString().split(/\r?\n/)) {
+      ? unchangedIndexLines(part) : part.toString().split('\n')) {
       if (typeof raw === 'string' && !raw.trim()) continue;
       const prior = offset === undefined ? undefined : snapshot?.prior?.chunks[offset++];
       if (prior && snapshot?.prior) {
