@@ -14,7 +14,7 @@ import { axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-ch
  * - 不引入向量库 / ES / Redis / LangChain。
  * - 启动时扫描 server/knowledge/ 下的 .md，并加载拖拉机归档索引中的独立条目。
  * - 查询时用关键词重叠打分（中文 bigram + 英文 token），取 top-K 片段。
- * - 知识库很小，全量塞 prompt 也可；这里做"按需选片"，为未来扩充留接口。
+ * - 普通症状检索与精确查表共用同一代快照，只把命中的证据交给对话。
  * - 未来接入 PDF/Word 时，只需在 loadAll() 里加新解析器，返回 {path, heading, text}。
  */
 import crypto from 'node:crypto';
@@ -166,7 +166,14 @@ export function getVectorIndex(): VectorIndex {
   if (!vectorIndex || vectorIndexGeneration !== generation) {
     // A multi-edition fact has one vector position. Its shared heading can recall it,
     // while its edition-specific body contributes only after the machine scope is known.
-    vectorIndex = buildVectorIndex(index.map((item, position) => editionsByPosition.has(position) ? item.heading : searchText(item)));
+    // Preserve canonical offsets, including holes for code rows, identification
+    // drawings and exact chart cells. These never compete for symptom recall.
+    const texts = new Array<string>(index.length).fill('');
+    for (const position of generalPositions) {
+      const item = index[position];
+      texts[position] = editionsByPosition.has(position) ? item.heading : searchText(item);
+    }
+    vectorIndex = buildVectorIndex(texts);
     vectorIndexGeneration = generation;
   }
   return vectorIndex;
@@ -319,6 +326,13 @@ function requiresDirectLookup(view: IndexedChunk): boolean {
     isWheelTable(chunk) || isAxleEntry(chunk));
 }
 
+/** One decision for the server and the sharded browser export. A mixed
+ * fact remains eligible if at least one edition can explain a symptom. */
+export function directLookupOnly(first: IndexedChunk, editions?: readonly IndexedChunk[]): boolean {
+  return !!(first.chunk.singleFaultRow || isFigureLabel(first.chunk) ||
+    (editions ? editions.every(requiresDirectLookup) : requiresDirectLookup(first)));
+}
+
 /** Prepare scoring metadata once for each successfully published immutable snapshot. */
 function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   if (preparedSnapshot === snapshot) return;
@@ -461,8 +475,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     if (chartViews) {
       for (const view of chartViews) indexChart(view, position);
     } else if (chunk.requiredManualNumber) indexChart(nextIndex[position], position);
-    const direct = !!(chunk.singleFaultRow || isFigureLabel(chunk) ||
-      (chartViews ? chartViews.every(requiresDirectLookup) : requiresDirectLookup(nextIndex[position])));
+    const direct = directLookupOnly(nextIndex[position], chartViews);
     if (!direct) generalPositions.push(position);
     if (chunk.entryId) positionsByEntryId.add(chunk.entryId, position);
     if (chunk.entryType === '通识学习' && chunk.diagnosticEvidence === false) {
@@ -1509,11 +1522,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // from the supplemental tier. Avoid building the cold vector index for it.
   const hasSingleManualHit = namedScope && limit === 1 &&
     scored.some(chunk => chunk.entryId && chunk.entryType !== '通识学习');
-  // A fully identified table cell never admits substitute evidence. When
-  // every eligible position has already matched, a second pass can only
-  // annotate the same cells and would load the complete vector vocabulary.
-  const exactTableCovered = exactCell && eligiblePositions.every(position => scoredByPosition.has(position));
-  if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit && !exactTableCovered) {
+  // A numeric column, label or exact identifier must never be replaced
+  // by a similar value from another row when the requested one is absent.
+  if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit && !exactCell) {
     applyVectorRecall({ vectorQuery, scope, scored, eligiblePositions, keywordScoreByPosition,
       scoredByPosition, scoredSources, componentSources, selectedEditions });
   }

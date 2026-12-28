@@ -10,6 +10,7 @@ import array
 import collections
 import datetime
 import functools
+import gc
 import hashlib
 import itertools
 import json
@@ -345,7 +346,16 @@ def main():
     args = parser.parse_args()
     repo = validator.REPO
     if args.check and not args.write_review and not args.report and args.reviewer == 'none':
-        entries, clusters, pairs = screen(repo, args.threshold)
+        # This CLI phase keeps the complete archive live. The records and
+        # inverted postings contain no cycles. Avoid rescanning millions of
+        # live objects every generation; preserve the caller's GC setting.
+        enabled = gc.isenabled()
+        try:
+            gc.disable()
+            entries, clusters, pairs = screen(repo, args.threshold)
+        finally:
+            if enabled:
+                gc.enable()
     else:
         result = scan(repo=repo)
         ensure_valid(result['quality'])
