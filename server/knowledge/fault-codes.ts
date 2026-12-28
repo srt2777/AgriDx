@@ -7,7 +7,7 @@ const displayCode = 'ERROR[-‐‑–]\\s*(?:[0-9]{1,3}|ENG|ECU|ACU|NET)';
 const threeFieldCode = '\\d[ \\t]*[/／][ \\t]*\\d{3}[ \\t]*[/／][ \\t]*\\d{2}';
 const namedCode = `(?:${vehicleReferenceCode}|${displayCode})`;
 const partialThreeFieldCode = '(?:\\d[ \\t]*[/／][ \\t]*\\d{1,3}[ \\t]*[/／][ \\t]*\\d{1,2}|\\d{3}[ \\t]*[/／][ \\t]*\\d{2}|\\d[ \\t]*[/／][ \\t]*\\d{3})';
-const compactDotted = /(?<![a-z0-9_.-])([a-z]{2,8})(\d{1,7}\.\d{1,2})(?![a-z0-9_.-])/gi;
+const compactDotted = /(?<![a-z0-9_.-])(HV1(?=\d{6}\.\d{2}(?![a-z0-9_.-]))|[a-z]{2,8})(\d{1,7}\.\d{1,2})(?![a-z0-9_.-])/gi;
 let knownCompactDotted = new Set<string>();
 
 export function asksForPrintedFaultCodeComparison(question: string): boolean {
@@ -15,7 +15,7 @@ export function asksForPrintedFaultCodeComparison(question: string): boolean {
 }
 
 export function configureCompactControllerCodes(codes: string[], modelNames: ReadonlySet<string>) {
-  knownCompactDotted = new Set(codes.filter(code => /^[A-Z]{2,8} \d+\.\d+$/.test(code) &&
+  knownCompactDotted = new Set(codes.filter(code => /^(?:HV1|[A-Z]{2,8}) \d+\.\d+$/.test(code) &&
     !modelNames.has(code.toLowerCase().replace(' ', ''))).map(faultCodeKey));
 }
 

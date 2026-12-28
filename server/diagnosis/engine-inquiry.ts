@@ -5,7 +5,7 @@ import { engineFact, engineRequest, TROUBLE_LIMIT } from '../knowledge/engine-tr
 import { resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
 import type { Section } from './symptom-table';
 
-const book = /OM[A-Z]+\d{5,7}/i;
+const book = /OM[A-Z]+\d{4,7}/i;
 const driver = /^(?:车|干活|发动机|爬坡)?(?:没劲儿?|无力|没力气?|打不着火?|不好打火|不好启动|起动困难|启动困难|冒[黑白灰]烟|油耗高|费油|老熄火)(?:了)?(?:是?啥原因|是?什么原因|咋回事|怎么回事)?$/;
 const details = /^(?:整机序列号\s*[A-Z]{0,2}\d{6}[\s,]*)?(?:随车)?(?:操作手册|手册|说明书)?\s*OM[A-Z]+\d{5,7}[\s,]*(?:印次|版次)?\s*(?:[A-Z]\d|\d{2}[A-Z]{3}\d{4})\s*(?:欧洲版|澳大利亚版|北美版|阿根廷版|南美洲版|墨西哥及出口版|英文出口版)?$/i;
 const clean = (s: string) => s.normalize('NFKC').toUpperCase().replace(/[\s,。?!、:]/g, '');
@@ -68,7 +68,56 @@ export function engineGroup(question: string, chunks: KnowledgeChunk[], scope: R
     req: { subject: req.subject, model: first.models!.find(m => clean(m) === clean(req.model))!, book, explicit: true, ordinal: 0, fold: false, factor: req.factor } };
 }
 
+
+function fieldFollowup(topic: string) {
+  if (/悬挂|提升|油缸|机具/.test(topic)) return '上次是空载也抬不动，还是挂上农具才出现？只说当时的情况，不要再试。';
+  if (/空调|鼓风机|暖风/.test(topic)) return '当时风量正常吗？是没有风，还是有风但温度不对？';
+  if (/车速|换挡|起步|变速箱/.test(topic)) return '当时在哪个挡位，仪表上有没有报码？';
+  if (/灯|马达|电瓶|继电器|开关/.test(topic)) return '当时其他电器还能用吗？有没有同时亮起的警告灯？';
+  return next(topic);
+}
+
+function chapterReadout(section: Section, safety?: DiagnosticReply): DiagnosticReply {
+  const { req, title, items } = section;
+  const first = items[0].chunk;
+  const stop = /制动|转向|方向盘|机油压力低|敲击|过热|关不掉|STOP|车轮紧固|高压|PTO|动力输出轴/i.test(title + items.map(i => i.value).join(' '));
+  const precautions = [
+    safety?.understanding,
+    stop && '先安全停机，勿继续作业或带故障试车。涉及安全的检查交合格维修人员处理。',
+    /过热/.test(title) && '热机时切勿开启冷却系统压力盖。',
+    /挂接|液压|机具|悬挂|油缸/.test(title) && '远离机具下方和受压油路，切勿用手试漏。',
+    /冒烟/.test(title) && '先确认是排气管冒烟。若机身冒烟或有焦味，立即安全停机、撤离并求助。',
+    /启动|充电|电气|电瓶|马达/.test(title) && '不要短接启动或绕过保护。',
+    items.some(i => /喷油|燃油/.test(i.value)) && '不要松动高压油管或用手试漏。',
+  ].filter(Boolean);
+  const label = first.scopeBoundary?.split('\n').at(-1)?.split('。')[0]
+    .replace(/^仅 [A-Za-z0-9、]+[，]?/, '').replace(/([，]?)OM[A-Z]+\d+ 电子手册$/, '');
+  const where = new Map<string, string[]>();
+  for (const { chunk } of items) {
+    const place = /^(.*，表 \d+)，第 (\d+) 行/.exec(chunk.locator ?? '');
+    if (place) {
+      const lines = where.get(place[1]) ?? [];
+      lines.push(place[2]);
+      where.set(place[1], lines);
+    }
+  }
+  const positions = [...where].map(([source, lines]) => source + ' 第 ' + lines.join('、') + ' 行');
+  const answer = items.length === 1 && !stop && !safety
+    ? [items[0].value + '。', /^- 原文处理方向：(.+)$/m.exec(first.text)?.[1]].filter(Boolean).join('')
+    : items.map(({ value, order }) => order + '. ' + value).join('\n');
+  return {
+    topic: req.model + ' · ' + title, supportLevel: 'reference_only', causes: [],
+    understanding: [...precautions, req.model + ' · ' + title + (label ? '（' + label + '）' : '') + '。' +
+      '以下只对应这册手册的核查项，实车还需核对印次和配置。', answer,
+      items.length === 1 && '检修前须按手册停机隔离，专业操作交合格维修人员处理。'].filter(Boolean).join('\n'),
+    suggestions: safety?.suggestions.filter(step => !step.evidenceIds.length) ?? [],
+    questions: stop || safety || req.factor ? [] : [{ text: fieldFollowup(title) }],
+    sourceNote: req.book.number + ' · ' + (positions.join(' / ') || first.locator),
+  };
+}
+
 export function engineReadout(section: Section, safety?: DiagnosticReply): DiagnosticReply {
+  if (section.group === 'WEB') return chapterReadout(section, safety);
   const { req, title, group, items } = section;
   const first = items[0].chunk;
   const pages = [...new Set(items.map(({ chunk }) => Number(/^PDF物理第(\d+)页/.exec(chunk.locator!)?.[1])))].sort((a, b) => a - b);

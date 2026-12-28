@@ -1,0 +1,435 @@
+{"point":[6,1,4,15,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":3860,"load_lb":8500,"value":"180 (1.85) (26)","reason":"原印压力公英制或单位待核"}
+{"point":[6,1,4,17,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4310,"load_lb":9500,"value":"(230) (2.3) (34)","reason":"原印压力公英制或单位待核"}
+{"point":[6,1,4,18,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"250 (2.5) (38)","reason":"原印压力公英制或单位待核"}
+{"point":[6,1,4,21,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"215 (2.15 (31)","reason":"原印压力公英制或单位待核"}
+{"point":[6,1,4,22,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,6,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,7,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,8,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,9,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,10,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,6,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,7,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,8,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,9,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,10,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,6,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,7,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,8,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,9,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,6,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,7,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,8,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,9,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,10,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,11,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,6,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,7,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,8,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,9,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,10,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,11,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[7,1,4,12,6],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":3180,"load_lb":7000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[8,1,4,6,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[8,1,4,7,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[8,1,4,8,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[8,1,4,6,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"320/80R42 141 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,6,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,7,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,8,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,9,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,31,3],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/70R34 155 kPa (bar) (psi)","load_kg":7950,"load_lb":17000,"value":"320 (3.2) (46)","reason":"轴荷档位公英制待核"}
+{"point":[9,1,4,6,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,7,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,8,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,9,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,10,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,6,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,7,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,8,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,9,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[9,1,4,10,5],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[10,1,4,12,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"320/90R54 149 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"100 (1.0.) (15)","reason":"原印压力公英制或单位待核"}
+{"point":[10,1,4,17,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"180 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[10,1,4,18,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"179 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[11,1,4,39,2],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"480/80R46 158 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[11,1,4,6,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,7,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4760,"load_lb":10500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,8,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4990,"load_lb":11000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,9,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,10,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,11,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5670,"load_lb":12500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,12,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,13,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6120,"load_lb":13500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,14,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6350,"load_lb":14000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,15,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6580,"load_lb":14500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,16,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6800,"load_lb":15000,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,17,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,18,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,19,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7480,"load_lb":16500,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,20,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7720,"load_lb":17000,"value":"60 (0.6) (9)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,21,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7950,"load_lb":17500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,22,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8170,"load_lb":18000,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,23,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8400,"load_lb":18500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,24,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8630,"load_lb":19000,"value":"75 (0.75) (11)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,25,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8850,"load_lb":19500,"value":"80 (0.8) (12)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,26,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9080,"load_lb":20000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,27,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9530,"load_lb":21000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,28,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9990,"load_lb":22000,"value":"95 (0.95) (14)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,29,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10440,"load_lb":23000,"value":"105 (1.05) (15)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,30,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10900,"load_lb":24000,"value":"110 (1.1) (16)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,31,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11350,"load_lb":25000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,32,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11800,"load_lb":26000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,33,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12260,"load_lb":27000,"value":"125 (1.25) (18)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,34,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12710,"load_lb":28000,"value":"130 (1.3) (19)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,35,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"140 (1.4) (20)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,36,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13605,"load_lb":30000,"value":"145 (1.45) (21)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,37,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14060,"load_lb":31000,"value":"150 (1.5) (22)","reason":"原厂胎号或负荷标识待核"}
+{"point":[11,1,4,38,4],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14510,"load_lb":32000,"value":"160 (1.6) (23)","reason":"原厂胎号或负荷标识待核"}
+{"point":[12,1,4,35,7],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"175 (1.75 (25)","reason":"原印压力公英制或单位待核"}
+{"point":[12,1,4,39,7],"source_id":"SRC-JD-OMAL218255-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[53,1,4,15,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":3860,"load_lb":8500,"value":"180 (1.85) (26)","reason":"原印压力公英制或单位待核"}
+{"point":[53,1,4,17,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4310,"load_lb":9500,"value":"(230) (2.3) (34)","reason":"原印压力公英制或单位待核"}
+{"point":[53,1,4,18,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"250 (2.5) (38)","reason":"原印压力公英制或单位待核"}
+{"point":[53,1,4,21,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"215 (2.15 (31)","reason":"原印压力公英制或单位待核"}
+{"point":[53,1,4,22,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,6,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,7,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,8,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,9,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,10,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,6,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,7,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,8,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,9,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,10,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,6,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,7,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,8,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,9,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,6,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,7,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,8,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,9,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,10,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,11,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,6,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,7,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,8,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,9,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,10,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,11,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[54,1,4,12,6],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":3180,"load_lb":7000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[55,1,4,6,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[55,1,4,7,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[55,1,4,8,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[55,1,4,6,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"320/80R42 141 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,6,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,7,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,8,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,9,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,31,3],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/70R34 155 kPa (bar) (psi)","load_kg":7950,"load_lb":17000,"value":"320 (3.2) (46)","reason":"轴荷档位公英制待核"}
+{"point":[56,1,4,6,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,7,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,8,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,9,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,10,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,6,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,7,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,8,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,9,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[56,1,4,10,5],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[57,1,4,12,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"320/90R54 149 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"100 (1.0.) (15)","reason":"原印压力公英制或单位待核"}
+{"point":[57,1,4,17,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"180 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[57,1,4,18,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"179 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[58,1,4,39,2],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"480/80R46 158 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[58,1,4,6,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,7,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4760,"load_lb":10500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,8,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4990,"load_lb":11000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,9,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,10,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,11,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5670,"load_lb":12500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,12,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,13,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6120,"load_lb":13500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,14,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6350,"load_lb":14000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,15,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6580,"load_lb":14500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,16,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6800,"load_lb":15000,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,17,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,18,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,19,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7480,"load_lb":16500,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,20,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7720,"load_lb":17000,"value":"60 (0.6) (9)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,21,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7950,"load_lb":17500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,22,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8170,"load_lb":18000,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,23,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8400,"load_lb":18500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,24,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8630,"load_lb":19000,"value":"75 (0.75) (11)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,25,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8850,"load_lb":19500,"value":"80 (0.8) (12)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,26,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9080,"load_lb":20000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,27,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9530,"load_lb":21000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,28,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9990,"load_lb":22000,"value":"95 (0.95) (14)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,29,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10440,"load_lb":23000,"value":"105 (1.05) (15)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,30,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10900,"load_lb":24000,"value":"110 (1.1) (16)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,31,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11350,"load_lb":25000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,32,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11800,"load_lb":26000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,33,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12260,"load_lb":27000,"value":"125 (1.25) (18)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,34,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12710,"load_lb":28000,"value":"130 (1.3) (19)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,35,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"140 (1.4) (20)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,36,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13605,"load_lb":30000,"value":"145 (1.45) (21)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,37,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14060,"load_lb":31000,"value":"150 (1.5) (22)","reason":"原厂胎号或负荷标识待核"}
+{"point":[58,1,4,38,4],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14510,"load_lb":32000,"value":"160 (1.6) (23)","reason":"原厂胎号或负荷标识待核"}
+{"point":[59,1,4,35,7],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"175 (1.75 (25)","reason":"原印压力公英制或单位待核"}
+{"point":[59,1,4,39,7],"source_id":"SRC-JD-OMAL219420-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[73,1,4,15,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":3860,"load_lb":8500,"value":"180 (1.85) (26)","reason":"原印压力公英制或单位待核"}
+{"point":[73,1,4,17,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4310,"load_lb":9500,"value":"(230) (2.3) (34)","reason":"原印压力公英制或单位待核"}
+{"point":[73,1,4,18,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"250 (2.5) (38)","reason":"原印压力公英制或单位待核"}
+{"point":[73,1,4,21,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"215 (2.15 (31)","reason":"原印压力公英制或单位待核"}
+{"point":[73,1,4,22,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,6,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,7,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,8,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,9,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,10,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,6,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,7,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,8,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,9,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,10,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,6,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,7,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,8,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,9,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,6,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,7,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,8,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,9,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,10,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,11,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,6,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,7,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,8,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,9,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,10,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,11,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[74,1,4,12,6],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":3180,"load_lb":7000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[75,1,4,6,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[75,1,4,7,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[75,1,4,8,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[75,1,4,6,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"320/80R42 141 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,6,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,7,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,8,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,9,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,31,3],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/70R34 155 kPa (bar) (psi)","load_kg":7950,"load_lb":17000,"value":"320 (3.2) (46)","reason":"轴荷档位公英制待核"}
+{"point":[76,1,4,6,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,7,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,8,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,9,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,10,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,6,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,7,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,8,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,9,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[76,1,4,10,5],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[77,1,4,12,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"320/90R54 149 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"100 (1.0.) (15)","reason":"原印压力公英制或单位待核"}
+{"point":[77,1,4,17,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"180 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[77,1,4,18,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"179 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[78,1,4,39,2],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"480/80R46 158 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[78,1,4,6,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,7,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4760,"load_lb":10500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,8,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4990,"load_lb":11000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,9,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,10,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,11,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5670,"load_lb":12500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,12,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,13,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6120,"load_lb":13500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,14,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6350,"load_lb":14000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,15,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6580,"load_lb":14500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,16,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6800,"load_lb":15000,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,17,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,18,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,19,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7480,"load_lb":16500,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,20,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7720,"load_lb":17000,"value":"60 (0.6) (9)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,21,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7950,"load_lb":17500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,22,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8170,"load_lb":18000,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,23,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8400,"load_lb":18500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,24,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8630,"load_lb":19000,"value":"75 (0.75) (11)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,25,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8850,"load_lb":19500,"value":"80 (0.8) (12)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,26,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9080,"load_lb":20000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,27,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9530,"load_lb":21000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,28,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9990,"load_lb":22000,"value":"95 (0.95) (14)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,29,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10440,"load_lb":23000,"value":"105 (1.05) (15)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,30,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10900,"load_lb":24000,"value":"110 (1.1) (16)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,31,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11350,"load_lb":25000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,32,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11800,"load_lb":26000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,33,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12260,"load_lb":27000,"value":"125 (1.25) (18)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,34,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12710,"load_lb":28000,"value":"130 (1.3) (19)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,35,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"140 (1.4) (20)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,36,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13605,"load_lb":30000,"value":"145 (1.45) (21)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,37,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14060,"load_lb":31000,"value":"150 (1.5) (22)","reason":"原厂胎号或负荷标识待核"}
+{"point":[78,1,4,38,4],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14510,"load_lb":32000,"value":"160 (1.6) (23)","reason":"原厂胎号或负荷标识待核"}
+{"point":[79,1,4,35,7],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"175 (1.75 (25)","reason":"原印压力公英制或单位待核"}
+{"point":[79,1,4,39,7],"source_id":"SRC-JD-OMAL219592-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[105,1,4,15,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":3860,"load_lb":8500,"value":"180 (1.85) (26)","reason":"原印压力公英制或单位待核"}
+{"point":[105,1,4,17,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4310,"load_lb":9500,"value":"(230) (2.3) (34)","reason":"原印压力公英制或单位待核"}
+{"point":[105,1,4,18,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"320/85R38 138 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"250 (2.5) (38)","reason":"原印压力公英制或单位待核"}
+{"point":[105,1,4,21,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"215 (2.15 (31)","reason":"原印压力公英制或单位待核"}
+{"point":[105,1,4,22,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"16.9R30 144 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,6,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,7,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,8,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,9,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,10,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,6,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,7,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,8,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,9,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,10,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"420/90R30 142 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,6,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,7,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,8,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,9,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,6,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,7,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,8,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,9,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,10,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,11,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R30 143 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,6,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,7,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,8,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,9,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,10,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,11,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[106,1,4,12,6],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/65R28 147 kPa (bar) (psi)","load_kg":3180,"load_lb":7000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[107,1,4,6,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[107,1,4,7,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[107,1,4,8,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"380/80R38 142 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[107,1,4,6,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"320/80R42 141 kPa (bar) (psi)","load_kg":1814,"load_lb":4000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,6,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,7,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,8,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,9,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R34 146 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,31,3],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/70R34 155 kPa (bar) (psi)","load_kg":7950,"load_lb":17000,"value":"320 (3.2) (46)","reason":"轴荷档位公英制待核"}
+{"point":[108,1,4,6,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,7,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,8,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,9,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,10,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"540/65R34 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,6,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2041,"load_lb":4500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,7,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2268,"load_lb":5000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,8,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2495,"load_lb":5500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,9,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2721,"load_lb":6000,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[108,1,4,10,5],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"600/70R30 152 kPa (bar) (psi)","load_kg":2948,"load_lb":6500,"value":"50 (0.55) (8)","reason":"原印压力公英制或单位待核"}
+{"point":[109,1,4,12,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"320/90R54 149 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"100 (1.0.) (15)","reason":"原印压力公英制或单位待核"}
+{"point":[109,1,4,17,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"180 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[109,1,4,18,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"18.4R46 155 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"179 (1.8) (26)","reason":"本列压力或轴荷倒序"}
+{"point":[110,1,4,39,2],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"480/80R46 158 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[110,1,4,6,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4540,"load_lb":10000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,7,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4760,"load_lb":10500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,8,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":4990,"load_lb":11000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,9,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5220,"load_lb":11500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,10,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5440,"load_lb":12000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,11,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5670,"load_lb":12500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,12,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":5900,"load_lb":13000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,13,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6120,"load_lb":13500,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,14,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6350,"load_lb":14000,"value":"40 (0.4) (6)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,15,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6580,"load_lb":14500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,16,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":6800,"load_lb":15000,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,17,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7030,"load_lb":15500,"value":"50 (0.5) (7)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,18,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7260,"load_lb":16000,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,19,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7480,"load_lb":16500,"value":"55 (0.55) (8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,20,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7720,"load_lb":17000,"value":"60 (0.6) (9)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,21,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":7950,"load_lb":17500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,22,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8170,"load_lb":18000,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,23,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8400,"load_lb":18500,"value":"70 (0.7) (10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,24,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8630,"load_lb":19000,"value":"75 (0.75) (11)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,25,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":8850,"load_lb":19500,"value":"80 (0.8) (12)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,26,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9080,"load_lb":20000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,27,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9530,"load_lb":21000,"value":"90 (0.9) (13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,28,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":9990,"load_lb":22000,"value":"95 (0.95) (14)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,29,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10440,"load_lb":23000,"value":"105 (1.05) (15)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,30,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":10900,"load_lb":24000,"value":"110 (1.1) (16)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,31,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11350,"load_lb":25000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,32,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":11800,"load_lb":26000,"value":"120 (1.2) (17)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,33,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12260,"load_lb":27000,"value":"125 (1.25) (18)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,34,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":12710,"load_lb":28000,"value":"130 (1.3) (19)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,35,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"140 (1.4) (20)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,36,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":13605,"load_lb":30000,"value":"145 (1.45) (21)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,37,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14060,"load_lb":31000,"value":"150 (1.5) (22)","reason":"原厂胎号或负荷标识待核"}
+{"point":[110,1,4,38,4],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"520/85/R42 157 kPa (bar) (psi)","load_kg":14510,"load_lb":32000,"value":"160 (1.6) (23)","reason":"原厂胎号或负荷标识待核"}
+{"point":[111,1,4,35,7],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":13170,"load_lb":29000,"value":"175 (1.75 (25)","reason":"原印压力公英制或单位待核"}
+{"point":[111,1,4,39,7],"source_id":"SRC-JD-OMAL217706-19-OMVIEW","heading":"IF710/70R38 178 kPa (bar) (psi)","load_kg":14970,"load_lb":33000,"value":"235 (2.35) (35)","reason":"原印压力公英制或单位待核"}
+{"point":[28,1,1,6,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"11.00-16 8 PR kPa(bar)(psi)","load_kg":2270,"load_lb":5000,"value":"260 (2.6 (37)","reason":"原印压力公英制或单位待核"}
+{"point":[28,1,1,9,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"11.00-16 12 PR kPa(bar)(psi)","load_kg":2950,"load_lb":6500,"value":"3890 (3.8) (55)","reason":"原印压力公英制或单位待核"}
+{"point":[28,1,1,10,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"11.00-16 12 PR kPa(bar)(psi)","load_kg":3180,"load_lb":7000,"value":"410 (4.1) (60)","reason":"原印压力公英制或单位待核"}
+{"point":[29,1,1,7,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"14.9R28 133A8 kPa(bar)(psi)","load_kg":2490,"load_lb":5500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[29,2,1,3,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"380/85R28 133A8 kPa(bar)(psi)","load_kg":1590,"load_lb":3500,"value":"60(0.6)(9)","reason":"本列压力或轴荷倒序"}
+{"point":[29,2,1,4,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"380/85R28 133A8 kPa(bar)(psi)","load_kg":1810,"load_lb":4000,"value":"55(0.55)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[30,1,1,3,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"320/85R34 133A8 kPa(bar)(psi)","load_kg":1590,"load_lb":3500,"value":"60(0.6)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[30,1,1,4,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"320/85R34 133A8 kPa(bar)(psi)","load_kg":1810,"load_lb":4000,"value":"55(0.55)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[30,1,1,9,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"380/85R30 135A8 kPa(bar)(psi)","load_kg":2950,"load_lb":6500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[30,1,1,11,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"420/85R28 139A8 kPa(bar)(psi)","load_kg":3400,"load_lb":7500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[30,1,18,24,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"16.9R28 136A8 kPa(bar)(psi)","load_kg":2490,"load_lb":5500,"value":"62(0.62)(9)","reason":"本列压力或轴荷倒序"}
+{"point":[30,1,18,25,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"16.9R28 136A8 kPa(bar)(psi)","load_kg":2720,"load_lb":6000,"value":"60(0.6)(9)","reason":"本列压力或轴荷倒序"}
+{"point":[30,1,18,20,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/70R28 140A8 kPa(bar)(psi)","load_kg":1590,"load_lb":3500,"value":"60(0.6)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[30,1,18,21,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/70R28 140A8 kPa(bar)(psi)","load_kg":1810,"load_lb":4000,"value":"55(0.55)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[30,1,18,31,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"540/65R28 142A8 kPa(bar)(psi)","load_kg":4080,"load_lb":9000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[31,1,1,6,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"290/90R38 138A8 kPa(bar)(psi)","load_kg":2270,"load_lb":5000,"value":"99(0.9)(13)","reason":"原印压力公英制或单位待核"}
+{"point":[31,1,1,9,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"380/85R34 137A8 kPa(bar)(psi)","load_kg":2950,"load_lb":6500,"value":"99(0.9)(13)","reason":"原印压力公英制或单位待核"}
+{"point":[31,1,1,10,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"380/85R34 137A8 kPa(bar)(psi)","load_kg":3180,"load_lb":7000,"value":"95(0.95)(14)","reason":"本列压力或轴荷倒序"}
+{"point":[31,1,1,10,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"16.9R30 141A8/144A8 kPa(bar)(psi)","load_kg":3180,"load_lb":7000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[32,1,1,11,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"420/90R30 142A8 kPa(bar)(psi)","load_kg":3400,"load_lb":7500,"value":"99(0.9)(13)","reason":"原印压力公英制或单位待核"}
+{"point":[32,1,1,12,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"420/90R30 142A8 kPa(bar)(psi)","load_kg":3630,"load_lb":8000,"value":"95(0.95)(14)","reason":"本列压力或轴荷倒序"}
+{"point":[32,1,1,11,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/70R30 152A8 kPa(bar)(psi)","load_kg":3400,"load_lb":7500,"value":"99(0.9)(13)","reason":"原印压力公英制或单位待核"}
+{"point":[32,1,1,12,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/70R30 152A8 kPa(bar)(psi)","load_kg":3630,"load_lb":8000,"value":"95(0.95)(14)","reason":"本列压力或轴荷倒序"}
+{"point":[32,1,1,2,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":1360,"load_lb":3000,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,3,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":1590,"load_lb":3500,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,4,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":1810,"load_lb":4000,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,5,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":2040,"load_lb":4500,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,6,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":2270,"load_lb":5000,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,7,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":2490,"load_lb":5500,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,8,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":2720,"load_lb":6000,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,9,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":2950,"load_lb":6500,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,10,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":3180,"load_lb":7000,"value":"55(0.55)(8)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,11,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":3400,"load_lb":7500,"value":"60(0.6)(9)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,12,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":3630,"load_lb":8000,"value":"70(0.7)(10)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,13,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":3860,"load_lb":8500,"value":"76(0.76)(11)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,14,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":4080,"load_lb":9000,"value":"80(0.8)(12)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,15,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":4310,"load_lb":9500,"value":"99(0.9)(13)","reason":"原厂胎号或负荷标识待核"}
+{"point":[32,1,1,16,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"600/65/R28 147A8 kPa(bar)(psi)","load_kg":4540,"load_lb":10000,"value":"95(0.95)(14)","reason":"原厂胎号或负荷标识待核"}
+{"point":[33,1,1,8,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"24.5-32 12 PR kPa(bar)(psi)","load_kg":4540,"load_lb":10000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[33,1,1,5,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":3860,"load_lb":8500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[33,1,1,7,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4R38 146A8 kPa(bar)(psi)","load_kg":4310,"load_lb":9500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[33,1,1,2,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/80R38 149A8 kPa(bar)(psi)","load_kg":3180,"load_lb":7000,"value":"55(0.5)8)","reason":"原印压力公英制或单位待核"}
+{"point":[33,1,1,8,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/80R38 149A8 kPa(bar)(psi)","load_kg":4540,"load_lb":10000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[34,1,1,2,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"14.9R46 142A8 kPa(bar)(psi)","load_kg":3180,"load_lb":7000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[34,1,1,6,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"420/80R46 151A8 kPa(bar)(psi)","load_kg":4090,"load_lb":9000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[34,1,1,8,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4R42 148A8 kPa(bar)(psi)","load_kg":4540,"load_lb":10000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[34,1,1,9,6],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/80R42 151A8 kPa(bar)(psi)","load_kg":4760,"load_lb":10500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[35,1,1,11,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"20.8R38 147A8 kPa(bar)(psi)","load_kg":5220,"load_lb":11500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[35,1,1,11,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"20.8R38 153A8 kPa(bar)(psi)","load_kg":5220,"load_lb":11500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[35,1,1,4,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"520/85R38 155A8 kPa(bar)(psi)","load_kg":3630,"load_lb":8000,"value":"60(0.6)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[35,1,1,5,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"520/85R38 155A8 kPa(bar)(psi)","load_kg":3860,"load_lb":8500,"value":"55(0.55)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[35,1,1,15,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"650/65R38 157A8 kPa(bar)(psi)","load_kg":6120,"load_lb":13500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[35,1,1,16,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"650/65R38 157A8 kPa(bar)(psi)","load_kg":6350,"load_lb":14000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[36,1,1,6,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"380/90R50 151A8 kPa(bar)(psi)","load_kg":4090,"load_lb":9000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[36,1,1,9,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/80R46 158A8 kPa(bar)(psi)","load_kg":4760,"load_lb":10500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[37,1,1,12,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"20.8R42 155A8 kPa(bar)(psi)","load_kg":5450,"load_lb":12000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[37,1,1,13,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"520/85R42 157A8 kPa(bar)(psi)","load_kg":5670,"load_lb":12500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[37,1,1,6,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"620/70R42 160A8 kPa(bar)(psi)","load_kg":4090,"load_lb":9000,"value":"60(0.6)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[37,1,1,7,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"620/70R42 160A8 kPa(bar)(psi)","load_kg":4310,"load_lb":9500,"value":"55(0.55)(8)","reason":"本列压力或轴荷倒序"}
+{"point":[38,1,1,8,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":4540,"load_lb":10000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,9,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":4770,"load_lb":10500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,10,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":4990,"load_lb":11000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,11,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":5220,"load_lb":11500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,12,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":5450,"load_lb":12000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,13,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":5670,"load_lb":12500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,14,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":5900,"load_lb":13000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,15,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":6120,"load_lb":13500,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,16,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":6360,"load_lb":14000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[38,1,1,17,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4-38 8 PR kPa(bar)(psi)","load_kg":6800,"load_lb":15000,"value":"90(0.9)(14)","reason":"原印压力公英制或单位待核"}
+{"point":[39,1,1,23,2],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"320/90R50 148A8 kPa(bar)(psi)","load_kg":9920,"load_lb":22000,"value":"285(2.85)(41)","reason":"轴荷档位公英制待核"}
+{"point":[39,1,1,23,3],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"420/80R46 151A8 kPa(bar)(psi)","load_kg":9920,"load_lb":22000,"value":"160(1.6)(23)","reason":"轴荷档位公英制待核"}
+{"point":[39,1,1,23,4],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"14.9R46 142A8 kPa(bar)(psi)","load_kg":9920,"load_lb":22000,"value":"210(2.1)(30)","reason":"轴荷档位公英制待核"}
+{"point":[39,1,1,23,5],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"18.4R42 148A8 kPa(bar)(psi)","load_kg":9920,"load_lb":22000,"value":"140(1.4)(20)","reason":"轴荷档位公英制待核"}
+{"point":[39,1,1,4,6],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/80R42 151A8 kPa(bar)(psi)","load_kg":3630,"load_lb":8000,"value":"40(0.4)(6)—","reason":"原印压力公英制或单位待核"}
+{"point":[39,1,1,23,6],"source_id":"SRC-JD-OMAL171429-19-OMVIEW","heading":"480/80R42 151A8 kPa(bar)(psi)","load_kg":9920,"load_lb":22000,"value":"125(1.25)(18)","reason":"轴荷档位公英制待核"}

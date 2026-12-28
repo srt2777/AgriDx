@@ -37,7 +37,7 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
     const row = chunks[0];
     const book = row.requiredManualNumber;
     const questionText = question.normalize('NFKC').toUpperCase().replace(/\s+/g, '');
-    const match = /^(?:请问|帮我查一下|查一下)?(?:约翰迪尔|迪尔|JD|JOHNDEERE)?(\d{4}[LS]?),?(?:随车手册|手册)?(OM(?:AL|AR)\d{6}),?(?:整机(?:序列)?号\d{6},?)?(?:实车配备[^,。！？?!]{1,50},)?(?:仪表报码|仪表显示|故障码|报码)?([A-Z]{2,6}\d?)(\d{6}\.\d\d)(?:是?什么意思|的?含义是?什么|怎么解释|代表什么|啥意思)[?。!]*$/.exec(questionText);
+    const match = /^(?:请问|帮我查一下|查一下)?(?:约翰迪尔|迪尔|JD|JOHNDEERE)?(\d{4}[LSR]?),?(?:随车手册|手册)?(OM(?:AL|AR|RE)\d{6}),?(?:整机(?:序列)?号\d{6},?)?(?:实车配备[^,。！？?!]{1,50},)?(?:仪表报码|仪表显示|故障码|报码)?([A-Z]{2,6}\d?)(\d{6}\.\d\d)(?:是?什么意思|的?含义是?什么|怎么解释|代表什么|啥意思)[?。!]*$/.exec(questionText);
     if (!match || !book || !electronicCodeManual(book) || match[2] !== book || row.sourceId !== 'SRC-JD-' + book + '-19-OMVIEW' ||
         !row.entryId?.includes('-OMV-DC-') || !row.singleFaultRow || !row.models?.includes(match[1]) ||
         !row.requiresExactModel || !row.locator || !row.version || !row.scopeBoundary ||

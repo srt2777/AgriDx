@@ -1,0 +1,4299 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-28",
+  "entries": [
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R8-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R9-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R10-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R11-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R12-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R13-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R14-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T2-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T3-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T5-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R6-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R7-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R8-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R9-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R10-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R11-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R12-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R13-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T6-R14-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T7-R2-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T8-R2-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T8-R3-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T8-R4-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R1-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R2-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R3-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R4-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R5-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R6-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R7-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R8-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T10-R9-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T11-R1-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T11-R2-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T11-R3-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T11-R4-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T11-R5-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000235-S20161114-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000239-S20161115-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000239-S20161115-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000239-S20161115-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000239-S20161115-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000239-S20161115-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-0000239-S20161115-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T2-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T2-R5-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T6-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T6-R5-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T7-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T7-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T9-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T9-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T10-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023A-S20161114-T10-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T4-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023B-S20161114-T9-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE340554-OMV-TS-TO84419-000023C-S20161114-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T3-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T4-R6-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T4-R7-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T6-R4-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T7-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T7-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T7-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T7-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T8-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T8-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T8-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T8-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T9-R1-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T9-R5-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T10-R1-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T10-R5-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T10-R6-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T10-R8-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T11-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005C-S20140701-T11-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005D-S20140701-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005D-S20140701-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005D-S20140701-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005E-S20140701-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005E-S20140701-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005E-S20140701-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005E-S20140701-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005E-S20140701-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005E-S20140701-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005E-S20140701-T2-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005F-S20140701-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005F-S20140701-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005F-S20140701-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-000005F-S20140701-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T3-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T3-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T4-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T5-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T5-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T5-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000060-S20140701-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-OU90500-00001FD-S20140701-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-OU90500-00001FD-S20140701-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-OU90500-00001FD-S20140701-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-OU90500-00001FD-S20140701-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-OU90500-00001FD-S20140701-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T2-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU31337-OMV-TS-GB52027-0000062-S20140701-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T1-R14-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T5-R15-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T8-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T8-R6-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T9-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T9-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T9-R6-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T10-R1-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T10-R10-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T11-R4-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T11-R10-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-AH98466-0000978-S20080715-T11-R11-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-MD36154-0001382-S20201117-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-MD36154-0001382-S20201117-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-MD36154-0001382-S20201117-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-MD36154-0001382-S20201117-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000344-S20120905-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000344-S20120905-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000344-S20120905-T2-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000344-S20120905-T2-R6-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000190-S20120609-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-MX-TSIP-DA1-S19950724-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-MX-TSIP-DA1-S19950724-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T3-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T4-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T5-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T5-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T5-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000345-S20120905-T9-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000346-S20120905-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000346-S20120905-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000346-S20120905-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000346-S20120905-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000323-S20120830-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000323-S20120830-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000323-S20120830-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000323-S20120830-T6-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SD74272-0000323-S20120830-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T4-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T5-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T5-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T5-R5-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T7-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T7-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T7-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T7-R5-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T8-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T8-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T9-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T9-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T9-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T9-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T10-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T10-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T10-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T10-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T11-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R5-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R6-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R7-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R8-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R9-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R10-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R11-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R12-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R13-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R14-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R15-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T12-R16-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T13-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000154-S20120914-T13-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T2-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ23691-OMV-TS-SV86979-0000155-S20120914-T4-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007AF-S20120308-T1-R13-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007AF-S20120308-T1-R14-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007AF-S20120308-T11-R4-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B0-S20120308-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B0-S20120308-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B1-S20120308-T2-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B3-S20120308-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B3-S20120308-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B3-S20120308-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B3-S20120308-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B3-S20120308-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B3-S20120308-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B5-S20120308-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B6-S20120308-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B6-S20120308-T10-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B6-S20120308-T12-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B6-S20120308-T12-R6-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B7-S20120308-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B7-S20120308-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ15763-OMV-TS-JZ81662-00007B7-S20120308-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMPY0146-OMV-TS-PY80265-05GO988-S20050910-T2-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMPY0146-OMV-TS-PY80265-05GO989-S20050910-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMPY0146-OMV-TS-PY80265-05GO989-S20050910-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMPY0146-OMV-TS-PY80265-05GO991-S20050910-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU48342-OMV-TS-PG57337-00001E5-S20121020-T9-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU48342-OMV-TS-CP00834-0001AF9-S20160322-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-AH98466-000123B-S20110207-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-MD36154-00012FB-S20200901-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-MD36154-00012FB-S20200901-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-MD36154-00012FB-S20200901-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-MD36154-00012FB-S20200901-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ13235-OMV-TS-RP32883-0000FCD-S20210517-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T6-R19-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T7-R3-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T7-R4-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T7-R5-C2",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T11-R11-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T11-R12-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T12-R14-C2",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T13-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T13-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T13-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T13-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T13-R5-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T16-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T16-R4-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EE-S20150421-T18-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EF-S20150421-T1-R8-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EF-S20150421-T1-R9-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002EF-S20150421-T1-R10-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F0-S20150421-T2-R6-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F0-S20150421-T2-R7-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F2-S20150421-T1-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F2-S20150421-T1-R8-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F2-S20150421-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F2-S20150421-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F2-S20150421-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F2-S20150421-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T3-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T3-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T3-R6-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T5-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T5-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F4-S20150707-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F5-S20150421-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F6-S20150421-T5-R6-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F6-S20150421-T5-R7-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F6-S20150421-T5-R8-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F6-S20150421-T9-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSU40378-OMV-TS-HL70592-00002F6-S20150421-T12-R17-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AA-S20090601-T4-R3-C2",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AA-S20090601-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AA-S20090601-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AA-S20090601-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AB-S20090912-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AB-S20090912-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AB-S20090912-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AB-S20090912-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-00009AB-S20090912-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000653-S20090912-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000653-S20090912-T1-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000653-S20090912-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000653-S20090912-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000653-S20090912-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000653-S20090912-T2-R5-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T5-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T5-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T6-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T9-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T10-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T11-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD1-S20100526-T11-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD2-S20100526-T1-R6-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD2-S20100526-T1-R7-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD2-S20100526-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD2-S20100526-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD2-S20100526-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD2-S20100526-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000FD2-S20100526-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000657-S20090912-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000657-S20090912-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000657-S20090912-T8-R1-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000657-S20090912-T10-R2-C2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000658-S20090912-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000658-S20090912-T4-R4-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000658-S20090912-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000658-S20090912-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000658-S20090912-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-0000658-S20090912-T8-R2-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T2-R3-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T2-R4-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T3-R3-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000065A-S20090912-T5-R2-C2",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000093D-S20090411-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000093D-S20090411-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000093D-S20090411-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000093D-S20090411-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000093D-S20090411-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000093D-S20090411-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMRE317040-OMV-TS-OURX935-000093D-S20090411-T7-R1-C2",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMER441477-OMV-TS-OULXA64-00002A7-S20040701-T5-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMER441477-OMV-TS-OULXA64-00002A7-S20040701-T5-R4-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMER441477-OMV-TS-OULXA64-00002A7-S20040701-T6-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMER441477-OMV-TS-OULXA64-00002A7-S20040701-T6-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMER441477-OMV-TS-OULXA64-00002A8-S20040701-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMER441477-OMV-TS-OULXA64-00002A8-S20040701-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T1-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T1-R3-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T2-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T2-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T3-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T3-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T4-R1-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ10070-OMV-TS-SP21231-0000A31-S20141209-T4-R2-C2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    }
+  ]
+}

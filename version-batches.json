@@ -4648,6 +4648,83 @@
       "base": "4.1.517",
       "version": "4.1.518",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-om-6230-7530-drivetrain-20261228",
+      "kind": "knowledge",
+      "base": "4.1.518",
+      "version": "4.1.519",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-om-mr-and-premium-tyres-20261228",
+      "kind": "knowledge",
+      "base": "4.1.519",
+      "version": "4.1.520",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-om-mr-wheel-widths-20261228",
+      "kind": "knowledge",
+      "base": "4.1.520",
+      "version": "4.1.521",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-quick-body-and-scope-20261228",
+      "kind": "maintenance",
+      "base": "4.1.521",
+      "version": "4.1.522",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-5g-orchard-travel-20261228",
+      "kind": "knowledge",
+      "base": "4.1.522",
+      "version": "4.1.523",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-deere-compact-speeds-20261228",
+      "kind": "knowledge",
+      "base": "4.1.523",
+      "version": "4.1.524",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-field-transmission-variants-20261228",
+      "kind": "knowledge",
+      "base": "4.1.524",
+      "version": "4.1.525",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-deere-field-symptoms-20261228",
+      "kind": "knowledge",
+      "base": "4.1.525",
+      "version": "4.1.526",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-6m6r-combinations-20261228",
+      "kind": "knowledge",
+      "base": "4.1.526",
+      "version": "4.1.527",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-7r-display-20261228",
+      "kind": "knowledge",
+      "base": "4.1.527",
+      "version": "4.1.528",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-archive-edition-scan-20261228",
+      "kind": "maintenance",
+      "base": "4.1.528",
+      "version": "4.1.529",
+      "date": "2026-12-28"
     }
   ]
 }

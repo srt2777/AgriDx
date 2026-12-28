@@ -1,0 +1,69 @@
+{"i":0,"j":1,"row":6,"c":2,"h":2,"book":13,"gear":"A4","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"4.49","m":"2.74","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":0,"j":1,"row":8,"c":4,"gear":"B-2","v":"5.15 / 7.72 (3.20 / 4. 79)","reason":"原格格式或双转速标识待核"}
+{"i":0,"j":1,"row":10,"c":4,"gear":"B-4","v":"9.41 / 14.11 (5.84 / 8. 77)","reason":"原格格式或双转速标识待核"}
+{"i":0,"j":1,"row":12,"c":2,"h":2,"book":13,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"前进","k":"13.64","m":"8.46","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":0,"j":1,"row":12,"c":2,"h":2,"book":13,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"20.46","m":"12.73","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":0,"j":1,"row":12,"c":4,"h":2,"book":13,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"倒车","k":"14.88","m":"9.34","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":1,"j":1,"row":5,"c":4,"h":3,"book":13,"gear":"A2","trans":"PowrReverser Plus","tire":"480/70R30","rpm":2400,"dir":"倒车","k":"2.4","m":"2.5","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":1,"j":1,"row":5,"c":7,"h":3,"book":13,"gear":"A2","trans":"PowrReverser Plus","tire":"420/85R30","rpm":2400,"dir":"倒车","k":"2.4","m":"2.5","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":1,"j":1,"row":15,"c":3,"h":3,"book":13,"gear":"C4","trans":"PowrReverser Plus","tire":"480/70R30","rpm":2400,"dir":"前进高","k":"40.3","m":"25.4","advice":"该格有脚注，ECU 限速 35 km/h。","rack":"","reason":"原印速度或单位换算待核"}
+{"i":3,"j":1,"c":3,"row":15,"g":"D-1","v":"20.4 (12.7","reason":"单双单位标记待核"}
+{"i":4,"j":1,"row":18,"c":4,"h":3,"book":14,"gear":"D3","trans":"SyncReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"29.1","m":"18.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":5,"j":3,"row":21,"c":2,"h":4,"book":14,"gear":"HiSCr4H","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高速爬行","k":"1.59","m":"0.96","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":71,"j":1,"row":6,"c":2,"h":2,"book":89,"gear":"A4","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"4.49","m":"2.74","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":71,"j":1,"row":8,"c":4,"gear":"B-2","v":"5.15 / 7.72 (3.20 / 4. 79)","reason":"原格格式或双转速标识待核"}
+{"i":71,"j":1,"row":10,"c":4,"gear":"B-4","v":"9.41 / 14.11 (5.84 / 8. 77)","reason":"原格格式或双转速标识待核"}
+{"i":71,"j":1,"row":12,"c":2,"h":2,"book":89,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"前进","k":"13.64","m":"8.46","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":71,"j":1,"row":12,"c":2,"h":2,"book":89,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"20.46","m":"12.73","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":71,"j":1,"row":12,"c":4,"h":2,"book":89,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"倒车","k":"14.88","m":"9.34","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":72,"j":1,"row":12,"c":2,"h":3,"book":93,"gear":"C3","trans":"SyncShuttle Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进","k":"16.9","m":"11.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":72,"j":1,"row":13,"c":2,"h":3,"book":93,"gear":"D1","trans":"SyncShuttle Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进","k":"16.6","m":"10.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":72,"j":1,"row":14,"c":2,"h":3,"book":93,"gear":"D2","trans":"SyncShuttle Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进","k":"20.7","m":"13.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":72,"j":1,"row":15,"c":2,"h":3,"book":93,"gear":"D3","trans":"SyncShuttle Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进","k":"28.8","m":"18.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":72,"j":1,"row":20,"c":2,"h":3,"book":93,"gear":"DR","trans":"SyncShuttle Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"19.1","m":"12.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":12,"c":4,"h":3,"book":93,"gear":"C1","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"12.2","m":"7.62","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":13,"c":4,"h":3,"book":93,"gear":"C2","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"15.5","m":"9.68","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":14,"c":4,"h":3,"book":93,"gear":"C3","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"18.8","m":"11.75","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":15,"c":4,"h":3,"book":93,"gear":"C4","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"22.5","m":"14.06","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":16,"c":4,"h":3,"book":93,"gear":"D1","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"18.8","m":"11.75","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":17,"c":4,"h":3,"book":93,"gear":"D2","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"24.0","m":"15.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":18,"c":4,"h":3,"book":93,"gear":"D3","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"29.1","m":"18.18","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":73,"j":1,"row":19,"c":4,"h":3,"book":93,"gear":"D4","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"34.8","m":"21.75","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":10,"c":3,"h":2,"book":93,"gear":"B4","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"10.0","m":"6.25","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":11,"c":3,"h":2,"book":93,"gear":"C1","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"13.3","m":"8.31","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":11,"c":4,"h":2,"book":93,"gear":"C1","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"12.2","m":"7.62","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":12,"c":2,"h":2,"book":93,"gear":"C2","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进低","k":"14.1","m":"8.81","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":12,"c":3,"h":2,"book":93,"gear":"C2","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"16.9","m":"10.56","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":12,"c":4,"h":2,"book":93,"gear":"C2","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"15.5","m":"9.68","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":13,"c":2,"h":2,"book":93,"gear":"C3","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进低","k":"17.1","m":"10.68","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":13,"c":3,"h":2,"book":93,"gear":"C3","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"20.5","m":"12.81","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":13,"c":4,"h":2,"book":93,"gear":"C3","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"18.8","m":"11.75","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":14,"c":2,"h":2,"book":93,"gear":"C4","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进低","k":"20.4","m":"12.75","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":14,"c":3,"h":2,"book":93,"gear":"C4","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"24.5","m":"15.31","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":14,"c":4,"h":2,"book":93,"gear":"C4","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"22.5","m":"14.06","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":15,"c":2,"h":2,"book":93,"gear":"D1","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进低","k":"17.0","m":"10.62","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":15,"c":3,"h":2,"book":93,"gear":"D1","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"20.5","m":"12.81","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":15,"c":4,"h":2,"book":93,"gear":"D1","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"18.8","m":"11.75","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":16,"c":2,"h":2,"book":93,"gear":"D2","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进低","k":"21.8","m":"13.62","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":16,"c":3,"h":2,"book":93,"gear":"D2","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"26.2","m":"16.37","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":16,"c":4,"h":2,"book":93,"gear":"D2","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"24.0","m":"15.0","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":17,"c":2,"h":2,"book":93,"gear":"D3","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进低","k":"26.4","m":"16.5","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":17,"c":3,"h":2,"book":93,"gear":"D3","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"31.7","m":"19.81","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":17,"c":4,"h":2,"book":93,"gear":"D3","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"29.1","m":"18.18","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":18,"c":2,"h":2,"book":93,"gear":"D4","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进低","k":"31.5","m":"19.68","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":18,"c":3,"h":2,"book":93,"gear":"D4","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"前进高","k":"37.9","m":"23.68","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":74,"j":1,"row":18,"c":4,"h":2,"book":93,"gear":"D4","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车","k":"34.8","m":"21.75","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":75,"j":2,"row":5,"c":4,"h":4,"book":93,"gear":"Cr1","trans":"SyncReverser/PowrReverser","tire":"16.9-30 R1","rpm":2200,"dir":"倒车爬行","k":"0.318","m":"1.98","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":75,"j":3,"row":5,"c":4,"h":4,"book":93,"gear":"Cr1","trans":"PowrReverser Plus","tire":"16.9-30 R1","rpm":2200,"dir":"倒车爬行","k":"0.318","m":"1.98","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":76,"j":1,"row":6,"c":2,"h":2,"book":94,"gear":"A4","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"4.49","m":"2.74","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":76,"j":1,"row":8,"c":4,"gear":"B-2","v":"5.15 / 7.72 (3.20 / 4. 79)","reason":"原格格式或双转速标识待核"}
+{"i":76,"j":1,"row":10,"c":4,"gear":"B-4","v":"9.41 / 14.11 (5.84 / 8. 77)","reason":"原格格式或双转速标识待核"}
+{"i":76,"j":1,"row":12,"c":2,"h":2,"book":94,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"前进","k":"13.64","m":"8.46","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":76,"j":1,"row":12,"c":2,"h":2,"book":94,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"20.46","m":"12.73","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":76,"j":1,"row":12,"c":4,"h":2,"book":94,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"倒车","k":"14.88","m":"9.34","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":143,"j":1,"row":6,"c":2,"h":2,"book":140,"gear":"A4","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"4.49","m":"2.74","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":143,"j":1,"row":8,"c":4,"gear":"B-2","v":"5.15 / 7.72 (3.20 / 4. 79)","reason":"原格格式或双转速标识待核"}
+{"i":143,"j":1,"row":10,"c":4,"gear":"B-4","v":"9.41 / 14.11 (5.84 / 8. 77)","reason":"原格格式或双转速标识待核"}
+{"i":143,"j":1,"row":12,"c":2,"h":2,"book":140,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"前进","k":"13.64","m":"8.46","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":143,"j":1,"row":12,"c":2,"h":2,"book":140,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":2400,"dir":"前进","k":"20.46","m":"12.73","advice":"","rack":"","reason":"原印速度或单位换算待核"}
+{"i":143,"j":1,"row":12,"c":4,"h":2,"book":140,"gear":"C2","trans":"PowrReverser","tire":"18.4R30 1442 R1","rpm":1600,"dir":"倒车","k":"14.88","m":"9.34","advice":"","rack":"","reason":"原印速度或单位换算待核"}

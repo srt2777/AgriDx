@@ -1,7 +1,9 @@
+import { indexedBody, snapshotModelKeys } from './index-inputs';
+import { isWheelTable as isElectronicWheelTable, wheelChapter } from './electronic-width';
 import { tableSubjects } from '../../shared/table-subjects';
 import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
 import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-selection';
-import { engineRequest, engineRows, isEngineRow } from './engine-trouble';
+import { engineRequest, engineRows, isElectronicEngineRow, isEngineRow } from './engine-trouble';
 import { isWheelTable, wheelTableKeys, wheelTableSubjects } from './wheel-table';
 import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
 import { axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-chart';
@@ -167,9 +169,7 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   const boxes = !chunk.text.includes('- 查表答疑：') ? [] : [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
     match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
   // Precompute lexical text once, keeping citations/identity from inflating symptom scores.
-  const body = chunk.entryId ? chunk.text.split('\n')
-    .filter((line) => !/^(?:- )?(?:证据|故障证据|来源|来源编号|资料来源|原始|定位|适用|状态|验证状态)[^：:]*[：:]/.test(line))
-    .join('\n').replace(/\b(?:SRC|KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+\b/g, '') : chunk.text;
+  const body = chunk.entryId ? indexedBody(chunk.text) : chunk.text;
   return { chunk: { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
     ...(manualTopic ? { manualTopic } : {}),
@@ -258,8 +258,15 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   const manualIds = new Set(snapshot?.manualSourceIds);
   const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
   controllerBooks.clear();
+  // Each edition has its own selector, scope, and original chapter.
+  selectedCells = new Map();
   controllerModels.clear();
   for (const { chunk } of allViews) {
+    const cell = indexedCell(chunk);
+    if (cell) for (const key of cell.keys) {
+      // A second claim to the same cell invalidates this lookup.
+      selectedCells.set(key, selectedCells.has(key) ? null : chunk);
+    }
     if (!chunk.controllerRow || !chunk.requiredManualNumber || referenceVerification(chunk.status) !== 'verified') continue;
     controllerBooks.add(chunk.requiredManualNumber);
     for (const key of archiveModelKeys(chunk)) controllerModels.add(key);
@@ -291,7 +298,6 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   positionsByEntryId = new PositionIndex();
   positionsByExactCell = new PositionIndex();
   engineTables = new Map();
-  selectedCells = new Map();
   figureLabels = new Map();
   sriChartManuals = new Set();
   rimChartManuals = new Set();
@@ -305,6 +311,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   const displayScopes = new Map<string, KnowledgeChunk>();
   const threeFieldScopes = new Map<string, KnowledgeChunk>();
   const integerScopes = new Map<string, KnowledgeChunk>();
+  const modelKeys = snapshotModelKeys(archiveModelKeys);
   const brandKeys = new Map<string, string | undefined>();
   const brandKey = (brand?: string) => {
     if (!brand) return undefined;
@@ -340,11 +347,6 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     }
   };
   for (const [position, { chunk }] of nextIndex.entries()) {
-    const cell = indexedCell(chunk);
-    if (cell) for (const key of cell.keys) {
-      // A second claim to the same cell invalidates this lookup.
-      selectedCells.set(key, selectedCells.has(key) ? null : chunk);
-    }
     // Index only dedicated chart cards. Positions refer to this snapshot,
     // so the usual applicability, verification and evidence checks still run.
     // Keep an edition's own manual and aliases searchable. A shared cell
@@ -362,16 +364,26 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
       continue;
     }
     if (!chunk.entryId) continue;
-    const views = editions.get(position)?.map(view => view.chunk) ?? [chunk];
-    if (views.some(view => view.model === '具体系列待核实')) seriesPendingPositions.add(position, direct);
-    const brands = new Set(views.map(view => brandKey(view.brand)));
-    const models = new Set(views.flatMap(archiveModelKeys));
-    for (const [keys, positions] of [[brands, positionsByBrand], [models, positionsByModel]] as const) {
-      for (const key of keys) {
-        if (!key) continue;
-        addToScope(positions, key, position, direct);
-      }
+    if (!chartViews) {
+      if (chunk.model === '具体系列待核实') seriesPendingPositions.add(position, direct);
+      const brand = brandKey(chunk.brand);
+      if (brand) addToScope(positionsByBrand, brand, position, direct);
+      for (const key of modelKeys(chunk)) if (key) addToScope(positionsByModel, key, position, direct);
+      continue;
     }
+    const brands = new Set<string>();
+    const models = new Set<string>();
+    let pending = false;
+    for (const view of chartViews) {
+      const row = view.chunk;
+      if (row.model === '具体系列待核实') pending = true;
+      const brand = brandKey(row.brand);
+      if (brand) brands.add(brand);
+      for (const key of modelKeys(row)) if (key) models.add(key);
+    }
+    if (pending) seriesPendingPositions.add(position, direct);
+    for (const brand of brands) addToScope(positionsByBrand, brand, position, direct);
+    for (const key of models) addToScope(positionsByModel, key, position, direct);
   }
   for (const { chunk, applicabilityKey } of allViews) {
     if (referenceVerification(chunk.status) === 'failed') continue;
@@ -1000,7 +1012,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // result is safer than falling back to a nearby speed or load.
   const selectedCell = cellRequest(query);
   if (selectedCell) {
-    const row = selectedCells.get(selectedCell.key);
+    let row = selectedCells.get(selectedCell.key);
+    if (row && isElectronicWheelTable(row)) {
+      const link = wheelChapter(row, selectedCell.model);
+      if (!link) return [];
+      row = { ...row, ...link };
+    }
     if (!row || context.faultCodes?.length || context.engineModel || !cellReading(query, row) ||
         context.model?.trim() && archiveModelKey(context.model) !== archiveModelKey(selectedCell.model) ||
         context.brand?.trim() && canonicalBrand(context.brand) !== selectedCell.brand ||
@@ -1214,7 +1231,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if ((isFigureLabel(c) || isEngineRow(c)) && (requestedIds.size !== 1 || !scope.brand || scope.models.length !== 1 ||
         scope.customBuild || scope.engineModels?.length || context.faultCodes?.length ||
         scope.manualNumbers?.length !== 1 || scope.manualNumbers[0] !== c.requiredManualNumber ||
-        !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
+        (isElectronicEngineRow(c)
+          ? scope.manualIssues?.length || scope.regionalManualMarket || scope.nonEnglishManual ||
+            !hasIndexedReference(c) || referenceVerification(c.status) !== 'verified'
+          : !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue)) ||
         applicabilityFor(indexed) !== 'matched' ||
         !standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial))) continue;
     const wheel = isWheelTable(c);

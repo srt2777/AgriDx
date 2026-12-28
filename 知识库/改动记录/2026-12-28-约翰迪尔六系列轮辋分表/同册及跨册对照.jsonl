@@ -1,0 +1,48 @@
+{"point":[12,2,4,3],"mm_print":"1846","inch_print":"72.68","model":"6155R","tyre":"320/85R38","format":"2fn16","setting":"0","previous_chapter":12}
+{"point":[12,2,7,3],"mm_print":"1842","inch_print":"72.52","model":"6155R","tyre":"320/90R46 -R2","format":"2fn16","setting":"0","previous_chapter":12}
+{"point":[12,2,10,3],"mm_print":"1812","inch_print":"71.34","model":"6155R","tyre":"320/90R50","format":"2fn16","setting":"0","previous_chapter":12}
+{"point":[13,2,4,3],"mm_print":"1846","inch_print":"72.68","model":"6175R","tyre":"320/85R38","format":"2fn16","setting":"0","previous_chapter":13}
+{"point":[14,2,4,3],"mm_print":"1846","inch_print":"72.68","model":"6195R","tyre":"320/85R38","format":"2fn16","setting":"0","previous_chapter":14}
+{"point":[15,2,4,3],"mm_print":"1846","inch_print":"72.68","model":"6215R","tyre":"320/85R38","format":"2fn16","setting":"0","previous_chapter":15}
+{"point":[21,2,4,3],"mm_print":"1860","inch_print":"73.23","model":"6155R","tyre":"320/85R38","format":"3f1n16","setting":"0","previous_chapter":21}
+{"point":[24,2,4,3],"mm_print":"1860","inch_print":"73.23","model":"6215R","tyre":"320/85R38","format":"3f1n16","setting":"0","previous_chapter":24}
+{"point":[30,2,4,3],"mm_print":"1846","inch_print":"72.7","model":"6155R","tyre":"320/85R38","format":"3f2n16","setting":"0","previous_chapter":30}
+{"point":[30,2,7,3],"mm_print":"2002","inch_print":"78.8","model":"6155R","tyre":"320/90R46 -R2","format":"3f2n16","setting":"0","previous_chapter":30}
+{"point":[30,2,10,3],"mm_print":"1972","inch_print":"77.6","model":"6155R","tyre":"320/90R50","format":"3f2n16","setting":"0","previous_chapter":30}
+{"point":[31,2,4,3],"mm_print":"1846","inch_print":"72.7","model":"6175R","tyre":"320/85R38","format":"3f2n16","setting":"0","previous_chapter":31}
+{"point":[32,2,4,3],"mm_print":"1846","inch_print":"72.7","model":"6195R","tyre":"320/85R38","format":"3f2n16","setting":"0","previous_chapter":32}
+{"point":[69,2,16,3],"mm_print":"1616","inch_print":"63.62","model":"6110R","tyre":"13.6-38 -R2","format":"2fn16","setting":"0","previous_chapter":69}
+{"point":[69,2,55,3],"mm_print":"1618","inch_print":"63.70","model":"6110R","tyre":"340/85R38","format":"2fn16","setting":"0","previous_chapter":69}
+{"point":[70,2,16,3],"mm_print":"1616","inch_print":"63.62","model":"6120R","tyre":"13.6-38 -R2","format":"2fn16","setting":"0","previous_chapter":70}
+{"point":[70,2,55,3],"mm_print":"1618","inch_print":"63.70","model":"6120R","tyre":"340/85R38","format":"2fn16","setting":"0","previous_chapter":70}
+{"point":[71,2,31,3],"mm_print":"1618","inch_print":"63.70","model":"6130R","tyre":"340/85R38","format":"2fn16","setting":"0","previous_chapter":71}
+{"point":[79,2,10,3],"mm_print":"1630","inch_print":"64.17","model":"6110R","tyre":"13.6-38 -R2","format":"3f1n16","setting":"0","previous_chapter":79}
+{"point":[79,2,43,3],"mm_print":"1630","inch_print":"64.17","model":"6110R","tyre":"340/85R38","format":"3f1n16","setting":"0","previous_chapter":79}
+{"point":[80,2,10,3],"mm_print":"1630","inch_print":"64.17","model":"6120R","tyre":"13.6-38 -R2","format":"3f1n16","setting":"0","previous_chapter":80}
+{"point":[80,2,43,3],"mm_print":"1630","inch_print":"64.17","model":"6120R","tyre":"340/85R38","format":"3f1n16","setting":"0","previous_chapter":80}
+{"point":[81,2,31,3],"mm_print":"1630","inch_print":"64.17","model":"6130R","tyre":"340/85R38","format":"3f1n16","setting":"0","previous_chapter":81}
+{"point":[93,1,4,2],"mm_print":"1613 mm","inch_print":"(63.50 in.)","model":"6110R","tyre":"13.6-46 -R2","format":"rrn16","setting":"0","previous_chapter":92}
+{"point":[93,1,40,2],"mm_print":"1613 mm","inch_print":"(63.50 in.)","model":"6110R","tyre":"380/90R46","format":"rrn16","setting":"0","previous_chapter":92}
+{"point":[93,1,55,2],"mm_print":"1612 mm","inch_print":"(63.46 in.)","model":"6110R","tyre":"460/85R26","format":"rrn16","setting":"0","previous_chapter":92}
+{"point":[95,1,4,2],"mm_print":"1613 mm","inch_print":"(63.50 in.)","model":"6120R","tyre":"13.6-46 -R2","format":"rrn16","setting":"0","previous_chapter":94}
+{"point":[95,1,40,2],"mm_print":"1613 mm","inch_print":"(63.50 in.)","model":"6120R","tyre":"380/90R46","format":"rrn16","setting":"0","previous_chapter":94}
+{"point":[95,1,55,2],"mm_print":"1612 mm","inch_print":"(63.46 in.)","model":"6120R","tyre":"460/85R26","format":"rrn16","setting":"0","previous_chapter":94}
+{"point":[97,1,13,2],"mm_print":"1628 mm","inch_print":"(64.09 in.)","model":"6130R","tyre":"380/90R46","format":"rrn16","setting":"0","previous_chapter":96}
+{"point":[111,2,16,3],"mm_print":"1812","inch_print":"71.34","model":"6110M","tyre":"13.6-38 -R2","format":"2fn16","setting":"0","previous_chapter":111}
+{"point":[111,2,52,3],"mm_print":"1814","inch_print":"71.42","model":"6110M","tyre":"340/85R38","format":"2fn16","setting":"0","previous_chapter":111}
+{"point":[112,2,16,3],"mm_print":"1812","inch_print":"71.34","model":"6120M","tyre":"13.6-38 -R2","format":"2fn16","setting":"0","previous_chapter":112}
+{"point":[112,2,52,3],"mm_print":"1814","inch_print":"71.42","model":"6120M","tyre":"340/85R38","format":"2fn16","setting":"0","previous_chapter":112}
+{"point":[113,2,16,3],"mm_print":"1812","inch_print":"71.34","model":"6130M","tyre":"13.6-38 -R2","format":"2fn16","setting":"0","previous_chapter":113}
+{"point":[133,1,4,3],"mm_print":"1613","inch_print":"63.50","model":"6110M","tyre":"13.6-46 -R2","format":"rrn16","setting":"0","previous_chapter":132}
+{"point":[133,1,40,3],"mm_print":"1613","inch_print":"63.50","model":"6110M","tyre":"380/90R46","format":"rrn16","setting":"0","previous_chapter":132}
+{"point":[133,1,94,3],"mm_print":"1816","inch_print":"71.50","model":"6110M","tyre":"340/85R48","format":"rrn16","setting":"0","previous_chapter":132}
+{"point":[135,1,4,3],"mm_print":"1613","inch_print":"63.50","model":"6120M","tyre":"13.6-46 -R2","format":"rrn16","setting":"0","previous_chapter":134}
+{"point":[135,1,42,3],"mm_print":"1613","inch_print":"63.50","model":"6120M","tyre":"380/90R46","format":"rrn16","setting":"0","previous_chapter":134}
+{"point":[135,1,96,3],"mm_print":"1816","inch_print":"71.50","model":"6120M","tyre":"340/85R48","format":"rrn16","setting":"0","previous_chapter":134}
+{"point":[137,1,4,3],"mm_print":"1613","inch_print":"63.50","model":"6130M","tyre":"13.6-46 -R2","format":"rrn16","setting":"0","previous_chapter":136}
+{"point":[137,1,40,3],"mm_print":"1613","inch_print":"63.50","model":"6130M","tyre":"380/90R46","format":"rrn16","setting":"0","previous_chapter":136}
+{"point":[137,1,94,3],"mm_print":"1816","inch_print":"71.50","model":"6130M","tyre":"340/85R48","format":"rrn16","setting":"0","previous_chapter":136}
+{"point":[169,2,4,3],"mm_print":"1818","inch_print":"71.57","model":"6145R","tyre":"13.6R28","format":"2fn16","setting":"0","previous_chapter":169}
+{"point":[169,2,25,3],"mm_print":"1818","inch_print":"71.57","model":"6145R","tyre":"420/70R28","format":"2fn16","setting":"0","previous_chapter":169}
+{"point":[169,2,40,3],"mm_print":"1818","inch_print":"71.57","model":"6145R","tyre":"480/70R24","format":"2fn16","setting":"0","previous_chapter":169}
+{"point":[210,1,10,3],"mm_print":"1628","inch_print":"64.09","model":"6145R","tyre":"380/90R46","format":"rrn16","setting":"0","previous_chapter":209}
