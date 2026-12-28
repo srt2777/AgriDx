@@ -4704,6 +4704,20 @@
       "base": "4.1.525",
       "version": "4.1.526",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-6m6r-combinations-20261228",
+      "kind": "knowledge",
+      "base": "4.1.526",
+      "version": "4.1.527",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-7r-display-20261228",
+      "kind": "knowledge",
+      "base": "4.1.527",
+      "version": "4.1.528",
+      "date": "2026-12-28"
     }
   ]
 }

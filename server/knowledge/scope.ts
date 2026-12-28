@@ -1282,6 +1282,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // not establish that this tractor has the assembly. The fault attached
   // to a confirmed assembly (e.g. "前制动器没反应") is not a denial.
   const electronicController = brand === '约翰迪尔' && manualNumbers.length === 1 && electronicCodeManual(manualNumbers[0]);
+  const european7R = electronicController && manualNumbers[0] === 'OMRE340554';
   const observed = pairedChineseManual || electronicController ? equipmentObservation(configurationText) : configurationText;
   const installed = (name: RegExp) => {
     if (!equipmentMentioned(observed, name)) return false;
@@ -1908,7 +1909,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_l3_manual', onChineseDiagnosticBook(/手动换[档挡]变速箱|\bmanual transmission\b/i) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     // A controller prefix printed before a number is not an equipment declaration.
     ['deere_sco', (manualNumbers[0] === 'OMAR291051' && pairedChineseManual ||
-      manualNumbers[0] === 'OMAR283044' && electronicController) && installed(/辅助液压控制单元(?:\s*SCO\b)?/i)],
+      (manualNumbers[0] === 'OMAR283044' || european7R) && electronicController) && installed(/辅助液压控制单元(?:\s*SCO\b)?/i)],
     ['deere_scu', (manualNumbers[0] === 'OMAR291051' && pairedChineseManual ||
       manualNumbers[0] === 'OMAR283044' && electronicController) && installed(/豪华液压控制单元(?:\s*SCU\b)?/i)],
     ['deere_autopowr', ((manualNumbers[0] === 'OMAR287624' && pairedChineseManual) || electronicController) && installed(/\bAutoPowr\b(?:\s*变速箱)?/i) &&
@@ -1917,6 +1918,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_dtc_scu', controllerBook && installed(/选择控制阀控制单元\s*SCU\b/i)],
     ['deere_dtc_hydraulic', controllerBook && installed(/附加液压控制单元\s*SCO\b/i)],
     ['deere_dtc_roof', controllerBook && installed(/车顶照明控制单元/)],
+    ['deere_omv_e23', european7R && installed(/\be23\b/i) && !deniedOption(/\be23\b/i) &&
+      !deereIvt.test(configurationText) && !deerePtq.test(configurationText) && !deerePowerShift.test(configurationText)],
+    ['deere_omv_commandquad', european7R && installed(/\bCommandQuad\b/i) && !deniedOption(/\bCommandQuad\b/i) &&
+      !deereIvt.test(configurationText) && !/\b(?:e23|PowrQuad|AutoQuad|PowerShift)\b/i.test(configurationText)],
     ['deere_omv_powrquad', electronicController && installed(f5PowrQuad) && !deniedOption(f5PowrQuad) &&
       !f5OtherQuad.test(configurationText) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     ['deere_omv_climatrak', electronicController && installed(/\bClimaTrak\b/i) && !deniedOption(/\bClimaTrak\b|空调/i)],
@@ -1927,7 +1932,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_dtc_power_quad', dtcQuad && installed(powrQuad) && !autoQuad.test(configurationText)],
     ['deere_dtc_auto_quad', dtcQuad && installed(powrQuad) !== installed(autoQuad) &&
       !(powrQuad.test(configurationText) && autoQuad.test(configurationText))],
-    ['deere_l3_scv', onChineseDiagnosticBook(/选择控制阀|\bSCV\b/i)],
+    ['deere_l3_scv', (pairedChineseManual || european7R) && installed(/选择控制阀|\bSCV\b/i)],
     ['deere_l3_ims', onChineseDiagnosticBook(/农具管理系统|\bIMS\b/i)],
     ['deere_f5_powrquad', deereF5 && equipmentMentioned(configurationText, f5PowrQuad) &&
       !deniedOption(f5PowrQuad) && !f5OtherQuad.test(configurationText) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
@@ -1935,7 +1940,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_f5_tls', deereF5 && equipmentMentioned(configurationText, f5Tls) && !deniedOption(f5Tls)],
     ['deere_f5_front_brakes', deereF5 && equipmentMentioned(configurationText, f5Brakes) && !deniedOption(f5Brakes)],
     ['deere_f5_optional_scv', deereF5 && equipmentMentioned(configurationText, f5Valve) && !deniedOption(f5Valve)],
-    ['deere_ivt', (!deereF5 || !f5PowrQuad.test(configurationText) && !f5OtherQuad.test(configurationText)) && brand === '约翰迪尔' && installed(deereIvt) &&
+    ['deere_ivt', (!european7R || !/\be23\b/i.test(configurationText)) && (!deereF5 || !f5PowrQuad.test(configurationText) && !f5OtherQuad.test(configurationText)) && brand === '约翰迪尔' && installed(deereIvt) &&
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText) && !deerePtq.test(configurationText)],
     ['deere_ptq', !incompatibleQuad && brand === '约翰迪尔' && installed(deerePtq) &&
       !deniedOption(deerePtq) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],

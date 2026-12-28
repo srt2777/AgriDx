@@ -7,6 +7,7 @@ const equipment: Partial<Record<ServiceOption | 'front_hitch' | 'front_axle_susp
   deere_dtc_scu: '选择控制阀控制单元 SCU',
   deere_dtc_hydraulic: '附加液压控制单元 SCO',
   deere_dtc_roof: '车顶照明控制单元',
+  deere_omv_e23: 'e23 变速箱', deere_omv_commandquad: 'CommandQuad 变速箱',
   deere_omv_powrquad: 'PowrQuad 变速箱',
   deere_omv_climatrak: 'ClimaTrak 自动空调',
   deere_omv_eicv: 'E-ICV 电控阀',
@@ -92,5 +93,5 @@ export function controllerDetailAnswer(raw: string, code: string, previous?: str
 }
 
 export function electronicCodeManual(manual?: string): boolean {
-  return !!manual && /^(?:OMAL152775|OMAL152844|OMAL152760|OMAL161979|OMAL162071|OMAR232106|OMAR224650|OMAR283044)$/.test(manual);
+  return !!manual && /^(?:OMAL152775|OMAL152844|OMAL152760|OMAL161979|OMAL162071|OMAR232106|OMAR224650|OMAR283044|OMRE340554)$/.test(manual);
 }

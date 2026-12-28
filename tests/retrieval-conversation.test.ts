@@ -1,6 +1,6 @@
 import { engineGroup } from '../server/diagnosis/engine-inquiry';
 import { isEngineRow } from '../server/knowledge/engine-trouble';
-import { isWheelWidth, wheelChapter, wheelReading, wheelRequest } from '../server/knowledge/electronic-width';
+import { isWheelPair, isWheelWidth, wheelChapter, wheelReading, wheelRequest } from '../server/knowledge/electronic-width';
 import { isDirectionCell, directionReading, directionRequest } from '../server/knowledge/electronic-direction';
 import { isTravelCell, travelReading, travelRequest } from '../server/knowledge/electronic-speed';
 import { isWebAxle, webAxleRequest, webAxleReading } from '../server/knowledge/electronic-axle';
@@ -1323,5 +1323,135 @@ test('十五册电子故障表按口语现象、明确机型与手册查找，�
     assert.ok(answer.diagnosticReply?.sourceNote.includes('OMSJ13644'), answer.diagnosticReply?.sourceNote);
     assert.ok(answer.diagnosticReply?.sourceNote.includes('表 5 第 4 行'), answer.diagnosticReply?.sourceNote);
     assert.equal(answer.diagnosticReply?.supportLevel, 'reference_only');
+  }
+});
+
+test('前后胎组合按型号同时锁定胎号、前桥和原厂载荷栏，按本册章节引用', async () => {
+  const rows: ElectronicCase[] = readFileSync('知识库/改动记录/2026-12-28-六系列前后轮胎组合/查值复核.jsonl', 'utf8')
+    .trim().split(/\r?\n/).map(value => JSON.parse(value));
+  const keys = new Set<string>();
+  const bands = new Map<string, ElectronicCase>();
+  for (const row of rows) {
+    const req = wheelRequest(row.question);
+    assert.ok(req && !keys.has(req.key), row.question);
+    keys.add(req.key);
+    const views = manualEntryViews(row.entry_id).filter(v => v.sourceId === row.source_id);
+    assert.equal(views.length, 1);
+    assert.ok(wheelReading(row.question, views[0])?.text.includes(row.expected), row.question);
+    const link = wheelChapter(views[0], req.model);
+    const [, table, , line, col] = row.point;
+    assert.ok(link?.locator.endsWith('表 ' + table + '，第 ' + line + ' 行第 ' + col + ' 列（' + req.model + '）'));
+    bands.set(selectionBand(req.key), row);
+  }
+  assert.equal(keys.size, 813);
+  assert.equal(bands.size, 167);
+  assert.equal(new Set(rows.map(row => row.entry_id)).size, 219);
+  const target = '前驱动桥 后胎 18.4R46 -R2 配前胎 16.9R30 -R2';
+  const shared = rows.filter(row => row.question.includes(target) && row.question.includes('OMAL218255'));
+  assert.equal(shared.length, 4);
+  assert.equal(new Set(shared.map(row => row.entry_id)).size, 1);
+  const links = new Set<string>();
+  for (const row of [...shared, ...[...bands.values()].filter((_, i) => i % 13 === 0)]) {
+    const found = retrieve(row.question, 3, {}, { vectorRecall: false });
+    const req = wheelRequest(row.question)!;
+    assert.equal(found.length, 1, row.question);
+    assert.equal(found[0].sourceId, row.source_id, row.question);
+    assert.equal(found[0].entryId, row.entry_id, row.question);
+    assert.equal(found[0].applicability, 'matched', row.question);
+    const chapter = wheelChapter(found[0], req.model)!;
+    assert.equal(found[0].locator, chapter.locator);
+    assert.equal(found[0].sourceUrl, chapter.sourceUrl);
+    if (shared.includes(row)) links.add(chapter.sourceUrl);
+  }
+  assert.equal(links.size, 2);
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const row of [shared[3], rows.find(v => v.expected.startsWith('后胎 13.6R38') && v.question.includes('可调前桥') && v.question.includes('6110M'))!]) {
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const answer = await diagnose({ history: [user(row.question)], diagnosisMode });
+      assert.equal(answer.knowledgeSources[0]?.entryId, row.entry_id, row.question);
+      assert.ok(answer.diagnosticReply?.understanding.includes(row.expected), row.question);
+      assert.ok(answer.diagnosticReply?.sourceNote.includes(row.entry_id), row.question);
+      assert.ok(wheelReading(row.question, manualEntryViews(row.entry_id).find(v => v.sourceId === row.source_id)!)?.condition.includes('不能据表改配'));
+    }
+  }
+  const q = shared[0].question;
+  for (const miss of [q.replace('前胎', '后胎'), q.replace('前驱动桥', '可调前桥'), q.replace('OMAL218255', ''),
+    q.replace('16.9R30', '16.9R32'), q + '轮胎刮蹭了', q.replace('后胎', '改装后胎')]) {
+    assert.ok(!retrieve(miss, 3, {}, { vectorRecall: false }).some(isWheelPair), miss);
+  }
+});
+
+const european7RCodeRows: (DisplayRow & { codes: string[] })[] = readFileSync(
+  '知识库/改动记录/2026-12-28-欧洲七系列控制器原表/报码复核.jsonl', 'utf8',
+).trim().split(/\r?\n/).map(line => JSON.parse(line));
+
+test('欧洲版 7R 的 882 个完整报码按原厂节号、控制器和整机号检索', () => {
+  const entries = new Set<string>();
+  const models = new Set<string>();
+  const examples = new Set<string>();
+  const errors: string[] = [];
+  for (const sample of european7RCodeRows) {
+    const views = manualEntryViews(sample.entry_id);
+    const item = views[0];
+    if (views.length !== 1 || !item.controllerRow || !item.singleFaultRow ||
+        item.sourceId !== sample.source_id || item.sourceUrl !== sample.source_url ||
+        item.locator !== sample.locator || !item.text.includes(sample.expected) ||
+        !sample.codes.includes(sample.code) || JSON.stringify(item.faultCodes) !== JSON.stringify(sample.codes) ||
+        JSON.stringify(item.models) !== JSON.stringify(sample.models)) errors.push(sample.entry_id);
+    entries.add(sample.entry_id);
+    for (const name of sample.models) models.add([sample.source_id, name, sample.code].join('|'));
+    const key = [sample.source_id, sample.code.split(' ')[0], sample.condition, sample.codes.length > 1].join('|');
+    if (examples.has(key)) continue;
+    examples.add(key);
+    const hits = retrieve(sample.question, 4, {}, { vectorRecall: false });
+    if (hits.length !== 1 || hits[0]?.entryId !== sample.entry_id || hits[0]?.applicability !== 'matched' ||
+        hits[0]?.sourceId !== sample.source_id || !hits[0]?.text.includes(sample.expected)) {
+      errors.push([sample.question, hits.length, hits[0]?.entryId].join(' '));
+    }
+  }
+  assert.equal(european7RCodeRows.length, 882);
+  assert.equal(entries.size, 882);
+  assert.equal(models.size, 5292);
+  assert.equal(errors.length, 0, errors.slice(0, 15).join('\n'));
+});
+
+test('欧洲版 7R 依随车手册回答控制器含义，回避冲突行及错配变速箱', async () => {
+  let external = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { external++; throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [printed, expected] of [
+    ['ECU 000110.15', '冷却液温度高'], ['AIC 000158.04', '扶手开关电源'],
+  ]) {
+    const sample = european7RCodeRows.find(row => row.code === printed)!;
+    for (const diagnosisMode of ['knowledge_only', 'auto'] as const) {
+      const answer = await diagnose({ history: [user(sample.question)], diagnosisMode });
+      assert.equal(answer.knowledgeSources.length, 1, sample.question);
+      assert.equal(answer.knowledgeSources[0]?.entryId, sample.entry_id);
+      assert.ok(answer.diagnosticReply?.understanding.includes(expected), answer.diagnosticReply?.understanding);
+      assert.ok(answer.diagnosticReply?.sourceNote.includes(sample.locator));
+    }
+  }
+  assert.equal(external, 0);
+  for (const [code, meaning] of [['ECU 000100.01', '压力极低'], ['ECU 000100.18', '压力很低']]) {
+    const sample = european7RCodeRows.find(row => row.code === code)!;
+    const row = retrieve(sample.question, 1, {}, { vectorRecall: false })[0];
+    assert.equal(row?.entryId, sample.entry_id);
+    assert.ok(row.text.includes(meaning) && row.text.includes('停机'));
+  }
+  const e23 = european7RCodeRows.find(row => row.code === 'PTP 000127.01')!;
+  for (const query of [
+    e23.question.replace('080001', '080000'), e23.question.replace('OMRE340554', 'OMRE579770'),
+    e23.question.replace('e23 变速箱', 'CommandQuad 变速箱'), e23.question.replace('实车配备', '不确定有无'),
+  ]) {
+    assert.ok(!retrieve(query, 4, {}, { vectorRecall: false }).some(hit => hit.entryId === e23.entry_id), query);
+  }
+  const valve = european7RCodeRows.find(row => row.code === 'HV1 000158.04')!;
+  const compact = valve.question.replace('HV1 000158', 'HV1000158');
+  assert.equal(retrieve(compact, 1, {}, { vectorRecall: false })[0]?.entryId, valve.entry_id);
+  for (const missing of ['SCO 521473.01', 'SCO 523870.01', 'SCO 523871.01', 'SCO 523871.18']) {
+    assert.ok(!european7RCodeRows.some(row => row.code === missing));
   }
 });

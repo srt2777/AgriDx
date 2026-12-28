@@ -153,7 +153,7 @@ def require(condition, rule, message, field=''):
 
 def check_conditions(record):
     if 'required_service_option' in record:
-        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_omv_powrquad', 'deere_omv_climatrak', 'deere_omv_eicv', 'deere_omv_escv', 'deere_f5_powrquad', 'deere_f5_climatrak', 'deere_f5_tls', 'deere_f5_front_brakes', 'deere_f5_optional_scv',
+        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_omv_powrquad', 'deere_omv_climatrak', 'deere_omv_eicv', 'deere_omv_escv', 'deere_omv_e23', 'deere_omv_commandquad', 'deere_f5_powrquad', 'deere_f5_climatrak', 'deere_f5_tls', 'deere_f5_front_brakes', 'deere_f5_optional_scv',
                 'deere_l3_front_brakes', 'deere_l3_trailer_brakes', 'deere_l3_trailer_lights', 'deere_l3_itec', 'deere_l3_joystick',
                 'deere_dtc_sco', 'deere_dtc_scu', 'deere_dtc_hydraulic', 'deere_dtc_roof', 'deere_dtc_cab_suspension', 'deere_dtc_air_brakes', 'deere_dtc_power_quad', 'deere_dtc_auto_quad',
                 'deere_l3_filter', 'deere_l3_rtk', 'deere_l3_manual', 'deere_l3_scv', 'deere_l3_ims', 'deere_autopowr', 'deere_sco', 'deere_scu',
@@ -355,6 +355,18 @@ MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]
 
 def verified_controller_chapter(view, entry, source, codes):
     book = view.get('required_manual_number')
+    if book == 'OMRE340554':
+        row = re.fullmatch(r'电子手册第 170 节，([A-Z0-9]+),([A-Z0-9]+)-19-([0-9]{8})，表 1，第 ([1-9][0-9]*) 行', view.get('locator', ''))
+        if not row or len(codes) != 1 or not re.fullmatch(r'[A-Z]{2}[A-Z1] [0-9]{6}\.[0-9]{2}', codes[0]):
+            return False
+        root = f'https://manuals.deere.com/omview/{book}_19'
+        url = f'{root}/{row[1]},{row[2]}_19_{row[3]}.html'
+        return (source.get('brand') == '约翰迪尔' and source.get('minimum_machine_serial') == '080001' and
+                entry['entry_id'] == f'KB-JD-{book}-OMV-DC-{row[1]}-{row[2]}-S{row[3]}-T1-R{row[4]}' and
+                source['source_id'] == 'SRC-JD-' + book + '-19-OMVIEW' and source.get('url') == root and
+                source.get('verified_html_chapters', {}).get(view['locator'], {}).get('url') == url and
+                not any(field in source for field in ('manual_pdf_pages', 'pdf_pages', 'required_manual_issue', 'required_market')) and
+                not view.get('required_manual_issue') and not view.get('required_market') and not source.get('allow_reference_without_machine_serial'))
     position = re.fullmatch(r'电子手册第 [1-9][0-9]* 节，([A-Z0-9]+),([A-Z0-9]+) -19-([0-9]{2}[A-Z]{3}[0-9]{2})-([1-9][0-9]*)/([1-9][0-9]*)，网页 ([1-9][0-9]*)，表 [1-9][0-9]*，第 [1-9][0-9]* 行', view.get('locator', ''))
     if not position or book not in ('OMAL152775', 'OMAL152844', 'OMAL152760', 'OMAL161979', 'OMAL162071',
                                  'OMAR232106', 'OMAR224650', 'OMAR283044'):

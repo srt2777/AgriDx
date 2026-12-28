@@ -1,5 +1,5 @@
 import { indexedBody, snapshotModelKeys } from './index-inputs';
-import { isWheelWidth, wheelChapter } from './electronic-width';
+import { isWheelTable as isElectronicWheelTable, wheelChapter } from './electronic-width';
 import { tableSubjects } from '../../shared/table-subjects';
 import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
 import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-selection';
@@ -1013,7 +1013,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const selectedCell = cellRequest(query);
   if (selectedCell) {
     let row = selectedCells.get(selectedCell.key);
-    if (row && isWheelWidth(row)) {
+    if (row && isElectronicWheelTable(row)) {
       const link = wheelChapter(row, selectedCell.model);
       if (!link) return [];
       row = { ...row, ...link };

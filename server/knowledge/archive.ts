@@ -283,8 +283,17 @@ function verifiedControllerChapter(entry: ArchiveEntry, source: ArchiveSource, c
       source.url !== 'https://manuals.deere.com/omview/' + book + '_19' || source.brand !== '约翰迪尔' ||
       source.manual_pdf_pages !== undefined || source.pdf_pages !== undefined || entry.required_manual_issue ||
       entry.required_market || source.required_market || source.required_manual_issue || source.allow_reference_without_machine_serial ||
-      !/^KB-JD-OM(?:AL|AR)\d{6}-OMV-DC-/.test(entry.entry_id) || !isControllerCell(codes) ||
-      !codes.every(code => /^[A-Z]{3} \d{6}\.\d{2}$/.test(code)) || !point) return false;
+      !/^KB-JD-OM(?:AL|AR|RE)\d{6}-OMV-DC-/.test(entry.entry_id) || !isControllerCell(codes) ||
+      !point) return false;
+  if (book === 'OMRE340554') {
+    const row = /^电子手册第 170 节，([A-Z0-9]+),([A-Z0-9]+)-19-(\d{8})，表 1，第 ([1-9]\d*) 行$/.exec(entry.locator);
+    if (!row || codes.length !== 1 || !/^[A-Z]{2}[A-Z1] \d{6}\.\d{2}$/.test(codes[0])) return false;
+    return source.minimum_machine_serial === '080001' &&
+      entry.entry_id === 'KB-JD-' + book + '-OMV-DC-' + row[1] + '-' + row[2] + '-S' + row[3] + '-T1-R' + row[4] &&
+      chapter.url === source.url + '/' + row[1] + ',' + row[2] + '_19_' + row[3] + '.html' &&
+      point.endsWith('仅解释本册原表，不凭报码确诊。');
+  }
+  if (!codes.every(code => /^[A-Z]{3} \d{6}\.\d{2}$/.test(code))) return false;
   if (book.startsWith('OMAL')) {
     if (codes.length !== 1 || !entry.entry_id.startsWith('KB-JD-OMAL') ||
         !/”。(?:原表灯色为(?:红色|黄色|蓝色)|灯色栏为横线，未注明颜色)。/.test(point)) return false;
@@ -302,14 +311,14 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     throw new Error(`知识条目终止整机序列号超出来源范围：${entry.entry_id}`);
   }
   let faultCodes = documentedFaultCodes(text);
-  if (entry.entry_id.includes('-OMV-WD-')) {
+  if (/-OMV-(?:WD|TC)-/.test(entry.entry_id)) {
     const links = wheelLinks(text);
     const chapters = source.verified_html_chapters;
     if (!entry.models?.length || !chapters || links.length !== entry.models.length ||
         new Set(links.map(link => link.model)).size !== links.length ||
         links.some(({ model, locator, sourceUrl }) => !entry.models?.includes(model) ||
           !locator.endsWith('（' + model + '）') || chapters[locator]?.url !== sourceUrl)) {
-      throw new Error('轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
+      throw new Error('轮胎或轮辋分表的机型或原厂章节未核对：' + entry.entry_id);
     }
   }
   const pages = parsePages(entry.locator);
