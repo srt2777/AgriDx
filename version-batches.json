@@ -4641,6 +4641,13 @@
       "base": "4.1.516",
       "version": "4.1.517",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-reuse-normalized-subjects-20261228",
+      "kind": "maintenance",
+      "base": "4.1.517",
+      "version": "4.1.518",
+      "date": "2026-12-28"
     }
   ]
 }

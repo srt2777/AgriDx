@@ -1,3 +1,4 @@
+import { tableSubjects } from '../../shared/table-subjects';
 import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
 import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-selection';
 import { engineRequest, engineRows, isEngineRow } from './engine-trouble';
@@ -162,11 +163,8 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
 export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
   const manualTopic = MANUAL_TOPIC.exec(chunk.text)?.[1];
-  const subject = /^- 检索对象：([^\r\n]+)$/m.exec(chunk.text)?.[1];
-  const figures = [...chunk.text.matchAll(/^- 图表(?:查值|边界)：([^｜\r\n]+)｜/gm)]
-    .map(match => match[1].split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, ''))))
-    .filter(groups => groups.length >= 2 && groups.every(group => group.every(term => term.length >= 2)));
-  const boxes = [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
+  const { figures, required } = tableSubjects(chunk.text);
+  const boxes = !chunk.text.includes('- 查表答疑：') ? [] : [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
     match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
   // Precompute lexical text once, keeping citations/identity from inflating symptom scores.
   const body = chunk.entryId ? chunk.text.split('\n')
@@ -179,7 +177,7 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     tableBoxes: boxes.length ? boxes : undefined,
     // A separately cited edition has its own validated figure line but
     // no primary search terms. Use that exact cell, never its sibling's.
-    requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)) ??
+    requiredSubjects: required ??
       (figures.length === 1 && (rimTreadIndexKey(figures[0]) || sriSpeedIndexKeys(figures[0]) ||
         isAxleEntry(chunk) && axleIndexKeys(figures[0]) || isWheelTable(chunk) && wheelTableKeys(figures[0]))
         ? figures[0] : undefined),

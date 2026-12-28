@@ -1,3 +1,4 @@
+import { shareSubjects } from './table-subjects';
 import type { collectIndexedModels, ResolvedScope } from '../server/knowledge/scope';
 import type { VectorStatistics } from '../server/knowledge/vectorRecall';
 import type { ArchiveSource } from '../server/knowledge/archive';
@@ -66,7 +67,7 @@ export function unpackView(row: PackedView, profiles: RetrievalProfile[]): Index
     throw new Error('Invalid or conflicting evidence boundary');
   }
   const chunk = { ...scope, ...evidence };
-  return { chunk, applicabilityKey, heading: terms.heading, haystack: terms.haystack, requiredSubjects: terms.requiredSubjects,
+  return { chunk, applicabilityKey, heading: terms.heading, haystack: terms.haystack, requiredSubjects: shareSubjects(terms.requiredSubjects, terms.figureSubjects),
     ...(terms.manualTopic ? { manualTopic: terms.manualTopic } : {}),
     tableSymptom: terms.tableSymptom, tableBoxes: terms.tableBoxes, figureSubjects: terms.figureSubjects };
 }
