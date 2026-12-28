@@ -1,3 +1,4 @@
+import { validManualIssue } from '../server/knowledge/manual-issue';
 import { engineGroup } from '../server/diagnosis/engine-inquiry';
 import { isEngineRow } from '../server/knowledge/engine-trouble';
 import { isFenderCell, isWheelPair, isWheelWidth, wheelChapter, wheelReading, wheelRequest } from '../server/knowledge/electronic-width';
@@ -1717,4 +1718,20 @@ test('1020 冒白烟保留可能原因，2305 灯泡工序按指定步骤给出�
   assert.match(answer.choices[0].message.content, /勿用裸手触摸/);
   const miss = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
   assert.ok(!miss.knowledgeSources.some(hit => hit.entryId === id));
+});
+
+test('历史印次保留完整书号后缀和封面日期，世纪闰年遵守公历', () => {
+  const tractor = { machineType: '拖拉机', brand: '约翰迪尔', model: '3010' };
+  const query = '随车手册 OMR28873R，01AUG1960，长时间怠速有什么影响？';
+  const scope = resolveScope(query, tractor);
+  assert.deepEqual(scope.manualNumbers, ['OMR28873R']);
+  assert.deepEqual(scope.manualIssues, ['01AUG1960']);
+  for (const date of ['01AUG1960', '29FEB1960', '29FEB2000', '31DEC1999', 'K9']) {
+    assert.equal(validManualIssue(date), true, date);
+  }
+  for (const date of ['29FEB1900', '29FEB1961', '31SEP1965', '01AUG60', '00JAN1961', '01AUG1899']) {
+    assert.equal(validManualIssue(date), false, date);
+  }
+  const id = 'KB-JD-3010-OMR28873R-081-FEATURE-002';
+  assert.ok(!retrieve(query.replace('1960', '1961'), 6, tractor, { vectorRecall: false }).some(hit => hit.entryId === id));
 });
