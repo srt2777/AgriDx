@@ -4802,6 +4802,34 @@
       "base": "4.1.539",
       "version": "4.1.540",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-loader-fender-earlier-20261228",
+      "kind": "knowledge",
+      "base": "4.1.540",
+      "version": "4.1.541",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-fender-code-offset-20261228",
+      "kind": "knowledge",
+      "base": "4.1.541",
+      "version": "4.1.542",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-numbered-tasks-20261228",
+      "kind": "knowledge",
+      "base": "4.1.542",
+      "version": "4.1.543",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-scoped-clauses-20261228",
+      "kind": "knowledge",
+      "base": "4.1.543",
+      "version": "4.1.544",
+      "date": "2026-12-28"
     }
   ]
 }

@@ -4,6 +4,7 @@ import argparse
 import collections
 import datetime
 import hashlib
+import functools
 import json
 from pathlib import Path
 import re
@@ -429,9 +430,14 @@ def check_single_row(view, point):
 
 
 def manual_numbers(source):
-    normalized = unicodedata.normalize('NFKC', source.get('version', '')).upper()
+    return _publication_numbers(source.get('version', ''))
+
+
+@functools.lru_cache(maxsize=4096)
+def _publication_numbers(version):
+    normalized = unicodedata.normalize('NFKC', version).upper()
     normalized = re.sub(r'\b(1856)[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b', r'\1-\2-\3', normalized)
-    return set(MANUAL_NUMBER_RE.findall(normalized))
+    return frozenset(MANUAL_NUMBER_RE.findall(normalized))
 
 
 def edition_model_key(model):
@@ -445,7 +451,7 @@ def check_electronic_citation(source, locator, body):
     require(chapter.get('url') in links, 'entry.evidence', '电子手册章节或原文链接未登记', 'locator')
 
 
-RIM_ID = re.compile(r'KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-(?:POS|LDR|COL1))?|P\d+-\d+)')
+RIM_ID = re.compile(r'KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-(?:POS|LDR|COL1|COL5))?|P\d+-\d+)')
 RIM_PAGE = re.compile(r'PDF物理第([1-9]\d*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*)页（([^（）]+)）')
 
 

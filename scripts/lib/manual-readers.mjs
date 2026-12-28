@@ -74,6 +74,14 @@ export const manualReaders = Object.freeze([
   'weitai-ty-te-faults.test.ts',
   'wode-air-brake-scope.test.ts',
   'yto-shifeng-manual-lookup.test.ts',
+  // These consumers never reload or change the knowledge generation. Their
+  // user stores and HTTP services are private. Scoped mocks, localStorage
+  // and per-request environment switches are restored before the next suite.
+  'all-knowledge-retrieval.test.ts',
+  'diagnosis-interaction-api.test.ts',
+  'diagnosis-service-routing.test.ts',
+  'planner-preview.test.ts',
+  'tractor-card-reference.test.ts',
 ]);
 
 // Historical batches compare a standalone loadArchive() with the retriever.

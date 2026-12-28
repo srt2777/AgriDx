@@ -3,15 +3,15 @@
 // Preserve the printed inch column. It can disambiguate two equal cm labels.
 export const fenderBook = /^OMAL(?:225(?:902|926|932|960|966|969)|226(?:005|029|045|049|089|282)|23287[03])$/i;
 // A recommendation mark is a lookup, never an approval to install.
-const loaderQuestion = /(?:这(?:个|一)?(?:前)?轮距|这一行|本行|这行|表中|原表)?(?:是|算|是否为|是不是|有没有|有|标了|在|属于|有没有标为|有没)?前装载机(?:的)?(?:推荐(?:的)?轮距(?:标记)?|轮距标记|(?:作业)?(?:轮距)?范围(?:内)?|单星标记)(?:是什么|是啥|是多少|吗|么|没有|没|呢)?/;
+export const loaderQuestion = /(?:前装载机(?:作业)?(?:能不能|可不可以|可以|能)用这(?:个|一)?(?:前)?轮距|这(?:个|一)?(?:前)?轮距(?:能不能|可不可以|可以|能)用(?:于)?前装载机(?:作业)?)(?:吗|么|呢)?|(?:这(?:个|一)?(?:前)?轮距|这一行|本行|这行|表中|原表)?(?:是|算|是否为|是不是|有没有|有|标了|在|属于|有没有标为|有没)?前装载机(?:的)?(?:推荐(?:的)?轮距(?:标记)?|轮距标记|(?:作业)?(?:轮距)?范围(?:内)?|单星标记)(?:是什么|是啥|是多少|吗|么|没有|没|呢)?/;
 const asksColumn = /转向(?:限位|止动)|位置|板宽|板长|板型|代码|[挡档]泥[板瓦]的?尺寸/;
 
 // Column I can be looked up in either direction. A reverse key is
 // published only if the complete printed set has the same conditions.
-const firstSlot = /位置\s*(?:i(?![a-z0-9])|一|1(?!\d))|第\s*(?:一|1)\s*(?:个)?位置/i;
-const slotCode = /(?<![a-z0-9./+-])([a-e]-[12]-(?:out|in))(?![a-z0-9./+-])/i;
+export const firstSlot = /位置\s*(?:i(?![a-z0-9])|一|1(?!\d))|第\s*(?:一|1)\s*(?:个)?位置/i;
+export const slotCode = /(?<![a-z0-9./+-])([a-e]-[12]-(?:out|in))(?![a-z0-9./+-])/i;
 
-export const fenderHint = /前装载机的?(?:推荐|轮距标记|作业范围|单星标记)|(?:档|挡)泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?/;
+export const fenderHint = /前装载机(?:作业)?(?:能不能|可不可以|可以|能)用这|轮距(?:能不能|可不可以|可以|能)用(?:于)?前装载机|前装载机的?(?:推荐|轮距标记|作业范围|单星标记)|(?:档|挡)泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?/;
 export const fenderModel = /^6\d{3}[mr]c?$/i;
 
 export function fenderFields(text: string, model?: string) {
@@ -74,7 +74,7 @@ export function fenderIndexKeys(groups?: readonly (readonly string[])[]) {
   if (groups?.length !== 3 || groups[0].length !== 1 || groups[1].length !== 1 ||
       !groups[0][0].startsWith('挡泥表型') || !groups[1][0].startsWith('挡泥胎号') ||
       !groups[2].length || groups[2].length > 21 ||
-      !groups[2].every(t => /^挡泥(?:轮距\d{3,4}(?:x\d{2}(?:\.\d)?)?|一位[a-e]-[12]-(?:out|in))$/i.test(t))) return;
+      !groups[2].every(t => /^挡泥(?:轮距\d{3,4}(?:x\d{2}(?:\.\d)?)?|一位[a-e]-[12]-(?:out|in)|五位[0-9]{1,3})$/i.test(t))) return;
   return groups[2].map(t => [groups[0][0], groups[1][0], t].join('＋'));
 }
 

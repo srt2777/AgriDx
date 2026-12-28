@@ -3,6 +3,7 @@ import { hasFailedVerification } from '../../shared/evidence-review';
 import { axleBook, axleSubjects } from './axle-chart';
 import { sriSpeedSubjects } from './sri-speed';
 import { rimTreadSubjects } from './rim-tread';
+import { loaderQuestion } from './fender-chart';
 import { frontTreadSubjects, matchesTreadCell } from './front-tread';
 import { groundSpeedSubjects } from './ground-speed';
 import { rearTreadSubjects } from './rear-tread';
@@ -220,7 +221,7 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   if (/^后距(?:表型|胎号|轮位|栏|气轮|配重|行胎|行距|行栏|间距)/.test(term)) {
     return (tread ?? rearTreadSubjects(query)).has(term.toLowerCase());
   }
-  if (/^(?:轮辋(?:表型|胎号|栏)|挡泥(?:表型|胎号|轮距|一位))/.test(term)) return (tread ?? rimTreadSubjects(query)).has(term.toLowerCase());
+  if (/^(?:轮辋(?:表型|胎号|栏)|挡泥(?:表型|胎号|轮距|[一二三四五六]位))/.test(term)) return (tread ?? rimTreadSubjects(query)).has(term.toLowerCase());
   if (/^轮距(?:表型|胎号|胎行|档)/.test(term)) return matchesTreadCell(term, tread ?? frontTreadSubjects(query));
   if (/^胎载(?:指数|布置)/.test(term)) return (pressures ?? axleSubjects(query)).has(term);
   if (/^胎压(?:规格|等级|组别|轴荷)/.test(term)) {
@@ -466,7 +467,7 @@ export function isMasseyLightingLookup(question: string): boolean {
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|几(?:缸|级|气门|只|个|种|支|根|颗|枚|片|面|段|针|(?:整)?圈|升|毫升|毫米|厘米|度|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|调速器(?:是)?(?:怎么|如何)控制|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
+    (loaderQuestion.test(question) || /多少|几(?:缸|级|气门|只|个|种|支|根|颗|枚|片|面|段|针|(?:整)?圈|升|毫升|毫米|厘米|度|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|调速器(?:是)?(?:怎么|如何)控制|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question));
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&

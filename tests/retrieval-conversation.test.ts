@@ -1858,3 +1858,115 @@ test('位置 I 的代码可查离散轮距，只按同条件、同一原表反�
     assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId?.endsWith('-COL1')), q);
   }
 });
+
+test('早期六系按原表区分单星才准用和没有推荐，不跨前桥或冲突行给结论', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6140R' };
+  const options = { vectorRecall: false };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const q = '约翰迪尔 6140R，随车手册 OMAL211531 L3，前挡泥板，前胎 13.6R28，前轮距 1714 mm，前装载机能不能用这个轮距？';
+  for (const [question, key, answer] of [
+    [q, '001', '本行未标单星，不可用于前装载机作业'],
+    [q.replace('1714', '1818'), '002', '前装载机作业只允许用单星轮距'],
+  ] as const) {
+    const id = 'KB-JD-6R-OMAL211531-L3-RIM-FND-P290-' + key + '-LDR';
+    const result = retrieve(question, 4, machine, options);
+    assert.deepEqual(result.map(hit => hit.entryId), [id]);
+    assert.ok(result[0].text.includes(answer));
+    assert.match(result[0].locator ?? '', /PDF物理第290页/);
+    const reply = await diagnose({ history: [user(question)], diagnosisMode: 'auto' });
+    assert.equal(reply.knowledgeSources[0]?.entryId, id);
+    assert.ok(reply.diagnosticReply?.understanding.includes(answer), question);
+  }
+  const alternate = retrieve(q.replace('OMAL211531', 'OMETN78776'), 3, machine, options);
+  assert.equal(alternate[0]?.sourceId, 'SRC-JD-OMETN78776-L3-EU');
+  assert.match(alternate[0]?.locator ?? '', /PDF物理第300页/);
+  const other = { ...machine, model: '6105M' };
+  const a = '约翰迪尔 6105M，随车手册 OMAL213126 L5，两段式前桥 730，随动式挡泥板，前胎 12.4R24，SRI 550，前轮距 1813 mm，前装载机推荐轮距标记？';
+  const plain = retrieve(a, 3, other, options);
+  assert.equal(plain[0]?.entryId, 'KB-JD-6M-OMAL213126-L5-RIM-FND-P216-019-LDR');
+  assert.match(plain[0].text, /本行未标为前装载机推荐轮距/);
+  for (const question of [a.replace('1813', '1721'), a.replace('SRI 550', ''), a.replace('L5', 'L7'),
+    a.replace('1813 mm', '1813 cm'), a + '还有点漏油', a + '怎么调转向限位？']) {
+    assert.ok(!retrieve(question, 3, other, options).some(hit => hit.entryId?.endsWith('-LDR')), question);
+  }
+});
+
+test('早期挡泥板可由代码和位置 V 尺寸反查，0 mm 是有效的原表尺寸', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6140R' };
+  const base = '约翰迪尔 6140R，随车手册 OMAL211531 L3，前挡泥板，前胎 ';
+  const options = { vectorRecall: false };
+  const prefix = 'KB-JD-6R-OMAL211531-L3-RIM-FND-';
+  const reverse = base + '13.6R28，位置 Ⅴ 尺寸 180 mm 对应哪些前轮距？';
+  const zero = base + '16.9R30/R2，位置 V 尺寸 0 mm 对应哪些前轮距？';
+  for (const [q, cell, label, width] of [
+    [base + '13.6R28，前轮距 1714 mm，位置 I 代码是什么？', 'P290-001-COL1', 'A-1-OUT', '1714 mm'],
+    [base + '13.6R28，位置 I 代码 A-1-OUT 对应哪些轮距？', 'P290-001-COL1', 'A-1-OUT', '1714 mm'],
+    [reverse, 'P290-005-COL5', '180 mm', '2114 mm'],
+    [zero, 'P293-001-COL5', '0 mm', '1511 mm'],
+  ] as const) {
+    const result = retrieve(q, 5, machine, options);
+    assert.deepEqual(result.map(row => row.entryId), [prefix + cell], q);
+    assert.ok(result[0].text.includes('为 ' + label + '。'));
+    assert.ok(result[0].text.includes('前轮距 ' + width + '。'));
+    assert.ok(result[0].text.includes('20 mm 间隙'));
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(reverse)], diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, prefix + 'P290-005-COL5');
+  assert.match(answer.diagnosticReply?.understanding ?? '', /180 mm.*2114 mm/);
+  for (const q of [reverse.replace('180 mm', '180 cm'), reverse.replace('180 mm', '181 mm'),
+    reverse.replace('位置 Ⅴ', '位置 Ⅵ'), reverse.replace('L3', 'L1'), reverse + '前轮距 2114 mm',
+    base + '13.6R28，前轮距 180 mm，位置 V 尺寸是多少？']) {
+    assert.ok(!retrieve(q, 3, machine, options).some(row => row.entryId?.endsWith('-COL5')), q);
+  }
+});
+
+test('2955 灯泡分项按序号、版次和来源查阅，8RX 的冲突扭矩不得作为答案', async () => {
+  const machine = { brand: '约翰迪尔', model: '2955', machineType: '拖拉机' };
+  const options = { vectorRecall: false };
+  const q = '随车手册 OML64487 G1，更换危险警告灯灯泡第二步怎么转动灯泡？';
+  const id = 'KB-JD-2955-273-ITEM-002';
+  const hit = retrieve(q, 10, machine, options).find(row => row.entryId === id);
+  assert.ok(hit?.text.includes('轻推灯泡并向左转动'));
+  assert.ok(hit?.text.includes('拆下危险警告灯玻璃'));
+  assert.match(hit?.locator ?? '', /PDF物理第147页/);
+  for (const wrong of [q.replace('G1', 'G2'), q.replace('第二步', '第三步'), '危险警告灯不亮']) {
+    assert.ok(!retrieve(wrong, 10, machine, options).some(row => row.entryId === id));
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const question = '查阅手册条目 ' + id + ' · SRC-JD-2955-OML64487';
+  const answer = await diagnose({ history: [user(question)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /轻推灯泡并向左转动/);
+  const other = await diagnose({ history: [user(question)], ...machine, model: '2755', diagnosisMode: 'auto' });
+  assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+  const conflict = retrieve('随车手册 OMRE593160 J1，KB-JD-8RX-189 后 PTO 适配器螺钉扭矩是多少？', 10,
+    { ...machine, model: '8RX 310' }, options);
+  assert.ok(!conflict.some(row => row.entryId === 'KB-JD-8RX-189'));
+});
+
+test('转向灯供电条件能查阅原页并保留相邻操作，不套用其他机型', async () => {
+  const machine = { brand: '约翰迪尔', model: '1023E', machineType: '拖拉机' };
+  const id = 'KB-JD-1023E-080-POINT-001';
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const query = '查阅手册条目 ' + id + ' · SRC-JD-1023E-OMLVU25251';
+  const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  assert.match(answer.choices[0].message.content, /转向信号开关仅在点火钥匙开关处于 ON 位置时工作/);
+  assert.match(answer.choices[0].message.content, /居中位置（C）关闭灯光/);
+  assert.match(answer.choices[0].message.content, /OMLVU25251 A4/);
+  assert.match(answer.choices[0].message.content, /PDF物理第25页/);
+  for (const [model, question] of [['1025R', query], ['1023E', query.replace('25251', '25250')]] as const) {
+    const other = await service({ history: [user(question)], ...machine, model, diagnosisMode: 'auto' });
+    assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+  }
+});
