@@ -31,7 +31,7 @@ function pairRequest(query: string) {
   const q = query.normalize('NFKC').trim().replace(/\s/g, '').toUpperCase()
     .replace(/^(?:请问|帮我查一下|查一下)?(?:我这台|这台|我的)?/, '').replace(/[?。!]+$/, '')
     .replace('驱动前桥', '前驱动桥').replace('非前驱动桥', '非驱动前桥');
-  const parts = /^(?:约翰迪尔|迪尔|JD|JOHNDEERE)?(6\d{3}[MR])(?:拖拉机)?(OMAL\d{6})(?:电子手册)?(前驱动桥|非驱动前桥|可调前桥)后胎([0-9A-Z.\/-]{4,25})(?:配|和|搭配|、|,)?前胎([0-9A-Z.\/-]{4,25})的?(?:SRI(?:和|及|、)载荷(?:标记|指数)|配套表(?:标记)?|载荷(?:标记|指数)|SRI)(?:是?(?:多少|什么)|怎么写|怎么标)(?:啊|呢)?$/.exec(q);
+  const parts = /^(?:约翰迪尔|迪尔|JD|JOHNDEERE)?(6\d{3}[MR])(?:拖拉机)?(OMAL\d{6})(?:电子手册)?(前驱动桥|非驱动前桥|可调前桥)后胎([0-9A-Z./-]{4,25})(?:配|和|搭配|、|,)?前胎([0-9A-Z./-]{4,25})的?(?:SRI(?:和|及|、)载荷(?:标记|指数)|配套表(?:标记)?|载荷(?:标记|指数)|SRI)(?:是?(?:多少|什么)|怎么写|怎么标)(?:啊|呢)?$/.exec(q);
   if (!parts || !books.test(parts[2])) return;
   const [, model, pub, axle, rear, front] = parts;
   return {
