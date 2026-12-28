@@ -46,6 +46,11 @@ export default function KnowledgePage() {
   CATALOG_FILTER_KEYS.forEach(key => { const value = params.get(key); if (value) query.set(key, value); });
   if (libraryView) query.set('collection', params.get('collection') || 'all');
   else ['collection', 'kind', 'topic', 'entryType', 'entry', 'q', 'page'].forEach(key => query.delete(key));
+  // The evidence list owns paging inside a model. Never carry a page or a
+  // phrase into another model, component or library search.
+  query.delete('evidenceQuery');
+  if (machineView && query.has('model')) query.set('evidencePage', '1');
+  else query.delete('evidencePage');
   if (literatureView) { for (const key of [...query.keys()]) query.delete(key); }
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString(), !graphView && !literatureView && (!manualView || detailsOpen || !BUNDLED_COUNTS));
   const bundledCollection = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
@@ -236,8 +241,8 @@ export default function KnowledgePage() {
           <ul>{selected.gaps.map(gap => <li key={gap}>{gap}</li>)}</ul>
         </details> : null}
 
-        <section className="catalog-evidence" aria-labelledby="catalog-evidence-heading"><div className="catalog-evidence-heading"><h2 id="catalog-evidence-heading">{selected?.entries.length && selected.entries.every(entry => INFORMATION_TYPES.has(entry.entryType)) ? t('资料状态与适用范围', 'Document status & applicability') : t('故障、维护与安全资料', 'Fault, maintenance & safety evidence')}</h2><span>{t('按原始资料呈现 · 保留适用边界', 'From archived documents · scope preserved')}</span></div>
-          {selected?.entries.length ? <MachineEvidenceList key={query.toString()} entries={selected.entries} diagnosisStateFor={machineState} /> : <div className="catalog-empty"><BookOpen size={25} /><p>{t('这一层级暂无已归档资料，请换一个组件或零部件查看。', 'No archived evidence at this level. Try another component or part.')}</p></div>}
+        <section className="catalog-evidence" aria-labelledby="catalog-evidence-heading"><div className="catalog-evidence-heading"><h2 id="catalog-evidence-heading">{selected?.evidence && selected.evidence.total > selected.entries.length ? t('机型资料', 'Model evidence') : selected?.entries.length && selected.entries.every(entry => INFORMATION_TYPES.has(entry.entryType)) ? t('资料状态与适用范围', 'Document status & applicability') : t('故障、维护与安全资料', 'Fault, maintenance & safety evidence')}</h2><span>{t('按原始资料呈现 · 保留适用边界', 'From archived documents · scope preserved')}</span></div>
+          {selected?.entries.length ? <MachineEvidenceList key={query.toString()} entries={selected.entries} evidence={selected.evidence} filters={query.toString()} diagnosisStateFor={machineState} /> : <div className="catalog-empty"><BookOpen size={25} /><p>{t('这一层级暂无已归档资料，请换一个组件或零部件查看。', 'No archived evidence at this level. Try another component or part.')}</p></div>}
         </section>
       </>}
 

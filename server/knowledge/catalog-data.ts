@@ -10,7 +10,7 @@ import { buildCommonFramework, linksForSource, validateCommonDefinition,
   type HierarchyLink, type HierarchyRecord } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 
-import { INFORMATION_TYPES, isKnowledgeIdTerm, knowledgeIdTokens, libraryCitation, librarySearchText, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../shared/catalog-selection';
+import { evidenceWindow, matchesMachineEvidence, INFORMATION_TYPES, isKnowledgeIdTerm, knowledgeIdTokens, libraryCitation, librarySearchText, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../shared/catalog-selection';
 
 interface PartDefinition { id: string; name: string; evidence_terms: string[] }
 interface ComponentDefinition { id: string; name: string; parts: PartDefinition[] }
@@ -324,9 +324,13 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
             unresolvedPartCount: componentCounts.entryCount - (group?.resolvedIds.size ?? 0),
           };
         });
+      // An installation bulletin can list several model families or serial
+      // ranges on its cover. Do not prefill one of these as the user's tractor.
+      const scope = modelChunks.some(row => !row.models?.length && row.entryId?.startsWith('KB-TT50-'))
+        ? 'pending' as const : modelScope(model);
       return {
-        id: model, name: model, scope: modelScope(model),
-        machineType: navigation ? '配套导航系统' : modelScope(model) === 'pending' ? '待核实' : '拖拉机',
+        id: model, name: model, scope,
+        machineType: navigation ? '配套导航系统' : scope === 'pending' ? '待核实' : '拖拉机',
         ...counts(modelChunks), components,
       };
     });
@@ -377,7 +381,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   return (filters = {}) => {
     // A new search or page does not change the selected model's navigation.
     // Reuse it only within this immutable snapshot and bound retained responses.
-    const key = filters.brand && filters.model && !filters.component && !filters.part && !filters.symptom &&
+    const key = filters.brand && filters.model && !filters.evidencePage && !filters.component && !filters.part && !filters.symptom &&
       !filters.configuration && !filters.driveConfiguration && !filters.emissionStage
       ? JSON.stringify([canonicalCatalogBrand(filters.brand), filters.model]) : undefined;
     // Agent tools often consume just the page of matches. Do not build a
@@ -619,7 +623,15 @@ function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters):
     },
     (row, component, part) => includesLink(linksForSource(current.links.get(row.entryId!)!, row.sourceId!), component, part),
     current.projectCommon);
-  if (result.selected) result.selected.entries = selectedRows.map(row => {
+  let visible = selectedRows;
+  if (result.selected && filters.evidencePage) {
+    const terms = libraryTerms(filters.evidenceQuery ?? '');
+    const matches = terms.length ? selectedRows.filter(row => matchesMachineEvidence(asEntry(row), terms)) : selectedRows;
+    const { start, end, evidence } = evidenceWindow(filters, matches.length);
+    result.selected.evidence = evidence;
+    visible = matches.slice(start, end);
+  }
+  if (result.selected) result.selected.entries = visible.map(row => {
     // The server freezes published responses deeply. Standalone, mutable
     // consumers must still receive a new projection on every selection.
     const prior = displayed?.get(row);

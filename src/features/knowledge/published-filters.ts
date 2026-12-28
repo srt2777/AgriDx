@@ -2,7 +2,7 @@ import { decodeSearchIndex, mayContain, searchProbes } from '../../../shared/lib
 import { isCommonDefinition } from '../../../shared/common-knowledge';
 import { canonicalCatalogBrand, type CatalogEntry, type CatalogFilters, type KnowledgeCatalog,
   type KnowledgeLibrary, type LibraryEntry } from '../../../shared/knowledge-catalog';
-import { isKnowledgeIdTerm, libraryCitation, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../../shared/catalog-selection';
+import { evidenceWindow, matchesMachineEvidence, isKnowledgeIdTerm, libraryCitation, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../../shared/catalog-selection';
 import type { ArchiveProfile, CatalogProfile, LibraryRecord, LibraryText, PublishedCatalog,
   PublishedFilters } from '../../../shared/knowledge-view';
 
@@ -217,6 +217,44 @@ async function findLibrary(data: PublishedCatalog, ids: string[], scope: Publish
 }
 
 
+// One query per immutable generation. Store only the compact source positions,
+// never the potentially hundreds of MB of matching bodies. A page change can
+// reuse the positions, while a different edition or scope starts a fresh scan.
+const lastMatch = new WeakMap<PublishedCatalog, { key: string; rows: RowRef[] }>();
+
+async function matchingEvidence(data: PublishedCatalog, ids: string[], filters: CatalogFilters, rows: ScopedRow[],
+  read: ReadAsset, signal: AbortSignal): Promise<RowRef[]> {
+  const terms = libraryTerms(filters.evidenceQuery ?? '');
+  if (!terms.length) return rows;
+  const key = JSON.stringify([filters.brand, filters.model, filters.component, filters.part, filters.symptom,
+    filters.configuration, filters.driveConfiguration, filters.emissionStage, terms]);
+  const prior = lastMatch.get(data);
+  if (prior?.key === key) return prior.rows;
+  const matches: RowRef[] = [];
+  // Rows are in physical shard order, including each applicable edition.
+  // Cap each read to the same three-shard budget as materialize().
+  for (let start = 0; start < rows.length;) {
+    signal.throwIfAborted();
+    let end = start, previous = -1, blocks = 0;
+    while (end < rows.length) {
+      const part = Math.floor(rows[end].position / data.rowsPerShard);
+      if (part !== previous && ++blocks > 3) break;
+      previous = part;
+      end++;
+    }
+    const section = await materialize(data, rows.slice(start, end), read, signal, ids);
+    section.forEach((entry, i) => {
+      if (!matchesMachineEvidence(asCatalogEntry(entry), terms)) return;
+      const { position, edition } = rows[start + i];
+      matches.push({ position, edition });
+    });
+    start = end;
+  }
+  signal.throwIfAborted();
+  lastMatch.set(data, { key, rows: matches });
+  return matches;
+}
+
 export async function filteredCatalog(data: PublishedCatalog, ids: string[], filters: CatalogFilters, read: ReadAsset,
   signal: AbortSignal): Promise<KnowledgeCatalog> {
   const scope = await getFilters(data, read, signal);
@@ -224,7 +262,16 @@ export async function filteredCatalog(data: PublishedCatalog, ids: string[], fil
   const { result, selectedRows } = selectCatalogScope(data.catalog, scope.common, filters,
     (brand, model) => matchingRows(scope, ids, brand, model),
     (row, component, part) => row.links.some(link => link.component_id === component && (!part || link.part_ids.includes(part))));
-  if (result.selected) result.selected.entries = (await materialize(data, selectedRows, read, signal, ids)).map(asCatalogEntry);
+  if (result.selected) {
+    let visible: RowRef[] = selectedRows;
+    if (filters.evidencePage) {
+      const matches = await matchingEvidence(data, ids, filters, selectedRows, read, signal);
+      const { start, end, evidence } = evidenceWindow(filters, matches.length);
+      result.selected.evidence = evidence;
+      visible = matches.slice(start, end);
+    }
+    result.selected.entries = (await materialize(data, visible, read, signal, ids)).map(asCatalogEntry);
+  }
   if (filters.collection || filters.kind || filters.topic || filters.entryType || filters.entry || filters.q || filters.page || filters.role) {
     return { ...result, library: await findLibrary(data, ids, scope, filters, read, signal) };
   }

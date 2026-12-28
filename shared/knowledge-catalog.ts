@@ -88,6 +88,8 @@ export interface CatalogSelection {
   part?: string;
   /** One row per applicable (fact, manual). Distinct fact counts are published on the directory nodes. */
   entries: CatalogEntry[];
+  /** Optional. Legacy consumers can still request the complete selection. */
+  evidence?: { page: number; pageSize: 20; total: number; query: string };
   gaps: string[];
   configuration?: 'CAB' | 'ROPS';
   driveConfiguration?: '2WD' | '4WD';
@@ -133,7 +135,9 @@ export interface KnowledgeLibrary {
   entries: LibraryEntry[];
 }
 
-export const MANUAL_COLLECTION_TYPES = ['operator', 'repair', 'operatorMaintenance'] as const;
+export const MANUAL_COLLECTION_TYPES = ['operator', 'repair', 'operatorMaintenance', 'installation'] as const;
+type ManualType = typeof MANUAL_COLLECTION_TYPES[number];
+interface ManualCount { manuals: number; physicalPages: number }
 
 export interface ManualCollectionStats {
   asOf: string;
@@ -142,7 +146,8 @@ export interface ManualCollectionStats {
   completeSplitManuals: number;
   splitPhysicalPages: number;
   reviewedDrafts: number;
-  byType?: Record<typeof MANUAL_COLLECTION_TYPES[number], { manuals: number; physicalPages: number }>;
+  // Earlier snapshots did not count attachment and product improvement instructions.
+  byType?: Record<Exclude<ManualType, 'installation'>, ManualCount> & { installation?: ManualCount };
   processing?: {
     preparedPages: number;
     ocrPages: number;
@@ -171,7 +176,9 @@ export function isManualCollectionStats(value: unknown): value is ManualCollecti
   const byType = stats.byType;
   if (byType !== undefined) {
     if (!byType || typeof byType !== 'object') return false;
-    const types = MANUAL_COLLECTION_TYPES.map(type => byType[type]);
+    const types = MANUAL_COLLECTION_TYPES
+      .filter(type => type !== 'installation' || Object.hasOwn(byType, type))
+      .map(type => byType[type]!);
     if (!types.every(type => type && count(type.manuals) && count(type.physicalPages) && type.physicalPages >= type.manuals)) return false;
     if (types.reduce((total, type) => total + type.manuals, 0) !== stats.wholeManuals + stats.completeSplitManuals ||
         types.reduce((total, type) => total + type.physicalPages, 0) !== totalPages) return false;
@@ -233,11 +240,14 @@ export interface CatalogFilters {
   entry?: string;
   q?: string;
   page?: string;
+  /** Page through a machine's evidence without changing the library page. */
+  evidencePage?: string;
+  evidenceQuery?: string;
   /** Library search: only entries tagged with this role. */
   role?: KnowledgeRole;
 }
 
-export const CATALOG_FILTER_KEYS = ['brand', 'model', 'component', 'part', 'symptom', 'configuration', 'driveConfiguration', 'emissionStage', 'collection', 'kind', 'topic', 'entryType', 'entry', 'q', 'page', 'role'] as const;
+export const CATALOG_FILTER_KEYS = ['brand', 'model', 'component', 'part', 'symptom', 'configuration', 'driveConfiguration', 'emissionStage', 'collection', 'kind', 'topic', 'entryType', 'entry', 'q', 'page', 'role', 'evidencePage', 'evidenceQuery'] as const;
 export function validCatalogCondition(key: typeof CATALOG_FILTER_KEYS[number], value: string): boolean {
   if (key === 'configuration') return ['CAB', 'ROPS'].includes(value);
   if (key === 'driveConfiguration') return ['2WD', '4WD'].includes(value);
@@ -245,7 +255,7 @@ export function validCatalogCondition(key: typeof CATALOG_FILTER_KEYS[number], v
   if (key === 'collection') return ['all', 'archive', 'learning'].includes(value);
   if (key === 'kind') return (LIBRARY_KINDS as readonly string[]).includes(value);
   if (key === 'role') return (KNOWLEDGE_ROLES as readonly string[]).includes(value);
-  if (key === 'page') return /^[1-9]\d{0,5}$/.test(value);
+  if (key === 'page' || key === 'evidencePage') return /^[1-9]\d{0,5}$/.test(value);
   return true;
 }
 
@@ -262,6 +272,9 @@ export function readCatalogFilters(params: URLSearchParams): CatalogFilters {
     }
     if (!validCatalogCondition(key, value)) throw new RangeError('配置或排放筛选值无效');
     Object.assign(filters, { [key]: value });
+  }
+  if ((filters.evidencePage && !filters.model) || (filters.evidenceQuery && !filters.evidencePage)) {
+    throw new RangeError('机型资料分页须指定品牌和完整型号，范围内搜索须同时指定页码');
   }
   if ((filters.model && !filters.brand) || (filters.component && !filters.model) || (filters.part && !filters.component)) {
     throw new RangeError('请依次选择品牌、完整型号、组件和零部件');
