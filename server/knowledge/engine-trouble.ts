@@ -11,6 +11,12 @@ const chapters = /^(?:OMRE340554|OMSU31337|OMSJ23691|OMSJ15763|OMSJ11436|OMPY014
 const tableRow = /^KB-JD-OM[A-Z]+\d+-OMV-TS-[A-Z0-9-]+-S\d{8}-T\d+-R\d+-C2$/;
 export const isEngineRow = (c: KnowledgeChunk) => !!c.entryId && (c.entryId.includes('-ENGINE-') && key.test(c.entryId) ||
   c.entryId.includes('-OMV-TS-') && tableRow.test(c.entryId));
+/** The source is a dated online chapter, with no separate printed issue. */
+export function isElectronicEngineRow(c: KnowledgeChunk, number = c.requiredManualNumber) {
+  return !!number && chapters.test(number) && !c.requiredManualIssue &&
+    c.sourceId === 'SRC-JD-' + number + '-19-OMVIEW' && !!c.sourceUrl?.startsWith('https://manuals.deere.com/omview/' + number + '_19/') &&
+    !!c.entryId && tableRow.test(c.entryId) && !!c.locator?.startsWith('电子手册第 ');
+}
 const fold = (s: string) => s.normalize('NFKC').toUpperCase().replace(/[\s,。?!、:]/g, '');
 // The site needs a small routing vocabulary before downloading the right
 // manual part. Only an exact, verified card for the question may answer.
@@ -155,8 +161,7 @@ export function engineFact(c: KnowledgeChunk, req: Request, scope: ResolvedScope
   }
   if (scope.machineSerial && /^OMAL22596[69]$/.test(req.number)) return;
   const web = !req.issue && chapters.test(req.number);
-  if (web && (c.sourceId !== 'SRC-JD-' + req.number + '-19-OMVIEW' || !c.sourceUrl?.startsWith('https://manuals.deere.com/omview/' + req.number + '_19/') ||
-      !c.entryId || !tableRow.test(c.entryId) || !c.locator?.startsWith('电子手册第 ') || c.requiredManualIssue)) return;
+  if (web && !isElectronicEngineRow(c, req.number)) return;
   if (!isEngineRow(c) || c.requiredManualNumber !== req.number || !web && c.requiredManualIssue !== req.issue ||
       req.market && c.requiredMarket !== req.market || c.brand !== scope.brand ||
       !c.models?.some(model => fold(model) === fold(req.model)) || c.entryType !== '维护/故障知识' ||
