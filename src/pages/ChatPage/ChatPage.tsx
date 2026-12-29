@@ -8,7 +8,7 @@ import { ThreadTools } from './ThreadTools';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
 import { safetyOpening, singlePrecaution } from '../../../shared/diagnostic-presentation';
-import { useRef, useLayoutEffect, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
+import { useRef, useLayoutEffect, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent, type ReactNode } from 'react';
 import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer, Activity, ChevronDown } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { Button } from '@/components/ui/button';
@@ -314,6 +314,7 @@ export default function ChatPage() {
   const configurationHint = typeof llmHealth === 'object' && llmHealth.configured
     ? `${llmHealth.primary ? `${t('首选模型', 'Preferred provider')}: ${providerLabel(llmHealth.primary)}. ` : ''}${t('已配置密钥；服务可用性以实际对话结果为准。', 'An API key is configured; availability is determined by actual chat requests.')}`
     : undefined;
+  const machineLabel = [machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine');
   const contextProps = {
     t, typeOptions, machineType, setMachineType, brand, setBrand, model, setModel,
     isLoading, memory, profile, deviceName, setDeviceName, hours, setHours,
@@ -395,8 +396,12 @@ export default function ChatPage() {
           <Activity aria-hidden="true" size={18} />{t('智能诊断', 'Diagnosis')}
         </h1>
         <div className="chat-toolbar-actions">
-          <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="chat-machine-trigger" aria-label={`${t('机型与记录', 'Machine and history')}: ${[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
-            <Tractor size={17} aria-hidden="true" /><span>{[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}</span>
+          <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="chat-machine-trigger"
+            data-has-model={!!model.trim() || undefined} title={machineLabel}
+            aria-label={`${t('机型与记录', 'Machine and history')}: ${machineLabel}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
+            <Tractor size={17} aria-hidden="true" />
+            <span className="chat-machine-name">{machineLabel}</span>
+            <span className="chat-machine-key">{model.trim() || brand.trim() || machineLabel}</span>
             <ChevronDown size={14} aria-hidden="true" />
           </Button>
           {!isEmpty && <ThreadTools key={memory.session?.id} t={t} messages={messages} thread={threadRef} busy={isLoading || memory.busy} />}
@@ -576,6 +581,20 @@ export default function ChatPage() {
   );
 }
 
+// Only the summary needs to exist for a collapsed turn. Keep the native
+// disclosure semantics and discard costly traces and Markdown on close.
+function AnswerDetail({ className, summaryClass, summary, children }: {
+  className: string; summaryClass?: string; summary: ReactNode; children: () => ReactNode;
+}) {
+  const [open, setOpen] = useState(false);
+  return <details className={className} onToggle={event => {
+    if (event.target === event.currentTarget) setOpen(event.currentTarget.open);
+  }}>
+    <summary className={summaryClass ?? 'cursor-pointer'}>{summary}</summary>
+    {open && children()}
+  </details>;
+}
+
 function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }: {
   question: string;
   message: ChatMessage; t: (zh: string, en: string) => string; onAnswer: (answer: string) => void; onDetail: (label: string) => void; disabled: boolean;
@@ -625,7 +644,6 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
     <ol className="list-decimal space-y-2 pl-5">{[...reply.suggestions].sort((a, b) => a.priority - b.priority)
       .map((suggestion, index) => <li key={index} data-urgent={suggestion.priority === 0 || undefined}>{suggestion.text}</li>)}</ol>
   </section> : null;
-  const rows = evidenceRows(message.roleFlow, sources).filter(row => row.items.length);
   const badge = chatPathBadge(message.coordination, message.fallbackReason, message.provider, reply);
   const badgeLabel = {
     'source-answer': t('来源回答', 'Source answer'),
@@ -682,41 +700,52 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
     {!safety && (notice || badgeReason || badge === 'ai-assist') && <p className="chat-origin">
       {badge === 'ai-assist' && <span>{badgeLabel}</span>}{notice ? t('本次仅用本地资料', 'Local evidence only') : badgeReason}
     </p>}
-    {message.role === 'assistant' && <details className="chat-evidence mt-4">
-      <summary className="chat-citation">
+    {message.role === 'assistant' && <AnswerDetail className="chat-evidence mt-4" summaryClass="chat-citation" summary={<>
         <BookOpen size={15} aria-hidden="true" />
         <span>{briefCitations.length ? <>
           {briefCitations[0]}{briefCitations.length > 1 ? ' +' + (briefCitations.length - 1) : ''}
           {style === 'evidence' && manuals[0]?.entryId ? ' · ' + manuals[0].entryId : ''}
           <span className="sr-only">{t('查看依据与核对项', 'View evidence and checks')}</span>
         </> : t('查看依据与核对项', 'View evidence and checks')}</span>
-      </summary>
-      <div className="chat-evidence-body mt-3 space-y-4 text-xs leading-relaxed text-muted-foreground">
-        <p>{badgeLabel}{opening && message.coordination?.reason === 'high_risk_restricted' && badgeReason && ' · ' + badgeReason}</p>
-        {notice && <p>{notice}</p>}
-        {usedLabels.length > 0 && <p>{t('依据：', 'Evidence: ')}{usedLabels.slice(0, 2).join('；')}{usedLabels.length > 2 ? t(`，另${usedLabels.length - 2}项见详情`, `; ${usedLabels.length - 2} more in details`) : ''}</p>}
-        {exhibit ? <><div className="chat-manual-refs">{exhibit.links.map(link => {
-          const { page } = link;
-          return <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
-            <BookOpen size={16} aria-hidden="true" />
-            <span>{link.title}{page && ' · ' + t('PDF 第 ' + page + ' 页', 'PDF p. ' + page)}
-              <small>{link.source}</small></span>
-            <span>{page ? t('原厂手册', 'Manual') : t('规格资料', 'Specifications')} ↗</span>
-          </a>;
-        })}</div>{exhibit.note && <p>{exhibit.note}</p>}</>
-          : reply?.sourceNote && <p>{compactLegacyGeneralSourceNote(reply.sourceNote)}</p>}
-        {rows.length > 0 && <section aria-label={t('证据路径', 'Evidence path')}>
-          <h3 className="mb-3 text-sm font-semibold text-foreground">{t('证据路径：现象 → 原因 → 检查 → 处理 → 复检', 'Evidence path: phenomenon → cause → check → action → retest')}</h3>
-          <div className="chat-evidence-grid">{rows.map(row => <section key={row.id} className="rounded-md border border-border/60 p-2"><h4 className="font-medium text-foreground">{langLabel(row, t)}</h4><ul className="mt-2 space-y-2 text-xs">{row.items.map(item => <li key={item.entryId}><p className="text-foreground">{item.heading}</p><p>{item.source?.sourceTitle || item.source?.source || t('来源待核实', 'Source pending')}</p><p>{item.source?.pages?.pdf ? t(`PDF第${item.source.pages.pdf}页`, `PDF p. ${item.source.pages.pdf}`) : t('页码待核实', 'Page pending')}</p><p>{item.source?.scopeBoundary || t('适用范围待核实', 'Scope pending')}</p></li>)}</ul></section>)}</div>
-        </section>}
-        <EvidenceReview sources={sources} t={t} />
-        {message.coordinationMessage && <p>{message.coordinationMessage}</p>}
-        <p>{[message.provider, message.model, message.answerMode].filter(Boolean).join(' · ')}{message.knowledgeChunks !== undefined ? t(` · 检索${message.knowledgeChunks}条`, ` · ${message.knowledgeChunks} snippets`) : ''}</p>
-        {!notice && message.fallbackReason && <p>{message.fallbackReason === 'not_configured' ? t('外部AI未配置，本次使用本地资料。', 'External AI is not configured; using local evidence.') : t('外部AI暂不可用，本次回退本地资料。', 'External AI was unavailable; using local evidence.')}</p>}
-        {(message.coordination || message.diagnosisTrace || message.roleFlow) && <><p>{t('相关性分数是未标定的检索匹配，不是诊断准确率。', 'Relevance scores are uncalibrated retrieval matches, not diagnostic accuracy.')}</p><pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words rounded-md bg-muted/50 p-3">{JSON.stringify({ coordination: message.coordination, trace: message.diagnosisTrace, roleFlow: message.roleFlow }, null, 2)}</pre></>}
-        <details><summary className="cursor-pointer">{t('查看保存的完整答复', 'Saved full answer')}</summary><div className="prose prose-sm mt-2 max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.content}</DeferredMarkdown></div></details>
-      </div>
-    </details>}
+      </>}>
+      {() => {
+        const rows = evidenceRows(message.roleFlow, sources).filter(row => row.items.length);
+        return <div className="chat-evidence-body mt-3 space-y-4 text-xs leading-relaxed text-muted-foreground">
+          <p>{badgeLabel}{opening && message.coordination?.reason === 'high_risk_restricted' && badgeReason && ' · ' + badgeReason}</p>
+          {notice && <p>{notice}</p>}
+          {usedLabels.length > 0 && <p>{t('依据：', 'Evidence: ')}{usedLabels.slice(0, 2).join('；')}{usedLabels.length > 2 ? t(`，另${usedLabels.length - 2}项见详情`, `; ${usedLabels.length - 2} more in details`) : ''}</p>}
+          {exhibit ? <><div className="chat-manual-refs">{exhibit.links.map(link => {
+            const { page } = link;
+            return <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
+              <BookOpen size={16} aria-hidden="true" />
+              <span>{link.title}{page && ' · ' + t('PDF 第 ' + page + ' 页', 'PDF p. ' + page)}
+                <small>{link.source}</small></span>
+              <span>{page ? t('原厂手册', 'Manual') : t('规格资料', 'Specifications')} ↗</span>
+            </a>;
+          })}</div>{exhibit.note && <p>{exhibit.note}</p>}</>
+            : reply?.sourceNote && <p>{compactLegacyGeneralSourceNote(reply.sourceNote)}</p>}
+          {rows.length > 0 && <section aria-label={t('证据路径', 'Evidence path')}>
+            <h3 className="mb-3 text-sm font-semibold text-foreground">{t('证据路径：现象 → 原因 → 检查 → 处理 → 复检', 'Evidence path: phenomenon → cause → check → action → retest')}</h3>
+            <div className="chat-evidence-grid">{rows.map(row => <section key={row.id} className="rounded-md border border-border/60 p-2"><h4 className="font-medium text-foreground">{langLabel(row, t)}</h4><ul className="mt-2 space-y-2 text-xs">{row.items.map(item => <li key={item.entryId}><p className="text-foreground">{item.heading}</p><p>{item.source?.sourceTitle || item.source?.source || t('来源待核实', 'Source pending')}</p><p>{item.source?.pages?.pdf ? t(`PDF第${item.source.pages.pdf}页`, `PDF p. ${item.source.pages.pdf}`) : t('页码待核实', 'Page pending')}</p><p>{item.source?.scopeBoundary || t('适用范围待核实', 'Scope pending')}</p></li>)}</ul></section>)}</div>
+          </section>}
+          <EvidenceReview sources={sources} t={t} />
+          {message.coordinationMessage && <p>{message.coordinationMessage}</p>}
+          <p>{[message.provider, message.model, message.answerMode].filter(Boolean).join(' · ')}{message.knowledgeChunks !== undefined ? t(` · 检索${message.knowledgeChunks}条`, ` · ${message.knowledgeChunks} snippets`) : ''}</p>
+          {!notice && message.fallbackReason && <p>{message.fallbackReason === 'not_configured' ? t('外部AI未配置，本次使用本地资料。', 'External AI is not configured; using local evidence.') : t('外部AI暂不可用，本次回退本地资料。', 'External AI was unavailable; using local evidence.')}</p>}
+          {(message.coordination || message.diagnosisTrace || message.roleFlow) && (
+            <AnswerDetail className="chat-trace" summary={t('检索详情', 'Retrieval details')}>
+              {() => <>
+                <p>{t('相关性分数是未标定的检索匹配，不是诊断准确率。', 'Relevance scores are uncalibrated retrieval matches, not diagnostic accuracy.')}</p>
+                <pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words rounded-md bg-muted/50 p-3">{JSON.stringify({ coordination: message.coordination, trace: message.diagnosisTrace, roleFlow: message.roleFlow }, null, 2)}</pre>
+              </>}
+            </AnswerDetail>
+          )}
+          <AnswerDetail className="chat-saved-answer" summary={t('查看保存的完整答复', 'Saved full answer')}>
+            {() => <div className="prose prose-sm mt-2 max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.content}</DeferredMarkdown></div>}
+          </AnswerDetail>
+        </div>;
+      }}
+    </AnswerDetail>}
     <div className="chat-response-actions">
       <button type="button" className="chat-copy" title={t('复制完整回答', 'Copy full answer')} aria-label={t('复制完整回答', 'Copy full answer')}
         onClick={async () => {

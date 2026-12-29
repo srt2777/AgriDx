@@ -123,6 +123,10 @@ html:root .new-version-shell[data-ui-version][data-route='/chat'] .new-version-w
 }
 .chat-evidence-grid > section { min-width: 0; background: var(--surface-sheet); }
 .chat-evidence pre { font-size: var(--ui-caption); }
+.chat-evidence-body > details > summary {
+  display: list-item; padding-block: .55rem; border-block-start: 1px solid var(--surface-rule);
+  color: var(--field-action); font-size: var(--ui-label); font-weight: var(--ui-medium);
+}
 .chat-response-actions { display: flex; align-items: flex-start; margin: .6rem 0 0 -.45rem; }
 .chat-feedback { min-width: 0; font-size: var(--ui-caption); color: var(--surface-sub); }
 .chat-feedback-actions { display: flex; gap: .12rem; align-items: center; flex-wrap: wrap; }
@@ -257,6 +261,7 @@ html .new-version-shell[data-ui-version] .chat-composer .chat-draft:focus-visibl
   border-radius: var(--field-radius); color: var(--surface-ink); font-weight: var(--ui-medium);
 }
 .chat-machine-trigger svg { color: var(--field-action); flex-shrink: 0; }
+.chat-machine-trigger .chat-machine-key { display: none; }
 .chat-machine-trigger svg:last-child { color: var(--surface-sub); width: .85rem; }
 .chat-start {
   background: radial-gradient(ellipse 52% 41% at 50% 45%, color-mix(in srgb, var(--surface-tint) 50%, transparent), transparent);
@@ -363,6 +368,8 @@ html .new-version-shell[data-ui-version] .chat-composer .chat-draft:focus-visibl
 @media (max-width: 650px) {
   .chat-toolbar-title > svg { display: none; }
   .chat-toolbar-actions .chat-machine-trigger { max-width: 33vw; }
+  .chat-toolbar-actions .chat-machine-trigger .chat-machine-name { display: none; }
+  .chat-toolbar-actions .chat-machine-trigger .chat-machine-key { display: block; }
   .chat-machine-trigger svg:last-child { display: none; }
   .thread-find-trigger, .thread-find-row button { min-width: 2.16rem; min-height: 2.65rem; padding-inline: .4rem; }
   .chat-start .chat-empty p { font-size: .94rem; }
@@ -371,6 +378,8 @@ html .new-version-shell[data-ui-version] .chat-composer .chat-draft:focus-visibl
 }
 @media (max-width: 375px) {
   .chat-toolbar-actions .chat-machine-trigger { max-width: 26vw; }
+  .chat-toolbar-actions .chat-machine-trigger[data-has-model] svg,
+  .chat-toolbar-actions .chat-machine-trigger:not([data-has-model]) .chat-machine-key { display: none; }
   .thread-find-row > input { padding-inline: .45rem; }
 }
 @media (max-height: 625px) {
