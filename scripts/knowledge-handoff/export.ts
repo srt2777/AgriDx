@@ -1,4 +1,4 @@
-import { readArchiveHierarchy } from '../../server/knowledge/archive-index.mjs';
+import { decodeArchiveHierarchy } from '../../server/knowledge/archive-index.mjs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -83,18 +83,19 @@ async function main() {
   const kb = JSON.parse(read(KB_VERSION_FILE));
   validateKbVersion(kb, computeKbState());
   const { chunks, sources, indexTexts, iterateEntryParts } = loadArchive(undefined, { configureModels: false });
-  const hierarchy = readArchiveHierarchy(KB_ROOT).replace(/\r\n/g, '\n');
+  const hierarchy = decodeArchiveHierarchy(KB_ROOT, file => read(path.join(KB_ROOT, file)), hashArchiveParts);
   // Each non-empty, non-final part already ends with LF. Never concatenate
   // the index or reopen it between digest and row projection.
   function* normalizedParts() {
     for (const part of iterateEntryParts()) yield part.replace(/\r\n/g, '\n');
   }
   const snapshot = snapshotSha256FromDigests({
-    'hierarchy.json': sha(hierarchy), 'entries.jsonl': hashArchiveParts(normalizedParts()),
+    'hierarchy.json': hierarchy.sha, 'entries.jsonl': hashArchiveParts(normalizedParts()),
     'sources.json': sha(indexTexts['sources.json'].replace(/\r\n/g, '\n')),
   });
-  const navigation = JSON.parse(hierarchy);
-  const components = new Map<string, Part[]>(navigation.entries.map((x: {entry_id: string; components: Part[]}) => [x.entry_id, x.components]));
+  const navigation = hierarchy.value as { entries: {entry_id: string; components: Part[]}[]; components: unknown };
+  const components = new Map<string, Part[]>();
+  for (const row of navigation.entries) components.set(row.entry_id, row.components);
   if (!snapshot || components.size !== chunks.length || navigation.entries.length !== chunks.length ||
       kb.counts.archive !== chunks.length || kb.counts.sources !== sources.length) throw new Error('归档快照数量不符。');
   const catalog = new Map(sources.map(source => [source.source_id, sourceRecord(source)]));

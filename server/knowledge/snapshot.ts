@@ -1,4 +1,4 @@
-import { archiveHierarchyFiles, readArchiveHierarchy } from './archive-index.mjs';
+import { archiveHierarchyFiles, decodeArchiveHierarchy } from './archive-index.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { readSnapshotArchive } from './archive';
@@ -10,7 +10,7 @@ import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 import { archiveRecords, type KnowledgeChunk } from './types';
 import { isManualCollectionStats, type CatalogFilters, type KnowledgeCatalog, type ManualCollectionStats } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
-import { hashKnowledgeSnapshotInput, hashKnowledgeSnapshotRows, snapshotSha256FromDigests } from './snapshot-sha';
+import { hashArchiveParts, hashKnowledgeSnapshotInput, hashKnowledgeSnapshotRows, snapshotSha256FromDigests } from './snapshot-sha';
 import type { SemanticRelationsInput } from './relations-semantic';
 
 export interface KnowledgeSnapshot {
@@ -188,15 +188,14 @@ function readSnapshotHierarchy(): { hierarchyInput: string; hierarchyDigest: str
     return { hierarchyInput, hierarchyDigest: published.hierarchyDigest, hierarchy: published.hierarchy };
   }
   let i = 0;
-  const text = readArchiveHierarchy(INDEX_ROOT, name => {
+  const { value, sha: hierarchyDigest } = decodeArchiveHierarchy(INDEX_ROOT, name => {
     const part = parts[i++];
     if (part?.name !== name) throw new Error('读取期间分层导航分片发生变化');
     return part.bytes.toString('utf8');
-  });
+  }, hashArchiveParts);
   if (i !== parts.length) throw new Error('读取期间分层导航分片发生变化');
-  const hierarchyDigest = hashKnowledgeSnapshotInput(text);
   const hierarchy: unknown = published?.hierarchyDigest === hierarchyDigest
-    ? published.hierarchy : freezeHierarchy(JSON.parse(text));
+    ? published.hierarchy : freezeHierarchy(value);
   return { hierarchyInput, hierarchyDigest, hierarchy };
 }
 

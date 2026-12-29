@@ -76,25 +76,23 @@ export function archiveHierarchyFiles(indexDirectory) {
   return ['hierarchy.json', ...names];
 }
 
-/** Compose a single schema-1 document for all consumers, including the
- * graph fingerprint and the legacy preview. Don't parse the large base a
- * second time. Keep its whitespace (including trailing LF) and vocabulary. */
-export function readArchiveHierarchy(indexDirectory, read = name =>
-  fs.readFileSync(path.join(indexDirectory, name)).toString('utf8')) {
+/** Read every shard once, preserving the exact main-file bytes outside
+ * the entries array. The preview still consumes one JSON document. */
+function readHierarchy(indexDirectory, read) {
   const [first, ...parts] = archiveHierarchyFiles(indexDirectory);
   const base = read(first);
-  if (!parts.length) return base;
+  if (!parts.length) return { before: base, after: '', links: [] };
   const end = base.lastIndexOf(']');
-  const prefix = base.slice(0, 1024);
-  const date = /"updated_at"\s*:\s*"(\d{4}-\d\d-\d\d)"/.exec(prefix);
+  const date = /"updated_at"\s*:\s*"(\d{4}-\d\d-\d\d)"/.exec(base.slice(0, 1024));
   if (!date || !/^\]\s*}\s*$/.test(base.slice(end)) || !/"entries"\s*:\s*\[/.test(base)) {
     throw new SyntaxError('分层导航主文件格式异常');
   }
   const lf = base.includes('\r\n') ? '\r\n' : '\n';
   let latest = date[1];
-  const blocks = [];
+  const links = [];
   for (const name of parts) {
-    const part = JSON.parse(read(name));
+    const contents = read(name);
+    const part = JSON.parse(contents);
     if (part?.schema_version !== 1 || Object.keys(part).sort().join() !== 'entries,schema_version,updated_at' ||
         typeof part.updated_at !== 'string' || !/^\d{4}-\d\d-\d\d$/.test(part.updated_at) ||
         !Array.isArray(part.entries) || !part.entries.length ||
@@ -102,13 +100,57 @@ export function readArchiveHierarchy(indexDirectory, read = name =>
       throw new SyntaxError('分层导航分片内容异常 ' + name);
     }
     latest = part.updated_at > latest ? part.updated_at : latest;
-    // Same indent as an unsplit hierarchy. Serialize only the new links.
-    const serialized = JSON.stringify({ entries: part.entries }, null, 2)
-      .slice('{\n  "entries": [\n'.length, -'\n  ]\n}'.length);
-    blocks.push(lf === '\n' ? serialized : serialized.replace(/\n/g, lf));
+    // Preserve the old stringify/parse round trip even for numeric
+    // extensions with negative zero or overflow. Ordinary links contain
+    // only strings, arrays and objects.
+    const rows = /[:,[]\s*(?:-|[0-9.]+[eE]|[0-9]{309})/.test(contents)
+      ? JSON.parse(JSON.stringify(part.entries)) : part.entries;
+    for (const row of rows) links.push(row);
   }
   const body = base.slice(0, end).trimEnd();
   const stamp = date.index + date[0].lastIndexOf(date[1]);
-  return body.slice(0, stamp) + latest + body.slice(stamp + date[1].length) +
-    (body.endsWith('[') ? '' : ',') + lf + blocks.join(',' + lf) + base.slice(body.length);
+  const before = body.slice(0, stamp) + latest + body.slice(stamp + date[1].length);
+  return { before, after: base.slice(body.length), lf, links };
+}
+
+function* hierarchyText({ before, after, links, lf }) {
+  yield before;
+  if (!links.length) return;
+  let comma = before.endsWith('[') ? '' : ',';
+  for (let n = 0; n < links.length; n += 4096) {
+    const text = JSON.stringify({ entries: links.slice(n, n + 4096) }, null, 2)
+      .slice('{\n  "entries": [\n'.length, -'\n  ]\n}'.length);
+    yield comma + lf + (lf === '\n' ? text : text.replace(/\n/g, lf));
+    comma = ',';
+  }
+  yield after;
+}
+
+export function iterateArchiveHierarchy(indexDirectory, read = name =>
+  fs.readFileSync(path.join(indexDirectory, name)).toString('utf8')) {
+  return hierarchyText(readHierarchy(indexDirectory, read));
+}
+
+export function readArchiveHierarchy(indexDirectory, read) {
+  return [...iterateArchiveHierarchy(indexDirectory, read)].join('');
+}
+
+/** Hash the same byte sequence while keeping just the parsed rows. A
+ * marker proves the final bracket belongs to the root entries array. Fall
+ * back to the exact combined JSON for nonstandard base documents. */
+export function decodeArchiveHierarchy(indexDirectory, read, digest) {
+  const parts = readHierarchy(indexDirectory, read);
+  const sha = digest(hierarchyText(parts));
+  const { before, after, links } = parts;
+  if (!links.length) return { value: JSON.parse(before), sha };
+  if (!/""\s*:/.test(before)) {
+    const comma = before.endsWith('[') ? '' : ',';
+    const value = JSON.parse(before + comma + '{"":true}' + after);
+    if (Array.isArray(value.entries) && value.entries.at(-1)?.[''] === true) {
+      value.entries.pop();
+      for (const row of links) value.entries.push(row);
+      return { value, sha };
+    }
+  }
+  return { value: JSON.parse([...hierarchyText(parts)].join('')), sha };
 }

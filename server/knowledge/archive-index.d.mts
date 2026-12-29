@@ -7,3 +7,6 @@ export function iterateArchiveLines(indexDirectory: string): Generator<string, v
 export function readArchiveEntryParts(indexDirectory: string): string[];
 export function archiveHierarchyFiles(indexDirectory: string): string[];
 export function readArchiveHierarchy(indexDirectory: string, read?: (relative: string) => string): string;
+export function iterateArchiveHierarchy(indexDirectory: string, read?: (relative: string) => string): Generator<string, void, unknown>;
+export function decodeArchiveHierarchy(indexDirectory: string, read: (relative: string) => string,
+  digest: (parts: Iterable<string>) => string): { value: unknown; sha: string };
