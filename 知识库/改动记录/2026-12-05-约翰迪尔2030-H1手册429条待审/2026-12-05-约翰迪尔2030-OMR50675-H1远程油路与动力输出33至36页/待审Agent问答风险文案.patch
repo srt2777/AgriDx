@@ -1,0 +1,30 @@
+diff --git a/server/diagnosis/reply.ts b/server/diagnosis/reply.ts
+--- a/server/diagnosis/reply.ts
++++ b/server/diagnosis/reply.ts
+@@ -599,7 +599,7 @@
+     return reply;
+   }
+   if (coordination.route === 'safe') {
+-    const system = /制动|刹车/.test(query) ? '制动异常会影响安全停车' : /转向|方向/.test(query) ? '转向异常会影响车辆控制'
++    const system = /制动|刹车/.test(query) ? '制动异常会影响安全停车' : /转向|方向盘|方向重|方向失灵|\bsteering\b/i.test(query) ? '转向异常会影响车辆控制'
+       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
+       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
+     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
+diff --git a/tests/diagnosis-reply.test.ts b/tests/diagnosis-reply.test.ts
+--- a/tests/diagnosis-reply.test.ts
++++ b/tests/diagnosis-reply.test.ts
+@@ -187,3 +187,14 @@
+     chunks: [{ ...chunk, text: '- 前桥换油复查时间：DANA 等 30 分钟。' }] });
+   assert.ok(!wrongAxle.understanding.includes('30 分钟'));
+ });
++
++test('a PTO direction question keeps PTO safety guidance without suggesting a steering fault', () => {
++  const run = (query: string) => buildDiagnosticReply({ query, chunks: [], scope: {},
++    coordination: { ...route, route: 'safe', reason: 'high_risk_restricted' } });
++  const pto = run('独立式 PTO 操纵杆往哪个方向接合？');
++  assert.match(pto.understanding, /动力输出或传动部件/);
++  assert.doesNotMatch(pto.understanding, /转向异常/);
++  assert.match(pto.understanding, /安全停机/);
++  assert.match(run('方向盘突然很重').understanding, /转向异常/);
++  assert.match(run('PTO 有异响并伴随方向失灵').understanding, /转向异常/);
++});

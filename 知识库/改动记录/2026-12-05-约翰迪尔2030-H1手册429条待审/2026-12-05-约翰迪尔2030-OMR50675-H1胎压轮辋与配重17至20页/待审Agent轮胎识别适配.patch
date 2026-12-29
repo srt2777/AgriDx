@@ -1,0 +1,28 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -362,6 +362,9 @@
+   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+   const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
+   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
++    // The label between a tire size and its ply rating describes the tread pattern.
++    .replace(/(?<![a-z0-9_.-])(\d{1,2}(?:\.\d{1,2})?L?[-‐‑–]\d{1,2}(?:\.\d)?[ \t、，,]+(?:胎型[ \t]*)?)(F-?[123])(?=[ \t]*\d{1,2}[ \t]*(?:PR(?![a-z0-9])|层级|层))/gi,
++      (_match, tyre: string, pattern: string) => tyre + ' '.repeat(pattern.length))
+     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
+       (_match, unit:string, code:string) => unit + ' '.repeat(code.length))
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -751,3 +751,11 @@
+   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
+   assert.match(fault.heading, /起动|启动/);
+ });
++
++test('tread pattern in a complete front tire description is not a second tractor identity', () => {
++  const context = { brand: '约翰迪尔', model: '2030', machineType: '拖拉机' };
++  const lookups = ['前胎 6.00-16 F-2 6PR 的胎压', '前胎 7.50-18 F-1 6PR 的胎压',
++    '前轮胎 9.00-10 F-3 10 层级的适用范围'];
++  for (const query of lookups) assert.equal(resolveScope(query, context).identityConflict, false, query);
++  assert.equal(resolveScope('型号 F-2 的前胎', context).identityConflict, true);
++});
