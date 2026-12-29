@@ -1,0 +1,84 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 49,
+    "printed_page": "印刷第47页",
+    "original_render_sha256": "8c376199576cabd1fb900c90edaae77f42c4f3fbcd809b12514dccde44e331ad",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-16",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-17",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-18",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P049-19"
+    ],
+    "review_note": "核对滤芯水洗、干燥、判废、复装、制动和离合器触发条件，以及油位下限。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 50,
+    "printed_page": "印刷第48页",
+    "original_render_sha256": "ee3e9d0ac868aea0e819b264e22615376552343c9dbe76e2080500d9fcf0c490",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P050-11"
+    ],
+    "review_note": "核对滤杯、预滤杯、水温、前桥润滑三部位及卸尘阀。共用滤芯时限复用前页。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 51,
+    "printed_page": "印刷第49页",
+    "original_render_sha256": "974cd283e396293c43fde24bc7a2ff199d6f75cdcdc411a092518755076f2606",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P051-11"
+    ],
+    "review_note": "核对油尺工作条件、寒冷间歇换油、火星捕集件、滤芯及润滑嘴。既有容量和加脂工时另列复用。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 52,
+    "printed_page": "印刷第50页",
+    "original_render_sha256": "8472ecae8e5ae5f9a59a9c73ec52fa797ab1300f00dc6c24a0c42e396bbb9914",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P052-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P052-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P052-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P052-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P052-05"
+    ],
+    "review_note": "核对几个周期保养的原图及细节，原表时限、规格和油量按先前条目复用。"
+  }
+]
