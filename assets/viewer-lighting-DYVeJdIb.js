@@ -1,0 +1,1 @@
+function i(){let u=null,e=null;const n={get value(){return e},set value(l){l!==u&&(e?.dispose(),u=l,e=l?.clone()??null)}};return{bind({uniforms:l}){const t=l.dfgLUT;t&&(t.value&&(n.value=t.value),l.dfgLUT=n)},dispose(){n.value=null}}}export{i as v};

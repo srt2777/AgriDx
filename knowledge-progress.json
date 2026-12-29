@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-28T02:37:31+08:00",
+  "observedAt": "2026-12-28T20:41:59+08:00",
   "stats": {
     "asOf": "2026-12-28",
-    "wholeManuals": 2354,
-    "wholePhysicalPages": 666944,
+    "wholeManuals": 4398,
+    "wholePhysicalPages": 812019,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
     "reviewedDrafts": 0,
     "byType": {
       "operator": {
-        "manuals": 2324,
-        "physicalPages": 659118
+        "manuals": 2582,
+        "physicalPages": 767202
       },
       "repair": {
         "manuals": 24,
@@ -20,24 +20,28 @@
       "operatorMaintenance": {
         "manuals": 12,
         "physicalPages": 1410
+      },
+      "installation": {
+        "manuals": 1786,
+        "physicalPages": 36991
       }
     },
     "processing": {
-      "preparedPages": 667543,
+      "preparedPages": 812618,
       "ocrPages": 57584,
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-28T02:37:31+08:00",
-        "pagesWithCandidates": 651956,
-        "pagesAwaitingRecognition": 12681,
+        "observedAt": "2026-12-28T20:41:59+08:00",
+        "pagesWithCandidates": 794680,
+        "pagesAwaitingRecognition": 15032,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 44849,
+        "pagesWithFormalCitations": 94429,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-244ac6f88c6fe445bb2d029cd0c058ca2503b9dd63834c1a174f40ba9bbb444e.json",
+  "indexAsset": "assets/manual-page-ledger-e27c4d6850cd01d2333ac484019707a0055567adcfb2c067bed69c54d5d30bb0.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
