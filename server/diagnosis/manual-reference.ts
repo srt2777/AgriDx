@@ -8,6 +8,7 @@ import { isRimTreadEntry, rimTreadLocator, rimTreadReference } from '../knowledg
 import { sriSpeedReference } from '../knowledge/sri-speed';
 import { axleReference } from '../knowledge/axle-chart';
 import { printedOilTurn } from './printed-oil';
+import { editionTurn } from './printed-editions';
 import type { RetrievalContext } from '../knowledge/scope';
 import { parsePages } from '../knowledge/pages';
 import type { KnowledgeChunk } from '../knowledge/types';
@@ -22,10 +23,21 @@ function response(content: string, knowledgeSources: ChatKnowledgeSource[] = [])
   };
 }
 
-export function oilManualRequest(history: { role: string; content: string }[], selected: RetrievalContext) {
+// A clarification is still a structured turn for knowledge-only clients.
+// No edition has been verified yet, so there must be no citation or cause.
+function clarify(content: string): ChatResponse {
+  return { ...response(content), diagnosticReply: {
+    understanding: content, supportLevel: 'none', causes: [], suggestions: [], questions: [], sourceNote: '',
+  } };
+}
+
+export function printedManualRequest(history: { role: string; content: string }[], selected: RetrievalContext) {
+  const edition = editionTurn(history, selected);
+  if (edition?.clarification) return clarify(edition.clarification);
+  if (edition?.entryId) return { ...edition, filters: [], english: false };
   const turn = printedOilTurn(history, selected);
-  if (turn?.clarification) return response(turn.clarification);
-  if (turn?.entryId) return { entryId: turn.entryId, sourceId: oilComparison.source, filters: [], english: false };
+  if (turn?.clarification) return clarify(turn.clarification);
+  if (turn?.entryId) return { entryId: turn.entryId, sourceId: oilComparison.source, model: '1054', filters: [], english: false };
 }
 
 /** Explain the record the reader opened, without treating a handbook edition,

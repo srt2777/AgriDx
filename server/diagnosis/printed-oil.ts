@@ -27,7 +27,7 @@ function subject(text: string, selected: RetrievalContext) {
 }
 
 export function printedOilTurn(history: { role: string; content: string }[], selected: RetrievalContext) {
-  if (![1, 3, 5].includes(history.length) || history[0].role !== 'user' || history[0].content.length > 140 ||
+  if (![1, 3, 5, 7].includes(history.length) || history[0].role !== 'user' || history[0].content.length > 140 ||
       (selected.machineType && !/^(拖拉机|tractor)$/i.test(selected.machineType.trim())) ||
       selected.engineModel || selected.faultCodes?.length || (selected.brand && !make.test(selected.brand.trim())) ||
       (selected.model && selected.model.trim() !== '1054')) return;
@@ -49,10 +49,23 @@ export function printedOilTurn(history: { role: string; content: string }[], sel
     if (!entryId) return;
   }
   if (!request.number || !request.issue) {
-    const clarification = request.number ? identifyIssue : identifyBook;
-    if (turn === history.length) return { clarification };
-    const confirmation = /^(?:手册|印次|是)?\s*(OMSJ16422)?\s*L4(?:版)?$/i.exec(answer(clarification) ?? '');
-    if (!confirmation || !(confirmation[1] || request.number)) return;
+    let number = request.number, issue = request.issue;
+    const identifyNumber = '印次为 L4。请补充随车手册封面上的手册号，确认前先别加油。';
+    while (!number || !issue) {
+      const clarification = number ? identifyIssue : issue ? identifyNumber : identifyBook;
+      if (turn === history.length) return { clarification };
+      const followUp = answer(clarification);
+      if (!followUp) return;
+      const confirmation = /^(?:不是\s*[A-Z]\d{1,2}\s*[,。]?\s*)?(?:手册号?|印次|是)?\s*(OM[A-Z]{2}\d{5,6})?\s*([A-Z]\d{1,2})?(?:版)?$/i.exec(followUp);
+      if (!confirmation || !(confirmation[1] || confirmation[2])) return;
+      const book = confirmation[1]?.toUpperCase(), printing = confirmation[2]?.toUpperCase();
+      if ((book && book !== 'OMSJ16422') || (printing && printing !== 'L4')) {
+        if (turn !== history.length) return;
+        return { clarification: '仍按约翰迪尔 1054 核对。这组编号和印次的两处油量还没核实，请勿套用其他版本。先别加油，请核对前桥铭牌和厂家的对应技术资料。' };
+      }
+      number ||= !!book;
+      issue ||= !!printing;
+    }
   }
   if (turn === history.length) return { entryId };
 }

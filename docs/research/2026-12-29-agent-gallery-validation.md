@@ -153,6 +153,23 @@
 
 此处的压缩字节只计 Worker 向上游取的知识资源。手册查阅不显示诊断评分按钮。最初用该按钮判断完成而超时的测量作废，统一以回答和复制按钮就绪为准。以上数据不代表公网延迟、物理设备实测或其他诊断路径的上限。
 
+## 同页不同版本的风险和分步确认
+
+交接的四组记录中有 1,705 对跨来源相似项。1,366 对为不同套件，套件号、件号和数量必须一起看。另 339 对中有 194 对精确机型集合无交集，45 对缺完整机型集合，59 对为图注，剩下 41 对为机型标签有交集的正文。这个分组不代表已经判定技术冲突，也不改变审核状态。
+
+四组核查中发现，问题只给机型时可能触发无关的冷却系统建议、通用排查或查不到原条。现在只有机型、资料主题和手册编号与印次明确对应才显示原页数据。手册号和印次允许分两轮补全。核对当前快照的条目号、来源、状态、页码、机型和原句，且保持查阅用途。
+
+| 口语问题 | 原件定位 | 必须保留的差异和限制 |
+| --- | --- | --- |
+| 8110T 的冷却液加热器插座用多少伏 | OMAR170493 B0 第 79 页和 OMAR168280 B0 第 73 页，印刷 35-4 | 两版同印次、同印刷页且车号范围重合。禁止按机型或用户猜测的电压试接。核对加热器、保护器、供电条件和回路漏电保护 |
+| 5075GV 后处理时自动升到多少转 | OMER525732 F1 和 OMER568715 C2，均第 52 页，印刷 20B-4 | 两版年款条件有差别。数值仅描述驻车手动再生时的控制器行为，不作油门设定建议 |
+| 8R 2704 组控制能不能用 4200 | OMRE591457 C8 第 77 页和 OMRE592570 I8 第 76 页，印刷 30C-12 | 按随车资料和目录标示的车号范围区分。保留处理器、激活许可及车辆和农具兼容性条件 |
+| 7600 关闭钥匙后仪表恢复哪种单位 | OMAR113107 A6 第 35 页和 OMAR112756 A6 第 33 页，印刷 15-13 | 区分公制和英制，不能沿用到其他机型 |
+
+1054 的「不是 L4，是 L5」曾被识别为新机型。现在只在紧接编号或印次的澄清时处理这类更正，保留机型，不引用其他印次。缺手册信息时曾缺少资料模式调用者需要的结构化回答，补齐后原有 `knowledge-manual-editions` 回归仍覆盖两处不同读数和 904 的独立原表。
+
+「前桥一边在漏油，能不能补点继续开」曾只得到通用风险提醒。当前先明确停机和不得补油后继续开，确认停稳。混合描述有高压油喷伤、起火或刹不住时优先紧急处置。否认或假设受伤不作为实际事故。页面复测包括中途刷新、原件引用、机型不符和印次纠正。
+
 ## 可重复执行的检查
 
 在已有项目依赖的工作区根目录运行。完整测试会读大库，适合分组执行。
@@ -169,7 +186,8 @@ node --import tsx --test --test-name-pattern='按设备栏|新会话保留完整
 node --import tsx --test --test-name-pattern='轮子隔多远' tests/knowledge-manual-editions.test.ts
 node --import tsx --test tests/hall-assets.test.ts tests/dimension-inquiry.test.ts tests/exhibit-inquiry.test.ts
 node --import tsx --test tests/knowledge-view.test.ts tests/fault-detection.test.ts
-node --import tsx --test tests/compiled-retrieval.test.ts tests/manual-reference.test.ts tests/printed-oil.test.ts
+node --import tsx --test tests/compiled-retrieval.test.ts tests/manual-reference.test.ts tests/printed-oil.test.ts tests/printed-editions.test.ts
+node --import tsx --test --test-concurrency=1 tests/knowledge-manual-editions.test.ts tests/diagnosis-field-observations.test.ts
 node --import tsx --test tests/parts-tractor.test.ts tests/parts-interaction.test.ts tests/studio-rendering.test.ts
 node --import tsx --test tests/deere-6e-fault-lookup.test.ts
 npm run verify

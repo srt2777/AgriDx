@@ -1,3 +1,4 @@
+import { editionPoint } from './printed-editions';
 import { assessSuggestedAction } from './answerGuard';
 import { spokenTableTopic } from '../knowledge/operator-language';
 import type { ChatKnowledgeSource, ChatResponse } from '../../shared/chat';
@@ -124,7 +125,12 @@ export function publicationReply(request: PublicationRequest, matches: Knowledge
           (editions.length <= 3 ? '可选版本有 ' + editions.join('、') + '。' : ''));
     }
   }
-  const statements = matches.map(item => pointText(item, english)).join('\n\n');
+  const points = matches.map(item => editionPoint(item, detail(item, '手册要点'), detail(item, '适用条件'), english));
+  if (points.includes('') || (matches.length > 1 && points.some(Boolean))) {
+    return answer(english ? 'Check the original publication, edition and page before use.'
+      : '请先核对随车手册的编号、印次和原页，暂不套用其他版本。');
+  }
+  const statements = points[0] ?? matches.map(item => pointText(item, english)).join('\n\n');
   const limits = [detail(row, '适用条件'), detail(row, '整理边界')].join('\n');
   const location = [row.version, row.locator].join(' · ');
   return answer([statements, limits, location].join('\n\n'), matches.map(item => citation(item, english)));

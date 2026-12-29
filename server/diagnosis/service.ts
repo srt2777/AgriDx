@@ -14,7 +14,7 @@ import { parkedSubject } from './parked-reference';
 import { asksForStartPage, asksServiceInterval, coldSmokeExplanation, coldSmokeFollowUp, coldSmokeId, compatibleStart, isStartPage, serviceIntervalPrompt, startPageReply } from './operator-principles';
 import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
-import { manualReferenceReply, oilManualRequest } from './manual-reference';
+import { manualReferenceReply, printedManualRequest } from './manual-reference';
 import { pneumaticDiagram, publicationReply, publicationTurn } from './publication-reply';
 import { axleInquiry } from './axle-inquiry';
 import { isAxleEntry, axleReference } from '../knowledge/axle-chart';
@@ -43,7 +43,7 @@ import { sriInquiry, unlistedSriLookup } from './sri-inquiry';
 import { sriMissReason } from '../knowledge/sri-availability';
 import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
-import { driveObservation, fieldDanger, fieldReply, observedTerms } from './field-observations';
+import { axleLeak, driveObservation, fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
 import { buildDiagnosticReply, renderDiagnosticReply } from './reply';
@@ -223,14 +223,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const style = isAnswerStyle(answerStyle) ? answerStyle : 'balanced';
     const question = history.at(-1)!.content;
     let safetyPublication: ReturnType<typeof publicationTurn>;
-    const oilLookup = !memory?.plannerCheckpoint && !telemetrySummary && (!dependencies.retrieve || dependencies.manualEntries)
-      ? oilManualRequest(history, { machineType, brand, model, engineModel, faultCodes }) : undefined;
-    if (oilLookup && 'choices' in oilLookup) return oilLookup;
-    const manual = oilLookup ?? parseManualReference(question);
+    const printedLookup = !memory?.plannerCheckpoint && !telemetrySummary && (!dependencies.retrieve || dependencies.manualEntries)
+      ? printedManualRequest(history, { machineType, brand, model, engineModel, faultCodes }) : undefined;
+    if (printedLookup && 'choices' in printedLookup) return printedLookup;
+    const manual = printedLookup ?? parseManualReference(question);
     if (manual) {
       // Resolve a stable ID in the active snapshot, independently of any
       // edition or model names printed in the directory title.
-      const selection = oilLookup ? { brand: '约翰迪尔', model: '1054' } : { brand, model };
+      const selection = printedLookup ? { brand: '约翰迪尔', model: printedLookup.model } : { brand, model };
       const direct = await dependencies.readManual?.(manual.entryId, signal);
       signal?.throwIfAborted();
       if (direct) return manualReferenceReply(manual, direct, selection);
@@ -476,7 +476,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         /带负荷.{0,6}熄火/.test(currentQuery))) &&
       report.observed.parked !== '已停稳' && !/手册|资料|[A-Za-z0-9]/.test(currentQuery);
     // An unsafe start request calls for a warning even if phrased as a manual lookup.
-    const immediateRisk = report?.family === 'startUnsafe' || report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
+    const immediateRisk = axleLeak(report) || report?.family === 'startUnsafe' || report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
       report?.family === 'heat' && !/查阅|手册|说明书|参数/.test(currentQuery) ||
       report?.family === 'oilLight' && /滴油|油滴|滴着油/.test(currentQuery);
     const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'casualty' || report?.family === 'acid' || brakeEmergency;

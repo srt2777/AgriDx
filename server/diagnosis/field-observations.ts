@@ -48,7 +48,9 @@ const position = ask('where', '按当时看到或听到的，大概在车头、�
   '在车头', '驾驶位置附近', '在车后面', '说不准');
 const seen = (s: FieldReport, key: Slot) => !!s.observed[key] || s.skipped.includes(key);
 const urgent = new Set<Family>(['starterRunOn', 'crushQuestion', 'crush', 'ropeFailure', 'fuseTrip', 'axleIssue', 'stuck', 'rescueQuestion', 'brakeLamp', 'entrapment', 'startUnsafe', 'emission', 'surge', 'redWarning', 'wheelIssue', 'directionChange', 'shift', 'steeringCode', 'fireRisk', 'rotation', 'stall', 'hot', 'temperature', 'pressure', 'brakeNoise', 'brakes', 'drift', 'implementDrift', 'steering', 'spray', 'injury', 'casualty', 'acid', 'heat', 'suspended', 'oilLight', 'steeringUncertain', 'steeringShake']);
-export const fieldDanger = (s?: FieldReport) => !!s && urgent.has(s.family);
+export const axleLeak = (s?: FieldReport) =>
+  s?.family === 'leak' && /^(前桥|后桥|轮毂|桥壳)附近$/.test(s.observed.where ?? '');
+export const fieldDanger = (s?: FieldReport) => !!s && (urgent.has(s.family) || axleLeak(s));
 
 function next(s: FieldReport): Question | undefined {
   if (s.skipped.length >= 2 || s.turns >= 7 || s.purpose === 'summary') return;
@@ -221,6 +223,7 @@ function next(s: FieldReport): Question | undefined {
     case 'noise':
       return pick(position, ask('when', '怪声是车停着时也有，还是一走起来才响？', '停着也响', '走起来才响', '没留意'), warning, change);
     case 'leak':
+      if (axleLeak(s)) return pick(parked, warning);
       return pick(ask('liquid', '凭已经看到的痕迹，更像是油、水一样的液体，还是看不出来？',
         '像油', '像水', '看不出来'), position, warning);
     case 'display':
@@ -526,6 +529,8 @@ function recognize(t: string): Family | undefined {
   if (/(?:车底|底下|下面|前头|后头|地上).{0,10}(?:湿了?一(?:片|大片)|有一(?:大)?滩|一摊[水油]|一滩[水油])/.test(t) &&
       !/下雨|雨水|洗车|没(?:有)?一|不湿/.test(t)) return 'leak';
   if (/敲(?:击|打)?的?声音|有一?点响|响得厉害|哒哒.{0,4}(?:响|声音)|怪声|怪响|异响|响声不对|声音.{0,5}(?:不对|不正常|有问题)|老是?响|咔咔响|哐哐响|嘎吱响|滋滋.{0,2}响|(?:吱吱|咯吱)(?:响|叫|的)/.test(t)) return 'noise';
+  if (/(?:前驱?桥|后桥|轮毂|桥壳)(?:壳体|桥壳|左边|右边|一侧|一边|那里|这边|正在|有点|一直|在){0,4}(?:漏油|渗油|往下滴油)/.test(t) &&
+      !/假设|如果|防止|预防|会不会|是不是|没(?:有)?|不再|并非|不是|不漏|不渗|已经修好/.test(t)) return 'leak';
   if (/(?:小四轮|手扶机|拖拉机|小拖|农用车).{0,5}漏油/.test(t) && !/没(?:有)?漏油|不漏油|不是漏油|防止|预防|不再漏油/.test(t)) return 'leak';
   if (/往下滴|车下有油迹|滴(?:着)?油|漏了?点油|(?:车|地上|底下|下面|后面).{0,9}(?:漏油|漏水|油渍|有一摊)/.test(t)) return 'leak';
   if (/^(?:我|我的|我家|这台|这|那|车|机子|拖拉机|机器|现在|目前|其实|都|完全){0,8}(?:并)?没(?:有)?(?:出|遇到)?(?:什么|啥|任何)?(?:问题|毛病|故障)(?:啊|呀|呢|的|了)?$/.test(t)) return;
@@ -804,9 +809,10 @@ function capture(s: FieldReport, t: string) {
     else if (/停.{0,3}也响|停着就响|停着也有|不动的时候也有|没走就响/.test(t)) o.when = '停车时也响';
   }
   if (s.family === 'leak') {
+    if (/前驱?桥|后桥|轮毂|桥壳/.test(t) && !/不是|并非|没(?:有)?/.test(t)) o.where = /前驱?桥/.test(t) ? '前桥附近' : /后桥/.test(t) ? '后桥附近' : /轮毂/.test(t) ? '轮毂附近' : '桥壳附近';
     if (/湿了?一(?:大)?片/.test(t)) o.symptom = '看到湿痕';
     if (/说不准|不知道|不确定|不清楚/.test(t)) delete o.liquid;
-    else if (/(?:像|是|滴|漏|一滩|一摊).{0,2}油|油渍|油迹/.test(t)) o.liquid = '看着像油';
+    else if (/(?:像|是|滴|漏|渗|一滩|一摊).{0,2}油|油渍|油迹/.test(t)) o.liquid = '看着像油';
     else if (/(?:像|是|滴|漏).{0,2}水/.test(t)) o.liquid = '看着像水';
   }
   if (s.family === 'display' && /通电时|刚通电|开钥匙/.test(t)) o.when = '通电时亮';
@@ -1330,6 +1336,10 @@ const reminders: Record<Family, string> = {
 
 function focusAdvice(s: FieldReport) {
   const o = s.observed;
+  if (axleLeak(s)) {
+    const stop = o.parked === '已停稳' ? '保持停机，不要用手摸、凑近闻或带压找漏点。' : reminders.leak;
+    return o.where + '有泄漏迹象，不要补油后继续开。' + stop + '请合格维修人员到场确认漏点和油量。';
+  }
   if (s.precaution === 'cap') return '现在先别拧盖子。熄火后冷却系统仍可能高温带压，有烫伤风险。不要开盖，远离蒸汽和风扇，按本机规程安全停机，请合格人员处理。';
   if (s.precaution === 'pressure') return '不要自行调压。单凭现象不能认定液压压力过低。按本机规程安全停机，远离悬起的农具和夹挤区，不要松接头、试压或用手找漏点，请合格维修人员核对机型和工况。';
   if (s.family === 'oilLight' && s.lowOilPressure) {

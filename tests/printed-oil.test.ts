@@ -69,9 +69,27 @@ test('从“前桥加几升油”依次问部位和印次。补齐前不取数�
   assert.equal(reads.length, 0);
   const history = [...second.history, assistant(edition), user('OMSJ16422 L4')];
   assert.equal((await ask({ ...second, history })).knowledgeSources[0].entryId, oilComparison.hub);
-  assert.equal(printedOilTurn([...history.slice(0, -1), user('L4')], selected), undefined);
+  const partial = [...history.slice(0, -1), user('L4')];
+  const number = printedOilTurn(partial, selected)?.clarification;
+  assert.ok(number?.includes('手册号'));
+  assert.equal(printedOilTurn([...partial, assistant(number!), user('OMSJ16422')], selected)?.entryId, oilComparison.hub);
+  for (const correction of ['不是 L4，是 L5', 'OMSJ16422 L5', 'OMAL112048 D7']) {
+    const turn = printedOilTurn([...history.slice(0, -1), user(correction)], selected);
+    assert.match(turn?.clarification ?? '', /1054.*印次.*先别加油/);
+    assert.equal(turn?.entryId, undefined);
+  }
   assert.equal(printedOilTurn([...history.slice(0, -1), user('OMSJ16422 L4，还有漏油')], selected), undefined);
   assert.equal(printedOilTurn(history, { ...selected, model: '904' }), undefined);
+});
+
+test('已选 1054 缺少印次时，资料模式保留结构化回答，不引用默认印次', async () => {
+  const reply = await reader([])({ ...selected, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    history: [user('1054 前桥壳体加注量是多少？')] });
+  assert.ok(reply.diagnosticReply);
+  assert.equal(reply.diagnosticReply.understanding, reply.choices[0].message.content);
+  assert.equal(reply.diagnosticReply.supportLevel, 'none');
+  assert.equal(reply.diagnosticReply.sourceNote, '');
+  assert.match(reply.diagnosticReply.understanding, /编号和印次/);
 });
 
 test('未知印次、错机、夹带故障或操作请求继续走正常诊断，不触发原印比对', () => {

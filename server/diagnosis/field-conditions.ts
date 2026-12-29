@@ -127,8 +127,9 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   // A small or invisible wound does not rule out a high pressure injection.
   // Negate contact itself, not separate comments about pain or bleeding.
   const exposure = /(?:手|皮肤|脚|胳膊|伤口|腿).{0,14}(?:打了?个?小?孔|打了?一?个小孔|喷了一下|呲了一下|针眼|刺疼|扎进|扎到|射进|射伤|射入|喷伤|被打穿|破了|小眼)|(?:呲到|喷进|喷到|喷伤|射伤|射进|射入|扎进|打进).{0,6}(?:皮肤|手|脚|胳膊|腿)/;
-  if (likelyExposure && exposure.test(t) &&
-      !/(?:没(?:有)?|未|不)(?:被.{0,3})?(?:呲|喷|射|扎|打进|接触|碰到)|演习|预防|假如|如果/.test(t)) return 'injury';
+  const injection = /(?:高压油|高压液体|液压油|压力油|油管|液压管).{0,9}(?:喷伤|射伤|射进体内|穿透皮肤)/.test(t);
+  if (likelyExposure && (exposure.test(t) || (injection && !/差点|险些/.test(t))) &&
+      !/(?:没(?:有)?|未|不)(?:被.{0,7})?(?:呲|喷|射|扎|打进|接触|碰到)|演习|预防|假如|如果/.test(t)) return 'injury';
   const shaft = rotating.test(t) || last === 'rotation' || /轴.{0,3}(?:缠|卷|绞|裹)/.test(t);
   if (/差点|险些/.test(t) && person.test(t) && caught.test(t) && !/预防|如果|假如/.test(t)) return 'rotation';
   if ((shaft || /机器|拖拉机|打捆机|收割机/.test(t)) && caught.test(t)) {
