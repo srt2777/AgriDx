@@ -47,6 +47,21 @@
 - 在 390 和 1366 像素视口，修复后每轮离开均只剩原有的 1 个键盘监听器，旧展厅节点组为 0。再从同一手机模拟标签页连续四轮切换对话、知识库、图谱、展机和首页，回收后每轮的 DOM 节点计数均为 611。开启减少动效后，比较 390 像素宽的 A2、B1、C2 和 D3 固定视角截图，每个颜色通道的最大偏差为 1（范围 0–255）。渲染器缓存可能留在进程里，不能据此承诺所有设备的内存峰值。
 - 用 [MediaPipe 指向及双指样图](https://github.com/google-ai-edge/mediapipe-samples/tree/7046a547830ca51d9a94cee1cf712e65639737b3/examples/hand_landmarker/ios/HandLandmarker/images) 和 [TensorFlow.js 手部检测用例](https://github.com/tensorflow/tfjs-models/blob/c731b9ebbd6f4c9e8bf99b0df76bbdbf9c25b07f/hand-pose-detection/test_data/hands.jpg) 模拟本地相机帧。1366 和 390 像素视口验证站内识别器能定位、跟随移动、张手放大、丢失与重新识别。390 像素视口阻断识别线程后用合成轮廓验证降级、重新校准及离页停止。检查拒绝权限、延迟授权时先关闭手控和视频轨道释放。未读取用户相机、训练模型或提交样图。
 
+## 整个浏览器的占用与反馈
+
+在 Linux 分别新开一个 Chromium 实例，只保留一个标签页，统计浏览器、渲染器、软件 GPU 和辅助进程的比例集大小（PSS）。不触发垃圾回收。依次访问首页、故障问答、知识库、图谱和展厅，再返回首页，连续四轮后等 20 秒。单位为 MiB。
+
+| 模拟视口宽度 | 空白页 | 首页 | 相对空白页增加 | 全程采样峰值 | 最后一次返回 20 秒后 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1366 | 226 | 337 | 111 | 850 | 470 |
+| 390 | 212 | 317 | 105 | 793 | 428 |
+
+硬件 GPU、驱动和浏览器缓存会影响读数。这里包含浏览器自身开销，不能和只统计渲染进程或 JS 堆的测量相加。反馈回放覆盖有帮助、五种纠错理由、改选、撤回、刷新恢复和清空。核对本地反馈记录未写入对话原文，原答案与引用未变。独立的开发站访问和问题统计请求在测试中已拦截，未发送测试内容。
+
+## 离线证据筛选
+
+检查 978,552 个分册检索视图时，发现 96,926 个条目的登记手册号未进入离线精确索引，101,275 个视图缺少按登记印次筛选的路径。两项有交集。导出器现在核对同一来源的版本和适用约束，并保留登记手册号、印次与前导零。离线读取器遇到来源、检索键、引用和明示条件不一致时拒绝建库。这个改动不增加正式归档数，也不把参考资料提升为可直接用于维修答复的依据。
+
 ## 可重复执行的检查
 
 在已有项目依赖的工作区根目录运行。完整测试会读大库，适合分组执行。
@@ -56,6 +71,8 @@ node --import tsx --test tests/agent-consultation.test.ts tests/diagnosis-field-
 node --import tsx --test tests/observation-windows.test.ts
 node --import tsx --test tests/compiled-retrieval.test.ts tests/chat-answer-display.test.ts tests/chat-thread-tools.test.ts
 node --import tsx --test tests/knowledge-hand-focus.test.ts tests/knowledge-point-cloud-canvas.test.ts tests/knowledge-atlas.test.ts tests/knowledge-point-stream.test.ts
+node --import tsx --test tests/knowledge-handoff.test.ts
+python3 -B tests/handoff_reader.py
 node --import tsx --test tests/hall-assets.test.ts tests/dimension-inquiry.test.ts tests/exhibit-inquiry.test.ts
 node --import tsx --test tests/deere-6e-fault-lookup.test.ts
 npm run verify

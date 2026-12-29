@@ -7,7 +7,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts/knowledge-handoff'))
-from reader import digest, encode, group_plan, make_index, match, sha256, valid_model_locator
+from reader import digest, encode, group_plan, make_index, match, sha256, valid_model_locator, verify_view
 
 
 class PairedLocators(unittest.TestCase):
@@ -27,7 +27,7 @@ def example(key, source, model, lane='evidence'):
     scope = {'entryId': key, 'sourceId': source['source_id'], 'locator': 'PDF 1', 'scopeBoundary': model,
              'models': [model], 'minimumMachineSerial': '080001', 'requiredManualIssue': 'J5'}
     citation = {**scope, 'card': 'a.md', 'originalSha256': None, 'url': source['url'],
-                'sourceSha256': sha256(encode(source)).hexdigest(), 'version': 'J5'}
+                'sourceSha256': sha256(encode(source)).hexdigest(), 'version': source['version']}
     return {'entryId': key, 'title': 'topic-' + key, 'index': {'entry_id': key, 'knowledge_path': 'a.md',
             'source_id': source['source_id']}, 'brand': '测试', 'lineage': {'reviewPaths': []},
             'entryType': '安全操作', 'views': [{
@@ -48,6 +48,7 @@ class HandoffTests(unittest.TestCase):
         root.mkdir()
         self.dbpath = base / 'test.sqlite'
         sources = [{'source_id': k, 'version': 'J5', 'url': 'https://example.org/' + k} for k in 'abcd']
+        sources[1].update(version='MHM2049A 01NOV24', publication_number='MHM2049A', printed_issue='01NOV24')
         items = [example('a', sources[0], 'a30'), example('b', sources[0], 'b30'),
                  example('c', sources[1], 'b30'), example('d', sources[2], 'd30'),
                  example('e', sources[3], 'e30', 'quarantine')]
@@ -55,6 +56,10 @@ class HandoffTests(unittest.TestCase):
         items[0]['views'][0]['scope']['requiredAttachment'] = 'front_pto'
         items[0]['views'][0]['scope']['modelEngines'] = {'a30': ['A3', 'A4'], 'x30': ['X3']}
         items[1]['views'][0]['scope']['engineModel'] = 'B3'
+        installation = items[2]['views'][0]
+        del installation['scope']['requiredManualIssue']
+        installation['citation'].update(publicationNumber='MHM2049A', printedIssue='01NOV24')
+        installation['lookup']['manuals'] = ['MHM2049A']
         items[0]['views'][0]['scope']['locator'] = 'PDF 1；PDF 3'
         items[0]['views'][0]['citation'].update(locator='PDF 1；PDF 3', locatorsByModel={'a30': 'PDF 3'})
         mixed = items[3]['views'][0]
@@ -111,6 +116,32 @@ class HandoffTests(unittest.TestCase):
         for conflict in [dict(model='B-30'), dict(issue='J6'), dict(keyword='制动'), dict(code='ECU 000027.30'),
                          dict(manual='OMAR19499'), dict(lane='quarantine')]:
             self.assertFalse(list(match(self.db, **{**exact, **conflict})))
+
+    def test_printed_issue_follows_the_registered_manual_only(self):
+        selected = dict(manual='mhm2049a', issue='01nov24', model='B30')
+        result = list(match(self.db, **selected))
+        self.assertEqual([row['entryId'] for row in result], ['c'])
+        self.assertNotIn('requiredManualIssue', result[0]['evidence']['scope'])
+        for wrong in [dict(issue='1NOV24'), dict(issue='01NOV25'), dict(model='A30'),
+                      dict(evidence='b@a'), dict(manual='MHM2049')]:
+            self.assertFalse(list(match(self.db, **{**selected, **wrong})))
+
+    def test_registry_must_agree_with_citation_lookup_and_explicit_scope(self):
+        with gzip.open(self.root / 'sources.jsonl.gz') as stream:
+            sources = {row['source']['source_id']: row for row in map(json.loads, stream)}
+        with gzip.open(self.root / 'entries.jsonl.gz') as stream:
+            item = next(row for row in map(json.loads, stream) if row['entryId'] == 'c')
+        view = item['views'][0]
+        verify_view(item, view, sources)
+        for field, patch, error in [
+            ('citation', {'publicationNumber': 'MHM2049'}, '手册编号'),
+            ('lookup', {'manuals': ['OTHER']}, '手册编号'),
+            ('scope', {'requiredManualNumber': 'MHM2049B'}, '手册编号'),
+            ('citation', {'printedIssue': '1NOV24'}, '印次'),
+            ('scope', {'requiredManualIssue': '01NOV25'}, '印次'),
+        ]:
+            with self.subTest(field=field, patch=patch), self.assertRaisesRegex(ValueError, error):
+                verify_view(item, {**view, field: {**view[field], **patch}}, sources)
 
     def test_selection(self):
         self.assertEqual(len(list(match(self.db, model='A-30', keyword='制动器', code='ECU 000027.03',

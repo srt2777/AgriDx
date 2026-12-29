@@ -38,6 +38,7 @@ DB=/data/derived/kb-001.sqlite
 READER=scripts/knowledge-handoff/reader.py
 python3 "$READER" --pin "$PIN" --index "$DB" index /data/snapshots/kb-001
 python3 "$READER" --pin "$PIN" --index "$DB" lookup --model 7M-2204 --code 'ECU 97.03'
+python3 "$READER" --pin "$PIN" --index "$DB" lookup --lane reference --manual AR111357 --issue 07AUG07 --keyword AT140957
 python3 "$READER" --pin "$PIN" --index "$DB" lookup --brand 约翰迪尔 --model 7210R --manual OMRE579770 --issue J5 --serial 080001 --keyword 防冻液 --contains 定期
 python3 "$READER" --pin "$PIN" --index "$DB" lookup --lane reference --model 6120R --manual OMAL219396 --issue L6 --market EU --evidence KB-JD-6R-L6-RIM-P377-073@SRC-JD-OMAL219396-L6-EU
 ~~~
@@ -51,6 +52,8 @@ python3 "$READER" --pin "$PIN" --index "$DB" lookup --lane reference --model 612
 同一行的多个引用沿用一个知识编号。导出后派生对话时保留该行的所有适用条件，按原有用户场景、机型与分册共同隔离。同一条目的不同机型问法不得跨训练集和评测集。轮距表属于参考资料，不能仅凭读数推荐安装、调整或上路。
 
 构建语义检索时先选允许的证据和版本，再分别计算关键词与向量候选。将 `title`、`lookup.keywords`、当前分册的 `text` 和条件一并交给重排。`lookup.allOfAny` 中每条查值规则都要求所有组成立，每组至少命中一个同义项。专用表格仍走应用的原列、行和条件匹配。语义分不能放宽机型、报码、配置与安全约束。按 `entryId` 去重后引用选中的 `view.id`，不能拼接其他版本的数值和页码。
+
+附件手册和物料可能使用相同的字母前缀。登记的手册号随分册写入 `citation.publicationNumber` 和 `lookup.manuals`，印次写入 `citation.printedIssue`。按 `--issue` 精确过滤时优先使用分册的适用条件，没有该条件才检查登记印次。两者冲突会阻止导出。比如 AR111357 是手册号，RE235448 是套件号，AT140957 是件号。清单中的数量只支持该行原文。旧版导出仍可读取，缺少新字段时不从件号猜测手册号。
 
 手册的分写编号如 `OMAR 194992` 可按 `OMAR194992` 查询。连写的 `ACU000177.17` 与 `ACU 000177.17` 都保留控制器、前导零和完整后缀。附件可用 `--attachment front_pto` 等已登记取值精确筛选。选装件用 `--service`，印次用 `--issue`。未传入条件只表示未筛选，不能视为实车满足要求。简体中文出口版仍属 `EXPORT`，不能据语言认定中国市场版本。
 

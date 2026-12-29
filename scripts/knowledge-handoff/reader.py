@@ -86,6 +86,17 @@ def verify_view(entry, view, sources):
             c['locator'] == scope['locator'] and c['locator'] and c['version'] == source['source']['version'] and
             c['card'] == entry['index']['knowledge_path'] and scope['scopeBoundary'].strip() and
             view['textSha256'] == sha256(view['text'].encode()).hexdigest(), '证据断链 ' + key)
+    # Older v1 snapshots may not project either field. New citations must
+    # agree with the exact edition, including the separator and leading zeros.
+    if 'publicationNumber' in c:
+        number = c['publicationNumber']
+        require(number and number == source['source'].get('publication_number') and
+                number in view['lookup']['manuals'] and scope.get('requiredManualNumber', number) == number,
+                '手册编号与来源不符 ' + key)
+    if 'printedIssue' in c:
+        issue = c['printedIssue']
+        require(issue and issue == source['source'].get('printed_issue') and
+                scope.get('requiredManualIssue', issue) == issue, '印次与来源不符 ' + key)
     cleared = review['verification'] == 'verified' and review['sourceCheck'] in ('verified', 'unspecified')
     factual = entry['entryType'] in ('维护/故障知识', '安全操作', '操作/维护知识', '系统安装/调试')
     expected = ('evidence' if factual else 'reference') if cleared else 'quarantine'
@@ -197,7 +208,7 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
         if term is not None:
             checks.append(name + '=?')
             values.append(term)
-    attributes = dict(requiredManualIssue=issue, requiredMarket=market, configuration=configuration,
+    attributes = dict(requiredMarket=market, configuration=configuration,
                       requiredServiceOption=service, requiredAttachment=attachment,
                       emissionStage=emission)
     if serial is not None:
@@ -207,6 +218,10 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
     for key, in db.execute(sql, values):
         entry, view = view_by_id(db, key, lane)
         scope = view['scope']
+        if issue is not None:
+            actual_issue = scope.get('requiredManualIssue') or view['citation'].get('printedIssue')
+            if not actual_issue or folded(actual_issue) != folded(issue):
+                continue
         if any(folded(scope.get(k, '')) != folded(v) for k, v in attributes.items() if v is not None):
             continue
         if engine is not None:

@@ -35,6 +35,26 @@ test('handoff retains separate physical/printed locators, literals, serial, mark
   assert.deepEqual(pageReferences('网页第三节'), []);
 });
 
+test('registered installation manuals use their own number and printed issue, without treating kit codes as manuals', () => {
+  const registered = catalog().get('SRC-Q1')!;
+  const publication = { ...registered.source, publication_number: 'AR111357', printed_issue: '07AUG07',
+    version: 'AR111357 07AUG07 英语版' };
+  const book: Catalog = new Map([['SRC-Q1', { ...registered, source: publication }]]);
+  const kit = { ...view, entryType: '机型资料', version: publication.version, requiredManualIssue: undefined,
+    text: '- 检索对象：RE235448＋AT140957' };
+  const row = projectView(kit, book, true);
+  assert.deepEqual(row.lookup.manuals, ['AR111357']);
+  assert.equal(row.citation.publicationNumber, 'AR111357');
+  assert.equal(row.citation.printedIssue, '07AUG07');
+  assert.equal(row.scope.requiredManualIssue, undefined);
+  assert.equal(row.lane, 'reference');
+  assert.throws(() => projectView({ ...kit, requiredManualNumber: 'RE235448' }, book, true), /编号不符/);
+  assert.throws(() => projectView({ ...kit, requiredManualIssue: '07AUG08' }, book, true), /印次/);
+  const missing: Catalog = new Map([['SRC-Q1', { ...registered, source: { ...registered.source, version: kit.version } }]]);
+  assert.deepEqual(projectView(kit, missing, true).lookup.manuals, []);
+  assert.deepEqual(projectView(view, catalog(), true).lookup.manuals, ['OMRE579770']);
+});
+
 test('handoff retains manual topic alternatives and physical pages across a cross-reference', () => {
   const row = projectView({ ...view,
     text: '- 检索主题：前轮、前桥＋前束、前束值\n- 检索主题：前轮、前桥＋前束、前束值',

@@ -152,6 +152,8 @@ export interface ArchiveSource {
   path: string;
   url: string;
   version: string;
+  publication_number?: string;
+  printed_issue?: string;
   scope_boundary: string;
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
