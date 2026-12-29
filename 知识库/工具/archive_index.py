@@ -82,9 +82,11 @@ def archive_hierarchy_files(index):
     return files
 
 
-def archive_hierarchy(index):
+def archive_hierarchy_sections(index):
+    # Readers interested only in a small subset of links can release each
+    # shard after checking every row. Materialized callers use the same parser.
     first, *parts = archive_hierarchy_files(index)
-    data = json.loads(first.read_text(encoding='utf8'))
+    yield json.loads(first.read_text(encoding='utf8'))
     for file in parts:
         part = json.loads(file.read_text(encoding='utf8'))
         if (not isinstance(part, dict) or set(part) != {'schema_version', 'updated_at', 'entries'}
@@ -96,6 +98,13 @@ def archive_hierarchy(index):
                        or not row['entry_id'] or not isinstance(row.get('components'), list)
                        for row in part['entries'])):
             raise ValueError(f'分层导航分片内容异常 {file.name}')
+        yield part
+
+
+def archive_hierarchy(index):
+    sections = archive_hierarchy_sections(index)
+    data = next(sections)
+    for part in sections:
         data['entries'].extend(part['entries'])
         data['updated_at'] = max(data['updated_at'], part['updated_at'])
     return data

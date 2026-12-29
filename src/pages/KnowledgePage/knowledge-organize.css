@@ -65,6 +65,9 @@
 
 .machine-evidence-tools { scroll-margin-top: 7rem; }
 .machine-evidence-tools .library-search { margin-bottom: .75rem; }
+.machine-evidence-jump { display: flex; align-items: center; gap: .5rem; }
+.machine-evidence-jump input { width: 6em; }
+.machine-evidence-jump input,
 .machine-evidence-tools select {
   min-height: 38px;
   padding: .4rem .75rem;

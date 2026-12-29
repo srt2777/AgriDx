@@ -18,15 +18,16 @@ import os
 from pathlib import Path
 import re
 import shlex
+import shutil
+import struct
 import subprocess
 import sys
-import unicodedata
 
 sys.dont_write_bytecode = True
 from archive_index import archive_entry_rows
 from knowledge_quality import atomic_write, safe_output
 import knowledge_semantic as semantic
-from semantic_relations import protection_reasons, section_protections
+from semantic_relations import normalized_card_line, protection_reasons, section_protections
 from knowledge_semantic import scan, validator
 
 KB_ROOT = Path('知识库/整理后的知识库/农用拖拉机知识库')
@@ -47,7 +48,7 @@ def norm(text):
 
 @functools.lru_cache(maxsize=8192)
 def _norm_line(text):
-    text = unicodedata.normalize('NFKC', text).lower()
+    text = normalized_card_line(text)
     text = re.sub(r'(src|kb)[-\w]+', '', text)
     return re.sub(r'[\W_]+', '', text)
 
@@ -63,7 +64,7 @@ def jaccard(a, b):
     return shared / (len(a) + len(b) - shared)
 
 
-def load_entries(repo, *, indexed=None):
+def load_entries(repo, *, indexed=None, audit=None):
     # In check mode the audit has already loaded these exact JSONL rows.
     # Preserve this reader's own section boundaries, including ### headers.
     entries = indexed if indexed is not None else {
@@ -77,6 +78,18 @@ def load_entries(repo, *, indexed=None):
     bodies = {}
     for path, ids in ids_by_path.items():
         lengths = {len(eid) for eid in ids}
+        if audit is not None:
+            resolved = audit.input_paths.get((path, '知识库/整理后的知识库'))
+            if resolved in audit.canonical_cards:
+                # This reader matches the first prefix (so KB-A can
+                # legitimately select KB-AB). Preserve that order for
+                # every distinct length, including non-indexed headers.
+                for section in audit.documents[resolved].values():
+                    for length in lengths:
+                        eid = section['heading'][:length]
+                        if len(eid) == length and eid in ids:
+                            bodies.setdefault(eid, section['body'])
+                continue
         text = (repo / path).read_text(encoding='utf8')
         # Search for headings once. A final unterminated header still
         # ends the preceding body, but has no body of its own.
@@ -125,7 +138,7 @@ def fold_templates(entries):
     return clusters, member_of
 
 
-def classify(relations, entries, member_of, threshold, *, reasons_for=None):
+def classify(relations, entries, member_of, threshold, *, reasons_for=None, batch_scores=None):
     normalized = {}
 
     # Same-source comparisons dominate for long tables. Each source gets
@@ -164,37 +177,55 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
     def sh(eid):
         return set(encoded[eid])
 
-    pairs = {}
-    if reasons_for is None:
-        candidates = ((r['left_entry_id'], r['right_entry_id'], r.get('reasons', []), r.get('semantic_similarity'))
-                      for r in relations)
-    else:
-        candidates = ((a, b, None, None) for a, b in relations)
+    # Each distinct shingle toggles one bit. Applying XOR to two
+    # signatures cancels shared shingles. Collisions only reduce the
+    # count, so the exact intersection can never exceed this upper bound.
+    @functools.lru_cache(maxsize=65536)
+    def signature(eid):
+        flags = bytearray(256)
+        for slot in encoded[eid]:
+            flags[(slot >> 3) & 255] ^= 1 << (slot & 7)
+        return int.from_bytes(flags, 'little')
+
     exact = collections.defaultdict(list)
     for eid, e in entries.items():
         if e['body']:
             normalized[eid] = norm(e['body'])
             exact[normalized[eid]].append(eid)
-    exact_pairs = ((a, b, [], None) for ids in exact.values() for a, b in itertools.combinations(ids, 2))
-    for a, b, reasons, cosine in itertools.chain(candidates, exact_pairs):
+    pairs = {}
+    if batch_scores:
+        candidates = ((a, b, None, None, score) for a, b, score in batch_scores(normalized))
+    elif reasons_for is None:
+        candidates = ((r['left_entry_id'], r['right_entry_id'], r.get('reasons', []),
+                       r.get('semantic_similarity'), None) for r in relations)
+    else:
+        candidates = ((a, b, None, None, None) for a, b in relations)
+    # The original shingles() returns one item even for a short string.
+    # Matching nonempty bodies with identical normalized text score one.
+    exact_pairs = ((a, b, [], None, 1.0) for ids in exact.values() for a, b in itertools.combinations(ids, 2))
+    for a, b, reasons, cosine, score in itertools.chain(candidates, exact_pairs):
         if a > b:
             a, b = b, a
         if (a, b) in pairs or a not in entries or b not in entries:
             continue
         if member_of.get(a) and member_of.get(a) == member_of.get(b):
             continue  # 同模板簇：范围变体，整簇只审一次
-        left, right = encode(a), encode(b)
-        # Intersection cannot exceed the smaller set and union cannot
-        # be smaller than the larger one. Equality must still be checked.
-        n, m = len(left), len(right)
-        if max(n, m) and min(n, m) / max(n, m) < threshold:
-            continue
-        source = entries[a]['source_id']
-        if source == entries[b]['source_id'] and (ma := mask(a, source)) is not None and (mb := mask(b, source)) is not None:
-            shared = (ma & mb).bit_count()
-            score = shared / (n + m - shared) if shared else 0.0
-        else:
-            score = jaccard(sh(a), sh(b))
+        if score is None:
+            left, right = encode(a), encode(b)
+            # Intersection cannot exceed the smaller set and union cannot
+            # be smaller than the larger one. Equality must still be checked.
+            n, m = len(left), len(right)
+            if max(n, m) and min(n, m) / max(n, m) < threshold:
+                continue
+            source = entries[a]['source_id']
+            if source == entries[b]['source_id'] and (ma := mask(a, source)) is not None and (mb := mask(b, source)) is not None:
+                shared = (ma & mb).bit_count()
+                score = shared / (n + m - shared) if shared else 0.0
+            else:
+                delta = (signature(a) ^ signature(b)).bit_count()
+                if n + m and (n + m - delta) / (n + m + delta) < threshold:
+                    continue
+                score = jaccard(sh(a), sh(b))
         if score < threshold:
             continue
         # Exact-only pairs never had relation reasons. Defer only the lexical
@@ -211,6 +242,7 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
             'pair_id': 'DP-' + hashlib.sha256(f'{a}\n{b}'.encode()).hexdigest()[:16], 'a': a, 'b': b,
             'jaccard': round(score, 4), 'cosine': cosine,
             'cross_source': cross, 'tier': tier}
+    signature.cache_clear()
     sh.cache_clear()
     return sorted(pairs.values(), key=lambda p: p['pair_id'])
 
@@ -293,6 +325,94 @@ def ensure_valid(quality):
         raise RuntimeError(f'质量检查存在错误，预审中止：{json.dumps(errors, ensure_ascii=False)[:600]}')
 
 
+def _can_overlap(count):
+    # A fork shares the checked archive but scoring dirties many pages.
+    # Reserve a separate budget for that copy and for the product arrays.
+    # Never fork threaded, non-Linux or memory-constrained applications.
+    if sys.platform != 'linux' or count < 200000:
+        return False
+    try:
+        if len(os.listdir('/proc/self/task')) != 1 or len(os.sched_getaffinity(0)) < 2:
+            return False
+        available = next(int(s.split()[1]) for s in Path('/proc/meminfo').read_text().splitlines()
+                         if s.startswith('MemAvailable:')) * 1024
+        group = Path('/sys/fs/cgroup')
+        if (group / 'memory.max').is_file():
+            limit = (group / 'memory.max').read_text().strip()
+            if limit != 'max':
+                used = dict(line.split() for line in (group / 'memory.stat').read_text().splitlines())
+                available = min(available, int(limit) - sum(int(used[k]) for k in ('anon', 'shmem', 'kernel')))
+        return available >= max(4 * 1024 ** 3, count * 14500)
+    except (AttributeError, KeyError, OSError, ValueError, StopIteration):
+        return False
+
+
+def _candidate_blocks(keys, blocks):
+    for first, data in zip(range(0, len(keys), 1024), blocks, strict=True):
+        offsets = memoryview(data).cast('I')
+        end = min(first + 1024, len(keys))
+        slot = 0
+        rows = []
+        for _ in range(first, end):
+            if slot >= len(offsets) or slot + offsets[slot] >= len(offsets):
+                raise RuntimeError('Incomplete candidate block')
+            size = offsets[slot]
+            rows.append(offsets[slot + 1:slot + 1 + size])
+            slot += 1 + size
+        if slot != len(offsets):
+            raise RuntimeError('Unexpected candidate offsets')
+        pairs = array.array('I')
+        for index, neighbours in enumerate(rows, first):
+            if neighbours:
+                for other in sorted(set(neighbours)):
+                    if not index < other < len(keys):
+                        raise RuntimeError('Invalid candidate position')
+                    pairs.append(index)
+                    pairs.append(other)
+        yield pairs
+
+
+def _unpack_candidates(keys, blocks):
+    for pairs in _candidate_blocks(keys, blocks):
+        for a, b in struct.iter_unpack('=II', pairs):
+            yield keys[a], keys[b]
+
+
+def _batch_scores(node, normalized, keys, blocks):
+    # Only transmit normalized text and dense row positions, in the same
+    # order used by the Python reader. Keep raw evidence, risk checks,
+    # exact matches, thresholds, scores and review decisions in Python.
+    tool = Path(__file__).with_name('semantic-intersections.mjs')
+    with subprocess.Popen([node, str(tool)], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as process:
+        def write(data):
+            process.stdin.write(struct.pack('<I', len(data)))
+            process.stdin.write(data)
+
+        try:
+            process.stdin.write(struct.pack('<I', len(keys)))
+            for first in range(0, len(keys), 1024):
+                rows = [normalized.get(key, '') for key in keys[first:first + 1024]]
+                write(json.dumps(rows, ensure_ascii=False).encode('utf8'))
+            for pairs in _candidate_blocks(keys, blocks):
+                write(memoryview(pairs).cast('B'))
+                process.stdin.flush()
+                size = len(pairs) * 8
+                result = process.stdout.read(size)
+                if len(result) != size:
+                    raise RuntimeError('Incomplete intersection block')
+                for i, (a, b, common, total) in enumerate(struct.iter_unpack('<IIII', result)):
+                    if pairs[2*i] != a or pairs[2*i+1] != b or not total or common > total:
+                        raise RuntimeError('Invalid intersection record')
+                    yield keys[a], keys[b], common / total
+            process.stdin.close()
+            if process.stdout.read(1) or process.wait():
+                raise RuntimeError('Unfinished intersection stream')
+        finally:
+            if process.poll() is None:
+                process.terminate()
+                process.wait()
+
+
 def screen(repo, threshold):
     """Same rules and candidates as scan() without materializing a second report.
 
@@ -302,20 +422,50 @@ def screen(repo, threshold):
     template and Jaccard filters. Same-source pairs keep their own tier.
     """
     audit = validator.ArchiveAudit(repo, {}, None, False)
-    report, sources, records = audit.run_with_records()
-    ensure_valid(report)
-    del report
-    by_source = {row['source_id']: row for row in sources}
-    by_id = {row['entry_id']: row for _, row in records}
-    del records
+    worker = reader = None
+    keys = []
+    by_source = {}
+    by_id = {}
 
     def feature(identity):
         row = by_id[identity]
-        section = audit.document(row['knowledge_path'])[identity]
+        section = documents[row['knowledge_path']][identity]
         return semantic.extract_features(row, by_source[row['source_id']], section, recall_only=True)
 
-    candidates = semantic.lexical_candidates(by_id, semantic.DEFAULT_TOP_K, pairs_only=True,
-                                             ordered=True, feature_for=feature)
+    documents = {}
+
+    def index(sources, records):
+        nonlocal worker, reader, keys, by_id, by_source
+        if not _can_overlap(len(records)):
+            return
+        # Validate paths in the parent. A child receives only the same
+        # parsed objects by copy-on-write, and never reopens source files.
+        # Leave incomplete rows, duplicate IDs and malformed inputs to
+        # the validator. No pair can be published before ensure_valid().
+        try:
+            by_source = {row['source_id']: row for row in sources}
+            by_id = {row['entry_id']: row for _, row in records}
+            if len(by_id) != len(records) or len(by_source) != len(sources):
+                return
+            for key, row in by_id.items():
+                file = row['knowledge_path']
+                if file not in documents:
+                    audit.dependency(file, '知识库/整理后的知识库')
+                    documents[file] = audit.document(file)
+                if key not in documents[file] or row['source_id'] not in by_source:
+                    return
+            keys = sorted(by_id)
+        except (TypeError, KeyError, ValueError, OSError):
+            return
+        import multiprocessing
+        ctx = multiprocessing.get_context('fork')
+        reader, writer = ctx.Pipe(duplex=False)
+        try:
+            process = ctx.Process(target=compute, args=(writer,))
+            process.start()
+            worker = process
+        finally:
+            writer.close()
 
     @functools.lru_cache(maxsize=16384)
     def protections(identity):
@@ -327,16 +477,55 @@ def screen(repo, threshold):
         # negations and safety constraints can yield a conflict candidate.
         return protection_reasons(protections(a), protections(b))
 
-    entries = load_entries(repo, indexed=by_id)
-    del by_id
-    # The audit also retains card bodies for the safety check. Share equal
-    # immutable strings only after both readers chose their own boundaries.
-    for key, row in entries.items():
-        checked = audit.document(row['knowledge_path'])[key]['body']
-        if checked == row['body']:
-            row['body'] = checked
-    clusters, member_of = fold_templates(entries)
-    pairs = classify(candidates, entries, member_of, threshold, reasons_for=reasons_for)
+    def compute(sink=None):
+        return semantic.lexical_candidates(by_id, semantic.DEFAULT_TOP_K, pairs_only=True,
+                                           ordered=True, feature_for=feature, ordered_sink=sink)
+
+    def receive():
+        # Never read a partial list as an empty result.
+        try:
+            blocks = [reader.recv_bytes() for _ in range(0, len(keys), 1024)]
+        except EOFError as error:
+            raise RuntimeError('Incomplete candidate stream') from error
+        worker.join()
+        if worker.exitcode != 0:
+            raise RuntimeError('Candidate scoring process failed')
+        return blocks
+
+    try:
+        report, sources, records = audit.run_with_records(on_index=index)
+        ensure_valid(report)
+        del report
+        if worker is None:
+            by_source = {row['source_id']: row for row in sources}
+            by_id = {row['entry_id']: row for _, row in records}
+            for row in by_id.values():
+                file = row['knowledge_path']
+                if file not in documents:
+                    documents[file] = audit.document(file)
+        del records
+        candidates = compute() if worker is None else None
+        entries = load_entries(repo, indexed=by_id, audit=audit)
+        del by_id
+        clusters, member_of = fold_templates(entries)
+        # Node is already used by the application. Keep the standalone
+        # Python path available without it, including for small archives.
+        node = shutil.which('node') if worker and sys.byteorder == 'little' and array.array('I').itemsize == 4 else None
+        if node and Path(__file__).with_name('semantic-intersections.mjs').is_file():
+            pairs = classify(None, entries, member_of, threshold, reasons_for=reasons_for,
+                             batch_scores=lambda normalized: _batch_scores(node, normalized, keys, receive()))
+        else:
+            if worker is not None:
+                candidates = _unpack_candidates(keys, receive())
+            pairs = classify(candidates, entries, member_of, threshold, reasons_for=reasons_for)
+    finally:
+        if reader is not None:
+            reader.close()
+        if worker is not None:
+            if worker.is_alive():
+                worker.terminate()
+            worker.join()
+            worker.close()
     semantic.assert_stable(audit, hash_content=True)
     return entries, clusters, pairs
 

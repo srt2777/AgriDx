@@ -1,4 +1,5 @@
 """Offline review candidates, reusing the 3.4.9 validator and verified cache primitives."""
+import array
 import collections
 import datetime
 import hashlib
@@ -65,10 +66,12 @@ def _ordered_pairs(identities, following):
                 yield identities[slot], identities[other]
 
 
-def lexical_candidates(features, top_k, *, pairs_only=False, ordered=False, feature_for=None):
+def lexical_candidates(features, top_k, *, pairs_only=False, ordered=False, feature_for=None, ordered_sink=None):
     """Stream candidate scores for each record without storing a second pair matrix."""
     if ordered and not pairs_only:
         raise ValueError('ordered mode returns only pairs, not relation labels')
+    if ordered_sink is not None and not ordered:
+        raise ValueError('an ordered sink requires ordered candidate pairs')
     identities = sorted(features)
     rank = {identity: index for index, identity in enumerate(identities)}
     following = [[] for _ in identities] if ordered else None
@@ -142,6 +145,17 @@ def lexical_candidates(features, top_k, *, pairs_only=False, ordered=False, feat
         scores[index] = 0.0
         for other in touched:
             scores[other] = 0.0
+    if ordered_sink is not None:
+        # Pack only integer offsets on the private, one-way pipe. A row
+        # includes both posting directions and all exact matches. Leave
+        # ordering and de-duplication to the same iterator as serial mode.
+        for first in range(0, len(following), 1024):
+            block = array.array('I')
+            for neighbours in following[first:first + 1024]:
+                block.append(len(neighbours))
+                block.extend(neighbours)
+            ordered_sink.send_bytes(block)
+        return
     return _ordered_pairs(identities, following) if ordered else pairs
 
 

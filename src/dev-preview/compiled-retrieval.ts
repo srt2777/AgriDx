@@ -1,4 +1,5 @@
 import { selectionBand, cellRequest } from '../../server/knowledge/table-selection';
+import { publicationPositions, publicationRequest } from '../../server/knowledge/publication-lookup';
 import { standaloneTyreField } from '../../server/knowledge/tyre-lookup';
 import { engineRequest } from '../../server/knowledge/engine-trouble';
 import { wheelTableSubjects } from '../../server/knowledge/wheel-table';
@@ -92,6 +93,11 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
           /\d[.．]\d/.test(query) && !asksForPrintedFaultCodeComparison(query)) {
         exact = controllerParts(data, scope, requestedFaultCodes(query, []));
       }
+    }
+    const publication = publicationRequest(query, context);
+    if (!exact && publication?.keys.length && data.tableRows) {
+      const filtered = publicationPositions(publication, key => data.tableRows![key] ?? []);
+      if (filtered.length || publication.kind === 'kit') exact = filtered;
     }
     const selection = exact ?? relevantParts(data, scope, requested,
       scope.trial ? undefined : profile => !!archiveApplicability(profile, scope));

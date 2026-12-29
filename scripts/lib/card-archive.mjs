@@ -1,14 +1,18 @@
 // The legacy set and each dated supplement share one index. A staged card can never displace a formal ID.
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { createHash } from 'node:crypto';
+import { hash } from 'node:crypto';
+import { isUtf8 } from 'node:buffer';
 import { gzipSync } from 'node:zlib';
 import release from '../../shared/card-archive-release.json' with { type: 'json' };
 
 export const cardDirectory = release.legacy;
 export const supplementDirectory = release.addition;
 export const cardAssetDir = release.assets;
-const digest = text => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
+// Compare the exact UTF-8 representation on a canonical checkout. Keep
+// the historical replacement-character and CRLF semantics for other inputs.
+const digest = (bytes, text) => hash('sha256', !bytes.includes(13) && isUtf8(bytes)
+  ? bytes : text.replace(/\r\n/g, '\n'));
 const slug = /^[a-z0-9-]+\.md$/;
 async function readJson(root, metadataRoot, name) {
   return JSON.parse(await readFile(path.join(root, metadataRoot, name), 'utf8'));
@@ -16,8 +20,9 @@ async function readJson(root, metadataRoot, name) {
 async function metadata(root, metadataRoot, filename, info) {
   if (!info) throw Error('Missing card manifest: ' + filename);
   const file = path.join(root, metadataRoot, '附件元数据', filename.slice(0,-3) + '.jsonl');
-  const content = await readFile(file, 'utf8');
-  if (info.metadataSha256 && digest(content) !== info.metadataSha256) throw Error('Changed card metadata: ' + filename);
+  const bytes = await readFile(file);
+  const content = bytes.toString('utf8');
+  if (info.metadataSha256 && digest(bytes, content) !== info.metadataSha256) throw Error('Changed card metadata: ' + filename);
   const rows = content.trim().split(/\r?\n/).map(line => JSON.parse(line));
   const byId = new Map(rows.map(row => [row.entry_id, row]));
   if (rows.length !== info.count || byId.size !== rows.length) throw Error('Card manifest count mismatch: ' + filename);
@@ -37,6 +42,33 @@ async function readSupplement(root, directory) {
   }
   const excluded = new Set(shadow);
   return { manifest, rules, excluded, groups, metadataRoot };
+}
+
+// Captures from a large Markdown string can retain every source page for
+// the lifetime of the catalog. Keep only the small, independently owned
+// headings. The unchanged file is still read again for actual citations.
+const ownText = text => Buffer.from(text).toString('utf8');
+
+async function* cardDocuments(root, directory, files, names, metadataRoot, manifest) {
+  // Overlap disk reads in a bounded window. Validation and emission still
+  // consume files in sorted order. Never accept a path from a manifest.
+  const window = 4;
+  for (let i = 0; i < files.length; i += window) {
+    const group = files.slice(i, i + window);
+    for (const filename of group) {
+      if (!slug.test(filename) || names.has(filename)) throw Error('Unexpected card document: ' + filename);
+      names.add(filename);
+    }
+    const documents = await Promise.all(group.map(async filename => {
+      const info = manifest?.documents[filename];
+      const [byId, bytes] = await Promise.all([
+        manifest && metadata(root, metadataRoot, filename, info),
+        readFile(path.join(directory, filename)),
+      ]);
+      return { filename, info, byId, bytes };
+    }));
+    yield* documents;
+  }
 }
 
 export async function buildCardCatalog(root, emitDocument) {
@@ -60,27 +92,29 @@ export async function buildCardCatalog(root, emitDocument) {
     const directory = path.join(root, base);
     const files = (await readdir(directory)).sort();
     if (supplement && files.length !== Object.keys(manifest.documents).length) throw Error('Missing card documents');
-    for (const filename of files) {
-      if (!slug.test(filename) || names.has(filename)) throw Error('Unexpected card document: ' + filename);
-      names.add(filename);
-      const info = supplement ? manifest.documents[filename] : undefined;
-      const byId = supplement ? await metadata(root, metadataRoot, filename, info) : undefined;
-      const markdown = await readFile(path.join(directory, filename), 'utf8');
-      if (batch && (!info.cardFileSha256 || !info.metadataSha256 || digest(markdown) !== info.cardFileSha256)) {
+    for await (const { filename, info, byId, bytes } of cardDocuments(root, directory, files, names, metadataRoot, supplement ? manifest : undefined)) {
+      const markdown = bytes.toString('utf8');
+      if (batch && (!info.cardFileSha256 || !info.metadataSha256 || digest(bytes, markdown) !== info.cardFileSha256)) {
         throw Error('Changed source document: ' + filename);
       }
       const cards = [];
       const modelSets = [];
-      const lines = markdown.split(/\r?\n/);
       const header = [];
       let count = 0;
-      for (let i = 0; i < lines.length; i++) {
-        const match = /^## (KB-[A-Z0-9_.-]+)[｜|](.+)$/i.exec(lines[i]);
+      let start = 0;
+      for (let i = 0; start < markdown.length; i++) {
+        const from = start;
+        const end = markdown.indexOf('\n', from);
+        start = end < 0 ? markdown.length : end + 1;
+        if (count && !markdown.startsWith('## ', from)) continue;
+        const line = markdown.slice(from, end < 0 ? markdown.length : end - Number(markdown[end - 1] === '\r'));
+        const match = /^## (KB-[A-Z0-9_.-]+)[｜|](.+)$/i.exec(line);
         if (!match) {
-          if (!count) header.push(lines[i]);
+          if (!count) header.push(line);
           continue;
         }
-        const [, id, title] = match;
+        const id = ownText(match[1]);
+        const title = ownText(match[2]);
         const key = id.toUpperCase();
         if (ids.has(key)) throw Error('Duplicate candidate ID: ' + id);
         ids.add(key);
@@ -114,7 +148,7 @@ export async function buildCardCatalog(root, emitDocument) {
       const title = header.find(line => line.startsWith('# '))?.slice(2) || filename.slice(0, -3);
       const source = header.find(line => /^来源编号[：:]/.test(line))?.match(/SRC-[A-Z\d_.-]+/i)?.[0];
       if (info && source !== info.sourceId) throw Error('Card document source mismatch: ' + filename);
-      const doc = { filename, title, source, cards };
+      const doc = { filename, title: ownText(title), source: source && ownText(source), cards };
       if (info) {
         doc.supplement = true;
         if (batch) doc.batch = batch;

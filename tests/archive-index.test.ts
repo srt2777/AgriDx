@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import { rawArchiveRows } from './helpers/raw-archive-rows';
+import { isPublicationEntry } from '../shared/manual-reference';
 import { referenceVerification } from '../server/knowledge/evidence';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { archiveApplicability, resolveScope } from '../server/knowledge/scope';
@@ -72,6 +73,22 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
       // the public retriever, even if the caller names its ID and title.
       assert.deepEqual(retrieve(question, 3, context), [], entry_id);
       assert.deepEqual(retrieve(question + '，' + title, 3, context), [], entry_id);
+      continue;
+    }
+    if (isPublicationEntry(entry_id) && !record.models?.length) {
+      // A cover description (e.g. a range with options) is not an
+      // individual machine. The ID must open the source, never establish
+      // fit for a machine inferred from the cover.
+      const key = JSON.stringify([source_id, entry_type, exactModel]);
+      if (!checkedLookups.has(key)) {
+        const standalone = '查阅 ' + entry_id;
+        const [found] = retrieve(standalone, 1, { machineType: '拖拉机', brand });
+        assert.equal(found?.entryId, entry_id, entry_id);
+        assert.equal(found.retrieval?.referenceOnly, true, entry_id);
+        assert.equal(found.diagnosticEvidence, false, entry_id);
+        assert.deepEqual(retrieve(standalone, 1, context), [], entry_id);
+        checkedLookups.add(key);
+      }
       continue;
     }
     const scopeKey = JSON.stringify([brand, exactModel, market, equipment]);

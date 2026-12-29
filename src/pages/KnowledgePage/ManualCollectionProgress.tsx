@@ -16,9 +16,10 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
     operator: t('整机使用说明书', 'Operator manuals'),
     repair: t('整机维修手册', 'Workshop manuals'),
     operatorMaintenance: t('整机维保操作手册', 'Operator and maintenance manuals'),
+    installation: t('附件安装与产品改进说明', 'Attachment and product improvement instructions'),
   };
   const unitLabel = unit === 'manuals' ? t('册', 'manuals') : t('页', 'pages');
-  const largest = byType ? Math.max(1, ...MANUAL_COLLECTION_TYPES.map(type => byType[type][unit])) : 1;
+  const largest = byType ? Math.max(1, ...MANUAL_COLLECTION_TYPES.map(type => byType[type]?.[unit] ?? 0)) : 1;
   const ledger = processing?.pageLedger;
   const pages = (count: number) => `${formatCount(count)} ${t('页', 'pages')}`;
   const blankPages = live?.confirmedBlankPages ?? 0;
@@ -68,7 +69,8 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
       </div>
       <ul className="manual-type-bars" aria-live="polite">
         {MANUAL_COLLECTION_TYPES.map(type => {
-          const value = byType[type][unit];
+          const value = byType[type]?.[unit];
+          if (value === undefined) return null;
           return <li key={type}>
             <div><span>{labels[type]}</span><strong>{formatCount(value)} {unitLabel}</strong></div>
             <div className="manual-type-track" aria-hidden="true"><span style={{ width: `${value / largest * 100}%` }} /></div>

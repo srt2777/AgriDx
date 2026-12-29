@@ -213,6 +213,38 @@ test('紧凑筛选按分册选择型号和出处，搜索正文仍按编号去�
     published, ['A', 'C', 'B'], conditions, key => { queries.push(key); return read(key); }, new AbortController().signal));
   const selected = await lookup({ brand: '测试', model: 'X', component: 'front', configuration: 'CAB' });
   assert.deepEqual(selected.selected?.entries.map(x => [x.entryId, x.sourceId, x.locator]), [['A', 'second', '第 71 页']]);
+  const edition = await lookup({ brand: '测试', model: 'X', evidencePage: '2', evidenceQuery: 'second 71' });
+  assert.deepEqual(edition.selected?.evidence, { page: 1, pageSize: 20, query: 'second 71', total: 1 });
+  assert.deepEqual(edition.selected?.entries, selected.selected?.entries);
+  assert.equal((await lookup({ brand: '测试', model: 'M', evidencePage: '1', evidenceQuery: 'second 71' })).selected!.entries.length, 0);
+  assert.equal((await lookup({ brand: '测试', model: 'X', evidencePage: '1', evidenceQuery: 'second 71', configuration: 'ROPS' })).selected!.evidence?.total, 0);
+  const malformed = structuredClone(edition);
+  malformed.selected!.evidence!.total = 9;
+  assert.throws(() => parseKnowledgeCatalog(malformed));
+
+  // A model selection fetches only the shards containing the displayed rows.
+  // Search matches beyond page one and can paginate without scanning again.
+  const records = Array.from({ length: 105 }, (_, i) => ({
+    ...primary, entryId: 'row-' + i, title: i % 2 ? '资料' : '轮距', version: 'REV ' + i,
+  }));
+  const big = { ...published, rowsPerShard: 15, catalog: { ...published.catalog,
+    totals: { ...published.catalog.totals, entries: records.length } },
+    filters: save({ primary: records.map(() => 0), alternatives: {}, mentions: [], common, profiles: [archive] }),
+    shards: Array.from({ length: 7 }, (_, i) => save(records.slice(i * 15, (i + 1) * 15))) };
+  const requested: string[] = [];
+  const scroll = async (page: string, query?: string, signal = new AbortController().signal) =>
+    (await filteredCatalog(big, records.map(row => row.entryId), {
+      brand: '测试', model: 'M', evidencePage: page, evidenceQuery: query,
+    }, key => { requested.push(key); return read(key); }, signal)).selected!;
+  assert.equal((await scroll('2')).entries[0].entryId, 'row-20');
+  assert.deepEqual(requested, [big.filters, big.shards[1], big.shards[2]]);
+  assert.deepEqual((await scroll('7')).entries.map(e => e.entryId), records.slice(100).map(e => e.entryId));
+  assert.equal((await scroll('1', '轮距')).evidence?.total, 53);
+  requested.length = 0;
+  assert.equal((await scroll('3', '轮距')).entries.at(-1)?.entryId, 'row-104');
+  assert.deepEqual(requested, [big.shards[5], big.shards[6]]);
+  assert.equal((await scroll('1', 'rev 104')).entries[0].entryId, 'row-104');
+  await assert.rejects(scroll('2', '待核', AbortSignal.abort()), { name: 'AbortError' });
   assert.equal((await lookup({ q: 'KB-TEST-00' })).library?.entries[0].content, second.content);
   assert.equal((await lookup({ q: 'KB-TEST-001', model: 'M', brand: '测试' })).library?.total, 0);
   assert.ok(!queries.includes(published.search[0]));

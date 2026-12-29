@@ -1,0 +1,20 @@
+{
+  "base": "4b1320b1a2ea72ad713bc94d4ffce74438e69bce",
+  "before": 478615,
+  "submitted": 200000,
+  "net": 200000,
+  "expected": 678615,
+  "learning": 7019,
+  "sourceFiles": 3324,
+  "registeredSources": 722,
+  "newSources": 2997,
+  "totalSources": 3719,
+  "touchedSources": 3325,
+  "pageCountBefore": 667543,
+  "newManuals": 2044,
+  "newPages": 145075,
+  "indexedPhysicalPages": 47635,
+  "previouslyCited": 6,
+  "newlyCited": 47629,
+  "withCitations": 94429
+}

@@ -4,22 +4,15 @@ import json
 from pathlib import Path
 import re
 
-from archive_index import archive_entry_rows, archive_hierarchy
+from archive_index import archive_entry_rows, archive_hierarchy_sections
 
 STAGES = {'normal', 'symptom', 'cause', 'check', 'action', 'retest'}
 INFORMATION_TYPES = {'资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界'}
 
 
-def validate_common_framework(repo):
+def validate_common_framework(repo, *, indexed=None):
     index = repo / '知识库/整理后的知识库/农用拖拉机知识库'
     data = json.loads((index / '通用框架.json').read_text('utf8'))
-    hierarchy = archive_hierarchy(index)
-    entries = {e['entry_id']: e for e in archive_entry_rows(index)}
-    associations = {e['entry_id']: {c['component_id'] for c in e['components']} for e in hierarchy['entries']}
-    if len(associations) != len(hierarchy['entries']) or associations.keys() != entries.keys():
-        raise ValueError('分层导航有重复编号或未与正式索引一一对应')
-    components = {c['id'] for c in hierarchy['components']}
-
     def require(condition, message):
         if not condition:
             raise ValueError(message)
@@ -37,6 +30,30 @@ def validate_common_framework(repo):
 
     require(isinstance(data, dict) and data.get('schemaVersion') == 1, '通用框架版次无效')
     require(isinstance(data.get('purpose'), str) and data['purpose'].strip(), '通用框架缺少用途')
+    require(isinstance(data.get('links'), list), '条目关联须为列表')
+    linked = {link['entryId'] for link in data['links']}
+    # The archive audit already parsed every shard. Role overlays cannot
+    # change entry_id, entry_type or knowledge_path. Standalone checks still
+    # read the index. Keep full records only for linked evidence.
+    remaining, entries, associations = set(), {}, {}
+    for row in archive_entry_rows(index) if indexed is None else indexed:
+        key = row['entry_id']
+        require(key not in remaining, '正式索引有重复编号')
+        remaining.add(key)
+        if key in linked:
+            entries[key] = row
+    for number, section in enumerate(archive_hierarchy_sections(index)):
+        if not number:
+            components = {c['id'] for c in section['components']}
+        for row in section['entries']:
+            key = row['entry_id']
+            require(key in remaining, '分层导航有重复编号或未与正式索引一一对应')
+            remaining.remove(key)
+            ids = {c['component_id'] for c in row['components']}
+            if key in linked:
+                associations[key] = ids
+        del section
+    require(not remaining, '分层导航有重复编号或未与正式索引一一对应')
     strings(data.get('questions'), '共同问诊问题')
     identities(data.get('stages'), '阶段')
     require({s['id'] for s in data['stages']} == STAGES, '诊断阶段缺失或未知')
@@ -60,7 +77,6 @@ def validate_common_framework(repo):
         strings(symptom.get('performanceIds'), '表现性能')
         require(set(symptom['systemIds']) <= systems, f"表现系统不存在：{symptom['id']}")
         require(all(p in performances and performances[p]['id'] in symptom['systemIds'] for p in symptom['performanceIds']), f"表现性能不属于关联系统：{symptom['id']}")
-    require(isinstance(data.get('links'), list), '条目关联须为列表')
     seen = set()
     documents = {}
     for link in data['links']:

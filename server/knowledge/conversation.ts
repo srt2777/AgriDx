@@ -3,7 +3,7 @@ import { symptomIssue } from '../diagnosis/symptom-inquiry';
 import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
 import { controllerDetailAnswer } from './controller-details';
-import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
+import { isDeclaredModelKey, manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
 import { fieldDanger, observationTopic, observeTurn, type FieldReport } from '../diagnosis/field-observations';
 import { requestedFaultCodes } from './fault-codes';
 
@@ -117,6 +117,10 @@ function modelFromText(text: string, hasBrand: boolean, hasModel: boolean): stri
   // A sidewall reading in a chart conversation must not replace the tractor.
   if (/^(?:VF|IF)?\s*\d{2,3}(?:\.\d+)?(?:\/\d{2,3})?(?:R|-)\d{2}(?:\.\d+)?(?:\s*-R[1-4])?$/i.test(bare)) return;
   const known = resolveScope(text, {}).models.filter((model) => model !== '国三' && model !== '国四');
+  // Preserve the operator's original spelling for an unknown model in
+  // a recognized family. It must remain distinct from the nearest machine.
+  if (known.length === 1 && hasBrand && bare.toLowerCase() === known[0] &&
+      /^[a-z]+\d[a-z0-9]*$/i.test(bare) && !isDeclaredModelKey(known[0])) return bare;
   if (known.length) return known.join('/');
   const explicit = text.match(/(?:型号|机型)\s*(?:是|为|[:：])?\s*([a-z0-9][a-z0-9.\-_ /()（）]*\d[a-z0-9.\-_ /()（）]*|\d+[a-z0-9.\-_ /()（）]*)/i)?.[1]?.trim();
   if (explicit) return explicit;
@@ -523,4 +527,3 @@ export function resolveDiagnosticContext(
     clarificationNeeded: pendingIdentity.size > 0,
   };
 }
-

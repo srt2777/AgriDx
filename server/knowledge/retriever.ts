@@ -1,4 +1,7 @@
+import { headingOverlap } from './heading-overlap';
 import { indexedBody, snapshotModelKeys } from './index-inputs';
+import { handoffKind, publicationKey, publicationMatches, publicationPositions, publicationRequest,
+  publicationTerms, type PublicationRequest } from './publication-lookup';
 import { isWheelTable as isElectronicWheelTable, wheelChapter } from './electronic-width';
 import { snapshotSubjects, tableSubjects } from '../../shared/table-subjects';
 import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
@@ -52,6 +55,7 @@ let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
 let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new PositionIndex();
+let publicationRows: PositionIndex | undefined;
 // Per-edition legend keys are intentionally separate from symptom recall.
 // null records a non-unique key: never resolve ambiguity by document order.
 let engineTables = new Map<string, KnowledgeChunk[]>();
@@ -168,12 +172,16 @@ export function getVectorIndex(): VectorIndex {
     // while its edition-specific body contributes only after the machine scope is known.
     // Preserve canonical offsets, including holes for code rows, identification
     // drawings and exact chart cells. These never compete for symptom recall.
-    const texts = new Array<string>(index.length).fill('');
-    for (const position of generalPositions) {
+    let next = 0;
+    vectorIndex = buildVectorIndex({ length: index.length, textAt(position) {
+      if (generalPositions[next] !== position) return '';
+      next++;
       const item = index[position];
-      texts[position] = editionsByPosition.has(position) ? item.heading : searchText(item);
-    }
-    vectorIndex = buildVectorIndex(texts);
+      if (editionsByPosition.has(position)) return item.heading;
+      // One vector query must not populate the full text cache for
+      // unrelated models. Keyword matches still use their warmed text.
+      return item.haystack || searchBody(item.chunk, item.heading);
+    } });
     vectorIndexGeneration = generation;
   }
   return vectorIndex;
@@ -258,7 +266,8 @@ function searchText(view: IndexedChunk): string {
 }
 
 function deferredHandbook(chunk: KnowledgeChunk) {
-  return chunk.entryType === '机型资料' || chunk.entryType === '操作/维护知识' || chunk.entryType === '安全操作';
+  return chunk.entryType === '机型资料' || chunk.entryType === '操作/维护知识' || chunk.entryType === '安全操作' ||
+    chunk.entryId?.startsWith('KB-JD-SI50-ASM-');
 }
 
 // This is also the boundary for callers that read a row without ranking it.
@@ -329,7 +338,7 @@ function requiresDirectLookup(view: IndexedChunk): boolean {
 /** One decision for the server and the sharded browser export. A mixed
  * fact remains eligible if at least one edition can explain a symptom. */
 export function directLookupOnly(first: IndexedChunk, editions?: readonly IndexedChunk[]): boolean {
-  return !!(first.chunk.singleFaultRow || isFigureLabel(first.chunk) ||
+  return !!(first.chunk.singleFaultRow || handoffKind(first.chunk.entryId) || isFigureLabel(first.chunk) ||
     (editions ? editions.every(requiresDirectLookup) : requiresDirectLookup(first)));
 }
 
@@ -360,11 +369,17 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     // An unchanged server document retains object identity only after every
     // input has been checked again. Reuse just lexical metadata, never query
     // results, filters, model registries or a browser's compiled shard.
-    if (!snapshot.prepared && preparedSnapshot && !preparedSnapshot.prepared &&
-        chunk === preparedSnapshot.chunks[position] && Object.isFrozen(chunk) && index[position]) {
-      const views = editionsByPosition.get(position);
-      if (views) editions.set(position, views);
-      return index[position];
+    if (!snapshot.prepared && preparedSnapshot && !preparedSnapshot.prepared && Object.isFrozen(chunk)) {
+      // An insertion in an early shard can move every later entry. The ID
+      // is only a hint to find the old offset. Require the exact immutable
+      // instance again, including its evidence editions, before reusing it.
+      const prior = chunk === preparedSnapshot.chunks[position] ? position :
+        chunk.entryId ? positionsByEntryId.first(chunk.entryId) : undefined;
+      if (prior !== undefined && chunk === preparedSnapshot.chunks[prior] && index[prior]) {
+        const views = editionsByPosition.get(prior);
+        if (views) editions.set(position, views);
+        return index[prior];
+      }
     }
     if (!chunk.editionEvidence) return prepare(chunk);
     const evidence = evidenceEditions(chunk);
@@ -430,6 +445,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   faultRangeViews = [];
   spnFmiTables = [];
   positionsByEntryId = new PositionIndex();
+  publicationRows = undefined;
   chartRows.clear();
   chartIndexes.clear();
   legendRows.clear();
@@ -544,6 +560,9 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   displayCodeScopes = [...displayScopes.values()];
   threeFieldCodeScopes = [...threeFieldScopes.values()];
   integerCodeScopes = [...integerScopes.values()];
+  // Release stale postings even if the next query never needs vectors.
+  vectorIndex = undefined;
+  vectorIndexGeneration = -1;
   generation++;
   publicCitations.clear();
   retrievalCache.clear();
@@ -555,7 +574,6 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
 export function releaseCompiledIndex() {
   if (!preparedSnapshot?.prepared) return;
   prepareSnapshot(undefined);
-  vectorIndex = undefined;
 }
 
 // Adjacent ID lookups in one publication can share the parsed *public*
@@ -906,6 +924,32 @@ export function manualEntryViews(entryId: string): KnowledgeChunk[] {
     (editionsByPosition.get(position) ?? [index[position]]).map(({ chunk }) => materializeHandbook(chunk)));
 }
 
+/** Build only on the first publication query in a generation. No answer text,
+ * user input, cross-generation positions or private machine state is retained. */
+export function readPublication(request: PublicationRequest, selected: RetrievalContext): KnowledgeChunk[] | undefined {
+  const snapshot = peekRetrievalData();
+  if (!snapshot) return;
+  prepareSnapshot(snapshot);
+  if (request.id) return publicationMatches(request, manualEntryViews(request.id), selected);
+  if (!publicationRows) {
+    const rows = new PositionIndex();
+    for (let i = 0; i < index.length; i++) {
+      const { chunk } = index[i];
+      if (!handoffKind(chunk.entryId)) continue;
+      for (const term of publicationTerms(chunk)) rows.add(publicationKey(term), i);
+    }
+    publicationRows = rows;
+  }
+  const positions = publicationPositions(request, key => publicationRows!.positions(key));
+  if (!positions.length && request.kind !== 'kit' &&
+      !(request.kind === 'passage' && request.keys.some(key => key.includes('｜OM')) && request.issue)) return;
+  const rows = publicationMatches(request, positions.map(i => index[i].chunk), selected);
+  // A shared book or model can have entries in other families. Hand unrelated
+  // questions back to the ordinary reader, which still enforces edition gates.
+  if (request.kind === 'passage' && !rows.length && !request.issue && !request.page) return;
+  return rows;
+}
+
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */
 export function loadKnowledgeBase(): { fileCount: number; chunkCount: number } {
   const snapshot = loadRetrievalData();
@@ -1110,20 +1154,7 @@ function scoreChunk(indexed: IndexedChunk, queryTokens: Map<string, number>, gro
   return score;
 }
 
-/**
- * 标题主题重叠（仅用于向量召回准入）：条目标题与问题至少共享一个非通用
- * 词，才允许向量相似度把它补回。标题点名的是条目的主题；与问题只共享
- * “显示 / 正常”这类通用谓词时，它的向量相似只来自同源模板或通用表述，
- * 不是同一故障（2026-11-07 实测：水温问题上，机油压力表条目
- * KB-YTO-EBUY-LXFL-033 与问题只共享这两个通用词，却因与水温条目同源、
- * 同故障表样板而被向量召回补进结果）。反过来，标题点名同一部件/症状
- * 的条目不受影响：提升器调整条目之于提升器问题共享“提升 / 升器”，
- * 冷却液泄漏条目之于“水温过高 + 冷却液泄漏”问题共享“泄漏 / 检查”，
- * 混合检索的向量补位契约（仅向量命中只作参考、从不成为直接证据）保持不变。
- */
-function headingSharesTopic(indexed: IndexedChunk, queryTokens: Map<string, number>): boolean {
-  return tokenize(indexed.heading).some((token) => !GENERIC_HEADING_TOKENS.has(token) && queryTokens.has(token));
-}
+
 
 /**
  * 根据用户问题检索最相关的知识片段。
@@ -1137,6 +1168,15 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   if (chunks.length === 0) return [];
   const limit = Number.isFinite(k) ? Math.max(0, Math.min(chunks.length, Math.floor(k))) : MAX_CHUNKS_IN_PROMPT;
   if (!limit) return [];
+  const publication = publicationRequest(query, context);
+  const records = publication && readPublication(publication, context);
+  if (records) {
+    // Never crop an ambiguous parts list or a label reused across figures to a single result.
+    if (records.length !== 1) return [];
+    return [cloneChunk({ ...records[0], applicability: 'pending', diagnosticEvidence: false,
+      retrieval: { tier: 'exact', basis: ['核对原册编号、标号或清单件号'], referenceOnly: true, recall: 'keyword' },
+      relevance: { score: 100, method: 'keyword-weighted-overlap', calibrated: false } })];
+  }
   // Complete, closed table selections have their own index. Returning no
   // result is safer than falling back to a nearby speed or load.
   const selectedCell = cellRequest(query);
@@ -1330,11 +1370,16 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const standaloneById = requestedIds.size === 1 && scope.models.length === 1 && scope.manualNumbers?.length === 1 &&
     !subjectQuery.replace(/查阅|查找|查看|查询|摘录|解释|解读|学习|北美版|欧洲版|英文出口版|随车|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, '');
   const exactCell = exactRimCell || exactSriCell || exactAxleCell || exactWheelCell;
+  // Prepare the exact topic mask once. ID and table-cell requests never
+  // enter vector recall, even if the query also contains a symptom word.
+  const considerVectors = vectorEnabled && !requestedIds.size && qTokens.size > 0 && !exactCell;
+  const headingMatches = considerVectors && groups.length ? headingOverlap(qTokens.keys(), GENERIC_HEADING_TOKENS) : undefined;
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.positions(id)).sort((a, b) => a - b)
     : exactCell
       ? printed!.offsets.positions([...(exactRimCell ? rimTread : (exactAxleCell || exactWheelCell) ? pressureSubjects : sri)].join('＋'))
       : scopedPositions(scope, generalAllowed && namedScope);
+  const terminologyAllowed = requestedIds.size || !namedScope && /术语|词汇|词表|概念|定义|英文|英语|上位|下位|关联词|翻译/.test(query);
   for (const position of positions) {
     let indexed = index[position];
     // These entries interpret a particular printed code row. An unrecognized or incomplete
@@ -1361,6 +1406,22 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       selectedEditions.set(position, indexed);
     }
     const c = indexed.chunk;
+    // Reject inapplicable editions before reading the symptom, table or
+    // search text. Cache keys include all scope discriminators.
+    const learning = c.entryType === '通识学习' && c.diagnosticEvidence === false;
+    if (c.guidance && (!scope.openArchive || namedScope || context.engineModel || context.faultCodes?.length || scope.manualNumbers?.length)) continue;
+    // A vocabulary edge is not a mechanical cause. Use these records for explicit
+    // term/ID lookups, keeping symptom-based ranking on the original evidence set.
+    if (c.learningKind === 'terminology' && !terminologyAllowed) continue;
+    const modelApplicability = !learning && c.entryId ? applicabilityFor(indexed) : undefined;
+    // Without a controller-qualified code this is a document reference, even
+    // if the machine model and serial happen to match the book exactly.
+    const tableReference = c.controllerCodeTable || c.spnFmiTable && !requestedIds.size;
+    const applicability = tableReference && modelApplicability ? 'pending' : modelApplicability;
+    // A named machine may receive explicitly labelled general references when
+    // its applicable documents do not cover this question. Explicit IDs remain isolated lookups.
+    if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
+      : c.entryId ? !applicability : !scope.genericKnowledge) continue;
     if (isIndexedCell(c) && !requestedIds.size) continue;
     if (mountingFigures.length && !requestedIds.size &&
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
@@ -1457,24 +1518,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (requestedIds.size && (!c.entryId || !requestedIds.has(c.entryId) || !mentionsEntryId(query, c.entryId))) continue;
     // The local file preamble describes editing the sample, not diagnostic evidence.
     if (!c.entryId && c.heading === '(概述)') continue;
-    const learning = c.entryType === '通识学习' && c.diagnosticEvidence === false;
-    if (c.guidance && (!scope.openArchive || namedScope || context.engineModel || context.faultCodes?.length || scope.manualNumbers?.length)) continue;
-    // A vocabulary edge is not a mechanical cause. Use these records for explicit
-    // term/ID lookups, keeping symptom-based ranking on the original evidence set.
-    if (c.learningKind === 'terminology' && !requestedIds.size &&
-      (!/术语|词汇|词表|概念|定义|英文|英语|上位|下位|关联词|翻译/.test(query) || namedScope)) continue;
-    const modelApplicability = !learning && c.entryId ? applicabilityFor(indexed) : undefined;
-    // Without a controller-qualified code this is a document reference, even
-    // if the machine model and serial happen to match the book exactly.
-    const tableReference = c.controllerCodeTable || c.spnFmiTable && !requestedIds.size;
-    const applicability = tableReference && modelApplicability ? 'pending' : modelApplicability;
-    // A named machine may receive explicitly labelled general references when
-    // its applicable documents do not cover this question. Explicit IDs remain isolated lookups.
-    if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
-      : c.entryId ? !applicability : !scope.genericKnowledge) continue;
     // 问题点名了症状组时，标题与问题无主题重叠的条目不进向量召回
-    //（见 headingSharesTopic）；没点名症状组时不设这道门。
-    if (groups.length === 0 || headingSharesTopic(indexed, qTokens)) eligiblePositions.push(position);
+    // 仅共享“显示”“异常”等通用词不能让无关的仪表进入向量召回。
+    if (considerVectors && (!headingMatches || headingMatches(indexed.heading))) eligiblePositions.push(position);
     const term = c.learningKind === 'terminology' ? c.heading.split('｜')[1]?.split('（')[0] : undefined;
     const termMatch = term && query.includes(term) ? term.length * 10 : 0;
     // Within the user's named publication, each figure group identifies a required part, symptom or circuit.
@@ -1513,7 +1559,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
         relevance: { score: scoreChunk(indexed, qTokens, []), method: 'keyword-weighted-overlap', calibrated: false } });
       componentSources.add(c);
     }
-    keywordScoreByPosition.set(position, score);
+    if (considerVectors && score > 0) keywordScoreByPosition.set(position, score);
     if (score > 0) {
       const entry: KnowledgeChunk = { ...c, applicability, ...(learning && scope.openArchive && c.learningKind !== 'terminology' ? { generalEvidence: true as const } : {}),
         retrieval: learning || !c.entryId
@@ -1525,8 +1571,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
                 c.spnFmiTable ? '需提供同一条报码的 SPN 和 FMI 才能选定表行' : '具体机型或配置仍待核对'] : [])], referenceOnly: applicability !== 'matched', recall: 'keyword' },
         relevance: { score, method: 'keyword-weighted-overlap', calibrated: false } };
       scored.push(entry);
-      scoredByPosition.set(position, entry);
-      scoredSources.add(c);
+      if (considerVectors) {
+        scoredByPosition.set(position, entry);
+        scoredSources.add(c);
+      }
     }
   }
   // A scoped one-result query with an archived keyword hit cannot gain a result
@@ -1535,7 +1583,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     scored.some(chunk => chunk.entryId && chunk.entryType !== '通识学习');
   // A numeric column, label or exact identifier must never be replaced
   // by a similar value from another row when the requested one is absent.
-  if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit && !exactCell) {
+  if (considerVectors && !hasSingleManualHit) {
     applyVectorRecall({ vectorQuery, scope, scored, eligiblePositions, keywordScoreByPosition,
       scoredByPosition, scoredSources, componentSources, selectedEditions });
   }

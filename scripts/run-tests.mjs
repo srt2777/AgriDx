@@ -26,7 +26,6 @@ export function scheduleWorkers(workers) {
     // Start the other long full-archive checks before the short API tail.
     ['archive-retrieval-tiers.test.ts', 'test-manual-tiers.mjs'],
     ['knowledge-library.test.ts', 'test-manual-view.mjs'],
-    ['knowledge-catalog.test.ts', 'test-model-catalog.mjs'],
     ['knowledge-snapshot.test.ts', 'test-manual-snapshot.mjs'],
     ['knowledge-snapshot-version.test.ts', 'test-version-snapshot.mjs'],
   ].map(([file, entry]) => [path.join(rootDir, 'tests', file), path.join(rootDir, 'scripts', entry)]));

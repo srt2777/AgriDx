@@ -44,7 +44,7 @@ test('open queries select the same ordered positions as complete brand and model
   }
   for (const brand of [undefined, ...oldBrand.keys(), 'unknown']) {
     for (const chosen of [[], ['unknown'], ['m0'], ['shared', 'infrequent'], ['m1', 'm0'], ['m0', 'm1'], ['m3', 'unknown']]) {
-      for (const learning of [[], [1512, 1513]]) {
+      for (const learning of [[], [1512, 1513], [1, 11, 22, 1513].filter(offset => !direct.has(offset))]) {
         let candidates = brand ? oldBrand.get(brand) ?? [] : undefined;
         for (const name of chosen) {
           const all = [...(oldModel.get(name) ?? []), ...allPending];

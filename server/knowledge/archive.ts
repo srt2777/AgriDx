@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import { isRimTreadEntry, rimPageParts } from './rim-tread';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
-import { archiveEntryFiles } from './archive-index.mjs';
+import { snapshotPartStream, validUtf8, snapshotBuffer, readCardBytes } from './archive-bytes';
 import { hashArchiveParts, hashKnowledgeSnapshotInput } from './snapshot-sha';
 import path from 'node:path';
 import { archiveRecords, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
@@ -371,9 +371,9 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     heading,
     text,
     entryId: entry.entry_id,
-    sourceId: entry.source_id,
+    sourceId: source.source_id,
     trialSample: trialSampleFor(source, entry.trial_sample_number, text, entry.trial_event),
-    indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: entry.source_id }),
+    indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: source.source_id }),
     // 条目保留历史品牌标签以维持既有批次字节基线；检索与目录统一使用来源主品牌。
     brand: source.brand ?? entry.brand,
     model: entry.model,
@@ -629,34 +629,6 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
   });
 }
 
-// Preserve the UTF-8 replacement and BOM semantics of readArchiveEntryParts.
-// Retain valid raw bytes so unchanged reloads can hash the disk input directly.
-// Changed data is always parsed from the very same read as its digest.
-const validUtf8 = typeof process !== 'undefined' ? process.getBuiltinModule?.('node:buffer')?.isUtf8 : undefined;
-
-function readCardBytes(file: string): string | Buffer {
-  const bytes = fs.readFileSync(file);
-  return typeof bytes === 'string' || validUtf8?.(bytes) ? bytes : bytes.toString('utf8');
-}
-
-function* snapshotPartStream(directory: string, singlePartPerFile = false) {
-  const files = archiveEntryFiles(directory);
-  for (const [i, file] of files.entries()) {
-    const raw = readCardBytes(path.join(directory, file));
-    const separator = raw.length > 0 && i + 1 < files.length &&
-      (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10);
-    if (separator && singlePartPerFile) yield raw.toString() + '\n';
-    else {
-      yield raw;
-      if (separator) yield '\n';
-    }
-  }
-}
-
-function snapshotParts(directory: string, singlePartPerFile = false) {
-  return Array.from(snapshotPartStream(directory, singlePartPerFile));
-}
-
 function archiveInputs<T extends Iterable<string | Buffer | SnapshotShard>>(archiveRoot: string, readParts: (directory: string) => T) {
   const index = path.join(archiveRoot, '农用拖拉机知识库');
   return {
@@ -666,7 +638,7 @@ function archiveInputs<T extends Iterable<string | Buffer | SnapshotShard>>(arch
   };
 }
 
-function documentReader(archiveRoot: string) {
+function documentReader(archiveRoot: string, buffer?: ReturnType<typeof snapshotBuffer>) {
   // On Windows, ask the OS to resolve the whole path instead of stat-ing
   // each ancestor in JS. Check both the logical and resolved containment.
   const real = typeof process !== 'undefined' && process.platform === 'win32'
@@ -678,8 +650,18 @@ function documentReader(archiveRoot: string) {
     if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
       throw new Error(`知识文档必须位于整理后的知识库内：${id}`);
     }
-    return readCardBytes(file);
+    return readCardBytes(file, buffer);
   };
+}
+
+/** Independent scans for audits and exports. Use the same parser and
+ * source, role, model and duplicate checks as loadArchive. A later record
+ * can invalidate the scan, so publish results only after this returns.
+ * Does not replace the active retrieval vocabulary or retain raw files. */
+export function scanArchive(consume: (row: KnowledgeChunk, sourceModel: string | undefined) => void, archiveRoot = ARCHIVE_ROOT) {
+  const inputs = archiveInputs(archiveRoot, directory => snapshotPartStream(directory));
+  const result = validateArchive(inputs, documentReader(archiveRoot, validUtf8 ? snapshotBuffer() : undefined), undefined, consume);
+  return { sources: result.sources, fileCount: result.fileCount };
 }
 
 /** Standalone readers still get independent records, including the original
@@ -687,7 +669,7 @@ function documentReader(archiveRoot: string) {
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
   // Keep the original bytes until an export actually requests the text.
   // Validation decodes a shard at a time. No second read of a mutable file.
-  const inputs = archiveInputs(archiveRoot, directory => snapshotParts(directory, true));
+  const inputs = archiveInputs(archiveRoot, directory => Array.from(snapshotPartStream(directory, true)));
   let decoded: string[] | undefined;
   function entryParts() {
     if (!decoded) {
@@ -747,7 +729,12 @@ function* retainShards(parts: Iterable<string | Buffer>, result: SnapshotShard[]
         if (old?.digest === digest) retainedShards.set(old, record);
         result.push(record);
       }
-    } else result.push({ digest, raw: part });
+    } else {
+      // A large input may have shrunk between fstat and read. A short
+      // return can still be a view into a reusable slab.
+      const raw = typeof part === 'string' || !zstd?.zstdCompressSync ? part : Buffer.from(part);
+      result.push({ digest, raw });
+    }
     yield part;
   }
 }
@@ -791,7 +778,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const rolesDigest = hashKnowledgeSnapshotInput(inputs.rolesText.replace(/\r\n/g, '\n'));
   const sourceDataDigest = inputs.sourcesText.includes('\r\n')
     ? hashKnowledgeSnapshotInput(inputs.sourcesText.replace(/\r\n/g, '\n')) : indexDigests['sources.json'];
-  const read = documentReader(ARCHIVE_ROOT);
+  const read = documentReader(ARCHIVE_ROOT, validUtf8 ? snapshotBuffer() : undefined);
   const cwd = process.cwd();
   const bodies = new Map<string, string | Buffer>();
   const documents = new Map<string, VerifiedDocument>();
@@ -850,7 +837,9 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
       const stable = sameSources || (previousDocument.dependencies.size > 0 &&
         [...previousDocument.dependencies].every(([id, hash]) => currentSources.get(id) === hash));
       if (stable && hashKnowledgeSnapshotInput(body) === previousDocument.digest) documents.set(file, previousDocument);
-      else bodies.set(file, body);
+      // Only changed bodies outlive this read. Preserve their exact
+      // validated bytes before the same slab is filled by the next card.
+      else bodies.set(file, typeof body === 'string' ? body : Buffer.from(body));
     }
     if (sameIndex && sameSources && !bodies.size) {
       return indexDigests['sources.json'] === prior.indexDigests['sources.json']
@@ -900,6 +889,9 @@ function archiveStrings(frozen: boolean) {
   function share(row: KnowledgeChunk) {
     row.source = intern(row.source);
     if (row.model) row.model = intern(row.model);
+    if (row.entryType) row.entryType = intern(row.entryType);
+    if (row.requiredManualNumber) row.requiredManualNumber = intern(row.requiredManualNumber);
+    if (row.requiredManualIssue) row.requiredManualIssue = intern(row.requiredManualIssue);
     if (row.status) row.status = intern(row.status);
     if (row.scopeBoundary) row.scopeBoundary = intern(row.scopeBoundary);
     if (frozen && row.models) {
@@ -942,7 +934,8 @@ function* unchangedIndexLines(part: Buffer): Generator<string | Buffer> {
 }
 
 /** Only indexed entry sections are loaded; raw manuals, READMEs and pending lists are excluded. */
-function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>, snapshot?: SnapshotRows) {
+function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>,
+  snapshot?: SnapshotRows, consume?: (row: KnowledgeChunk, sourceModel: string | undefined) => void) {
   const sources: unknown = JSON.parse(sourcesText);
   if (!Array.isArray(sources)) throw new Error('sources.json 必须是数组');
   const sourceMap = new Map<string, ArchiveSource>();
@@ -1169,14 +1162,20 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
         if (citations.length || figures.length || troubleshooting.length) primaryText = mainLines.join('\n').trim();
       }
       if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
-      const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope, pagesOf);
+      // When the main and edition bodies have been separated, keeping a
+      // sliced heading alone can otherwise pin the entire original book.
+      // Rebuild only on exact equality, retaining any nonstandard heading.
+      const canonical = primaryText === section.text ? undefined : entry.entry_id + '｜' + entry.title;
+      const heading = canonical === section.heading ? canonical : section.heading;
+      const primary = evidenceChunk(entry, source, heading, primaryText, document.inheritedScope, pagesOf);
       if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
-        primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
+        primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, heading, citations, figures, troubleshooting, primaryText,
           primary.faultCodes ?? [], pagesOf);
       }
       share(primary);
       primary.editionEvidence?.forEach(share);
-      chunks.push(primary);
+      if (consume) consume(primary, source.model);
+      else chunks.push(primary);
     }
     if (range) range.end = chunks.length;
   }

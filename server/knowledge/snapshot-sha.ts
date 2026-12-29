@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ARCHIVE_ENTRY_INDEX, iterateArchiveEntryParts, readArchiveHierarchy } from './archive-index.mjs';
+import { ARCHIVE_ENTRY_INDEX, readArchiveHierarchy } from './archive-index.mjs';
+import { snapshotPartStream } from './archive-bytes';
 import { sha256Hex, sha256TextParts } from '../../shared/sha256';
 
 /**
@@ -25,7 +26,7 @@ export function hashKnowledgeSnapshotInput(content: string | Uint8Array): string
 
 /** Hash successive JSON arrays without holding a second archive-sized string.
  * Chunk at whole rows so Unicode, escaping and the legacy digest stay exact. */
-export function hashKnowledgeSnapshotRows(...tables: (readonly unknown[])[]): string {
+export function hashKnowledgeSnapshotRows(...tables: Iterable<unknown>[]): string {
   const hash = typeof process !== 'undefined' && process.getBuiltinModule?.('node:crypto')?.createHash('sha256');
   const rows = serializedRows(tables);
   if (!hash) return sha256TextParts(rows);
@@ -33,13 +34,20 @@ export function hashKnowledgeSnapshotRows(...tables: (readonly unknown[])[]): st
   return hash.digest('hex');
 }
 
-function* serializedRows(tables: readonly (readonly unknown[])[]) {
+function* serializedRows(tables: readonly Iterable<unknown>[]) {
   for (const table of tables) {
     yield '[';
-    for (let start = 0; start < table.length; start += 512) {
-      if (start) yield ',';
-      yield JSON.stringify(table.slice(start, start + 512)).slice(1, -1);
+    let comma = '';
+    const block: unknown[] = [];
+    for (const row of table) {
+      block.push(row);
+      if (block.length === 512) {
+        yield comma + JSON.stringify(block).slice(1, -1);
+        comma = ',';
+        block.length = 0;
+      }
     }
+    if (block.length) yield comma + JSON.stringify(block).slice(1, -1);
     yield ']';
   }
 }
@@ -85,7 +93,7 @@ export function computeSnapshotSha256(indexRoot: string): string | null {
     const digests = {} as Record<typeof SNAPSHOT_INDEX_FILES[number], string>;
     for (const name of SNAPSHOT_INDEX_FILES) {
       digests[name] = name === ARCHIVE_ENTRY_INDEX
-        ? hashArchiveParts(iterateArchiveEntryParts(indexRoot))
+        ? hashArchiveParts(snapshotPartStream(indexRoot))
         : name === 'hierarchy.json' ? hashKnowledgeSnapshotInput(readArchiveHierarchy(indexRoot))
         : hashKnowledgeSnapshotInput(fs.readFileSync(path.join(indexRoot, name)));
     }

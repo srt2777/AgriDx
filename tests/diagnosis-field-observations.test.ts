@@ -575,6 +575,16 @@ test('车后带转的东西先防卷入，停稳后按实际表现缩小范围�
   assert.notEqual(observeTurn(undefined, '起动机带着转，车还是打不着')?.family, 'rotation');
 });
 
+test('已选机型且附书号时，当前冒烟仍先撤离，不等索引和外部模型', async () => {
+  for (const diagnosisMode of ['auto', 'knowledge_only', 'ai_assisted'] as const) {
+    const { send, queries } = dialog({ brand: '约翰迪尔', model: '6200', diagnosisMode });
+    const risk = await send('OMAL112048 D7 第15-5页，车上冒烟了，打开开关哪些灯要亮？');
+    assert.equal(risk.result.coordination?.route, 'safe');
+    assert.match(risk.r.understanding, /远离机器.*不要靠近.*消防/);
+    assert.deepEqual(queries, []);
+  }
+});
+
 test('冒烟、焦味和火苗优先撤离，未知来源不当成普通排烟，已撤离不要求回去观察', async () => {
   for (const problem of ['车头有点冒烟了', '有点冒烟了', '电瓶冒黑烟，不是排气管', '闻到一股焦糊味儿', '轮胎冒烟怎么办', '有火苗了']) {
     const { send } = dialog();

@@ -1,4 +1,5 @@
 import { selectionBand, indexedCell } from '../../server/knowledge/table-selection';
+import { publicationKey, publicationTerms } from '../../server/knowledge/publication-lookup';
 import { tyreChartField } from '../../server/knowledge/tyre-lookup';
 import { engineTerms, isEngineRow } from '../../server/knowledge/engine-trouble';
 import { wheelTableKeys } from '../../server/knowledge/wheel-table';
@@ -90,6 +91,10 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       locations.set(chunk.entryId, parts.length);
     }
     for (const view of editions) {
+      for (const term of publicationTerms(view)) {
+        const ids = tableRows[publicationKey(term)] ??= [];
+        if (ids.at(-1) !== parts.length) ids.push(parts.length);
+      }
       const cell = indexedCell(view);
       if (cell) for (const key of cell.keys) {
         const ids = tableRows[selectionBand(key)] ??= [];

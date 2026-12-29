@@ -30,6 +30,22 @@ function normalizeSearch(value: string): string { return value.normalize('NFKC')
 
 export function libraryTerms(query: string) { return normalizeSearch(query).split(/\s+/).filter(Boolean); }
 
+/** Keep the same searchable fields as the original model-specific list.
+ * In particular, a manual version and a folio need not occur in the body. */
+export function matchesMachineEvidence(entry: CatalogEntry, terms: readonly string[]) {
+  if (!terms.length) return true;
+  const text = normalizeSearch([entry.entryId, entry.title, entry.content, entry.sourceId, entry.locator,
+    entry.version, entry.entryType].join('\n'));
+  return terms.every(term => text.includes(term));
+}
+
+export function evidenceWindow(filters: CatalogFilters, total: number) {
+  const pageSize = 20 as const;
+  const page = Math.min(Number(filters.evidencePage || '1'), Math.max(1, Math.ceil(total / pageSize)));
+  const start = (page - 1) * pageSize;
+  return { start, end: start + pageSize, evidence: { page, pageSize, total, query: filters.evidenceQuery?.trim() ?? '' } };
+}
+
 export const isKnowledgeIdTerm = (term: string) => /^kb-[a-z0-9-]{4,120}$/.test(term);
 
 // A knowledge/source pair is a citation. Never expand -1 to -10,

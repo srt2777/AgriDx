@@ -39,6 +39,33 @@ test('表格专用入口与普通证据分离，混合分册保留症状召回',
   assert.deepEqual(rankVectorCandidates(forward, '散热器', [0, 2], 3), ranked);
 });
 
+test('分块建向量与小范围召回保留原始位置、并列排序和每项 Float32 精度', () => {
+  const size = 17003;
+  const texts = Array.from({ length: size }, (_, i) =>
+    ['', '水温过高 过高', '空气滤清器', '迅速水温过高 水温 检查散热器', '散热器 堵塞', '发动机油压低'][i % 6]);
+  let visits = 0;
+  const inverted = buildVectorIndex({ length: size, textAt(i) { assert.equal(i, visits++); return texts[i]; } });
+  assert.equal(visits, size);
+  const { hashes, frequencies, norms } = compileVectorStatistics(texts);
+  const forward = { documents: size, documentFrequency: new Map(hashes.map((h, i) => [h, frequencies[i]])),
+    norms, textAt: (i: number) => texts[i] };
+  const query = '水温过高 散热器 过高';
+  const all = texts.map((_, i) => i);
+  const scores = new Map(rankVectorCandidates(buildVectorIndex(texts), query, all, size, 0)
+    .map(hit => [hit.index, hit.cosine]));
+  assert.equal(scores.size, size);
+  for (const count of [1, 125, 256, 257, size]) {
+    const ids = Array.from({ length: count }, (_, i) => (size - 1 - i * 37 % size));
+    if (count === 125) ids.unshift(size, -1, ids[1], 0, 1);
+    const expected = ids.filter(i => scores.has(i)).map(i => ({ index: i, cosine: scores.get(i)! }))
+      .sort((a, b) => b.cosine - a.cosine || a.index - b.index);
+    for (const limit of [1, 7, 40, 99]) {
+      assert.deepEqual(rankVectorCandidates(inverted, query, ids, limit, 0), expected.slice(0, limit));
+      assert.deepEqual(rankVectorCandidates(forward, query, ids, limit, 0), expected.slice(0, limit));
+    }
+  }
+});
+
 test('向量特征哈希：同一文本稳定，不同文本区分，空文本无特征', () => {
   const a = vectorFeatureHashes('拖拉机方向盘转向不灵敏');
   const b = vectorFeatureHashes('拖拉机方向盘转向不灵敏');

@@ -29,6 +29,10 @@ const parameterReview = JSON.parse(readFileSync(new URL('./historical-tractor-pa
 const specifications = JSON.parse(readFileSync(new URL('./historical-jd-specifications-20261228.json', import.meta.url), 'utf8')) as typeof parameterReview;
 const instruments = JSON.parse(readFileSync(new URL('./historical-yto-instruments-20261228.json', import.meta.url), 'utf8')) as typeof parameterReview;
 const cells = JSON.parse(readFileSync(new URL('./historical-jd-cells-20261228.json', import.meta.url), 'utf8')) as typeof parameterReview;
+// New original-file fingerprints and page notes were checked in the
+// four-branch handoff. Replay these first, including three legacy records
+// whose first field is brand. Never bypass the existing October digests.
+const handoff = JSON.parse(readFileSync(new URL('./historical-handoff-20261228.json', import.meta.url), 'utf8')) as typeof parameterReview;
 const sha = (text: string) => createHash('sha256').update(text).digest('hex');
 
 function restoreRecord(current: string, revision: Revision, id: string): string {
@@ -72,6 +76,7 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
     if (november >= 0) text = text.slice(0, november);
   }
   if (path.endsWith('/sources.json')) {
+    if (text.includes(handoff.marker)) text = restoreReviewedFile(path, text, handoff.records);
     if (text.includes(cells.marker)) text = restoreReviewedFile(path, text, cells.records);
     if (text.includes(instruments.marker)) text = restoreReviewedFile(path, text, instruments.records);
     if (text.includes(specifications.marker)) text = restoreReviewedFile(path, text, specifications.records);

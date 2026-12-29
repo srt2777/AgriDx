@@ -1,0 +1,200 @@
+[
+  {
+    "left": [
+      "KB-JD-EF50-3D1B8886E08F6B783AE5F7BE",
+      {
+        "source": "SRC-MANUAL-9BB526EB4559DB5D",
+        "models": [
+          "8320",
+          "8420",
+          "8520",
+          "8120",
+          "8220"
+        ],
+        "manual": "OMAR178078",
+        "printed": "40-13",
+        "page": 95
+      }
+    ],
+    "right": [
+      "KB-JD-EF50-73105B56DE7D4FAD014D143D",
+      {
+        "source": "SRC-MANUAL-8EE342879A78431C",
+        "models": [
+          "7720",
+          "7820",
+          "7920"
+        ],
+        "manual": "OMAR194993",
+        "printed": "40-12",
+        "page": 110
+      }
+    ],
+    "decision": "保留，适用机型不重合"
+  },
+  {
+    "left": [
+      "KB-JD-EF50-E4425CA1BBCD48089C8580AA",
+      {
+        "source": "SRC-MANUAL-EBA709CB098F7135",
+        "models": [
+          "5300",
+          "5400",
+          "5500"
+        ],
+        "manual": "OMER360033",
+        "printed": "20-2",
+        "page": 27
+      }
+    ],
+    "right": [
+      "KB-JD-EF50-60AD03CA95B06E8AA96C98B6",
+      {
+        "source": "SRC-MANUAL-091C4D9A8C6FF270",
+        "models": [
+          "5215",
+          "5315",
+          "5415",
+          "5515",
+          "5515"
+        ],
+        "manual": "OMER360217",
+        "printed": "20-3",
+        "page": 38
+      }
+    ],
+    "decision": "保留，适用机型不重合"
+  },
+  {
+    "left": [
+      "KB-JD-EF50-A2F8C7B4CAFC644D5E61AF7C",
+      {
+        "source": "SRC-JD-OMRE317087-L3-EXPORT",
+        "models": [
+          "8235R",
+          "8260R",
+          "8285R",
+          "8310R",
+          "8335R",
+          "8360R"
+        ],
+        "manual": "OMRE317087",
+        "printed": "20-2",
+        "page": 78
+      }
+    ],
+    "right": [
+      "KB-JD-EF50-323D2211B068A34E7F578427",
+      {
+        "source": "SRC-JD-OMRE346563-L3-EXPORT",
+        "models": [
+          "7200R",
+          "7215R",
+          "7230R",
+          "7260R",
+          "7280R"
+        ],
+        "manual": "OMRE346563",
+        "printed": "20-4",
+        "page": 101
+      }
+    ],
+    "decision": "保留，适用机型不重合"
+  },
+  {
+    "left": [
+      "KB-JD-EF50-DF3FE52C35013093FD132504",
+      {
+        "source": "SRC-MANUAL-6CD41E29C1F9113B",
+        "models": [
+          "5036C",
+          "5039C",
+          "5042C"
+        ],
+        "manual": "OMSJ21199",
+        "printed": "50-8",
+        "page": 66
+      }
+    ],
+    "right": [
+      "KB-JD-EF50-163AA6A199CBFFF51E1E0D5F",
+      {
+        "source": "SRC-MANUAL-1DB288CF482C620C",
+        "models": [
+          "3036E"
+        ],
+        "manual": "OMSJ32127",
+        "printed": "50-8",
+        "page": 65
+      }
+    ],
+    "decision": "保留，适用机型不重合"
+  },
+  {
+    "left": [
+      "KB-JD-EF50-42EDF56FE206E95E8BED7E2D",
+      {
+        "source": "SRC-JD-OMSJ42016-E5-NA",
+        "models": [
+          "5045E",
+          "5055E",
+          "5065E",
+          "5075E"
+        ],
+        "manual": "OMSJ42016",
+        "printed": "20-7",
+        "page": 59
+      }
+    ],
+    "right": [
+      "KB-JD-EF50-EA216858DE1BD95C4C1F7C3B",
+      {
+        "source": "SRC-JD-OMSU30710-L3-NA",
+        "models": [
+          "6105D",
+          "6115D",
+          "6130D",
+          "6140D"
+        ],
+        "manual": "OMSU30710",
+        "printed": "20-5",
+        "page": 57
+      }
+    ],
+    "decision": "保留，适用机型不重合"
+  },
+  {
+    "left": [
+      "KB-JD-EF50-9698FCF13BDD9CA1B2232C8F",
+      {
+        "source": "SRC-JD-OMTR133714-I5-EXPORT",
+        "models": [
+          "5415",
+          "5715"
+        ],
+        "manual": "OMTR133714",
+        "printed": "50A-1",
+        "page": 58
+      }
+    ],
+    "right": [
+      "KB-JD-EF50-93153C00FA86FEE6CE5AA479",
+      {
+        "source": "SRC-JD-OMTR133718-I5-EXPORT",
+        "models": [
+          "5076E",
+          "5076EL",
+          "5076EH",
+          "5082E",
+          "5090E",
+          "5090EL",
+          "5090EH"
+        ],
+        "manual": "OMTR133718",
+        "printed": "50A-1",
+        "page": 75
+      }
+    ],
+    "decision": "保留，适用机型不重合"
+  }
+]

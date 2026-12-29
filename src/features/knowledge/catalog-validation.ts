@@ -44,11 +44,21 @@ function isEntry(value: unknown): boolean {
     (value.emissionStage === undefined || value.emissionStage === '国三' || value.emissionStage === '国四');
 }
 
+function validEvidencePage(value: unknown, count: number): boolean {
+  if (value === undefined) return true;
+  if (!isRecord(value) || !isCount(value.total) || !isCount(value.page) || value.pageSize !== 20 ||
+      typeof value.query !== 'string' || value.query.length > 100) return false;
+  const page = Number(value.page), total = Number(value.total);
+  return page >= 1 && page <= Math.max(1, Math.ceil(total / 20)) &&
+    count === Math.min(20, total - (page - 1) * 20);
+}
+
 function isSelection(value: unknown): boolean {
   return isRecord(value) && typeof value.brand === 'string' && typeof value.model === 'string' &&
     (value.component === undefined || typeof value.component === 'string') &&
     (value.part === undefined || typeof value.part === 'string') &&
-    Array.isArray(value.entries) && value.entries.every(isEntry) && isStrings(value.gaps);
+    Array.isArray(value.entries) && validEvidencePage(value.evidence, value.entries.length) &&
+    value.entries.every(isEntry) && isStrings(value.gaps);
 }
 
 function isLibrary(value: unknown): boolean {

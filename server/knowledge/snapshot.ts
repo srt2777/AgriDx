@@ -61,19 +61,33 @@ function readManualCollection(): ManualCollectionStats | undefined {
 
 /** Hash exactly the archived input community reports are built from: entries plus their hierarchy links. */
 function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], organization: RetrievalOrganization): string {
-  const archived = chunks
-    .filter((chunk) => chunk.entryId && chunk.diagnosticEvidence !== false)
-    .flatMap(chunk => chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk])
-    .map((chunk) => [chunk.entryId, chunk.sourceId, chunk.brand, chunk.model, chunk.models ?? null,
-      chunk.entryType, chunk.heading, chunk.locator, chunk.roles ?? null, chunk.roleBasis ?? null,
-      chunk.riskLevel ?? null, chunk.riskBasis ?? null, chunk.pages ?? null, chunk.sourceTitle ?? null])
-    .sort((a, b) => String(a[0]).localeCompare(String(b[0])));
-  const links: [string, string[]][] = Object.entries(organization.entryComponents)
-    .map(([entryId, components]): [string, string[]] => [entryId, [...components].sort()])
-    .sort((a, b) => a[0].localeCompare(b[0]));
+  // The digest consumes one table at a time. Keep one sortable pointer
+  // per edition instead of 14-field arrays for the full archive plus a
+  // second table of entry/component tuples. Preserve stable edition ties.
+  function* archived() {
+    const views: KnowledgeChunk[] = [];
+    for (const row of chunks) {
+      if (!row.entryId || row.diagnosticEvidence === false) continue;
+      views.push(row);
+      if (row.editionEvidence) for (const view of row.editionEvidence) views.push(view);
+    }
+    views.sort((a, b) => String(a.entryId).localeCompare(String(b.entryId)));
+    for (const chunk of views) {
+      yield [chunk.entryId, chunk.sourceId, chunk.brand, chunk.model, chunk.models ?? null,
+        chunk.entryType, chunk.heading, chunk.locator, chunk.roles ?? null, chunk.roleBasis ?? null,
+        chunk.riskLevel ?? null, chunk.riskBasis ?? null, chunk.pages ?? null, chunk.sourceTitle ?? null];
+    }
+  }
+  function* links() {
+    const byEntry = organization.entryComponents;
+    for (const id of Object.keys(byEntry).sort((a, b) => a.localeCompare(b))) {
+      const components = byEntry[id];
+      yield [id, components.length > 1 ? [...components].sort() : components];
+    }
+  }
   const editions = Object.entries(organization.editionComponents ?? {}).flatMap(([id, sources]) =>
     Object.entries(sources).map(([source, components]) => JSON.stringify([id, source, [...components].sort()]))).sort();
-  return editions.length ? hashKnowledgeSnapshotRows(archived, links, editions) : hashKnowledgeSnapshotRows(archived, links);
+  return editions.length ? hashKnowledgeSnapshotRows(archived(), links(), editions) : hashKnowledgeSnapshotRows(archived(), links());
 }
 
 /** Freeze plain data recursively so response consumers cannot corrupt cached evidence. */
@@ -214,7 +228,7 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
   // across card-only updates, but validate all links against the new rows.
   const { hierarchyInput, hierarchy, hierarchyDigest } = navigation;
   const commonData: unknown = freezeData(JSON.parse(commonText));
-  const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
+  const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true, publishedEntries: true });
   // buildKnowledgeCatalog already validates both structures. Reuse that generation,
   // without additional disk reads or an independent hierarchy/alias registry.
   const hierarchyEntries = (hierarchy as { entries: HierarchyRecord[] }).entries;
@@ -261,6 +275,9 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   }
   let baseCatalog: KnowledgeCatalog | undefined;
   let catalog: KnowledgeCatalog | undefined;
+  // A repeated model navigation can keep its published identity while
+  // resident. No raw selection outlives the bounded navigation window.
+  const publishedModels = new WeakMap<KnowledgeCatalog, KnowledgeCatalog>();
   const kbVersion = readVersionMetadata();
   const manualCollection = freezeData(readManualCollection());
   const catalogMetadata = { kbVersion, snapshotSha256, manualCollection };
@@ -322,7 +339,13 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
           get selected() { return freezeData(selected.selected); },
           library: freezeData(selected.library), ...catalogMetadata });
       }
-      return freezeData({ ...selected, ...catalogMetadata });
+      if (!selected.selected || selected.library) return freezeData({ ...selected, ...catalogMetadata });
+      let view = publishedModels.get(selected);
+      if (!view) {
+        view = freezeData({ ...selected, ...catalogMetadata });
+        publishedModels.set(selected, view);
+      }
+      return view;
     },
   });
   // The archive loader's standalone API still configures models by default. Here it
