@@ -1390,6 +1390,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     : exactCell
       ? printed!.offsets.positions([...(exactRimCell ? rimTread : (exactAxleCell || exactWheelCell) ? pressureSubjects : sri)].join('＋'))
       : scopedPositions(scope, generalAllowed && namedScope);
+  const terminologyAllowed = requestedIds.size || !namedScope && /术语|词汇|词表|概念|定义|英文|英语|上位|下位|关联词|翻译/.test(query);
   for (const position of positions) {
     let indexed = index[position];
     // These entries interpret a particular printed code row. An unrecognized or incomplete
@@ -1416,6 +1417,22 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       selectedEditions.set(position, indexed);
     }
     const c = indexed.chunk;
+    // Reject inapplicable editions before reading the symptom, table or
+    // search text. Cache keys include all scope discriminators.
+    const learning = c.entryType === '通识学习' && c.diagnosticEvidence === false;
+    if (c.guidance && (!scope.openArchive || namedScope || context.engineModel || context.faultCodes?.length || scope.manualNumbers?.length)) continue;
+    // A vocabulary edge is not a mechanical cause. Use these records for explicit
+    // term/ID lookups, keeping symptom-based ranking on the original evidence set.
+    if (c.learningKind === 'terminology' && !terminologyAllowed) continue;
+    const modelApplicability = !learning && c.entryId ? applicabilityFor(indexed) : undefined;
+    // Without a controller-qualified code this is a document reference, even
+    // if the machine model and serial happen to match the book exactly.
+    const tableReference = c.controllerCodeTable || c.spnFmiTable && !requestedIds.size;
+    const applicability = tableReference && modelApplicability ? 'pending' : modelApplicability;
+    // A named machine may receive explicitly labelled general references when
+    // its applicable documents do not cover this question. Explicit IDs remain isolated lookups.
+    if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
+      : c.entryId ? !applicability : !scope.genericKnowledge) continue;
     if (isIndexedCell(c) && !requestedIds.size) continue;
     if (powerOnly && weakBrake.test(indexed.tableSymptom || c.heading)) continue;
     if (smoke && (differentExhaustColour(smoke, c.heading) ||
@@ -1515,21 +1532,6 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (requestedIds.size && (!c.entryId || !requestedIds.has(c.entryId) || !mentionsEntryId(query, c.entryId))) continue;
     // The local file preamble describes editing the sample, not diagnostic evidence.
     if (!c.entryId && c.heading === '(概述)') continue;
-    const learning = c.entryType === '通识学习' && c.diagnosticEvidence === false;
-    if (c.guidance && (!scope.openArchive || namedScope || context.engineModel || context.faultCodes?.length || scope.manualNumbers?.length)) continue;
-    // A vocabulary edge is not a mechanical cause. Use these records for explicit
-    // term/ID lookups, keeping symptom-based ranking on the original evidence set.
-    if (c.learningKind === 'terminology' && !requestedIds.size &&
-      (!/术语|词汇|词表|概念|定义|英文|英语|上位|下位|关联词|翻译/.test(query) || namedScope)) continue;
-    const modelApplicability = !learning && c.entryId ? applicabilityFor(indexed) : undefined;
-    // Without a controller-qualified code this is a document reference, even
-    // if the machine model and serial happen to match the book exactly.
-    const tableReference = c.controllerCodeTable || c.spnFmiTable && !requestedIds.size;
-    const applicability = tableReference && modelApplicability ? 'pending' : modelApplicability;
-    // A named machine may receive explicitly labelled general references when
-    // its applicable documents do not cover this question. Explicit IDs remain isolated lookups.
-    if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
-      : c.entryId ? !applicability : !scope.genericKnowledge) continue;
     // 问题点名了症状组时，标题与问题无主题重叠的条目不进向量召回
     // 仅共享“显示”“异常”等通用词不能让无关的仪表进入向量召回。
     if (considerVectors && (!headingMatches || headingMatches(indexed.heading))) eligiblePositions.push(position);

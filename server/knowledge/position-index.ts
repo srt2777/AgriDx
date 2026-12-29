@@ -64,10 +64,18 @@ export function scopePositions(brand: string | undefined, models: readonly strin
   }
   const hits = selected?.positions ?? [];
   if (!learning.length && (!usePending || !pending.positions.length)) return hits;
-  // The same position may belong both to a pending series and to the
-  // selected model. Candidates always enter scoring in snapshot order.
-  const result = new Set(hits);
-  if (usePending) for (const position of pending.positions) result.add(position);
-  for (const position of learning) result.add(position);
-  return [...result].sort((a, b) => a - b);
+  // All three lists are appended in snapshot order. Merge them directly.
+  // An edition can match both an exact model and a pending series. Keep
+  // its first occurrence without allocating a Set or sorting on each turn.
+  const series = usePending ? pending.positions : empty.positions;
+  const result: number[] = [];
+  let a = 0, b = 0, c = 0;
+  while (a < hits.length || b < series.length || c < learning.length) {
+    const next = Math.min(hits[a] ?? Infinity, series[b] ?? Infinity, learning[c] ?? Infinity);
+    if (!result.length || result[result.length - 1] !== next) result.push(next);
+    if (hits[a] === next) a++;
+    if (series[b] === next) b++;
+    if (learning[c] === next) c++;
+  }
+  return result;
 }

@@ -20,13 +20,12 @@ import re
 import shlex
 import subprocess
 import sys
-import unicodedata
 
 sys.dont_write_bytecode = True
 from archive_index import archive_entry_rows
 from knowledge_quality import atomic_write, safe_output
 import knowledge_semantic as semantic
-from semantic_relations import protection_reasons, section_protections
+from semantic_relations import normalized_card_line, protection_reasons, section_protections
 from knowledge_semantic import scan, validator
 
 KB_ROOT = Path('知识库/整理后的知识库/农用拖拉机知识库')
@@ -47,7 +46,7 @@ def norm(text):
 
 @functools.lru_cache(maxsize=8192)
 def _norm_line(text):
-    text = unicodedata.normalize('NFKC', text).lower()
+    text = normalized_card_line(text)
     text = re.sub(r'(src|kb)[-\w]+', '', text)
     return re.sub(r'[\W_]+', '', text)
 
