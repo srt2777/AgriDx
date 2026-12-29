@@ -1,9 +1,24 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import * as THREE from 'three';
-import { bindPartFocusInterrupt, createPartGesture, isPartTap, lightStudio, partFocusDistance, partListIndex, partOutlines, restorePartFocus } from '../src/components/parts-tractor/parts-interaction';
+import { bindPartFocusInterrupt, createPartGesture, isPartTap, lightStudio, modelLog, partFocusDistance, partListIndex, partOutlines, recordStudioEvent, restorePartFocus } from '../src/components/parts-tractor/parts-interaction';
 import { visiblePartHit } from '../src/components/parts-tractor/load-parts-tractor';
 import { partVisual } from '../src/components/parts-tractor/parts-motion';
+
+test('the two visible studio events follow the latest action and the active machine in either language', () => {
+  const t70 = modelLog('鸿鹄 T70', 'Honghu T70');
+  const battery = recordStudioEvent(t70, '点选 · 电池舱', 'Selected · Battery');
+  assert.equal(recordStudioEvent(battery, '点选 · 电池舱', 'Selected · Battery'), battery);
+  const open = recordStudioEvent(battery, '爆炸展开', 'Exploded');
+  const closed = recordStudioEvent(open, '爆炸收回', 'Closed');
+  assert.deepEqual(closed.map(row => row.zh), ['爆炸收回', '爆炸展开', '点选 · 电池舱', '鸿鹄 T70']);
+  assert.equal(t70.length, 2);
+  const diesel = modelLog('切换机型 · 柴油机', 'Model · Diesel');
+  const running = recordStudioEvent(diesel, '发动机联动演示', 'Engine animation started');
+  assert.deepEqual(running.slice(0, 2).map(row => row.en), ['Engine animation started', 'Model · Diesel']);
+  assert.equal(running[2].zh, '结构示意 · 未接实车');
+  assert.equal(running.some(row => /T70|电池舱/.test(row.zh)), false);
+});
 
 test('the optional demo poster and workshop quality use the same lightweight defaults', () => {
   assert.equal(lightStudio(false, 6, 8), true);
