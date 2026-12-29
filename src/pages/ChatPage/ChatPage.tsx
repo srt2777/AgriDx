@@ -315,6 +315,21 @@ export default function ChatPage() {
     ? `${llmHealth.primary ? `${t('首选模型', 'Preferred provider')}: ${providerLabel(llmHealth.primary)}. ` : ''}${t('已配置密钥；服务可用性以实际对话结果为准。', 'An API key is configured; availability is determined by actual chat requests.')}`
     : undefined;
   const machineLabel = [machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine');
+  const showDevicePicker = () => {
+    // Only reveal the existing picker. Selecting a record and resending are
+    // separate user actions, even if the draft includes a file or a fault code.
+    setContextOpen(true);
+    window.requestAnimationFrame(() => {
+      const panel = contextPanelRef.current;
+      if (!panel || panel.hidden) return;
+      const picker = panel.querySelector<HTMLSelectElement>('#chat-device-profile');
+      const details = picker?.closest('details');
+      if (!picker || !details) return;
+      details.open = true;
+      picker.focus({ preventScroll: true });
+      picker.scrollIntoView({ block: 'center', behavior: 'instant' });
+    });
+  };
   const contextProps = {
     t, typeOptions, machineType, setMachineType, brand, setBrand, model, setModel,
     isLoading, memory, profile, deviceName, setDeviceName, hours, setHours,
@@ -448,7 +463,16 @@ export default function ChatPage() {
                 ) : msg.role === 'user' ? (
                   <div className="whitespace-pre-wrap">{msg.content}</div>
                 ) : msg.role === 'error' ? (
-                  <div className="whitespace-pre-wrap" role="alert">{msg.content}</div>
+                  <div>
+                    <div className="whitespace-pre-wrap" role="alert">{msg.content}</div>
+                    {msg.needsDeviceSelection && position === messages.length - 1 && (
+                      <Button type="button" variant="secondary" size="sm" className="mt-3 gap-2"
+                        aria-controls="chat-machine-context" aria-expanded={contextOpen} onClick={showDevicePicker}
+                        disabled={isLoading || memory.busy || !memory.ready || sendBlocked || voice.isTranscribing || voice.isRecording}>
+                        <Tractor className="h-4 w-4" aria-hidden="true" />{t('选择或新建设备', 'Choose or add a machine')}
+                      </Button>
+                    )}
+                  </div>
                 ) : (
                   <DiagnosticAnswer message={msg} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} onDetail={addDetail} disabled={isLoading || memory.busy || sendBlocked || voice.isRecording || voice.isTranscribing} />
                 )}
@@ -831,7 +855,7 @@ function MachineContext({
         <div className="chat-evidence-body">
           <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__ ? t('开发预览的档案与对话仅保存在当前浏览器，清除网站数据会删除。检查结果是用户报告。', 'Preview profiles and chats stay in this browser. Clearing site data deletes them. Checks are user reports.') : t('档案与对话保存到后端，同一浏览器重新打开可继续。清除浏览器身份后无法自动恢复；检查结果是用户报告。', 'Profiles and chats are saved on the server for this browser. Clearing browser identity prevents automatic recovery; checks are user reports.')}</p>
           <div className="mt-3 grid gap-2 sm:grid-cols-2">
-            <select aria-label={t('选择设备档案', 'Select device profile')} value={memory.deviceId} disabled={isLoading || memory.busy || !memory.ready} onChange={(event) => memory.selectDevice(event.target.value)} className="h-10 min-w-0 rounded-md border border-border bg-background px-3 text-sm">
+            <select id="chat-device-profile" aria-label={t('选择设备档案', 'Select device profile')} value={memory.deviceId} disabled={isLoading || memory.busy || !memory.ready} onChange={(event) => memory.selectDevice(event.target.value)} className="h-10 min-w-0 rounded-md border border-border bg-background px-3 text-sm">
               <option value="">{t('新设备（独立档案）', 'New device (separate profile)')}</option>
               {memory.devices.map((device) => <option key={device.id} value={device.id}>{device.name}{separator}{device.model || device.brand}</option>)}
             </select>
@@ -845,7 +869,7 @@ function MachineContext({
           <label className="mt-3 block text-xs">{t('设备维护记录（用户提供）', 'Maintenance notes (user reported)')}<Textarea value={deviceNotes} maxLength={2000} onChange={(event) => setDeviceNotes(event.target.value)} disabled={isLoading || memory.busy} className="mt-1" rows={2} /></label>
           <div className="mt-2 flex flex-wrap gap-2">
             <Button variant="secondary" size="sm" disabled={isLoading || memory.busy || !memory.ready || !deviceName.trim()} onClick={() => void memory.action(async () => { await memory.saveProfile(profile); })}>{t('保存设备档案', 'Save device profile')}</Button>
-            <Button variant="secondary" size="sm" disabled={isLoading || memory.busy || !memory.ready} onClick={memory.newDiagnosis}>{t('新建诊断', 'New diagnosis')}</Button>
+            <Button variant="secondary" size="sm" disabled={isLoading || memory.busy || !memory.ready} onClick={memory.newDiagnosis}>{t('本机新建诊断', 'New diagnosis for this machine')}</Button>
             <Button variant="ghost" size="sm" disabled={isLoading || memory.busy || !memory.deviceId} onClick={() => { if (window.confirm(t('删除此设备及其全部诊断记录？无法恢复。', 'Delete this device and all its diagnoses? This cannot be undone.'))) void memory.deleteDevice(); }}>{t('删除设备及记录', 'Delete device and records')}</Button>
           </div>
           <label className="mt-3 block text-xs">{t('本次检查进度（已检查项目、结果、待检查项）', 'Progress (checks done, results, remaining checks)')}<Textarea value={progress} maxLength={2000} onChange={(event) => setProgress(event.target.value)} disabled={isLoading || memory.busy || !memory.session} placeholder={t('例如：电瓶已检查正常；下一步检查接线。', 'Example: Battery checked, reported normal; wiring check pending.')} className="mt-1" rows={2} /></label>

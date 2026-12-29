@@ -29,6 +29,17 @@ export function parseChatResponse(value: unknown): ChatReply {
   };
 }
 
+function rejectedReply(payload: unknown, fallback: string, status?: number): ChatReply {
+  const content = isRecord(payload) && typeof payload.error === 'string' && payload.error
+    ? payload.error : fallback;
+  // Only the machine-readable conflict code enables the picker. Keep the complete
+  // safety notice, including any instructions preceding the separation message.
+  if ((status === 409 || status === undefined) && isRecord(payload) && payload.code === 'memory_device_changed') {
+    return { role: 'error', content, needsDeviceSelection: true };
+  }
+  return { role: 'error', content };
+}
+
 export async function requestChat(
   request: ChatRequest,
   signal: AbortSignal,
@@ -44,11 +55,7 @@ export async function requestChat(
     }, fetchImplementation));
   } catch (error) {
     if (!(error instanceof ApiError)) throw error;
-    const payload = error.payload;
-    // Server messages are already sanitized; malformed error bodies use the localized fallback.
-    const content = isRecord(payload) && typeof payload.error === 'string' && payload.error
-      ? payload.error : unavailableMessage;
-    return { role: 'error', content };
+    return rejectedReply(error.payload, unavailableMessage, error.status);
   }
 }
 
@@ -107,9 +114,7 @@ export async function requestChatStream(
       } else if (event === 'done') {
         result = parseChatResponse(parsed);
       } else if (event === 'error') {
-        const content = isRecord(parsed) && typeof parsed.error === 'string' && parsed.error
-          ? parsed.error : unavailableMessage;
-        result = { role: 'error', content };
+        result = rejectedReply(parsed, unavailableMessage);
       }
       event = '';
       data = '';
@@ -143,10 +148,7 @@ export async function requestChatStream(
     return result;
   } catch (error) {
     if (!(error instanceof ApiError)) throw error;
-    const payload = error.payload;
-    const content = isRecord(payload) && typeof payload.error === 'string' && payload.error
-      ? payload.error : unavailableMessage;
-    return { role: 'error', content };
+    return rejectedReply(error.payload, unavailableMessage, error.status);
   }
 }
 

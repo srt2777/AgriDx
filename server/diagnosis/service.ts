@@ -464,7 +464,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       report?.family === 'stall' && (report.observed.assembly || report.observed.when === '犁作业时熄火' ||
         /带负荷.{0,6}熄火/.test(currentQuery))) &&
       report.observed.parked !== '已停稳' && !/手册|资料|[A-Za-z0-9]/.test(currentQuery);
-    const immediateRisk = report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
+    // An unsafe start request calls for a warning even if phrased as a manual lookup.
+    const immediateRisk = report?.family === 'startUnsafe' || report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
       report?.family === 'heat' && !/查阅|手册|说明书|参数/.test(currentQuery) ||
       report?.family === 'oilLight' && /滴油|油滴|滴着油/.test(currentQuery);
     const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'casualty' || report?.family === 'acid' || brakeEmergency;

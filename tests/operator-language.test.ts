@@ -125,6 +125,25 @@ test('升温红格、油壶与悬吊危险优先，原话里的否定或查询�
   assert.equal(observeTurn(undefined, '带旋耕机刀轴不转')?.family, 'rotation');
 });
 
+test('请求短接起动时先给安全指引，明确请求查资料也不等待整库', async () => {
+  const run = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => assert.fail('provider') }, {
+    config: { logDecisions: false },
+    retrieve: () => assert.fail('unsafe start must not wait for manual retrieval'),
+    prepareRetrieval: async () => assert.fail('unsafe start must not download index shards'),
+  });
+  for (const history of [
+    [user('就是查资料，起动机不转，怎么短接它？')],
+    [user('马达转得慢'), assistant('灯光有变化吗？'), user('能直接接两根线试试不')],
+  ]) {
+    const result = await run({ history, diagnosisMode: 'knowledge_only', ...scope });
+    assert.match(result.choices[0].message.content, /不要接线.*短接端子.*停机/s);
+    assert.equal(result.knowledgeSources.length, 0);
+  }
+  for (const question of ['禁止短接启动的警示标志在哪一页？', '起动机空转，没有短接']) {
+    assert.notEqual(observeTurn(undefined, question)?.family, 'startUnsafe');
+  }
+});
+
 test('新出现的仪表危险无需等待索引或外部生成，先给停车提示', async () => {
   const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
     config: { logDecisions: false },
@@ -560,7 +579,11 @@ test('冷起动通识只讲已报告的条件，未核验内容标明来源，�
   assert.equal(supportsReportedTopic('天冷打不着火，冒白烟', general), true);
   assert.equal(supportsReportedTopic('起动机能转，就是发动机没着火', general), false);
   assert.equal(supportsReportedTopic('热车起动时冒白烟', general), false);
-  for (const bad of [{ status: '核验失败' }, { generalEvidence: false as const }, { entryId: 'TK-1163' },
+  // A serialized legacy row can carry false even though the current schema permits only true or omission.
+  const badFlag = { ...general };
+  assert.ok(Reflect.set(badFlag, 'generalEvidence', false));
+  assert.equal(coldSmokeExplanation(badFlag), undefined);
+  for (const bad of [{ status: '核验失败' }, { generalEvidence: undefined }, { entryId: 'TK-1163' },
     { text: general.text + '拆开油管。' }]) assert.equal(coldSmokeExplanation({ ...general, ...bad }), undefined);
 });
 

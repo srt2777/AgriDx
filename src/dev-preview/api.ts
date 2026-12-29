@@ -140,10 +140,10 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       if (session) {
         if (session.revision !== data.revision) throw new MemoryError(409, 'memory_conflict', '诊断记录已更新，请重新载入后继续');
         for (const field of ['machineType', 'brand', 'model'] as const) {
-          if (request[field] !== undefined && request[field] !== session.device[field]) throw new MemoryError(409, 'memory_device_changed', deviceChangeNotice(user.content, '请先保存设备档案或新建诊断'));
+          if (request[field] !== undefined && request[field] !== session.device[field]) throw new MemoryError(409, 'memory_device_changed', deviceChangeNotice(user.content, '如是同一台车，请先核对并保存档案。换车请另选或新建设备档案。'));
           request[field] = session.device[field];
         }
-        if (session.messages.length && changesMachine(user.content)) throw new MemoryError(409, 'memory_device_changed', deviceChangeNotice(user.content, '请为另一台设备新建诊断'));
+        if (session.messages.length && changesMachine(user.content)) throw new MemoryError(409, 'memory_device_changed', deviceChangeNotice(user.content, '这次说的是另一台车。请另选或新建设备档案，核对后再发送。'));
         if (session.messages.length) request.history = [...session.messages.map(({ role, content }) => ({ role, content })), user];
       }
       const priorReports = session ? store!.priorReports(session.deviceId, session.id, user.content) : [];
