@@ -94,6 +94,7 @@ export interface Dimension {
 
 interface Layout {
   measurements: Dimension[];
+  referenceModel?: string;
   variant: [string, string];
   scope: [string, string];
   source: [string, string];
@@ -114,6 +115,13 @@ function envelope(length: number, width: number, height: number): Dimension[] {
   ];
 }
 
+// Wheel centres can be offset relative to the midpoint of the body.
+// Rear Z is measured on the unscaled mesh. Millimetres elsewhere.
+function axles(mm: number, width: number, rearZ: number): Dimension {
+  return { key: 'wheelbase', zh: '轴距', en: 'Wheelbase', mm, view: 'side',
+    from: [width / 2000, .21, rearZ], to: [width / 2000, .21, rearZ + mm / 1000] };
+}
+
 // The cap centres share a plan view projection. Do not connect blade tips.
 const difference = (3.295 - 2.870) / 2;
 const rotorX = (Math.sqrt(2 * 1.135 ** 2 - difference ** 2) + difference) / 2;
@@ -122,18 +130,19 @@ const g4 = sixM.g4;
 
 export const exhibitDimensions: Partial<Record<DeviceId, Layout>> = {
   a1: {
-    variant: ['LX2204 · 外廓参考', 'LX2204 · Reference envelope'],
-    measurements: envelope(5430, 2750, 3130),
-    scope: ['按产品参数表的外廓比例展示，不代表全部轮距及配重组合。', 'The listed envelope varies with wheel settings and ballast.'],
-    source: ['农机购产品参数表', 'Product directory specifications'],
-    links: [{ title: 'LX2004 / LX2204', href: 'http://product.nongjigou.cn/lunshituolaji/yituodongfanghong/ssw.html' }],
+    variant: ['LX2204 · 单轮', 'LX2204 · Singles'],
+    measurements: [axles(2928, 2750, -1.428), ...envelope(5430, 2750, 3130)],
+    scope: ['取 LX2204 栏，轮距可调。外廓只对应图示单轮配置，不适用于选装双轮。',
+      'LX2204 column. Wheel tracks are adjustable. The illustrated envelope excludes optional duals.'],
+    source: ['一拖产品规格与农机购参数表', 'YTO specifications and product directory'],
+    links: [{ title: 'YTO · LX2204 / ELX2404', href: 'https://ytocorp.com/5-1-220-240hp-tractor-elx-series.html' },
+      { title: 'LX2004 / LX2204', href: 'http://product.nongjigou.cn/lunshituolaji/yituodongfanghong/ssw.html' }],
   },
   a2: {
     variant: ['G4 · MR47 · 单轮', 'G4 · MR47 · Singles'],
     measurements: [
       // The midpoint of the axles is 0.103 m behind the envelope centre.
-      { key: 'wheelbase', zh: '轴距', en: 'Wheelbase', mm: g4.wheelbase, view: 'side',
-        from: [1.403, .21, -1.503], to: [1.403, .21, 1.297] },
+      axles(g4.wheelbase, g4.singleWidth[0], -1.503),
       ...envelope(g4.length, g4.singleWidth[0], g4.roof),
     ],
     scope: ['序列号 100001 起。前轮 540/65R30、后轮 650/65R42。高度量至驾驶室顶板，宽度取可调范围下限。H1 版另列轴距 2,685 毫米、全长 5,450 毫米。',
@@ -143,6 +152,26 @@ export const exhibitDimensions: Partial<Record<DeviceId, Layout>> = {
       { title: 'OMAL249104 · 15SEP2026 · 10-1 / 80-10 / 500A-1 · PDF 35, 155, 310', href: g4.href },
       { title: 'OMAL235255 · H1 · 145-1 · PDF 123', href: sixM.h1.href },
     ],
+  },
+  a3: {
+    referenceModel: 'P2404-7V',
+    variant: ['P2404-7V · 尺寸对照', 'P2404-7V · Comparison'],
+    measurements: [axles(2975, 2730, -1.568), ...envelope(5710, 2730, 3200)],
+    scope: ['仅用 P2404-7V 作无级变速展机的尺寸对照，不能外推到 P7000 全系列。雷沃表列全长 5,710 毫米，潍柴表列 5,620 毫米，两表轴距相同。',
+      'P2404-7V is a CVT size reference only. Do not apply it to the P7000 series as a whole. Lovol lists 5,710 mm length and Weichai 5,620 mm, with the same wheelbase.'],
+    source: ['雷沃与潍柴动力产品规格', 'Lovol and Weichai Power specifications'],
+    links: [{ title: 'Lovol · P2404-7V', href: 'https://www.lovol.com/m_agricultural/m_pro-detail-848.htm' },
+      { title: 'Weichai Power · P2404-7V', href: 'https://www.weichaipower.com/eportal/ui?pageId=829777433d50486ea5c023c4fa1af631&articleKey=54fa814e8e7647fabf57ed1111df23ea&columnId=f2e59eb1bc804df09b36526256211092' }],
+  },
+  b2: {
+    referenceModel: 'M2004-5RP',
+    variant: ['M2004-5RP · 动力换向', 'M2004-5RP · Power shuttle'],
+    measurements: [axles(2740, 2300, -1.413), ...envelope(5400, 2300, 3200)],
+    scope: ['仅限 M2004-5RP。采用潍柴动力同表的外廓与轴距，潍柴产品站另列轴距 2,730 毫米。请核对实车版本，勿套用到 M2004-6W。',
+      'M2004-5RP only. Envelope and wheelbase follow the same Weichai Power table. The group catalogue lists a 2,730 mm wheelbase. Check the edition. These figures do not cover M2004-6W.'],
+    source: ['潍柴动力与潍柴产品站规格', 'Weichai Power and group specifications'],
+    links: [{ title: 'Weichai Power · M2004-5RP', href: 'https://www.weichaipower.com/subsidiary/weichaipower/cn/products/agricultural-equipment/tractor/dry-field/2026082922322281054/index.html' },
+      { title: 'Weichai · M2004-5RP', href: 'https://product.weichai.com/group/product/cn/products/agricultural-equipment/tractor/dry-field/2026051208544727033' }],
   },
   c1: {
     variant: ['PRO688Q · 履带式', 'PRO688Q · Tracked'],

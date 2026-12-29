@@ -1,7 +1,7 @@
 {
   "a1": {
-    "model": "28aeb4a494b3",
-    "poster": "8cf9cc98854f",
+    "model": "6a80694d0269",
+    "poster": "6b6d3779ccd9",
     "triangles": 50660,
     "assemblies": [
       "frame",
@@ -31,8 +31,8 @@
     ]
   },
   "a3": {
-    "model": "ae7aece4ca4e",
-    "poster": "84c76cc5ff02",
+    "model": "6985fad516c0",
+    "poster": "f53e682533dd",
     "triangles": 50660,
     "assemblies": [
       "frame",
@@ -59,8 +59,8 @@
     ]
   },
   "b2": {
-    "model": "5bddaa9de801",
-    "poster": "6d6d4800e25a",
+    "model": "5c1c0266b5f4",
+    "poster": "8cb046bdb48f",
     "triangles": 50660,
     "assemblies": [
       "frame",

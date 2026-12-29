@@ -60,7 +60,8 @@ export function exhibitInquiry(question: string): DiagnosticReply | undefined {
   };
   if (dimension && layout) {
     const value = (zh ? dimension.zh : dimension.en) + ' ' + dimension.mm + (zh ? ' 毫米。' : ' mm. ');
-    reply.understanding = title + ' · ' + value + layout.scope[lang];
+    const display = layout.referenceModel ? layout.variant[lang] : title;
+    reply.understanding = display + ' · ' + value + layout.scope[lang];
     reply.supportLevel = 'reference_only';
     if (id === 'a2') {
       reply.topic = '6M-2104 · 外形尺寸';

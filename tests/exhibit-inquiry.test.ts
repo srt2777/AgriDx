@@ -26,6 +26,8 @@ test('each assembly and dimension opens its own bilingual gallery reference, nev
         const result = exhibitInquiry(exhibitQuestion(id, zh, null, dimension));
         assert.ok(result?.understanding.includes(String(dimension.mm)));
         assert.equal(result.supportLevel, 'reference_only');
+        if (id === 'a3') assert.match(result.understanding, /^P2404-7V.*P7000.*5,710.*5,620/);
+        if (id === 'b2') assert.match(result.understanding, /^M2004-5RP.*2,730.*M2004-6W/);
         assert.ok(result.sourceNote.length > 10);
         const references = exhibitReferences(result);
         assert.ok(references?.links.length, id);

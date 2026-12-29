@@ -8,11 +8,11 @@
 
 | 展机 | 对照依据 | 采用的约束 |
 | --- | --- | --- |
-| A1 东方红 LX2204 | [LX2004 / LX2204 参数表](http://product.nongjigou.cn/lunshituolaji/yituodongfanghong/ssw.html) | 外廓长、宽、高分别为 5.430、2.750、3.130 m |
+| A1 东方红 LX2204 | [YTO LX2204 / ELX2404](https://ytocorp.com/5-1-220-240hp-tractor-elx-series.html)、[LX2004 / LX2204](http://product.nongjigou.cn/lunshituolaji/yituodongfanghong/ssw.html) | LX2204 栏，外廓 5.430 × 2.750 × 3.130 m，轴距 2.928 m。前后轮距分别取 1.904 和 2.000 m，均在可调范围内 |
 | A2 约翰迪尔 6M-2104(G4) | [OMAL249104](https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104) 中文版 15SEP2026，编号 `SRC-JD-6M-OMAL249104-100001-CN` | MR47 单轮。轴距 2.800 m，长 5.580 m，宽取 2.806 m，顶板高 3.050 m。前悬挂为示意选装件 |
-| A3 雷沃 P7000 | [潍柴雷沃 P7000](https://www.lovol.com/news/medianews-detail-1799.htm) | 无级变速系列示意，未指定功率和印次 |
+| A3 雷沃 P7000 | [系列介绍](https://www.lovol.com/news/medianews-detail-1799.htm)、[雷沃 P2404-7V](https://www.lovol.com/m_agricultural/m_pro-detail-848.htm)、[潍柴动力 P2404-7V](https://www.weichaipower.com/eportal/ui?pageId=829777433d50486ea5c023c4fa1af631&articleKey=54fa814e8e7647fabf57ed1111df23ea&columnId=f2e59eb1bc804df09b36526256211092) | 无级变速展机以 P2404-7V 作对照。采用雷沃表的 5.710 × 2.730 × 3.200 m、轴距 2.975 m，前后轮距取 2.000 m |
 | B1 沃得 2BF-24 | 项目原有展示记录 | 24 组播种单元，双圆盘开沟器，交错布置。未核实该型号实车尺寸 |
-| B2 雷沃 M2004 | [潍柴 M2004-5RP](https://product.weichai.com/group/product/cn/products/agricultural-equipment/tractor/dry-field/2026051208544727033) | 同系列轮式拖拉机示意，未推定具体变型 |
+| B2 雷沃 M2004 | [潍柴动力 M2004-5RP](https://www.weichaipower.com/subsidiary/weichaipower/cn/products/agricultural-equipment/tractor/dry-field/2026082922322281054/index.html)、[潍柴产品站 M2004-5RP](https://product.weichai.com/group/product/cn/products/agricultural-equipment/tractor/dry-field/2026051208544727033) | 取潍柴动力 M2004-5RP 同一张表的 5.400 × 2.300 × 3.200 m 和轴距 2.740 m |
 | B3 气吸播种机 | [24 行集中供种机具目录](http://manuals.deere.com/omview/OMA110150_19/toc.html) | 24 组开沟与镇压单元，集中种箱和风机布局。未指定制造商 |
 | C1 久保田 PRO688Q | [产品页](https://a.nongjitong.com/product/38774.html)、[经销商参数](https://a.nongjitong.com/dealer/jitejx/378489.html) | 履带，开放驾驶台，外廓 5.190 × 2.420 × 2.800 m |
 | C2 约翰迪尔 S760 | [约翰迪尔 MY2024 配置资料](https://www.deere.com/assets/pdfs/region-4/industries/government-and-military-sales/contracts/price-pages/agricultural/Combines_Less%20PUKs_01Nov2023.pdf) | 轮式示例，带粮箱、卸粮筒和割台。未核定实际割幅或运输宽度 |
@@ -23,6 +23,10 @@
 ### 同型号不同版本
 
 A2 以序列号 100001 起的中文手册为依据。PDF 第 35 页（10-1）核对机架版本与轴距，第 155 页（80-10）核对 540/65R30 和 650/65R42 轮胎组合，第 310 页（500A-1）核对侧面、正面、长宽高与轴距。宽度 2.806 至 3.540 m 取下限，顶高取该后胎配置。轮胎几何按标称规格表达，SRI 不能直接当半径。[OMAL235255 H1](https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255) 第 123 页（145-1）为另一版本，轴距 2.685 m，长 5.450 m。两册的尺寸分开显示。
+
+A3 的 P2404-7V 两张表轴距一致，潍柴动力表另列全长 5.620 m。P7000 发布资料只说明无级变速平台，不能据此确定全系列尺寸。B2 的潍柴产品站另列轴距 2.730 m，两站未指明差异原因。尺寸问答、资料入口和页面同时限定到对照机型，不能将 M2004-5RP 参数移用到 M2004-6W。这里的产品页是展机比例依据，未计入知识库归档数。
+
+四台轮式拖拉机都先锁定两轴中心，让前后轮分别落地。带配重的三台通过调整前支架长度匹配全长，不对整车纵向拉伸。GLB 解码后逐台核对接地点、轴心位置和标尺。未核定的轮胎轮廓、外饰件、悬挂姿态及所有零件的加工尺寸仍为示意。
 
 有来源的参考尺寸采用模型局部坐标标记，切换后将两个测点纳入相机计算。与 WebGL 同帧投影，正对标线端点、画外、部件聚焦和分解状态不显示测量线。标注反映展机选配，不是对用户实车的测量。没有可靠数值的设备不显示标尺。
 

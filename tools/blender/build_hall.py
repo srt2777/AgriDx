@@ -339,7 +339,8 @@ def mr47_hood():
     box((0,-.535,2.058),(.712,.486,.029),"paint",.014,n=5)
 
 
-def tractor(wheelbase=2.8, rear_radius=.963, front_radius=.739, wheel_track=1.904, style=0, mr47=False):
+def tractor(wheelbase=2.8, rear_radius=.963, front_radius=.739, wheel_track=1.904,
+            style=0, mr47=False, length=None, front_track=None, fender=None):
     rear, front = wheelbase/2, -wheelbase/2
     part("frame")
     box((0,0,.768),(.78,4.62,.353),"axle",.066)
@@ -350,10 +351,13 @@ def tractor(wheelbase=2.8, rear_radius=.963, front_radius=.739, wheel_track=1.90
         part("frame")
     else:
         # Ballast carrier and removable suitcase weights.
-        box((0,-2.51,.65),(1.12,.39,.145),"axle",.04)
+        # Leave the axles fixed. Fit length between the rear hitch ring
+        # and the forward face of the weight pack by extending its carrier.
+        reach = length - (rear + 1.21 + .053 + .024) - 2.727 if length else 0.
+        box((0,-2.51-reach/2,.65),(1.12,.39+reach,.145),"axle",.04)
         for i in range(12):
-            box(((i-5.5)*.079,-2.517,.871),(.069,.42,.38),"black",.023,n=2)
-        cylinder((-.49,-2.635,.979),(.49,-2.635,.979),.032,"steel")
+            box(((i-5.5)*.079,-2.517-reach,.871),(.069,.42,.38),"black",.023,n=2)
+        cylinder((-.49,-2.635-reach,.979),(.49,-2.635-reach,.979),.032,"steel")
     for s in SIGNS:
         box((s*.562,-.128,.82),(.36,.79,.556),"black",.086)
         box((s*.671,-.145,1.12),(.212,.73,.062),"steel",.02)
@@ -364,7 +368,7 @@ def tractor(wheelbase=2.8, rear_radius=.963, front_radius=.739, wheel_track=1.90
             for j in range(5):
                 box((s*(.952-.052*i),-.122+.092*(j-2),.519+.244*i),(.192,.043,.01),"black")
     for name, cy, rad, width, track in [("rear",rear,rear_radius,.65 if mr47 else .548,wheel_track),
-                                          ("front",front,front_radius,.54 if mr47 else .425,wheel_track*.978)]:
+                                          ("front",front,front_radius,.54 if mr47 else .425,front_track or wheel_track*.978)]:
         part(name)
         cylinder((-track/2,cy,rad),(track/2,cy,rad),.124,"axle",32)
         disc((0,cy,rad),X,.424,.236,"axle",32)
@@ -376,7 +380,7 @@ def tractor(wheelbase=2.8, rear_radius=.963, front_radius=.739, wheel_track=1.90
                 cylinder((x*.74,cy,rad),(x*.763,cy+.135,rad*2+.048),.029,"black")
                 rod([(0,cy+.194,rad),(x*.7,cy+.19,rad),(x*.77,cy,.65)],.03,"steel")
             else:
-                arch(x,cy,rad,rad+.077,width+.109,-.837,.98,"paint")
+                arch(x,cy,rad,rad+.077,fender or width+.109,-.837,.98,"paint")
                 box((x,cy+.674,1.767),(.39,.074,.112),"black",.019)
                 box((x,cy+.724,1.77),(.268,.033,.076),"red",.012)
                 box((x+s*.124,cy+.731,1.77),(.079,.033,.077),"amber",.012)
@@ -855,7 +859,7 @@ def fit(objects, target):
         # Keep circular profiles circular when fitting two different
         # external dimensions. The axle station stays at the same point.
         matrix = trans
-        if obj.name in ('front','rear','tracks','reel') and target[1]:
+        if obj.name in ('front','rear','tracks','reel') and (target[1] or target[2]):
             y = (max(v[1] for v in obj.bound_box)+min(v[1] for v in obj.bound_box))*.5
             matrix = (trans @ Matrix.Translation(Y*y) @
                       Matrix.Diagonal((1,stretch.z/stretch.y,1,1)) @ Matrix.Translation(-Y*y))
@@ -932,17 +936,24 @@ MODELS = {
     'c2': (lambda: combine(large=True), ("35703c","efb221","f7c13b"), (0,0,0)),
     'c3': (combine, ("d64025","e8e4d5","f3b738"), (3.08,6.8,3.44)),
     # X width, Y length, Z roof height. Zero means retain the modelled
-    # envelope, not a vendor dimension. Wheelbase in the 6M is 2.8 m.
-    'a1': (lambda: tractor(style=0), ("c43e26","e3e4d5","eda635"), (2.75,5.43,3.13)),
+    # envelope. The four tractors have fixed axle positions and matching
+    # overhangs, so no length scaling is needed.
+    'a1': (lambda: tractor(wheelbase=2.928, length=5.43, wheel_track=2., front_track=1.904,
+                           fender=.75, style=0),
+           ("c43e26","e3e4d5","eda635"), (2.75,0,3.13)),
     # 6M-2104(G4), MR47, OMAL249104 pp. 10-1, 80-10 and 500A-1.
     # Nominal tire radii from the paired sizes, not the SRI indices.
     'a2': (lambda: tractor(wheelbase=2.8, wheel_track=1.97, front_radius=.732,
                            rear_radius=.9559, mr47=True),
            ("23843b","f9c621","edbd38"), (2.806,0,0)),
-    'a3': (lambda: tractor(wheelbase=2.855,rear_radius=.994,front_radius=.761,style=2),
-           ("265daf","d5dfd8","e9bb55"), (0,0,0)),
-    'b2': (lambda: tractor(wheelbase=2.73, rear_radius=.933,front_radius=.712,style=1),
-           ("2964aa","e0dfcf","ecb44b"), (0,0,0)),
+    # The CVT comparison uses the Lovol P2404-7V catalogue, with a
+    # listed 2.0 m front track and the same setting within the rear range.
+    'a3': (lambda: tractor(wheelbase=2.975, length=5.71, wheel_track=2., front_track=2.,
+                           fender=.73, rear_radius=.994, front_radius=.761, style=2),
+           ("265daf","d5dfd8","e9bb55"), (2.73,0,3.2)),
+    # Weichai Power 5RP table. The separate group catalogue gives 2.730 m.
+    'b2': (lambda: tractor(wheelbase=2.74, length=5.4, rear_radius=.933, front_radius=.712, style=1),
+           ("2964aa","e0dfcf","ecb44b"), (2.3,0,3.2)),
 }
 
 
@@ -956,15 +967,16 @@ def build(key, out):
     part('frame')
     builder()
     objects = create_meshes()
-    if key == 'a2':
+    lengths = {'a1': 5.43, 'a2': 5.58, 'a3': 5.71, 'b2': 5.4}
+    if key in lengths:
         # Seat both tread patterns on the plane without deforming the wheels.
         for o in objects:
             if o.name in ('front', 'rear'):
                 o.data.transform(Matrix.Translation(-Z * min(v.co.z for v in o.data.vertices)))
                 o.data.update()
     extent = fit(objects,target)
-    if key == 'a2':
-        assert (extent - Vector((2.806, 5.58, 3.05))).length < .0001, extent
+    if key in lengths:
+        assert (extent - Vector((target[0], lengths[key], target[2] or 3.05))).length < .0001, extent
     scene.frame_set(1)
     count = 0
     for obj in objects:

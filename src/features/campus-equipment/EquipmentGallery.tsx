@@ -186,7 +186,8 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
       </nav>
     </header>
     <div className="machine-banner">
-      <h1>{heading}</h1><span>{group.id} · {zh ? group.zh : group.en}</span>
+      <h1>{heading}</h1>
+      <span>{group.id} · {zh ? group.zh : group.en}{layout?.referenceModel && ' · ' + t(...layout.variant)}</span>
     </div>
     <div className={'machine-bay' + (enlarged ? ' is-large' : '')}>
       <div className="machine-display">

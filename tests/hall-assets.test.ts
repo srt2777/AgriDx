@@ -97,7 +97,14 @@ test('twelve curated exhibits each have a real local poster, decodable model and
       const ruler = { xyz: Float32Array.from([...m.from, ...m.to], x => x * scale), shift: new Vector3() };
       insideViewport(id, [...parts.map(p => ({ ...p, shift: new Vector3() })), ruler], .64, m.view);
     }
-    if (id === 'a1') { near(size.x, 2.75); near(size.z, 5.43); near(size.y, 3.13); }
+    const tractors = { a1: [2.75, 5.43, 3.13, 2.928], a3: [2.73, 5.71, 3.2, 2.975], b2: [2.3, 5.4, 3.2, 2.74] };
+    if (id === 'a1' || id === 'a3' || id === 'b2') {
+      const [width, length, height, distance] = tractors[id];
+      near(size.x, width); near(size.z, length); near(size.y, height);
+      near(bounds('front').min.y, 0); near(bounds('rear').min.y, 0);
+      near(bounds('front').getCenter(new Vector3()).z - bounds('rear').getCenter(new Vector3()).z, distance);
+      assert.equal(exhibitDimensions[id]?.measurements.length, 4);
+    }
     if (id === 'a2') {
       // MR47 G4 in OMAL249104. The H1 tractor has a different wheelbase.
       near(size.x, 2.806); near(size.z, 5.58); near(size.y, 3.05);
@@ -151,6 +158,12 @@ test('zone and ID lookup, NFKC model filtering and handbook scope follow the sam
   assert.equal(exhibit('z1'), undefined);
   assert.equal(exhibit('__proto__'), undefined);
   assert.deepEqual(matchingEquipment('all', '６ｍ2104').map(m => m.id), ['a2']);
+  assert.deepEqual(matchingEquipment('A', 'P7000').map(m => m.id), ['a3']);
+  assert.deepEqual(matchingEquipment('A', 'P2404 7v').map(m => m.id), ['a3']);
+  assert.deepEqual(matchingEquipment('B', 'Ｍ２００４５ＲＰ').map(m => m.id), ['b2']);
+  assert.equal(matchingEquipment('all', 'M2004-6W').length, 0);
+  assert.equal(modelQuery(exhibit('a3')!), 'P2404-7V');
+  assert.equal(modelQuery(exhibit('b2')!), 'M2004-5RP');
   assert.deepEqual(matchingEquipment('C', 'Kubota').map(m => m.id), ['c1']);
   assert.equal(matchingEquipment('B', 'Kubota').length, 0);
   for (const [id, query] of [['a2', '6M-2104'], ['b1', '2BF-24'], ['b3', '播种机'], ['c1', 'PRO688Q'], ['d2', '导航']])
