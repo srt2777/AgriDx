@@ -1,5 +1,5 @@
 import * as T from 'three';
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { attachInspectionOrbit, inspectionLighting } from './inspection-resources';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { publicAsset } from '@/lib/public-asset';
@@ -160,10 +160,16 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       for (let i = 0; i < group.xyz.length; i++) group.xyz[i] *= scale;
     }
     const renderer = new T.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'low-power' });
-    cleanup.push(() => {
+    // Release scene materials, shadows and textures before their WebGL owner.
+    cleanup.unshift(() => {
       renderer.dispose();
       if (!canvas.isConnected) renderer.forceContextLoss();
     });
+    const lighting = inspectionLighting();
+    cleanup.push(lighting.dispose);
+    for (const { paints } of groups) {
+      for (const { material } of paints) material.onBeforeCompile = lighting.bind;
+    }
     renderer.setClearColor(0x000000, 0);
     renderer.toneMapping = T.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.03;
@@ -174,8 +180,8 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
     cleanup.push(() => key.shadow.dispose());
     const camera = new T.PerspectiveCamera(34, 1, .01, 55);
     camera.position.set(4, 2, 4);
-    const controls = new OrbitControls(camera, canvas);
-    cleanup.push(() => controls.dispose());
+    const { controls, dispose: releaseOrbit } = attachInspectionOrbit(camera, canvas);
+    cleanup.push(releaseOrbit);
     controls.enablePan = false;
     controls.enableDamping = true;
     controls.dampingFactor = .103;

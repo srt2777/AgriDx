@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
+import { getEventListeners } from 'node:events';
 import { test } from 'node:test';
-import { Box3, Mesh, PerspectiveCamera, Spherical, Vector3, type Object3D } from 'three';
+import { Box3, DataTexture, Mesh, PerspectiveCamera, Spherical, Vector3, type Object3D } from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { assemblyLabel, assemblies, exhibit, exhibitPath, hallAssets, isDevice, matchingEquipment, modelQuery,
@@ -10,6 +11,62 @@ import { assemblyLabel, assemblies, exhibit, exhibitPath, hallAssets, isDevice, 
 import { cameraDirection, fitPerspective, glideView, type VertexGroup } from '../src/features/campus-equipment/camera-fit';
 import { exhibitDimensions } from '../src/features/campus-equipment/exhibit-dimensions';
 import { HALL_EXAMPLE_DEVICES } from '../src/features/campus-equipment/hall-example-data';
+import { attachInspectionOrbit, inspectionLighting } from '../src/features/campus-equipment/inspection-resources';
+
+test('leaving the gallery releases the original keyboard target, even mid-Control or after detachment', () => {
+  const root = new EventTarget();
+  const other = () => {};
+  root.addEventListener('keydown', other, { capture: true });
+  for (const held of [false, true]) {
+    for (const detached of [false, true]) {
+      let connected = true;
+      const canvas = Object.assign(new EventTarget(), {
+        style: {}, ownerDocument: root, getRootNode: (): EventTarget => connected ? root : canvas,
+      });
+      const orbit = attachInspectionOrbit(new PerspectiveCamera(), canvas as unknown as HTMLCanvasElement);
+      if (held) root.dispatchEvent(Object.assign(new Event('keydown'), { key: 'Control' }));
+      if (detached) connected = false;
+      orbit.dispose();
+      assert.deepEqual(getEventListeners(root, 'keydown'), [other]);
+      assert.deepEqual(getEventListeners(root, 'keyup'), []);
+      for (const type of ['pointerdown', 'pointercancel', 'wheel', 'contextmenu']) {
+        assert.deepEqual(getEventListeners(canvas, type), []);
+      }
+    }
+  }
+});
+
+test('the specular lookup shares pixel data but has separate lifetimes for concurrent renderers', () => {
+  const shared = new DataTexture(new Uint8Array([45, 90, 180, 255]), 1, 1);
+  const left = inspectionLighting(), right = inspectionLighting();
+  const first = { uniforms: { dfgLUT: { value: shared } } };
+  const second = { uniforms: { dfgLUT: { value: shared } } };
+  const sibling = { uniforms: { dfgLUT: { value: shared } } };
+  const basic = { uniforms: {} };
+  left.bind(first);
+  left.bind(sibling);
+  left.bind(basic);
+  right.bind(second);
+  const texture = first.uniforms.dfgLUT.value;
+  assert.notEqual(texture, shared);
+  assert.notEqual(texture, second.uniforms.dfgLUT.value);
+  assert.equal(texture, sibling.uniforms.dfgLUT.value);
+  assert.equal(texture.source, shared.source);
+  assert.deepEqual(basic.uniforms, {});
+  const released: string[] = [];
+  for (const item of [shared, texture, second.uniforms.dfgLUT.value]) {
+    item.addEventListener('dispose', () => released.push(item.uuid));
+  }
+  first.uniforms.dfgLUT.value = shared;
+  assert.equal(first.uniforms.dfgLUT.value, texture);
+  left.dispose();
+  left.dispose();
+  assert.deepEqual(released, [texture.uuid]);
+  const other = second.uniforms.dfgLUT.value;
+  assert.equal(other.source, shared.source);
+  right.dispose();
+  assert.deepEqual(released, [texture.uuid, other.uuid]);
+});
 
 const near = (a: number, b: number, tolerance = .0001) => assert.ok(Math.abs(a - b) <= tolerance, a + ' vs ' + b);
 const digest = (data: Buffer) => createHash('sha256').update(data).digest('hex').slice(0, 12);
