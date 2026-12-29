@@ -400,6 +400,15 @@ export function resolveDiagnosticContext(
       currentDeclaration = '';
       continue;
     }
+    // An edition answer to the 6M dimension question isn't a new model.
+    const printAnswer = !switchVehicle && /^6M-?2104(?:\(?G4\)?)?$/i.test(machine ?? '') &&
+      last?.role === 'assistant' && last.content.includes('随车手册封面是哪一版') &&
+      /^(?:G4|H1)[。！!?？]*$/i.test(text.normalize('NFKC').trim());
+    if (printAnswer) {
+      // Don't concatenate the bare cover fragment to the selected model.
+      currentDeclaration = '手册版次 ' + text;
+      continue;
+    }
     const model = chartValue || pumpValue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
     const machineType = declaredMachineType(text);
     const replacedMachine = switchVehicle || /换成/.test(message.content) ||

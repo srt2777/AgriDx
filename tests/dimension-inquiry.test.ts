@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
 import { dimensionBooks, sixM } from '../shared/deere-6m-dimensions';
-import { dimensionInquiry } from '../server/diagnosis/dimension-inquiry';
+import { configureIndexedModels, resolveScope } from '../server/knowledge/scope';
+import { dimensionInquiry, measurementTurn } from '../server/diagnosis/dimension-inquiry';
 import { createDiagnosticService } from '../server/diagnosis/service';
 
 const scope = { machineType: '拖拉机', brand: '约翰迪尔', model: '6M-2104' };
@@ -71,4 +72,80 @@ test('direct dimensional questions cite only the matched print without triggerin
     assert.equal(result.knowledgeSources.length, 0);
     assert.match(result.diagnosticReply!.sourceNote, /SRC-JD-6M-OMAL/);
   }
+});
+
+test('in a populated model vocabulary, retain actual identities while reading a dimension or a printed page', async t => {
+  configureIndexedModels([{ source: 'fixture', text: 'fixture', heading: 'fixture', brand: '约翰迪尔',
+    models: ['2800', '6M-2104', '6M-2104(G4)'] }]);
+  t.after(() => configureIndexedModels([]));
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: () => assert.fail('irrelevant fault shards'),
+    prepareRetrieval: async () => assert.fail('irrelevant fault search'),
+  });
+  const both = '约翰迪尔 6M-2104 的轴距是 2685 还是 2800？';
+  const follow = [user(both), { role: 'assistant' as const, content: '随车手册封面是哪一版？' }];
+  const plate = '约翰迪尔 6M-2104(G4) MR47，OMAL249104 15SEP2026 第 500A-1 页的轴距是多少？';
+  for (const [selected, history, expected] of [
+    [{}, [user(both)], /H1.*2685.*\n.*G4.*2800/],
+    [{}, [user('约翰迪尔６Ｍ－２１０４的轴距是２６８５还是２８００？')], /H1.*2685.*\n.*G4.*2800/],
+    [scope, [user('这台的轴距是2685还是2800？')], /H1.*2685.*\n.*G4.*2800/],
+    [{}, [user(plate)], /G4.*2800/],
+    [{ ...scope, model: '6M-2104(G4)' }, [user('OMAL249104 第500A-1页的轴距多少？')], /G4.*2800/],
+    [{}, [...follow, user('OMAL249104')], /G4.*2800/],
+    [{}, [...follow, user('我这本写着 H1')], /H1.*2685/],
+  ] as const) {
+    const result = await run({ ...('machineType' in selected ? selected : { machineType: '拖拉机' }), history: [...history], diagnosisMode: 'knowledge_only' });
+    assert.match(result.diagnosticReply!.understanding, expected, history.at(-1)!.content);
+    assert.match(result.diagnosticReply!.sourceNote, /SRC-JD-6M-OMAL/);
+    assert.doesNotMatch(result.choices[0].message.content, /风扇|报警|试车/);
+    if (history.length > 1) assert.equal(result.diagnosticReply!.sourceNote.split('\n').length, 1);
+  }
+  assert.deepEqual(resolveScope('约翰迪尔 2800 的轴距是多少？', {}).models, ['2800']);
+  assert.deepEqual(resolveScope('约翰迪尔 2800 和6M-2104的轴距是多少？', {}).models, ['2800', '6m2104']);
+  assert.ok(resolveScope(both, { model: '2800' }).identityConflict);
+  assert.ok(resolveScope(plate, scope).identityConflict);
+  assert.ok(resolveScope('6M-2104 的轴距是 2685，另一台型号 2800', scope).identityConflict);
+  assert.ok(resolveScope('6M-2104 的轴距是多少？另一台型号 MR47', scope).identityConflict);
+});
+
+test('carry a dimension through the chosen machine and book, without reusing an assistant suggestion', async t => {
+  configureIndexedModels([{ source: 'fixture', text: 'fixture', heading: 'fixture', brand: '约翰迪尔',
+    models: ['2800', '6M-2104', '6M-2104(G4)'] }]);
+  t.after(() => configureIndexedModels([]));
+  const ask = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: () => assert.fail('unexpected diagnostic retrieval'),
+  });
+  for (const first of ['我这个拖拉机的轴距是多少？', '6M-2104 和 2800 的轴距分别是多少？']) {
+    const history: { role: 'user' | 'assistant'; content: string }[] = [];
+    for (const [question, expected] of [
+      [first, /型号/], ['先看6M-2104', /H1.*2685.*\n.*G4.*2800/], ['G4', /序列号 100001 起.*2800/],
+    ] as const) {
+      history.push(user(question));
+      const result = await ask({ history, machineType: '拖拉机', diagnosisMode: 'knowledge_only' });
+      const reply = result.choices[0].message.content;
+      assert.match(reply, expected);
+      if (question === 'G4') {
+        assert.match(reply, /OMAL249104.*500A-1/);
+        assert.doesNotMatch(reply, /2685|OMAL235255/);
+      }
+      history.push({ role: 'assistant', content: reply });
+    }
+  }
+});
+
+test('closed LF captions preserve field, source limits and independent machine identities', () => {
+  const lf = { brand: '东方红', model: 'LF804S' };
+  const ask = (text: string, previous?: string) =>
+    measurementTurn([...(previous ? [user(previous), { role: 'assistant', content: 'LF804S 轴距' }] : []), user(text)], lf);
+  assert.equal(ask('这台的轴距是多少米？')?.question, '东方红 LF804S 的轴距是多少米');
+  for (const prior of ['已经改装过', '国四版本', 'LF954S 轴距是多少', '另一台 LF954S', '油管喷油', '易损件表第3项']) {
+    assert.equal(ask('那轴距呢？', prior)?.question, undefined, prior);
+  }
+  for (const q of ['车长是多少，车着火了', '国四车宽是多少', '车长多少英寸', '轴距和轮距怎么调',
+    '这台的轴距，司机受伤了', 'LF954S的轴距是多少', '方向盘转不动，轴距多少']) {
+    assert.equal(ask(q)?.question, undefined, q);
+  }
+  assert.equal(ask('约翰迪尔 LF804S', '轴距是多少')?.question, undefined);
+  assert.equal(ask('不知道啥型号', '车宽是多少')?.reply?.questions.length, 1);
+  assert.equal(ask('其实我是国四的', '轴距是多少')?.reply?.supportLevel, 'none');
 });

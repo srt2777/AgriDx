@@ -1,7 +1,7 @@
 import { lostStop } from './operator-risk';
 import { SAFE_STOP } from '../../shared/diagnostic-presentation';
 import { observationDetail, observationEvidence, observationField, observationFollowUp, rankOperatorEvidence } from './observation-ranking';
-import { dimensionConflict, dimensionInquiry } from './dimension-inquiry';
+import { dimensionConflict, dimensionInquiry, measurementTurn } from './dimension-inquiry';
 import { exhibitInquiry } from './exhibit-inquiry';
 import { asksForSameTable, hitchObservation, loadComparison, slowLinkage, slowerHitchDirection, spokenNameplate } from '../knowledge/operator-language';
 import { cellRequest, isIndexedCell } from '../knowledge/table-selection';
@@ -293,8 +293,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // With no machine, code or lookup target there is no admissible model
     // evidence yet. A bounded observation question needs neither the global
     // text shards nor an external generation. The safety router still runs.
-    const exactCellRequest = !prior && history.length === 1 && !scope.engineModel && !scope.faultCodes?.length &&
-      !telemetrySummary && !clarificationNeeded && !!cellRequest(currentQuery);
+    const canReadTable = !prior && !scope.engineModel && !scope.faultCodes?.length &&
+      !telemetrySummary && !clarificationNeeded;
+    const directCell = canReadTable && history.length === 1 && !!cellRequest(currentQuery);
+    const measure = canReadTable && !directCell && !report && !context.switchedMachine &&
+      (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted'
+      ? measurementTurn(history, scope) : undefined;
+    const exactCellRequest = directCell || !!measure?.question;
     const localIntake = !prior && !tyreField && !exactCellRequest &&
       !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
@@ -335,15 +340,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       ? exhibitInquiry(currentQuery) : undefined;
     const dimensions = canReadChart && !chart && !boltQuery && !customPart && !context.switchedMachine &&
       !clutchRisk && !pumpRisk ? dimensionInquiry(history, scope) : undefined;
-    const referencePrompt = exhibit ?? dimensions ?? customPart;
+    const referencePrompt = exhibit ?? dimensions ?? measure?.reply ?? customPart;
     const edition = referencePrompt ? { reply: referencePrompt } : faultBook ?? engine ?? (canReadChart && !chart && !boltQuery && !context.switchedMachine ?
       smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined);
     // Diagnostic context may repeat the same page and slot as a topic.
     // Preserve the original standalone wording and its identity gates.
     const labelRequest = canReadChart && !context.switchedMachine && !chart && !edition && !boltQuery &&
       history.filter(turn => turn.role === 'user').length === 1 && figureLabelQuery(currentQuery, scope.model);
-    const query = labelRequest ? currentQuery : boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
-    const lookupQuestion = boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
+    const query = labelRequest ? currentQuery : measure?.question ?? boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
+    const lookupQuestion = measure?.question ?? boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = exactCellRequest ? undefined : controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
     // Resolve the original words before redirecting a very specific question
@@ -459,7 +464,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const immediateRisk = report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
       report?.family === 'heat' && !/查阅|手册|说明书|参数/.test(currentQuery) ||
       report?.family === 'oilLight' && /滴油|油滴|滴着油/.test(currentQuery);
-    const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
+    const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'casualty' || report?.family === 'acid' || brakeEmergency;
     // A bare vehicle switch contains no symptom or identity worth searching.
     // Restrict this to the current turn. A new hazard still enters the router.
     const newVehicle = unidentified && context.switchedMachine &&
@@ -482,7 +487,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       ? serviceIntervalPrompt(queryWithoutIdentity(currentQuery),
         history.slice(-5, -1).filter(turn => turn.role === 'user').map(turn => turn.content), scope.model) : undefined;
     const missingList = !!position && history.length === 1 && !memory?.session.progress;
-    const skipRetrieval = !!exhibit || !!dimensions || newVehicle || missingList || missingSchedule || clutchRisk || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    const skipRetrieval = !!exhibit || !!dimensions || !!measure?.reply || newVehicle || missingList || missingSchedule || clutchRisk || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     // Expand only a complete request for an indexed symptom table. The
     // additional matching rows never enlarge the external prompt or a search
     // that cannot be resolved as one complete, verified symptom group.
@@ -658,7 +663,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       !planner?.questions?.length && !coordination.directEligibleIds?.length && !faultCodeAmbiguity.length &&
       !faultCodeClarification && !coordination.candidates?.some(row => row.modelMatch === 'exact' && !row.excluded &&
         row.sourceIndexed && row.relevance.level === 'high') ? missingFastener(lookupQuestion) : undefined;
-    if (boltClarification) coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
+    const missingMeasurement = canClarify && !edition && !chart && !controller && !stopReason && !planner?.questions?.length &&
+      !coordination.directEligibleIds?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
+      !coordination.candidates?.some(row => row.modelMatch === 'exact' && !row.excluded && row.sourceIndexed &&
+        row.relevance.level === 'high') ? measure?.missing : undefined;
+    if (boltClarification || missingMeasurement) coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     const decisionMs = now() - decisionStart;
     const excluded = new Set(coordination.excludedKnowledgeIds ?? []);
     const admissible = retrieved.filter(chunk => referenceVerification(chunk.status) !== 'failed' &&
@@ -1086,7 +1095,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           focusedObservation = observationDetail(report, selected);
         }
       }
-      if (boltClarification || edition?.reply) displayed = [];
+      if (boltClarification || missingMeasurement || edition?.reply) displayed = [];
       const safety = route.route === 'safe' ? replyPlan(route) : undefined;
       const editionPrompt = edition?.reply && (route.route === 'local' || safety) ? edition.reply : undefined;
       const readBack = editionPrompt && safety ? { ...editionPrompt,
@@ -1099,7 +1108,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       } : publicCard;
       const faultReference = row ? citeFaultRow(row) : undefined;
       tableReply = section ? symptomReadout(section, safety, edition === faultBook && faultBook?.answeredHitch) : undefined;
-      const diagnosticReply = tableReply ?? readBack ?? boltClarification ?? caution ?? faultReference ?? (selectedPoint
+      const diagnosticReply = tableReply ?? readBack ?? boltClarification ?? missingMeasurement ?? caution ?? faultReference ?? (selectedPoint
         ? citedPoint(selectedPoint, scope.model ?? '', safety) : safety ?? replyPlan(route));
       if (safetyPublication && safety && diagnosticReply === safety && !skipRetrieval && !fieldDanger(intake) &&
           !stopReason && !planner?.questions?.length && !route.directEligibleIds?.length && !safety.causes.length &&

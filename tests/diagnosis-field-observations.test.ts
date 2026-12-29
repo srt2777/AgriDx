@@ -470,7 +470,7 @@ test('试探性问法和不确定的温度不能变成已经发生的事实', as
   const maybe = await send('有没有可能是轮胎打滑呢');
   assert.match(maybe.r.understanding, /如果当时驱动轮空转/);
   assert.match(maybe.ask, /驱动轮/);
-  assert.doesNotMatch(maybe.r.topic, /车轮打滑/);
+  assert.doesNotMatch(maybe.r.topic!, /车轮打滑/);
   const absent = await send('说错了，轮子没有空转，也没黑烟');
   assert.doesNotMatch(absent.r.understanding, /车轮打滑|冒黑烟/);
   assert.match(absent.r.understanding, /未见明显空转.*未见黑烟/);
@@ -778,7 +778,7 @@ test('车后带转的东西先防卷入，停稳后按实际表现缩小范围�
     assert.match(risk.ask, /停稳/);
     const updated = await send(report);
     assert.match(updated.r.understanding, result);
-    assert.doesNotMatch(updated.r.topic, /传动轴|动力输出轴|刀轴/);
+    assert.doesNotMatch(updated.r.topic!, /传动轴|动力输出轴|刀轴/);
     assert.equal(updated.ask, '');
     assert.match((await send('人和车都停稳了')).ask, /报警/);
   }
@@ -877,7 +877,7 @@ test('用户只报某个表针的方向时先问是什么表，猜的车轮表�
   await grip.send('干活就发闷');
   await grip.send('发动机转速倒是正常');
   assert.match((await grip.send('轮子原地转')).r.understanding, /打滑/);
-  assert.doesNotMatch((await grip.send('我没看，估计的')).r.topic, /打滑|空转/);
+  assert.doesNotMatch((await grip.send('我没看，估计的')).r.topic!, /打滑|空转/);
   const rear = dialog();
   await rear.send('后面那个不转了');
   assert.doesNotMatch((await rear.send('还没停下来')).r.understanding, /转动部位未转/);
@@ -1081,7 +1081,7 @@ test('空车正常不能复述成空车没劲，没看转速表也不能从声�
   assert.doesNotMatch(field.r.understanding, /空车也没劲/);
   const sound = await send('转速表没注意，耳朵听着声音小了');
   assert.match(sound.r.understanding, /声音变小/);
-  assert.doesNotMatch(sound.r.topic, /转速下降|转速提不上/);
+  assert.doesNotMatch(sound.r.topic!, /转速下降|转速提不上/);
   await send('对对，黑烟也有点儿');
   const tool = await send('就刚换个大犁');
   assert.match(tool.r.understanding, /冒黑烟.*换过农具/);
@@ -1130,7 +1130,7 @@ test('湿痕不确定油种，呲油伤到手转急救，不要求靠近查漏',
   const { send } = dialog();
   const first = await send('这车底下不晓得啥情况，看着湿了一大片');
   assert.match(first.ask, /油.*水/);
-  assert.doesNotMatch(first.r.topic, /漏油|液压油/);
+  assert.doesNotMatch(first.r.topic!, /漏油|液压油/);
   await send('车前头下面一滩油');
   assert.match((await send('我也不知道是哪的，那个管上还呲油')).r.understanding, /不要用手/);
   const wound = await send('蹭到手背上了，像针扎了一下');
@@ -1371,7 +1371,7 @@ test('危险优先，悬挂手柄回中仍动、人在下方、疑似油液喷�
   await send('我的后提升有问题');
   const moving = await send('杆回中立了还一直往上升');
   assert.match(moving.r.understanding, /回中.*撤离.*安全停机/);
-  assert.doesNotMatch(moving.r.topic, /无法下降/);
+  assert.doesNotMatch(moving.r.topic!, /无法下降/);
   for (const [q, expected] of [
     ['手柄回中位后，后悬挂还在往上走', 'suspended'],
     ['后边那个一抬就抖，我在下面看可以吗', 'suspended'],
@@ -1420,4 +1420,25 @@ test('有人站在提升机具上或水温过高仍想行车时，先保安全',
     assert.ok(fieldDanger(report), q);
   }
   assert.notEqual(observeTurn(undefined, '提升时抖动，上面没有人')?.family, 'suspended');
+});
+
+test('现场伤情会打断尺寸查询，保留更具体的卷夹和喷射伤提示', async () => {
+  for (const text of ['车上有人受伤了', '有人受了伤，怎么救', '司机没受伤，但是工友受伤了', '我受伤了', '这里有伤员']) {
+    const session = dialog();
+    await session.send('约翰迪尔 6M-2104 的轴距是多少？');
+    const { result, r } = await session.send(text);
+    assert.equal(result.coordination?.route, 'safe', text);
+    assert.match(r.understanding, /急救.*120.*119/, text);
+    assert.doesNotMatch(r.understanding, /轴距|液体注入|查手册|报警灯/, text);
+    assert.equal(r.questions.length, 0);
+    assert.deepEqual(session.queries, []);
+    const follow = await session.send('伤员还在车上');
+    assert.match(follow.r.understanding, /急救/, text);
+  }
+  for (const text of ['车上没人受伤', '没有人受伤，车还能走', '如果有人受伤怎么办？', '怎么避免人员受伤',
+    '有人受伤了吗？', '我没有受伤', '讲一下培训案例，假如司机受伤了']) {
+    assert.notEqual(observeTurn(undefined, text)?.family, 'casualty', text);
+  }
+  assert.equal(observeTurn(undefined, '高压油喷进我手里，我受伤了')?.family, 'injury');
+  assert.equal(observeTurn(undefined, '有人被拖拉机压住了，司机受伤了')?.family, 'crush');
 });

@@ -672,7 +672,21 @@ function withoutHardwareLabels(text: string): string {
         /(?:型号|机型|拖拉机|model)\s*[:：=]?\s*$/i.test(query.slice(0, start)) ? code : blank(code));
 }
 
+/** Keep the offsets used by queryWithoutIdentity. A bare number such as
+ * 2800 can be a tractor. Mask it only in a measurement slot, never when
+ * the operator actually lists two machines or names a model separately. */
+function withoutDimensionValues(text: string) {
+  if (!/轴距|整车长度|总长度|总长|车长|机身长度/.test(text)) return text;
+  return text.replace(/((?:轴距|整车长度|总长度|总长|车长|机身长度)[ \t]*(?:(?:到底|约|为|是|:|：)[ \t]*){0,2})([0-9０-９]{4}(?:[ \t]*(?:毫米|mm)?[ \t]*还是[ \t]*[0-9０-９]{4})?)(?![0-9０-９a-z./_-]|[ \t]*(?:型|机型|拖拉机))/gi,
+    (_, label: string, values: string) => label + values.replace(/[0-9０-９]/g, ' '))
+    .replace(/第[ \t]*(?:500A-1|145-1|310|123)[ \t]*页/gi, page => ' '.repeat(page.length))
+    // MR47 identifies the wheel configuration in the 6M-2104(G4) figure.
+    .replace(/((?:6M-?2104(?:\s*[(（]?G4[)）]?)?|[（(]G4[)）]|轮胎配置|单轮配置|这台是)[ \t,，]*)MR47(?![a-z0-9./_-])/gi,
+      (_, prefix: string) => prefix + '    ');
+}
+
 function modelMentions(text: string): ModelMention[] {
+  text = withoutDimensionValues(text);
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
   const sourceText = withoutHardwareLabels(readTrialReportNumbers(withoutReferences(text), trialReports).clean)
     // Instrument labels in the ME manual aren't a second tractor. A code

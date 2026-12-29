@@ -110,6 +110,21 @@ function specificationName(text: string) {
   if (specificationNames.has(canonical)) return canonical;
 }
 
+// Read-only captions. Keep the rest of the utterance intact. A new
+// edition, another model, a modification or a symptom must never disappear.
+const measurements: Record<string, string> = {
+  轴距: '轴距', 车长: '整机长度', 总长: '整机长度', 整机长度: '整机长度', 整车长度: '整机长度',
+  车宽: '整机宽度', 整机宽度: '整机宽度', 整车宽度: '整机宽度', 离地间隙: '离地间隙',
+  前轮距: '前轮距范围和出厂值', 后轮距: '后轮距范围和出厂值',
+};
+
+export function measurementField(value: string) {
+  const found = /^(轴距|车长|总长|整机长度|整车长度|车宽|整机宽度|整车宽度|离地间隙|前轮距|后轮距)(?:是|有)?(?:多少(?:毫米|厘米|米|MM|CM|M)?|几米|多长|多宽|多大|多高|呢|多长啊)?$/.exec(value);
+  if (found) return measurements[found[1]];
+  if (/^有?多长$/.test(value)) return '整机长度';
+  if (/^有?多宽$/.test(value)) return '整机宽度';
+}
+
 const speed = /^(?:挡的?|的)?(?:(?:表列|理论|行驶)?(?:行驶速度|车速|速度|表速|挡速)是?(?:多少|多快)|(?:理论上)?能跑多快|跑多快)$/;
 const id = (value: string) => value.replace(/[^a-z0-9]/gi, '').toLowerCase();
 
@@ -130,6 +145,8 @@ export function domesticRequest(query: string) {
   if (lf) {
     const [, model, item] = lf;
     const lookup = (key: string) => selector(model, '', key, '按 2017 年 1 月版原厂配置');
+    const measure = measurementField(item);
+    if (measure) return lookup('参' + model + measure);
     const gear = /^([LHR][LMH][1-4])(.+)$/.exec(item);
     if (gear && speed.test(gear[2])) return lookup('速' + model + '挡' + gear[1]);
     const wear = /^上?(.+?)的?(?:编号和表列数量|零件号(?:和数量)?|件号)(?:是?多少)?$/.exec(item);
@@ -220,7 +237,16 @@ export function domesticReading(query: string, row: KnowledgeChunk) {
     : req.brand === '东方红' ? '限原厂配置，改款和改装车另核。'
     : factory ? factory + '。请按实车配置核对，表速不代表实地速度。'
     : '对照原册查值，不据此判断排放阶段。';
-  return { model: req.model, condition, text: (req.config ? req.config + '，' : '') + cell.value };
+  let text = (req.config ? req.config + '，' : '') + cell.value;
+  if (req.brand === '东方红' && /(?:轴距|整机长度|整机宽度|离地间隙)$/.test(req.key)) {
+    const unit = /(?:多少|几)\s*(厘米|米|cm|m)(?!m)/i.exec(query.normalize('NFKC'))?.[1].toLowerCase();
+    const mm = [...cell.value.matchAll(/(?<![\d.])(\d+)\s*mm\b/gi)];
+    if (unit && mm.length === 1) {
+      const cm = unit === '厘米' || unit === 'cm';
+      text += '按表中数值换算为 ' + (Number(mm[0][1]) / (cm ? 10 : 1000)) + (cm ? ' 厘米。' : ' 米。');
+    }
+  }
+  return { model: req.model, condition, text };
 }
 
 /** Prefetch a small superset. Keep all gears for the chosen option and
