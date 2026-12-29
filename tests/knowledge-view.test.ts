@@ -11,6 +11,7 @@ import { test } from 'node:test';
 import { assertCatalogGeneration, checkedPoints, isGraphRevision, isNewerView, isViewManifest, libraryPosition,
   type KnowledgeViewManifest, type PublishedCatalog } from '../shared/knowledge-view';
 import { encodeKnowledgePoints, type KnowledgePoints } from '../shared/knowledge-points';
+import { graphReadDeadline, readGraphBytes, type GraphTransfer } from '../src/features/knowledge/graph-transfer';
 import { decodeView } from '../src/features/knowledge/decode-view';
 import { indexPoints } from '../src/features/knowledge/point-index';
 import { loadAsset, fetchPreviewRevision, publishedCatalog, readDisplayPoints, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
@@ -183,7 +184,9 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   corrupt = '';
   assert.deepEqual(await readPreviewPoints(retry, signal), points);
   const streamed = { ...view, points: save(encodeKnowledgePoints(points)) };
-  const before = await readPreviewPointIndex(streamed, signal);
+  const transfers: GraphTransfer[] = [];
+  const before = await readPreviewPointIndex(streamed, signal, undefined, undefined, t => transfers.push(t));
+  assert.equal(transfers.at(-1)?.received, files.get(streamed.points)!.byteLength);
   assert.deepEqual(before, indexPoints(points));
   assert.deepEqual(await readPreviewPoints(streamed, signal), points);
   assert.deepEqual(await readPreviewPointIndex(view, signal, before), before);
@@ -195,6 +198,9 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   assert.deepEqual(before, indexPoints(points));
   await assert.rejects(readPreviewPointIndex(streamed, AbortSignal.abort(), before), { name: 'AbortError' });
   corrupt = revised.points;
+  await assert.rejects(readPreviewPointIndex(revised, signal, before, () => assert.fail('unverified data'), x => {
+    assert.equal(x.received, 'truncated'.length);
+  }), /digest mismatch/);
   await assert.rejects(readPreviewPointIndex(revised, signal, before), /digest mismatch/);
   corrupt = revised.catalog;
   await assert.rejects(readPreviewPointIndex({ ...revised }, signal, before), /digest mismatch/);
@@ -446,4 +452,51 @@ test('a temporary retrieval shard failure retries just that GET once, within the
     await assert.rejects(load(), fault === 'truncated' ? /digest mismatch/ : fault === 'abort' ? /abort/i : /Missing knowledge asset/);
     assert.equal(requests, fault === '503' ? 2 : 1);
   }
+});
+
+test('图谱限时按实际进展续期，仍能拦截停滞、极慢连接和退出后残留任务', t => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  const active = new AbortController();
+  const idle = graphReadDeadline(active);
+  for (let i = 0; i < 3; i++) {
+    t.mock.timers.tick(30_000);
+    idle.advance();
+    assert.equal(active.signal.aborted, false);
+  }
+  t.mock.timers.tick(44_999);
+  assert.equal(active.signal.aborted, false);
+  t.mock.timers.tick(1);
+  assert.equal(active.signal.aborted, true);
+  const done = new AbortController();
+  graphReadDeadline(done).stop();
+  const slow = new AbortController();
+  const bound = graphReadDeadline(slow);
+  for (let i = 0; i < 15; i++) {
+    bound.advance();
+    t.mock.timers.tick(20_000);
+  }
+  assert.equal(slow.signal.aborted, true);
+  assert.equal(done.signal.aborted, false);
+});
+
+test('图谱下载收到真实字节才报告进度，兼容无长度或转码，离开即取消', async () => {
+  for (const [encoding, size] of [['identity', '3'], ['gzip', '27'], ['', ''], ['', '1']] as const) {
+    const signal = new AbortController().signal;
+    const meter: GraphTransfer[] = [];
+    const response = new Response(new ReadableStream<Uint8Array<ArrayBuffer>>({
+      start(out) {
+        out.enqueue(new Uint8Array());
+        out.enqueue(Uint8Array.of(9));
+        out.enqueue(Uint8Array.of(8, 7));
+        out.close();
+      },
+    }), { headers: { 'content-length': size, 'content-encoding': encoding } });
+    const data = await readGraphBytes(response, signal, x => meter.push(x));
+    assert.deepEqual([...new Uint8Array(data)], [9, 8, 7]);
+    assert.deepEqual(meter.map(x => x.received), [1, 3]);
+    assert.equal(meter.at(-1)?.total, encoding === 'identity' ? 3 : undefined);
+  }
+  const aborted = new AbortController();
+  const pending = new Response(new ReadableStream({ start(out) { out.enqueue(Uint8Array.of(4)); } }));
+  await assert.rejects(readGraphBytes(pending, aborted.signal, () => aborted.abort()), { name: 'AbortError' });
 });

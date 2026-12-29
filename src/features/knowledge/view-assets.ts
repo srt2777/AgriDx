@@ -4,6 +4,7 @@ import { decodeView, inflateView, type DecodeJob } from './decode-view';
 import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
 import { readCatalogFilters } from '../../../shared/knowledge-catalog';
 import type { PointIndex } from './point-index';
+import { readGraphBytes, type GraphTransfer } from './graph-transfer';
 import { readPointStream } from './point-stream';
 import { checkedPoints, isViewManifest, libraryPosition, isNewerView, sameRevision,
   type GraphRevision, type KnowledgeViewManifest, type PublishedCatalog } from '../../../shared/knowledge-view';
@@ -28,13 +29,14 @@ const assetUrl = (name: string) => typeof document === 'undefined'
 // A new conversation can depend on dozens of immutable parts. A single
 // transient failure should not discard every other successful read. Retry
 // only that public GET, with the original deadline and digest.
-async function fetchPart(url: string, signal: AbortSignal): Promise<ArrayBuffer> {
+async function fetchPart(url: string, signal: AbortSignal, transfer?: (bytes: GraphTransfer) => void): Promise<ArrayBuffer> {
+  const read = (part: Response) => transfer ? readGraphBytes(part, signal, transfer) : part.arrayBuffer();
   const options = { signal, redirect: 'error', credentials: 'omit' } as const;
   signal.throwIfAborted();
   let response: Response | undefined;
   try {
     response = await fetch(url, options);
-    if (response.ok) return await response.arrayBuffer();
+    if (response.ok) return await read(response);
   } catch (error) {
     signal.throwIfAborted();
     if (!(error instanceof TypeError)) throw error;
@@ -49,12 +51,12 @@ async function fetchPart(url: string, signal: AbortSignal): Promise<ArrayBuffer>
     await retry.body?.cancel().catch(() => {});
     throw new Error('Missing knowledge asset');
   }
-  return retry.arrayBuffer();
+  return read(retry);
 }
 
-async function verifiedBytes(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
+async function verifiedBytes(sha: string, signal: AbortSignal, prefix = 'knowledge-view-', transfer?: (bytes: GraphTransfer) => void) {
   if (!/^[a-f0-9]{64}$/.test(sha)) throw new Error('Invalid knowledge asset name');
-  const bytes = await fetchPart(assetUrl(prefix + sha + '.bin'), signal);
+  const bytes = await fetchPart(assetUrl(prefix + sha + '.bin'), signal, transfer);
   const hash = await crypto.subtle.digest('SHA-256', bytes);
   signal.throwIfAborted();
   if (Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, '0')).join('') !== sha) {
@@ -223,12 +225,13 @@ async function checkGraphCatalog(view: KnowledgeViewManifest, signal: AbortSigna
 
 /** The graph reads straight into its display columns. The JSON API above
  * continues to expose ordinary [id, title] pairs for other callers. */
-export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void) {
+export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void, transfer?: (bytes: GraphTransfer) => void) {
   const decoding = new AbortController();
   const input = AbortSignal.any([signal, decoding.signal]);
   try {
     const [data] = await Promise.all([
-      openAsset(view.points, input).then(response => readPointStream(response, view, input, previous, progress)),
+      verifiedBytes(view.points, input, 'knowledge-view-', transfer)
+        .then(bytes => readPointStream(inflateView(bytes, input), view, input, previous, progress)),
       checkGraphCatalog(view, input),
     ]);
     signal.throwIfAborted();
@@ -244,11 +247,11 @@ export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal:
 // a hidden graph must not keep a large index alive. A probe with a previous
 // generation always decodes and checks the replacement, even on retry.
 const displayedPoints = new WeakMap<KnowledgeViewManifest, WeakRef<PointIndex>>();
-export async function readDisplayPoints(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void) {
+export async function readDisplayPoints(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void, transfer?: (bytes: GraphTransfer) => void) {
   signal.throwIfAborted();
   const cached = !previous && displayedPoints.get(view)?.deref();
   if (cached) return cached;
-  const points = await readPreviewPointIndex(view, signal, previous, progress);
+  const points = await readPreviewPointIndex(view, signal, previous, progress, transfer);
   signal.throwIfAborted();
   if (typeof WeakRef === 'function') displayedPoints.set(view, new WeakRef(points));
   return points;

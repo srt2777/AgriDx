@@ -2,6 +2,7 @@ import { Fragment, useEffect, useEffectEvent, useLayoutEffect, useMemo, useRef, 
 import { Link, useSearchParams } from 'react-router-dom';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
 import { requestJson, requestResponse } from '@/lib/api-client';
+import { graphReadDeadline, type GraphTransfer } from '@/features/knowledge/graph-transfer';
 import { readPointStream } from '@/features/knowledge/point-stream';
 import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import { announceGraphRevision, fetchPreviewRevision, previewManifest, readDisplayPoints } from '@/features/knowledge/view-assets';
@@ -47,10 +48,13 @@ function usePointSearch(groups: PointColumns[] | undefined, needle: string, page
   return { ...pointPage(groups, completed.hits, active, PAGE_SIZE), active };
 }
 const REVISION_INTERVAL = 15_000;
+const graphSize = (n: number) => n < 104_858
+  ? Math.ceil(n / 1024).toLocaleString() + ' KiB' : (n / 1_048_576).toFixed(1) + ' MiB';
+
 function usePoints() {
   const [data, setData] = useState<PointIndex>();
   const [failed, setFailed] = useState(false);
-  const [reading, setReading] = useState<{ rows: number; total: number }>();
+  const [reading, setReading] = useState<GraphTransfer | { rows: number; total: number }>();
   const [attempt, setAttempt] = useState(0);
   const displayed = useRef<{ revision: GraphRevision; points: PointIndex } | undefined>(undefined);
   useEffect(() => {
@@ -62,14 +66,19 @@ function usePoints() {
       const controller = new AbortController();
       const { signal } = controller;
       pending = controller;
-      const timeout = window.setTimeout(() => controller.abort(), 45_000);
+      const deadline = graphReadDeadline(controller);
       try {
         const previous = displayed.current;
         const bundled = previewManifest();
         let next: PointIndex;
         let target: GraphRevision;
-        const progress = previous ? undefined : (rows: number) => {
-          if (active && !signal.aborted) setReading({ rows, total: target.archivedEntries + target.learningEntries });
+        const transfer = (download: GraphTransfer) => {
+          deadline.advance();
+          if (!previous && active && !signal.aborted) setReading(download);
+        };
+        const progress = (rows: number) => {
+          deadline.advance();
+          if (!previous && active && !signal.aborted) setReading({ rows, total: target.archivedEntries + target.learningEntries });
         };
         if (bundled) {
           // The initial pointer travels with the application. Later probes only read
@@ -82,7 +91,7 @@ function usePoints() {
           }
           const manifest = isNewerView(bundled, candidate) ? candidate : bundled;
           target = manifest;
-          next = await readDisplayPoints(manifest, signal, previous?.points, progress);
+          next = await readDisplayPoints(manifest, signal, previous?.points, progress, transfer);
         } else {
           const version = await requestJson('/api/knowledge/graph-version', { signal, cache: 'no-store' });
           if (!isGraphRevision(version)) throw new Error('Invalid knowledge revision');
@@ -103,7 +112,7 @@ function usePoints() {
         if (active) setFailed(true);
       } finally {
         pending = undefined;
-        window.clearTimeout(timeout);
+        deadline.stop();
       }
     }
     void refresh();
@@ -326,11 +335,20 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     {!data && !failed && <div className="point-cloud-stage cloud-loading">
       <div className="cloud-loading-meter">
         <i aria-hidden="true" />
-        <span role="status">{reading && reading.rows === reading.total
-          ? t('正在核对目录和索引…', 'Verifying catalog and index…')
-          : t('正在读取知识索引…', 'Loading the knowledge index…')}</span>
-        <progress aria-label={t('已读取知识点', 'Points read')} max={reading?.total || 1} value={reading?.rows} />
-        {reading && <small>{reading.rows.toLocaleString()} / {reading.total.toLocaleString()}</small>}
+        {reading && 'received' in reading ? <>
+          <span role="status">{reading.received === reading.total
+            ? t('正在校验图谱…', 'Verifying graph…')
+            : t('正在下载图谱…', 'Downloading graph…')}</span>
+          <progress aria-label={t('已下载图谱', 'Graph download')} max={reading.total ?? 1}
+            value={reading.total ? reading.received : undefined} />
+          <small>{graphSize(reading.received)}{reading.total && ' / ' + graphSize(reading.total)}</small>
+        </> : <>
+          <span role="status">{reading && reading.rows === reading.total
+            ? t('正在核对目录和索引…', 'Verifying catalog and index…')
+            : t('正在读取知识索引…', 'Loading the knowledge index…')}</span>
+          <progress aria-label={t('已读取知识点', 'Points read')} max={reading?.total || 1} value={reading?.rows} />
+          {reading && <small>{reading.rows.toLocaleString()} / {reading.total.toLocaleString()}</small>}
+        </>}
       </div>
     </div>}
     {data && <>
