@@ -10,3 +10,10 @@
 /知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json text=auto eol=lf
 /知识库/整理后的知识库/农用拖拉机知识库/hierarchy.d/part-*.json text=auto eol=lf
 /知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/**/*.md text=auto eol=lf
+
+# Validate pinned Markdown and JSONL against the same LF bytes on Windows and Linux.
+/知识库/整理后的知识库/农用拖拉机知识库/采集记录/20261202_拖拉机手册汇编/第二批待审/待审知识卡/*.md text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/采集记录/20261223_知识卡合并/补充知识卡/*.md text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/采集记录/20261223_知识卡合并/附件元数据/*.jsonl text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/采集记录/20261226_知识卡增补/补充知识卡/*.md text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/采集记录/20261226_知识卡增补/附件元数据/*.jsonl text=auto eol=lf
