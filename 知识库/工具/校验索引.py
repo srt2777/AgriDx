@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import unicodedata
 import shutil
+import string
 import subprocess
 import sys
 import time
@@ -18,7 +19,7 @@ from urllib.parse import urlparse
 # The legacy command without -B must also leave the knowledge tree untouched.
 sys.dont_write_bytecode = True
 
-from archive_index import archive_entry_files
+from archive_index import archive_entry_files, archive_hierarchy_files
 from knowledge_quality import (IncrementalCache, RULES_VERSION, SCHEMA_VERSION, STATES,
                                atomic_write, body_checks, finding, fingerprint,
                                markdown_report, reference_verification, safe_output)
@@ -125,6 +126,23 @@ def page_count(path):
     with fitz.open(path) as document:
         document.load_page(document.page_count - 1)
         return document.page_count
+
+
+_ID_CHARACTERS = frozenset(string.ascii_letters + string.digits + '_-')
+
+
+def cites_source(body, source_id):
+    # Require exactly the original ASCII boundaries. A malformed first
+    # reference must not hide a later exact one. str.find can skip directly
+    # to the literal instead of running a lookbehind at every character.
+    start = body.find(source_id)
+    while start >= 0:
+        end = start + len(source_id)
+        if ((start == 0 or body[start - 1] not in _ID_CHARACTERS) and
+                (end == len(body) or body[end] not in _ID_CHARACTERS)):
+            return True
+        start = body.find(source_id, start + 1)
+    return False
 
 
 def cited_pages(text):
@@ -490,10 +508,13 @@ def rim_pages(view, source):
 
 
 def check_editions(entry, primary, sources, body):
-    citations = [line for line in body.splitlines() if line.startswith('- 分册依据：')]
-    figure_rows = [line.split('：', 1)[1] for line in body.splitlines() if line.startswith(('- 分册图表查值：', '- 分册图表边界：'))]
+    if 'edition_evidence' not in entry and '- 分册' not in body:
+        return
+    lines = body.splitlines()
+    citations = [line for line in lines if line.startswith('- 分册依据：')]
+    figure_rows = [line.split('：', 1)[1] for line in lines if line.startswith(('- 分册图表查值：', '- 分册图表边界：'))]
     troubleshooting_rows = [line.removeprefix('- 分册故障表：').split('｜')
-                            for line in body.splitlines() if line.startswith('- 分册故障表：')]
+                            for line in lines if line.startswith('- 分册故障表：')]
     if 'edition_evidence' not in entry and not citations and not figure_rows and not troubleshooting_rows:
         return
     editions = entry.get('edition_evidence')
@@ -507,11 +528,11 @@ def check_editions(entry, primary, sources, body):
         sid, terms, answer = fields
         edition = next((view for view in editions if isinstance(view, dict) and view.get('source_id') == sid), {})
         if terms.startswith('同主表检索键'):
-            main = [value for value in body.splitlines() if value.startswith(('- 图表查值：', '- 图表边界：'))]
+            main = [value for value in lines if value.startswith(('- 图表查值：', '- 图表边界：'))]
             pair = main[0].split('：', 1)[1].split('｜') if len(main) == 1 else []
             models = edition.get('models')
             same_key = (len(pair) == 2 and pair[1] and main[0].startswith('- 图表查值：')
-                        and '- 分册图表查值：' + line in body.splitlines() and entry.get('models')
+                        and '- 分册图表查值：' + line in lines and entry.get('models')
                         and entry.get('required_manual_number') and edition.get('required_manual_number')
                         and primary.get('manual_pdf_pages') and sources.get(sid, {}).get('manual_pdf_pages')
                         and check_models(models) and set(models) <= set(primary_models)
@@ -592,7 +613,7 @@ def check_editions(entry, primary, sources, body):
         citation = next((line for line in citations if line == prefix or line.startswith(prefix + '｜')), None)
         require(citation, 'entry.evidence', f'知识卡缺少对应的分册依据及页码：{sid}', 'edition_evidence')
         if '｜同表同值' in citation:
-            main = [line for line in body.splitlines() if line.startswith(('- 图表查值：', '- 图表边界：'))]
+            main = [line for line in lines if line.startswith(('- 图表查值：', '- 图表边界：'))]
             fields = main[0].removeprefix('- 图表查值：').split('｜') if len(main) == 1 else []
             exact = (citation == prefix + '｜同表同值' and entry.get('entry_type') == '机型资料'
                      and entry.get('required_manual_number') and edition.get('required_manual_number')
@@ -640,6 +661,7 @@ class ArchiveAudit:
         # Only validated, hashed inputs live here. Never carry resolutions
         # into another scan or use a path alias as a content fingerprint.
         self.input_paths = {}
+        self.input_sets = {}
         self.findings = []
         self.entry_locations = {}
         self.hash_bytes = 0
@@ -697,7 +719,21 @@ class ArchiveAudit:
         except (ValueError, OSError) as error:
             return {'unavailable': str(error)}
 
+    def input_set(self, files):
+        paths = files(self.index)
+        self.input_sets[files] = [(p, p.resolve()) for p in paths]
+        return paths
+
     def changed_paths(self):
+        # A newly appended part has no prior stat or hash to compare. Also
+        # reject disappearing parts, renamed paths and retargeted symlinks.
+        for files, original in self.input_sets.items():
+            try:
+                if [(p, p.resolve()) for p in files(self.index)] == original:
+                    continue
+            except (ValueError, OSError, RuntimeError):
+                pass
+            yield self.relative(self.index)
         # A symlink may be retargeted while its original target still has
         # identical stat and contents. Recheck each alias, including cache hits.
         for (relative, area), original in self.input_paths.items():
@@ -963,7 +999,7 @@ class ArchiveAudit:
             check_editions(entry, source, edition_sources, body)
             check_controller_row(entry, entry, source, body)
             check_single_row(entry, next((line for line in body.splitlines() if line.startswith('- 手册要点：')), ''))
-            require(bool(re.search(r'(?<![A-Za-z0-9_-])' + re.escape(entry['source_id']) + r'(?![A-Za-z0-9_-])', body)),
+            require(cites_source(body, entry['source_id']),
                     'entry.evidence', '正文没有确切来源编号', 'source_id')
             count = source_result.get('page_count') if source_result else None
             if count:
@@ -990,7 +1026,7 @@ class ArchiveAudit:
         path = self.index
         position = 0
         try:
-            for path in archive_entry_files(self.index):
+            for path in self.input_set(archive_entry_files):
                 self.track(path)
                 location = self.relative(path)
                 with path.open(encoding='utf8') as stream:
@@ -1198,8 +1234,9 @@ class ArchiveAudit:
             try:
                 from 校验通用框架 import validate_common_framework
                 self.track(common_path)
-                self.track(self.index / 'hierarchy.json')
-                common_summary = validate_common_framework(self.repo)
+                for path in self.input_set(archive_hierarchy_files):
+                    self.track(path)
+                common_summary = validate_common_framework(self.repo, indexed=(row for _, row in entries))
             except (ValueError, OSError, KeyError, TypeError) as error:
                 self.emit('index.json', f'通用框架：{error}', path=self.relative(common_path))
         for relative in self.changed_paths():

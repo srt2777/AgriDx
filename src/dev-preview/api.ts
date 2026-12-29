@@ -1,4 +1,5 @@
 /// <reference types="node" />
+import { isResearchIdLookup } from '../../shared/research-knowledge';
 import { changesMachine } from '../../shared/machine-change';
 import { deviceChangeNotice } from '../../server/diagnosis/field-observations';
 import { catalogResponse } from './catalog-response';
@@ -120,7 +121,13 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       catch { return json({ error: '请求体必须为有效的 JSON 对象', code: 'bad_request' }, 400); }
       const request = parseDiagnosticRequest(body);
       if (!offlineViewIsCurrent()) return refreshRequired();
-      if (typeof __AGRIDX_RETRIEVAL__ === 'undefined') await initialize();
+      // The raw offline preview needs no tractor archive for an isolated
+      // RK lookup. Keep diagnosis, session ownership and the response on
+      // the normal path. Never skip a manual load for a follow-up.
+      if (typeof __AGRIDX_RETRIEVAL__ === 'undefined' && (
+        request.history.length !== 1 || (body as Record<string, unknown>).sessionId !== undefined ||
+        !isResearchIdLookup(request.history[0].content)
+      )) await initialize();
       options.signal?.throwIfAborted();
       if (!offlineViewIsCurrent()) return refreshRequired();
       const started = performance.now();

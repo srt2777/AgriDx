@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
+import { isResearchIdLookup } from '../shared/research-knowledge';
 import { getLiterature } from '../server/knowledge/literature';
 import { literatureArchiveEntry, literatureChatReply, literatureQuery } from '../shared/literature-archive';
 import { researchKnowledge, researchKnowledgeReply } from '../shared/research-knowledge';
@@ -59,11 +61,23 @@ test('every research entry has a source, location, excerpt hash, scope and conse
  assert.ok(researchKnowledge.sources.every(s=>!s.journal.includes('中国农机化')));
 });
 
+test('only standalone paper IDs qualify for a lookup without the manual archive', () => {
+  for (const id of ['RK-CVT-002', '查研究知识：RK-GEAR-002', '检索研究知识 RK-CVT-001']) {
+    assert.equal(isResearchIdLookup(id), true);
+  }
+  for (const question of ['查知识条目：KB-JD-001', 'RK-CVT-002 液压升不起来', '查研究知识：RK-CVT-001 KB-A',
+    '查研究知识：齿轮箱', 'RK-GEAR-01', '制动失效，查知识条目：RK-GEAR-002']) {
+    assert.equal(isResearchIdLookup(question), false);
+  }
+});
+
 test('static-preview streaming chat uses local citation handler when no fetch override is supplied', async()=>{
+ const previous = peekKnowledgeSnapshot();
  const scope=globalThis as unknown as Record<string,unknown>;
  const original=scope.__AGRIDX_DEV_PREVIEW__; scope.__AGRIDX_DEV_PREVIEW__=true;
  try {
   const reply=await requestChatStream({messages:[{role:'user',content:'查知识条目：RK-GEAR-002'}]},new AbortController().signal,'unavailable',()=>{});
   assert.equal(reply.model,'research-knowledge');assert.match(reply.content,/96.70%/);
+  assert.equal(peekKnowledgeSnapshot(), previous);
  } finally { if(original===undefined)delete scope.__AGRIDX_DEV_PREVIEW__; else scope.__AGRIDX_DEV_PREVIEW__=original; }
 });

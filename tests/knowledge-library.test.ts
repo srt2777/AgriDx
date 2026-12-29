@@ -5,6 +5,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { iterateArchiveLines } from '../server/knowledge/archive-index.mjs';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
+import { CatalogWindow } from '../server/knowledge/catalog-window';
 import { loadKnowledgeSnapshot, reloadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { LEARNING_INDEXES } from '../server/knowledge/learning';
 import { retrieve, stats } from '../server/knowledge/retriever';
@@ -135,6 +136,25 @@ function verifyLibraryRecords() {
   assert.equal(ids.size, totalCount);
   assert.deepEqual(collections, { archive: archiveCount, learning: learningCount });
 }
+
+
+test('轮换目录缓存同时限制数量与长度，超限内容仍给当前请求', () => {
+  const text = new CatalogWindow<object, string>(2, 6);
+  const keys = Array.from({ length: 6 }, () => ({}));
+  for (let i = 0; i < 4; i++) assert.equal(text.remember(keys[i], '车' + i), '车' + i);
+  assert.equal(text.get(keys[0]), '车0');
+  assert.equal(text.get(keys[3]), '车3');
+  assert.equal(text.get({}), undefined);
+  text.remember(keys[4], '机型甲');
+  assert.equal(text.get(keys[0]), undefined);
+  assert.equal(text.get(keys[2]), '车2');
+  text.remember(keys[5], '拖拉机乙');
+  assert.equal(text.get(keys[2]), undefined);
+  assert.equal(text.get(keys[4]), '机型甲');
+  assert.equal(text.remember(keys[0], '1234567'), '1234567');
+  assert.equal(text.get(keys[0]), undefined);
+  assert.equal(text.get(keys[5]), '拖拉机乙');
+});
 
 test('统一目录在原始换行及强制CRLF加载下逐页覆盖全部原编号、唯一正文和类别', t => {
   verifyLibraryRecords();

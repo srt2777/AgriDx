@@ -8,9 +8,21 @@ export function searchResearchKnowledge(query: string) {
     [entry.title, entry.claim, ...entry.keywords].some(text => text.toLowerCase().includes(q)) ||
     entry.keywords.some(word => q.includes(word.toLowerCase()))).slice(0, 5).map(entry => ({...entry, source: data.sources.find(s=>s.id===entry.sourceId)!}));
 }
+const researchId = /^RK-(?:CVT|GEAR)-\d{3}$/;
+function researchQuery(question: string): string | undefined {
+  const text = question.trim();
+  const match = text.match(/^(?:查研究知识|检索研究知识|查知识条目)\s*[:：]?\s*(.*)$/s);
+  return match?.[1] ?? (researchId.test(text) ? text : undefined);
+}
+
+/** An exact paper reference is self-contained. Mixed manual, fault and
+ * research queries still require the regular retrieval and safety checks. */
+export function isResearchIdLookup(question: string) {
+  return researchId.test(researchQuery(question) ?? '');
+}
+
 export function researchKnowledgeReply(question: string): ChatResponse | undefined {
-  const match = question.trim().match(/^(?:查研究知识|检索研究知识|查知识条目)\s*[:：]?\s*(.*)$/s);
-  const query = match?.[1] ?? (/^RK-(?:CVT|GEAR)-\d{3}$/.test(question.trim()) ? question.trim() : undefined);
+  const query = researchQuery(question);
   if (query === undefined) return;
   const entries = searchResearchKnowledge(query);
   const content = ['以下为已对照论文正文的研究知识；不是当前设备的确诊或维修操作依据。',
