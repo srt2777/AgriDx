@@ -20,6 +20,17 @@ def entry(eid, source, model, body, title='Rear PTO'):
 
 
 class PrereviewTest(unittest.TestCase):
+
+    def test_common_punctuation_fast_path_preserves_whole_line_nfkc(self):
+        # Compatibility punctuation must not hide units, decomposed accents
+        # or full-width digits from the Unicode pass.
+        import unicodedata
+        for punctuation in '：，（）；＋｜／':
+            for sample in ('机油：０．５㎫／２，５００', 'Ａa\u0301', '\u0338', 'ECU 000097.03', '㎜Ⅱ㍑', '각'):
+                text = sample + punctuation + sample
+                self.assertEqual(pr.normalized_card_line(text), unicodedata.normalize('NFKC', text).lower())
+                self.assertEqual(pr.norm(text), pr.norm(unicodedata.normalize('NFKC', text)))
+
     def test_local_masks_and_large_vocabulary_equal_literal_shingles(self):
         # Repeated grams, differing positions across manuals, exactly 0.8,
         # and two comparisons after a single manual exceeds the bit budget.

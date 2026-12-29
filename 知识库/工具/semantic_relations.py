@@ -67,9 +67,20 @@ _ASTRAL = re.compile(r'[\U00010000-\U0010ffff]')
 _NUMERIC_PUNCTUATION = re.compile(r'[.,]')
 
 
+def normalized_card_line(text):
+    # Each replacement is the Unicode compatibility decomposition of
+    # exactly one code point. Apply it before NFKC so the common card
+    # punctuation alone doesn't force a full normalization pass. Always
+    # run Unicode normalization, including on combining marks and units.
+    if not text.isascii():
+        text = (text.replace('：', ':').replace('，', ',').replace('（', '(').replace('）', ')')
+                .replace('；', ';').replace('＋', '+').replace('｜', '|').replace('／', '/'))
+    return unicodedata.normalize('NFKC', text).lower()
+
+
 @lru_cache(maxsize=8192)
 def _normalize_line(text):
-    text = unicodedata.normalize('NFKC', text).lower()
+    text = normalized_card_line(text)
     text = text.replace('–', '-').replace('—', '-').replace('−', '-').replace('～', '~')
     # Numeric commas can be decimal or grouping separators. Leave both intact.
     text = _NUMERIC_PUNCTUATION.sub(retain_numeric_separator, text)

@@ -1,6 +1,6 @@
 import type { KnowledgeCatalog } from '../../shared/knowledge-catalog';
 import type { KnowledgeRelations, RelationEdge } from '../../shared/knowledge-relations';
-import { RELATION_FORMULA_VERSION, membershipStrength, componentStrength, roleSimilarity } from '../../shared/relation-strength';
+import { RELATION_FORMULA_VERSION, membershipStrength, componentStrengthByWeight, roleSimilarity } from '../../shared/relation-strength';
 import { graphTaxonomyNodes, type TaxonomyNode } from '../../src/pages/KnowledgePage/knowledge-taxonomy-data';
 import { getKnowledgeCatalog } from './catalog';
 import { semanticRelations, type SemanticRelationsInput } from './relations-semantic';
@@ -9,8 +9,19 @@ import { peekKnowledgeSnapshot } from './snapshot';
 type RelationPage = NonNullable<KnowledgeRelations['page']>;
 type EdgeBlock = { count: number; at: (index: number) => RelationEdge };
 
-function* edgeWindow(blocks: EdgeBlock[], offset: number, remaining: number): Generator<RelationEdge> {
-  for (const block of blocks) {
+// The prefix sum indexes the first edge AFTER each block. Large models
+// produce millions of links. A late page should cost one binary search
+// plus the rows actually returned, even when several blocks are empty.
+function* edgeWindow(blocks: EdgeBlock[], ends: Float64Array, offset: number, remaining: number): Generator<RelationEdge> {
+  let lo = 0, hi = ends.length;
+  while (lo < hi) {
+    const mid = lo + Math.floor((hi - lo) / 2);
+    if (ends[mid] <= offset) lo = mid + 1;
+    else hi = mid;
+  }
+  if (lo) offset -= ends[lo - 1];
+  for (let slot = lo; slot < blocks.length; slot++) {
+    const block = blocks[slot];
     if (!remaining) return;
     if (offset >= block.count) { offset -= block.count; continue; }
     const end = Math.min(block.count, offset + remaining);
@@ -34,18 +45,22 @@ function indexKnowledgeRelations(catalog: KnowledgeCatalog, semantic: SemanticRe
     membership.set(node.id, strength);
     members.push({ from: parent.id, to: node.id, type: 'membership', strength, basis: '目录归属', evidence: { parentCount: parent.count, childCount: node.count } });
   }
-  const names = new Map<string, TaxonomyNode[]>();
+  type Part = { node: TaxonomyNode; weight: number; membership: number };
+  const names = new Map<string, Part[]>();
   for (const node of nodes) {
     if (node.level !== 'part' && node.level !== 'component') continue;
     const key = JSON.stringify([node.level, node.label]);
-    const group = names.get(key) ?? []; group.push(node); names.set(key, group);
+    const group = names.get(key) ?? [];
+    group.push({ node, weight: Math.log1p(node.count), membership: membership.get(node.id) ?? 0 });
+    names.set(key, group);
   }
-  const sharedComponent = (a: TaxonomyNode, b: TaxonomyNode): RelationEdge => {
-    const aMembership = membership.get(a.id) ?? 0, bMembership = membership.get(b.id) ?? 0;
+  const sharedComponent = (left: Part, right: Part): RelationEdge => {
+    const { node: a, membership: aMembership } = left, { node: b, membership: bMembership } = right;
+    const similarity = roleSimilarity(a.roleCoverage, b.roleCoverage);
     return { from: a.id, to: b.id, type: 'shared-component',
-      strength: componentStrength(a.count, b.count, a.roleCoverage, b.roleCoverage, aMembership, bMembership),
+      strength: componentStrengthByWeight(left.weight, right.weight, similarity, aMembership, bMembership),
       basis: '跨机型同名部件', evidence: { name: a.label, leftCount: a.count, rightCount: b.count,
-        roleCoverageSimilarity: roleSimilarity(a.roleCoverage, b.roleCoverage), leftMembership: aMembership, rightMembership: bMembership } };
+        roleCoverageSimilarity: similarity, leftMembership: aMembership, rightMembership: bMembership } };
   };
   const blocks: EdgeBlock[] = [{ count: members.length, at: i => members[i] }];
   for (const group of names.values()) {
@@ -53,22 +68,23 @@ function indexKnowledgeRelations(catalog: KnowledgeCatalog, semantic: SemanticRe
     // same model have no cross-model edge; every later model follows in wire order.
     let nextModel = 0;
     for (const left of group) {
-      while (nextModel < group.length && group[nextModel].query.brand === left.query.brand &&
-        group[nextModel].query.model === left.query.model) nextModel++;
+      while (nextModel < group.length && group[nextModel].node.query.brand === left.node.query.brand &&
+        group[nextModel].node.query.model === left.node.query.model) nextModel++;
       const first = nextModel;
       if (first < group.length) blocks.push({ count: group.length - first, at: i => sharedComponent(left, group[first + i]) });
     }
   }
   const candidates = semanticRelations(semantic, new Set(byId.keys()));
   blocks.push({ count: candidates.edges.length, at: i => candidates.edges[i] });
-  const total = blocks.reduce((count, block) => count + block.count, 0);
+  let total = 0;
+  const ends = Float64Array.from(blocks, block => (total += block.count));
   const nodeIds = nodes.map(node => node.id);
   const limitations = ['启发式强度仅表示资料关联紧密度，不代表概率、维修因果、先修关系、适用性或兼容性。'];
   Object.freeze(nodeIds); Object.freeze(candidates.degraded); Object.freeze(limitations);
   const header = { kbVersion: catalog.kbVersion ?? null, snapshotSha256: catalog.snapshotSha256 ?? null,
     formulaVersion: RELATION_FORMULA_VERSION, nodes: nodeIds };
   function read(page?: RelationPage) {
-    return { ...header, edges: edgeWindow(blocks, page?.offset ?? 0, page?.limit ?? total),
+    return { ...header, edges: edgeWindow(blocks, ends, page?.offset ?? 0, page?.limit ?? total),
       degraded: candidates.degraded, limitations, ...(page ? { page } : {}) };
   }
   return { total, read };
