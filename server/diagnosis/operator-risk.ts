@@ -53,6 +53,25 @@ export function brakingSound(text: string, last?: Family) {
   return false;
 }
 
+/** Only the lever release is reported. Don't conclude that the service brakes failed. */
+export function parkingLeverStuck(t: string) {
+  return /(?:驻车制动(?:手柄|杆)?|手刹(?:杆|手柄)?|(?:刹车|制动)(?:手柄|拉杆))(?:一直|现在|突然|有点|怎么也|就是|还|我){0,3}(?:放不下(?:来|去)?|松不开|松不掉|放不开|卡住了?|卡死了?|无法释放|解除不了)/.test(t) &&
+    !/手册|说明书|假设|假如|如果|预防|避免|不是|并非|以前|之前|修好|没说|会不会|怎么判断|能不能松|刹不住|制动失灵|制动失效/.test(t);
+}
+
+/** A wet engine area is an observation, not proof of which circuit failed.
+ * Keep the clauses separate. "刹车没问题" doesn't deny a leak, and a
+ * reference to oil near the engine doesn't identify engine oil. */
+export function reportedEngineLeak(statement: string) {
+  const t = statement.replace(/[^\S\n]/g, '');
+  if (/^(?:假如|假使|假设|如果|万一|举例|例如|培训|比如|预防|如何预防|怎么防止)/.test(t)) return false;
+  return t.split(/[，。,、！!？?；;\n]|但是?|可是|不过|而是/).some(part => {
+    if (!/(?:发动机|柴油机|引擎)(?:舱|部位|底下|下方|下面|旁边|边上|附近|那边|这边|那块|这里|这儿|有点|开始|现在|还|也|有|往下|一直|在){0,5}(?:漏(?:机|柴)?油|渗(?:机|柴)?油|滴(?:机|柴)?油|漏了点油)/.test(part)) return false;
+    if (/不是|并非|没说|没有|没发现|没看见|未发现|没再|否认|不再|未见|不会|会不会|是否|可能|不确定|怎么判断|假设|如果|防止|预防|如何避免|已解决|修好|以前|曾经|之前|手册|说明书|图示|举例|是什么意思/.test(part)) return false;
+    return !/吗$/.test(part) || /(?:漏油|渗油|滴油).{0,6}(?:能|可以|还能).{0,6}(?:开|行驶|继续|用|干活|作业|启动|起动)/.test(part);
+  });
+}
+
 /** A correction changes the observation used for the next question.
  * Keep the original user message available to the safety router. Accept
  * only a closed denial with no reference, action, uncertainty or new risk. */
@@ -63,7 +82,7 @@ export function differentiatedComplaint(statement: string) {
       (t.match(/刹|制动/g)?.length === 1 && !/危险|转向|浓烟|冒烟|被压|高温|[0-9a-z]/i.test(t))) return 'noise';
   const issue = t.replace(/(?:不是|并非)(?:一踩|踩下?|用)?(?:脚刹|刹车|制动)(?:时响|的问题|才响)?|(?:脚刹|刹车|制动)(?:力|效果|踏板|的时候|时)?(?:没(?:有)?(?:问题|毛病|异常|异响|声音|响)|正常|不响|听不见|听不到)/, '');
   if (issue === t || /刹|制动|转向|方向盘|踏板.*软|危险|浓烟|起火|被压|高温|[0-9a-z]/i.test(issue)) return;
-  if (/(?:发动机|车子|干活|干起活|引擎|下田|下地|作业|拉犁|拉货).{0,9}(?:动力不足|没劲|没力气|无力)|(?:^|但是|而是|就是)(?:动力不足|没劲|没力气)/.test(issue) &&
+  if (/(?:发动机|车子|干活|干起活|引擎|下田|下地|作业|拉犁|拉货).{0,9}(?:动力不足|没劲|没力气|无力)|(?:^|但是?|而是|就是)(?:动力不足|没劲|没力气)/.test(issue) &&
       !/没(?:有)?动力不足|不是.{0,6}(?:动力不足|没劲|无力)|不冒黑烟/.test(issue)) return 'power';
   if (clutchSound(issue) || /(?:拐弯|转弯)(?:的时候|时|才|就|会|有){0,4}(?:响|吱吱|异响|怪声|声音)/.test(issue) &&
       !/不是(?:转弯|拐弯)|没拐弯|没转弯/.test(issue)) return 'noise';

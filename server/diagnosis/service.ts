@@ -43,7 +43,7 @@ import { sriInquiry, unlistedSriLookup } from './sri-inquiry';
 import { sriMissReason } from '../knowledge/sri-availability';
 import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
-import { axleLeak, driveObservation, fieldDanger, fieldReply, observedTerms } from './field-observations';
+import { locatedLeak, driveObservation, fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
 import { buildDiagnosticReply, renderDiagnosticReply } from './reply';
@@ -412,7 +412,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A named vehicle does not supply an unreported comparison. A manual
     // request is accepted here only for a closed, single-load report.
     const narrowObservation = canIntake && !controller && !context.completedLookup && !chart && !edition &&
-      (unknownLoad || report?.brakeCorrection ||
+      (unknownLoad || report?.brakeCorrection || report?.noiseTableRequest ||
         report?.family === 'start' && !report.observed.crank &&
           (report.observed.engineSound === '起动时听到一声响' || report.observed.engineSound === '打火时没有动静') &&
           !/参数|原理|查阅|手册|说明书|维修|原因|代码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery)) ||
@@ -476,7 +476,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         /带负荷.{0,6}熄火/.test(currentQuery))) &&
       report.observed.parked !== '已停稳' && !/手册|资料|[A-Za-z0-9]/.test(currentQuery);
     // An unsafe start request calls for a warning even if phrased as a manual lookup.
-    const immediateRisk = axleLeak(report) || report?.family === 'startUnsafe' || report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
+    const immediateRisk = locatedLeak(report) || report?.family === 'parkingLever' || report?.family === 'startUnsafe' || report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
       report?.family === 'heat' && !/查阅|手册|说明书|参数/.test(currentQuery) ||
       report?.family === 'oilLight' && /滴油|油滴|滴着油/.test(currentQuery);
     const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'casualty' || report?.family === 'acid' || brakeEmergency;

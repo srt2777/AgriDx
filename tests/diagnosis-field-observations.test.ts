@@ -104,6 +104,74 @@ test('材料缠绕、险些受伤与确实卷入分别处理，否定只管相�
   }
 });
 
+test('制动正常与发动机附近漏油分开处理，先停车，保留动力报告和二次危险', async () => {
+  for (const line of ['刹车正常但动力不足，发动机漏油', '制动没问题，柴油机下方一直滴油', '发动机这儿在渗油，刹车没问题']) {
+    const { send, queries } = dialog();
+    const first = await send(line);
+    assert.equal(first.result.coordination?.route, 'safe', line);
+    assert.match(first.r.understanding, /发动机附近有漏油迹象.*安全停机.*不要用手摸/, line);
+    assert.doesNotMatch(first.r.understanding, /制动异常|制动力不足|漏机油|漏柴油/, line);
+    if (line.includes('动力不足')) assert.match(first.r.understanding, /动力不足/);
+    assert.match(first.ask, /停稳/);
+    const parked = await send('已经安全停稳了');
+    assert.match(parked.r.understanding, /保持停机.*不要补油后继续开/);
+    assert.match((await send('又从管子往外喷了')).r.understanding, /穿透皮肤/);
+    assert.deepEqual(queries, []);
+  }
+  for (const line of ['刹车失灵，发动机漏油', '发动机漏油，刹不住了']) {
+    assert.equal(observeTurn(undefined, line)?.family, 'brakes', line);
+  }
+  assert.equal(observeTurn(undefined, '发动机漏油，已经起火了')?.family, 'fireRisk');
+  for (const line of ['发动机没有漏油', '不是发动机漏油', '如果发动机漏油怎么办', '手册里发动机漏油有哪些可能原因', '发动机漏油吗？']) {
+    assert.notEqual(observeTurn(undefined, line)?.observed.where, '发动机附近', line);
+  }
+});
+
+test('漏油与伤情同轮报告时不等待下一次追问，明确否定和资料查阅不套用现场伤情', async () => {
+  for (const line of ['发动机漏油，油喷到我手上了', '柴油机附近漏油，手上有个针眼，没出血']) {
+    const { send, queries } = dialog();
+    const { result, r } = await send(line);
+    assert.equal(result.coordination?.route, 'safe');
+    assert.match(r.understanding, /高压液体注入伤.*急救/);
+    assert.deepEqual(queries, []);
+  }
+  assert.match((await dialog().send('发动机漏油，把手给烫伤了')).r.understanding, /急救/);
+  for (const line of ['发动机漏油，没有喷到手上', '发动机漏油，没烫伤手', '发动机渗油还能继续干活吗？']) {
+    const { r } = await dialog().send(line);
+    assert.match(r.understanding, /漏油迹象.*不要补油后继续开/);
+    assert.doesNotMatch(r.understanding, /液体注入伤|立即联系当地急救/);
+  }
+  assert.match((await dialog().send('刹车有点软，发动机下面往下滴油')).r.understanding, /踏板偏软.*不要试刹/);
+  assert.equal(observeTurn(undefined, '刹车正常但动力不足')?.family, 'power');
+});
+
+test('制动手柄卡住不推断行车制动失灵，溜车时改为应急停车', async () => {
+  const { send, queries } = dialog();
+  const held = await send('制动手柄放不下来，车动不了');
+  assert.equal(held.result.coordination?.route, 'safe');
+  assert.match(held.r.understanding, /防止溜车.*不要强扳手柄/);
+  assert.match(held.r.topic ?? '', /制动手柄无法释放/);
+  assert.match((await send('停稳了')).r.understanding, /保持停机.*不要强扳/);
+  assert.match((await send('现在车又溜车了')).r.understanding, /提醒周围人避让.*应急规程/);
+  assert.deepEqual(queries, []);
+  assert.equal(observeTurn(undefined, '手刹松不开，制动失灵')?.family, 'brakes');
+  assert.notEqual(observeTurn(undefined, '手册里驻车制动手柄放不下来这一行')?.family, 'parkingLever');
+});
+
+test('只有“有点响”就追问手册原因数，先定位现象，不从任意手册拼凑条数', async () => {
+  const { send, queries } = dialog();
+  await send('有一点响');
+  const missing = await send('手册里有几种原因？');
+  assert.match(missing.r.understanding, /异响.*机型查表/);
+  assert.ok(missing.ask);
+  assert.deepEqual(queries, []);
+  assert.equal((await send('一踩刹车才响')).result.coordination?.route, 'safe');
+  assert.deepEqual(queries, []);
+  const prior = observeTurn(undefined, '有点异响');
+  assert.ok(prior);
+  assert.ok(!observeTurn(prior, '手册里制动力不足列了几个原因？')?.noiseTableRequest);
+});
+
 test('说不准制动时是否有声，不把猜测当作故障；重新开车撤回停稳状态', async () => {
   const { send, queries } = dialog();
   await send('车有点异响');

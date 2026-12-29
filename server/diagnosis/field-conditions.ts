@@ -79,7 +79,7 @@ function workStall(t: string) {
 }
 
 /** Preserve a report of immediate danger even when the question ends in “能不能…”. */
-export function hazardFromReport(t: string, last?: Family): Family | undefined {
+export function hazardFromReport(t: string, last?: Family, engineLeak = false): Family | undefined {
   // Prioritize a trapped person even if the same sentence describes a fault.
   const body = /(?:人|小孩|司机|他|她|我|师傅|家人|手指|胳膊|脚|腿)(?:被|让|给|叫|遭|已|又|还|在|正|突然|已经|压在|拖拉机|旋耕机|机具|小四轮|农具|机器|机子|车轮|车底|下面|底下|下边|车|铲斗|轮胎|悬挂){0,5}(?:压住|夹住|挤住|碾伤|压伤|夹伤|压着|压在)/;
   const crushed = /(?:压|夹|挤|碾)(?:住|着|到|伤|在|了){1,3}(?:一[个位])?(?:人|我|小孩|司机|师傅|他|她|家人|手臂|胳膊|大腿|腿|脚|手指)|(?:有人|人被|人|我被)(?:被)?(?:压|夹|挤|碾)(?:在|住|着|伤|了)/;
@@ -123,7 +123,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (acid.test(t) && touched.test(t) &&
       !/差点|险些|幸好|(?:没(?:有)?|未|并非|不)(?:被.{0,4})?(?:溅|喷|流|滴|沾|接触|碰到|进|洒|弄)|如何预防|演习|假如|如果/.test(t)) return 'acid';
   if (last === 'acid' && /眼|手|脸|皮肤|冲了|冲洗|麻|医院|没事|不严重|救|等会|疼|痛|好点/.test(t)) return last;
-  const likelyExposure = (last === 'lift' || liftPart.test(t)) && /管子|软管|管路/.test(t) || last === 'leak' || last === 'spray' || /高压油|液压油|液压(?:软)?管|油管|压力油|针孔油射流|高压液体|被喷/.test(t);
+  const likelyExposure = engineLeak || (last === 'lift' || liftPart.test(t)) && /管子|软管|管路/.test(t) || last === 'leak' || last === 'spray' || /高压油|液压油|液压(?:软)?管|油管|压力油|针孔油射流|高压液体|被喷/.test(t);
   // A small or invisible wound does not rule out a high pressure injection.
   // Negate contact itself, not separate comments about pain or bleeding.
   const exposure = /(?:手|皮肤|脚|胳膊|伤口|腿).{0,14}(?:打了?个?小?孔|打了?一?个小孔|喷了一下|呲了一下|针眼|刺疼|扎进|扎到|射进|射伤|射入|喷伤|被打穿|破了|小眼)|(?:呲到|喷进|喷到|喷伤|射伤|射进|射入|扎进|打进).{0,6}(?:皮肤|手|脚|胳膊|腿)/;
@@ -166,7 +166,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
     if (/(?:白[气汽]|冒[气汽]|喷出|蒸汽)/.test(t) && !/没(?:有)?|不是|不冒/.test(t)) return 'heat';
     return last;
   }
-  if ((last === 'leak' || last === 'spray') && /往外(?:呲|滋|喷|射)|像喷雾|有股油.{0,4}喷/.test(t) &&
+  if ((engineLeak || last === 'leak' || last === 'spray') && /往外(?:呲|滋|喷|射)|像喷雾|有股油.{0,4}喷/.test(t) &&
       !/没(?:有)?|不再|不是/.test(t)) return 'spray';
   if (last === 'rotation' && /下去|下车|过去|靠近|拨开|瞅|徒手|刀轴|缠|护罩/.test(t)) return 'rotation';
   if (last === 'vibration' && /(?:防护罩|护罩|护盖).{0,4}(?:碎了|破了|掉了|没有了)/.test(t)) return 'rotation';
@@ -196,7 +196,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (last === 'stuck' && /脱困|帮忙|拉出来|拽|牵引|绳|加油门|拖走|拖车|陷在|泥|停稳/.test(t)) return 'stuck';
   if ((implement.test(t) || last === 'lift') && /(?:悬着|升上去|举起来|在空中|抬起来|抬起).{0,6}(?:下不来|落不下|下不去|降不了|不能放下)/.test(t) &&
       !/不是|并非|无此|没说/.test(t)) return 'suspended';
-  if (/(?:脚刹|刹车|制动)(?!灯|片|油|开关|踏板开关).{0,4}(?:不好使|不顶用|没得用|没效果|踩不下|踩不住|失效|失灵|刹不牢|刹不死|不管事|停不下来)/.test(t) && !/(?:不是|并非|没说)(?:脚刹|刹车|制动)/.test(t)) return 'brakes';
+  if (/(?:脚刹|刹车|制动)(?!灯|片|油|开关|踏板开关).{0,4}(?:不好使|不好用|不怎么管用|不顶用|没得用|没效果|踩不下|踩不住|失效|失灵|刹不牢|刹不死|不管事|停不下来)/.test(t) && !/(?:不是|并非|没说)(?:脚刹|刹车|制动)/.test(t)) return 'brakes';
   if (steeringHeavy.test(t) && !noSteeringIssue.test(t) && !/(?:不是|并非|没说)(?:方向|转向)/.test(t)) return 'steering';
   if (/(?:轮子|轮胎|钢圈|车轮|轱辘|轮毂).{0,7}(?:螺丝|螺母|螺栓).{0,4}(?:不见|松了|掉了|少了|断了)/.test(t)) return 'wheelIssue';
   if (risingCoolantGauge(t)) return 'hot';
