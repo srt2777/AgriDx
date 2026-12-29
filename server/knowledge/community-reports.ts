@@ -35,7 +35,7 @@ function sentenceBuilder() {
     const source = Object.freeze({
       entry_id: chunk.entryId!,
       source_id: chunk.sourceId!,
-      pages: chunk.pages ? Object.freeze({ ...chunk.pages }) : null,
+      pages: chunk.pages ? Object.isFrozen(chunk.pages) ? chunk.pages : Object.freeze({ ...chunk.pages }) : null,
       locator: chunk.locator ?? '',
     });
     citations.set(chunk, source);
@@ -107,56 +107,68 @@ export function* communityReportJsonChunks(set: CommunityReportSet): Generator<s
  */
 export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityReportSet {
   const catalog = snapshot.getCatalog();
-  const archive = snapshot.chunks.filter((chunk) => chunk.entryId && chunk.diagnosticEvidence !== false);
   const byId = new Map<string, KnowledgeChunk>();
-  for (const chunk of archive) {
-    if (chunk.entryId && !byId.has(chunk.entryId)) byId.set(chunk.entryId, chunk);
+  for (const chunk of snapshot.chunks) {
+    if (chunk.entryId && chunk.diagnosticEvidence !== false && !byId.has(chunk.entryId)) byId.set(chunk.entryId, chunk);
   }
   const entries = [...byId.values()].sort((a, b) => a.entryId!.localeCompare(b.entryId!));
+  byId.clear();
 
-  const grouped = new Map<string, KnowledgeChunk[]>();
+  // Look up an exact model and component without serializing millions of
+  // repeated triples. Keep separate arrays and citation order per edition.
+  const grouped = new Map<string, Map<string, Map<string, KnowledgeChunk[]>>>();
+  let covered = 0;
   for (const chunk of entries) {
     if (!chunk.brand || !chunk.sourceId) continue;
     if (chunk.brand === COMMUNITY_REPORT_EXCLUDED_BRAND) continue;
     // Internal grouping only. sourceFor projects the four citation
     // fields; no edition list or internal object is sent to the reader.
+    let brand = grouped.get(chunk.brand);
+    if (!brand) grouped.set(chunk.brand, brand = new Map());
+    let included = false;
     for (const view of chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk]) {
       const components = componentsForEvidence(snapshot.retrievalOrganization, view);
       const models = view.models ?? snapshot.entryModels.get(chunk.entryId!) ?? [];
       for (const model of models) {
+        let groups = brand.get(model);
+        if (!groups) brand.set(model, groups = new Map());
         for (const component of components) {
-          const key = JSON.stringify([chunk.brand, model, component]);
-          const list = grouped.get(key) ?? [];
+          let list = groups.get(component);
+          if (!list) groups.set(component, list = []);
           list.push(view);
-          grouped.set(key, list);
+          included = true;
         }
       }
     }
+    if (included) covered++;
   }
 
   const sentence = sentenceBuilder();
   const reports: CommunityReport[] = [];
-  const covered = new Set<string>();
   for (const brand of catalog.brands) {
     if (brand.name === COMMUNITY_REPORT_EXCLUDED_BRAND) continue;
+    const models = grouped.get(brand.name);
     for (const model of brand.models) {
+      const groups = models?.get(model.name);
       for (const component of model.components) {
         if (component.entryCount === 0) continue;
         const key = JSON.stringify([brand.name, model.name, component.id]);
-        const group = grouped.get(key) ?? [];
+        const group = groups?.get(component.id) ?? [];
         if (group.length === 0) throw new Error(`社区报告分组与目录不一致：${key} 在目录中有条目但未聚合到条目`);
         const entryCount = distinctFactCount(group);
         if (entryCount !== component.entryCount) {
           throw new Error(`社区报告分组计数与目录不一致：${key} 目录 ${component.entryCount} 条，聚合 ${entryCount} 条`);
         }
         reports.push(buildReport(snapshot, brand.name, model.name, component.id, component.name, group, entryCount, sentence));
-        for (const chunk of group) covered.add(chunk.entryId!);
+        groups?.delete(component.id);
       }
     }
   }
-  const reportIds = new Set(reports.map((report) => report.id));
-  for (const key of grouped.keys()) {
-    if (!reportIds.has(key)) throw new Error(`社区报告分组与目录不一致：${key} 未出现在目录中`);
+  for (const [brand, models] of grouped) for (const [model, groups] of models) {
+    for (const component of groups.keys()) {
+      const key = JSON.stringify([brand, model, component]);
+      throw new Error(`社区报告分组与目录不一致：${key} 未出现在目录中`);
+    }
   }
 
   const result: CommunityReportSet = {
@@ -166,7 +178,7 @@ export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityRep
     status: 'current',
     reports,
     totalReports: reports.length,
-    totalEntries: covered.size,
+    totalEntries: covered,
     degraded: [],
     limitations: [...COMMUNITY_REPORT_LIMITATIONS],
   };
@@ -186,17 +198,32 @@ function buildReport(
   sentence: ReturnType<typeof sentenceBuilder>,
 ): CommunityReport {
   const sentences: CommunityReportSentence[] = [];
-  const sources = new Set(group.map((chunk) => chunk.sourceId!));
-  sentences.push(sentence('overview',
-    `本组共收录 ${entryCount} 条归档条目，来自 ${sources.size} 份来源。`, group));
-
   const byType = new Map<string, KnowledgeChunk[]>();
+  const bySource = new Map<string, KnowledgeChunk[]>();
+  const byRole = new Map<string, KnowledgeChunk[]>();
+  const taggedIds = new Set<string>();
+  const risked: KnowledgeChunk[] = [];
   for (const chunk of group) {
     const type = chunk.entryType ?? '未分类';
-    const list = byType.get(type) ?? [];
+    let list = byType.get(type);
+    if (!list) byType.set(type, list = []);
     list.push(chunk);
-    byType.set(type, list);
+    const sourceId = chunk.sourceId!;
+    let source = bySource.get(sourceId);
+    if (!source) bySource.set(sourceId, source = []);
+    source.push(chunk);
+    if (chunk.riskLevel && chunk.riskBasis?.trim()) risked.push(chunk);
+    if (chunk.roles?.length) {
+      taggedIds.add(chunk.entryId!);
+      for (const role of KNOWLEDGE_ROLES) if (chunk.roles.includes(role)) {
+        let tagged = byRole.get(role);
+        if (!tagged) byRole.set(role, tagged = []);
+        tagged.push(chunk);
+      }
+    }
   }
+  sentences.push(sentence('overview',
+    `本组共收录 ${entryCount} 条归档条目，来自 ${bySource.size} 份来源。`, group));
   for (const type of [...byType.keys()].sort((a, b) => a.localeCompare(b, 'zh-CN'))) {
     const list = byType.get(type)!;
     sentences.push(sentence('entry-type',
@@ -204,18 +231,12 @@ function buildReport(
   }
 
   for (const role of KNOWLEDGE_ROLES) {
-    const list = group.filter((chunk) => chunk.roles?.includes(role));
-    if (!list.length) continue;
+    const list = byRole.get(role);
+    if (!list) continue;
     sentences.push(sentence('role',
       `已标注角色的条目中，「${COMMUNITY_REPORT_ROLE_LABELS[role]}」${distinctFactCount(list)} 条，例如${examples(list)}。`, list));
   }
 
-  const bySource = new Map<string, KnowledgeChunk[]>();
-  for (const chunk of group) {
-    const list = bySource.get(chunk.sourceId!) ?? [];
-    list.push(chunk);
-    bySource.set(chunk.sourceId!, list);
-  }
   const topSources = [...bySource.entries()]
     .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
     .slice(0, 3);
@@ -231,7 +252,6 @@ function buildReport(
     { level: 'medium', label: '中风险' },
     { level: 'low', label: '低风险' },
   ];
-  const risked = group.filter((chunk) => chunk.riskLevel && chunk.riskBasis?.trim());
   if (risked.length) {
     const parts = riskLevels
       .map(({ level, label }) => ({ label, count: distinctFactCount(risked.filter((chunk) => chunk.riskLevel === level)) }))
@@ -242,8 +262,7 @@ function buildReport(
       `已评审风险标注中，${parts}，例如${examples(risked)}。`, risked));
   }
 
-  const taggedIds = new Set(group.filter(chunk => chunk.roles?.length).map(chunk => chunk.entryId));
-  const untagged = group.filter(chunk => !INFORMATION_TYPES.has(chunk.entryType ?? '') && !taggedIds.has(chunk.entryId));
+  const untagged = group.filter(chunk => !INFORMATION_TYPES.has(chunk.entryType ?? '') && !taggedIds.has(chunk.entryId!));
   if (untagged.length) {
     sentences.push(sentence('untagged',
       `其余 ${distinctFactCount(untagged)} 条诊断条目尚未标注角色，未标注不表示没有该角色。`, untagged));
@@ -257,7 +276,7 @@ function buildReport(
     componentName,
     title: `${brand} ${model} · ${componentName}常见问题摘要`,
     entryCount,
-    sourceCount: sources.size,
+    sourceCount: bySource.size,
     sentences,
     kbVersion: snapshot.kbVersion,
     snapshotSha: snapshot.snapshotSha,
