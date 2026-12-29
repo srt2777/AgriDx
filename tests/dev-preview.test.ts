@@ -193,7 +193,8 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     for (const [brand, model, content] of cells) {
       requests.push({ messages: [{ role: 'user', content }], machineType: '拖拉机', brand, model });
     }
-    const { previewFetch, verifyCatalog, verifyChat, close } = previewRuntime(pathToFileURL(path.join(directory, 'api.mjs')).href);
+    const { previewFetch, inputsRead, verifyCatalog, verifyChat, close } =
+      previewRuntime(pathToFileURL(path.join(directory, 'api.mjs')).href, partCount);
     let stopped = false;
     t.after(async () => { if (!stopped) await close(); });
     assert.ok(statSync(path.join(directory, 'api.mjs')).size < 2_000_000, 'the API module carries code and loads its data separately');
@@ -214,7 +215,12 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       assert.equal((await previewFetch('/api/chat', { method: 'POST', body: '{' })).status, 400);
       assert.equal(snapshotRequests, 0, 'invalid requests do not fetch diagnostic data');
       await assert.rejects(previewFetch(catalogRequest), /Cannot load the knowledge snapshot/);
-      const responses = await Promise.all([previewFetch(catalogRequest), previewFetch(catalogRequest)]);
+      // Overlap independent readers, never share the snapshot or the oracle.
+      // Race with the requests so a bad input or wrong part count still fails.
+      const pending = Promise.all([previewFetch(catalogRequest), previewFetch(catalogRequest)]);
+      await Promise.race([pending, inputsRead]);
+      loadKnowledgeCatalog();
+      const responses = await pending;
       assert.deepEqual(responses.map(response => response.status), [404, 404]);
       assert.equal(snapshotRequests, partCount + 1, 'concurrent retries share one snapshot load');
     } finally {
@@ -225,7 +231,6 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     await assert.rejects(verifyCatalog('/api/knowledge/catalog', [
       { field: 'wrong-prefix', bytes: Buffer.from('!') },
     ]), /wrong-prefix at byte 0/);
-    loadKnowledgeCatalog();
     const catalog = getKnowledgeCatalog();
     assert.match(catalog.kbVersion!, /^20\d{2}\.\d{2}\.\d+$/);
     const baseFields = new Map(Object.entries(catalog).filter(([, value]) => value !== undefined)

@@ -75,6 +75,88 @@ class PrereviewTest(unittest.TestCase):
             actual = pr.load_entries(root, indexed=data)
             self.assertEqual([item['body'] for item in actual.values()], ['文本1', '文本2'])
 
+    def test_audited_reader_shares_only_proven_boundaries_and_keeps_prefix_order(self):
+        with tempfile.TemporaryDirectory() as directory:
+            repo = Path(directory)
+            path = '知识库/整理后的知识库/test.md'
+            card = repo / path
+            card.parent.mkdir(parents=True)
+            for suffix, shared in [('', True), ('\n## B\n尾段', True), ('\n### 三级\n不同边界', False),
+                                   ('\n##\tB\n不同空白', False), ('\n##  B\n空格', False),
+                                   ('\n## B', False), ('\n##\n标题\n末段', False)]:
+                card.write_text('导言\n## KB-AB｜首条\n先命中\n## KB-A｜次条\n值' + suffix, encoding='utf8')
+                audit = pr.validator.ArchiveAudit(repo, {}, None, False)
+                audit.dependency(path, '知识库/整理后的知识库')
+                audit.document(path)
+                self.assertEqual(card.resolve() in audit.canonical_cards, shared, repr(suffix))
+                data = {eid: {'knowledge_path': path} for eid in ('KB-A', 'KB-AB')}
+                expected = pr.load_entries(repo, indexed=data)
+                self.assertEqual(expected['KB-A']['body'], '先命中')
+                self.assertEqual(pr.load_entries(repo, indexed=data, audit=audit), expected)
+
+    def test_intersections_match_python_for_unicode_empty_short_repeated_and_cross_block_text(self):
+        import array
+        import shutil
+        node = shutil.which('node')
+        if not node or sys.byteorder != 'little':
+            self.skipTest('requires a little-endian Node runtime')
+        keys = [f'K{i:05}' for i in range(2227)]
+        samples = ['', '甲', '甲乙', '甲乙丙', '甲乙甲乙甲', '🚜', '🚜🚜', 'a🚜中', '乙甲乙',
+                   '1.002 kPa', '\u0000', '\u0000\u0000甲', 'ABC', '   ', '㍍', 'a\u0301',
+                   'ＡＢＣ', '逆向倒挡', '𠀀𠀀𠀀', '12345678', 'A' * 2300]
+        normalized = {key: samples[i % len(samples)] for i, key in enumerate(keys)}
+        blocks = []
+        for first in range(0, len(keys), 1024):
+            block = array.array('I')
+            for i in range(first, min(first + 1024, len(keys))):
+                others = [v for v in (i + 1, i + 2, i + 1, i + 21, i + 1024) if v < len(keys)]
+                block.extend([len(others), *others])
+            blocks.append(block.tobytes())
+        grams = {text: pr.shingles(text) for text in samples}
+        expected = [(a, b, pr.jaccard(grams[normalized[a]], grams[normalized[b]]))
+                    for a, b in pr._unpack_candidates(keys, blocks)]
+        self.assertEqual(list(pr._batch_scores(node, normalized, keys, blocks)), expected)
+        empty = [array.array('I', [0] * min(1024, len(keys) - first)).tobytes()
+                 for first in range(0, len(keys), 1024)]
+        self.assertEqual(list(pr._batch_scores(node, normalized, keys, empty)), [])
+
+    def test_intersection_protocol_rejects_corrupt_truncated_and_trailing_results(self):
+        import array
+        import io
+        import struct
+        from unittest.mock import MagicMock
+        rows = [array.array('I', [1, 1, 0]).tobytes()]
+        for result in (b'', struct.pack('<IIII', 1, 0, 1, 2),
+                       struct.pack('<IIII', 0, 1, 2, 1), struct.pack('<IIII', 0, 1, 0, 0),
+                       struct.pack('<IIII', 0, 1, 1, 2) + b'!'):
+            with self.subTest(result=result):
+                process = MagicMock(stdin=io.BytesIO(), stdout=io.BytesIO(result))
+                process.poll.return_value = None
+                process.__enter__.return_value = process
+                with patch.object(pr.subprocess, 'Popen', return_value=process):
+                    with self.assertRaises(RuntimeError):
+                        list(pr._batch_scores('node', {}, ['a', 'b'], rows))
+                process.terminate.assert_called_once()
+                process.wait.assert_called_once()
+
+    def test_extended_alphabet_preserves_short_and_long_ngrams(self):
+        import array
+        import shutil
+        node = shutil.which('node')
+        if not node or sys.byteorder != 'little':
+            self.skipTest('requires a little-endian Node runtime')
+        # Allocate all of the compact IDs, including astral characters.
+        chars = ''.join(chr(code) for code in range(0x20800) if not 0xd800 <= code <= 0xdfff)
+        texts = [chars, chars[-4:], chars[-2:], chars[-1:], chars[-1:], chars[:3], chars[-3:]]
+        keys = list(range(len(texts)))
+        data = array.array('I')
+        for i in keys:
+            data.extend([len(keys) - i - 1, *keys[i + 1:]])
+        blocks = [data.tobytes()]
+        grams = list(map(pr.shingles, texts))
+        expected = [(a, b, pr.jaccard(grams[a], grams[b])) for a, b in pr._unpack_candidates(keys, blocks)]
+        self.assertEqual(list(pr._batch_scores(node, dict(enumerate(texts)), keys, blocks)), expected)
+
     def test_check_only_matches_the_full_report_and_still_audits_the_sources(self):
         from knowledge_semantic_test import ArchiveFixture, BASE
         with tempfile.TemporaryDirectory() as directory:
@@ -101,6 +183,40 @@ class PrereviewTest(unittest.TestCase):
             (f.root / f.sources[0]['path']).write_text('changed', encoding='utf8')
             with self.assertRaisesRegex(RuntimeError, '质量检查存在错误'):
                 pr.screen(f.root, 0.8)
+
+    @unittest.skipUnless(sys.platform == 'linux', 'fork-based check')
+    def test_speculative_worker_cannot_publish_failed_audit_or_leave_a_child(self):
+        import multiprocessing as mp
+        from knowledge_semantic_test import ArchiveFixture
+        with tempfile.TemporaryDirectory() as directory, patch.object(pr, '_can_overlap', return_value=True):
+            f = ArchiveFixture(directory)
+            f.add()
+            f.add()
+            children = {child.pid for child in mp.active_children()}
+            # A title mismatch is detected after all card IDs are resolved.
+            # A missing card must still go through the original audit path.
+            f.entries[1]['title'] = '与原件不一致的标题'
+            f.write()
+            with patch.object(pr, 'classify', side_effect=AssertionError('must not score invalid entries')):
+                with self.assertRaisesRegex(RuntimeError, '质量检查存在错误'):
+                    pr.screen(f.root, 0.8)
+                (f.root / f.entries[0]['knowledge_path']).unlink()
+                with self.assertRaisesRegex(RuntimeError, '质量检查存在错误'):
+                    pr.screen(f.root, 0.8)
+            self.assertEqual({child.pid for child in mp.active_children()}, children)
+
+    @unittest.skipUnless(sys.platform == 'linux', 'fork-based check')
+    def test_overlapping_check_fails_closed_on_missing_candidate_bytes(self):
+        from knowledge_semantic_test import ArchiveFixture
+        with tempfile.TemporaryDirectory() as directory, patch.object(pr, '_can_overlap', return_value=True):
+            f = ArchiveFixture(directory)
+            f.add()
+            with patch.object(pr.semantic, 'lexical_candidates', return_value=None):
+                with self.assertRaisesRegex(RuntimeError, 'Incomplete candidate stream'):
+                    pr.screen(f.root, 0.8)
+            with patch.object(pr.semantic, 'assert_stable', side_effect=ValueError('changed input')):
+                with self.assertRaisesRegex(ValueError, 'changed input'):
+                    pr.screen(f.root, 0.8)
 
     def test_compact_candidate_stream_preserves_offsets_and_rejects_short_results(self):
         import array

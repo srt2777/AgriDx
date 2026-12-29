@@ -125,7 +125,8 @@ export interface VectorScan {
 export function compileVectorStatistics(texts: readonly string[]): VectorStatistics {
   return buildVectors(texts, true);
 }
-export function buildVectorIndex(texts: readonly string[]): VectorIndex {
+type VectorDocuments = readonly string[] | { length: number; textAt: (position: number) => string };
+export function buildVectorIndex(texts: VectorDocuments): VectorIndex {
   return buildVectors(texts, false);
 }
 /**
@@ -153,8 +154,8 @@ class VectorPosting {
 }
 
 function buildVectors(texts: readonly string[], lengthsOnly: true): VectorStatistics;
-function buildVectors(texts: readonly string[], lengthsOnly: false): VectorIndex;
-function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorIndex | VectorStatistics {
+function buildVectors(texts: VectorDocuments, lengthsOnly: false): VectorIndex;
+function buildVectors(texts: VectorDocuments, lengthsOnly: boolean): VectorIndex | VectorStatistics {
   const started = Date.now();
   const total = Math.max(1, texts.length);
   // A zero slot is empty. Store ordinal + 1 so hash 0 is also a valid key.
@@ -212,8 +213,11 @@ function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorInd
     // Retain the previous term frequency cap even for unusually long cards.
     if (occurrences[id] < 65535) occurrences[id]++;
   };
-  for (const text of texts) {
-    visitFeatures(text, record);
+  // Consume each row once, including empty slots for lookup-only rows.
+  // A cold server can discard transient text before materializing postings.
+  const textAt = 'textAt' in texts ? (i: number) => texts.textAt(i) : (i: number) => texts[i];
+  while (document < texts.length) {
+    visitFeatures(textAt(document), record);
     const length = touched.length;
     if (slab < 0 || at + length > slabs[slab].ids.length) {
       const capacity = Math.max(length, Math.min(262144, 128 * total));
@@ -323,7 +327,22 @@ export function rankVectorCandidates(index: VectorIndex | VectorScan, queryText:
   for (const item of queryItems) item.weight /= queryNorm;
   const limit = Number.isFinite(topN) ? Math.max(0, Math.floor(topN)) : 0;
   if (!limit) return [];
-  const scores = new Float32Array(index.documents);
+  // Retain the head of the ranking in bounded batches. Even when many
+  // paragraphs tie, document position is the same final tiebreaker.
+  const ranked: VectorCandidate[] = [];
+  const first = (a: VectorCandidate, b: VectorCandidate) => b.cosine - a.cosine || a.index - b.index;
+  const capacity = Math.max(128, 2 * limit);
+  let last: VectorCandidate | undefined;
+  function offer(doc: number, cosine: number) {
+    if (!(cosine >= threshold)) return;
+    if (last && (cosine < last.cosine || cosine === last.cosine && doc > last.index)) return;
+    ranked.push({ index: doc, cosine });
+    if (ranked.length === capacity) {
+      ranked.sort(first);
+      ranked.length = limit;
+      last = ranked[limit - 1];
+    }
+  }
   if ('textAt' in index) {
     // Scan only eligible records. Preserve the build-time DF and document
     // normalization, Float32 posting precision and query accumulation order.
@@ -335,18 +354,41 @@ export function rankVectorCandidates(index: VectorIndex | VectorScan, queryText:
       if (slot !== undefined && counts[slot] < 65535) counts[slot]++;
     };
     for (const doc of eligible) {
-      if (doc < 0 || doc >= index.documents) continue;
+      if (!Number.isInteger(doc) || doc < 0 || doc >= index.documents) continue;
       counts.fill(0);
       visitFeatures(index.textAt(doc), count);
-      scores[doc] = 0;
+      let score = 0;
       for (let i = 0; i < counts.length; i++) {
         if (!counts[i]) continue;
         const weight = (1 + Math.log(counts[i])) * factors[i];
-        scores[doc] += queryItems[i].weight * Math.fround(weight / index.norms[doc]);
+        score = Math.fround(score + queryItems[i].weight * Math.fround(weight / index.norms[doc]));
       }
+      offer(doc, score);
+    }
+  } else if (eligible.length <= 256 && index.documents > 16384) {
+    // A known model and edition can leave just a few rows in a very
+    // large archive. Probe ordered postings in place, with no corpus-
+    // sized marks or scores. Duplicate eligible slots retain their order.
+    const postings = queryItems.flatMap(item => {
+      const row = index.postings.get(item.feature);
+      return row ? [{ docs: row.docs, weights: row.weights, weight: item.weight }] : [];
+    });
+    for (const doc of eligible) {
+      if (!Number.isInteger(doc) || doc < 0 || doc >= index.documents) continue;
+      let score = 0;
+      for (const { docs, weights, weight } of postings) {
+        let start = 0, end = docs.length;
+        while (start < end) {
+          const mid = start + ((end - start) >>> 1);
+          if (docs[mid] < doc) start = mid + 1;
+          else end = mid;
+        }
+        if (docs[start] === doc) score = Math.fround(score + weight * weights[start]);
+      }
+      offer(doc, score);
     }
   } else {
-    // 倒排表累加：只碰含查询特征的文档，不用全量 13k 篇逐篇二分查找。
+    const scores = new Float32Array(index.documents);
     const eligibleMarks = new Uint8Array(index.documents);
     for (const doc of eligible) {
       if (doc >= 0 && doc < index.documents) eligibleMarks[doc] = 1;
@@ -360,13 +402,10 @@ export function rankVectorCandidates(index: VectorIndex | VectorScan, queryText:
         if (eligibleMarks[doc]) scores[doc] += item.weight * weights[j];
       }
     }
+    for (const doc of eligible) {
+      if (doc >= 0 && doc < index.documents) offer(doc, scores[doc]);
+    }
   }
-  const ranked: VectorCandidate[] = [];
-  for (const doc of eligible) {
-    if (doc < 0 || doc >= index.documents) continue;
-    const cosine = scores[doc];
-    if (cosine >= threshold) ranked.push({ index: doc, cosine });
-  }
-  ranked.sort((a, b) => b.cosine - a.cosine || a.index - b.index);
+  ranked.sort(first);
   return ranked.slice(0, limit);
 }

@@ -172,12 +172,16 @@ export function getVectorIndex(): VectorIndex {
     // while its edition-specific body contributes only after the machine scope is known.
     // Preserve canonical offsets, including holes for code rows, identification
     // drawings and exact chart cells. These never compete for symptom recall.
-    const texts = new Array<string>(index.length).fill('');
-    for (const position of generalPositions) {
+    let next = 0;
+    vectorIndex = buildVectorIndex({ length: index.length, textAt(position) {
+      if (generalPositions[next] !== position) return '';
+      next++;
       const item = index[position];
-      texts[position] = editionsByPosition.has(position) ? item.heading : searchText(item);
-    }
-    vectorIndex = buildVectorIndex(texts);
+      if (editionsByPosition.has(position)) return item.heading;
+      // One vector query must not populate the full text cache for
+      // unrelated models. Keyword matches still use their warmed text.
+      return item.haystack || searchBody(item.chunk, item.heading);
+    } });
     vectorIndexGeneration = generation;
   }
   return vectorIndex;
@@ -556,6 +560,9 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   displayCodeScopes = [...displayScopes.values()];
   threeFieldCodeScopes = [...threeFieldScopes.values()];
   integerCodeScopes = [...integerScopes.values()];
+  // Release stale postings even if the next query never needs vectors.
+  vectorIndex = undefined;
+  vectorIndexGeneration = -1;
   generation++;
   publicCitations.clear();
   retrievalCache.clear();
@@ -567,7 +574,6 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
 export function releaseCompiledIndex() {
   if (!preparedSnapshot?.prepared) return;
   prepareSnapshot(undefined);
-  vectorIndex = undefined;
 }
 
 // Adjacent ID lookups in one publication can share the parsed *public*

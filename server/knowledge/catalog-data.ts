@@ -68,6 +68,7 @@ function searchableText(state: CatalogState, row: SearchableLibraryEntry) {
 type LibraryRow = SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] };
 interface CatalogState {
   catalog: KnowledgeCatalog;
+  publishedEntries: boolean;
   chunks: KnowledgeChunk[];
   links: Map<string, HierarchyRecord>;
   chunksByModel: Map<string, Map<string, KnowledgeChunk[]>>;
@@ -254,7 +255,7 @@ type CatalogSelector = (filters?: CatalogFilters) => KnowledgeCatalog;
 
 /** Validate the archive catalog before building its navigation and search state. */
 export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: ArchiveSource[], hierarchy: unknown,
-  commonData: unknown, learning: LearningEntry[] = [], options: { lazy?: boolean } = {}): CatalogSelector {
+  commonData: unknown, learning: LearningEntry[] = [], options: { lazy?: boolean; publishedEntries?: boolean } = {}): CatalogSelector {
   if (!hierarchy || typeof hierarchy !== 'object') throw new Error('分层导航索引格式无效');
   const index = hierarchy as HierarchyIndex;
   const links = validateHierarchy(index, chunks);
@@ -266,7 +267,8 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
     }
     sources.set(source.source_id, { source_id: source.source_id, model: source.model, document_type: source.document_type });
   }
-  const assemble = () => assembleKnowledgeCatalog(chunks, sources, index, links, commonDefinition, learning);
+  const assemble = () => assembleKnowledgeCatalog(chunks, sources, index, links, commonDefinition, learning,
+    !!options.publishedEntries && Object.isFrozen(chunks));
   if (!options.lazy) return assemble();
   // Validate the input immediately and build navigation and library search on demand.
   let selector: CatalogSelector | undefined;
@@ -291,7 +293,8 @@ function commonProjection(definition: CommonFrameworkDefinition): typeof buildCo
 }
 
 function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string, SourceMetadata>, index: HierarchyIndex,
-  links: Map<string, HierarchyRecord>, commonDefinition: CommonFrameworkDefinition, learning: LearningEntry[]): CatalogSelector {
+  links: Map<string, HierarchyRecord>, commonDefinition: CommonFrameworkDefinition, learning: LearningEntry[],
+  publishedEntries: boolean): CatalogSelector {
   // Populate the exact-model lists in original archive order. Brand and model
   // strings remain independent so names shared across manufacturers cannot mix.
   const chunksByBrand = new Map<string, KnowledgeChunk[]>();
@@ -394,7 +397,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
     ],
   };
   catalog.organization = organizeLibrary(chunks, learning);
-  const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, projectCommon,
+  const state: CatalogState = { catalog, publishedEntries, chunks: views, links, chunksByModel, commonDefinition, projectCommon,
     library: catalogLibrary(chunks, learning, sources),
     // Both halves together retain at most eight candidate lists, 100,000
     // references to rows, and 64 Mi UTF-16 units of normalized text.
@@ -645,17 +648,31 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
 }
 
 export function asEntry(chunk: KnowledgeChunk): CatalogEntry {
-  return {
+  return projectEntry(chunk, false);
+}
+
+// Snapshot rows have two nested values, both already immutable. Share those
+// references only for published selections. Mutable standalone projections
+// still own their arrays and page objects, even with a frozen input row.
+function projectEntry(chunk: KnowledgeChunk, published: boolean): CatalogEntry {
+  const entry: CatalogEntry = {
     entryId: chunk.entryId!, title: titleOf(chunk),
     entryType: chunk.entryType!, content: chunk.text, sourceId: chunk.sourceId!,
     sourceUrl: chunk.sourceUrl!, locator: chunk.locator!, version: chunk.version!,
     scopeBoundary: chunk.scopeBoundary!, status: chunk.status!, knowledgePath: chunk.source,
-    ...(chunk.sourceTitle ? { sourceTitle: chunk.sourceTitle } : {}),
-    ...(chunk.pages ? { pages: { ...chunk.pages } } : {}),
-    ...(chunk.roles ? { roles: [...chunk.roles], roleBasis: chunk.roleBasis } : {}),
-    ...(chunk.riskLevel ? { riskLevel: chunk.riskLevel } : {}),
-    configuration: chunk.configuration, driveConfiguration: chunk.driveConfiguration, emissionStage: chunk.emissionStage,
   };
+  if (chunk.sourceTitle) entry.sourceTitle = chunk.sourceTitle;
+  if (chunk.pages) entry.pages = published && Object.isFrozen(chunk.pages) ? chunk.pages : { ...chunk.pages };
+  if (chunk.roles) {
+    entry.roles = published && Object.isFrozen(chunk.roles) ? chunk.roles : [...chunk.roles];
+    entry.roleBasis = chunk.roleBasis;
+  }
+  if (chunk.riskLevel) entry.riskLevel = chunk.riskLevel;
+  // These keys have always been present, including when undefined.
+  entry.configuration = chunk.configuration;
+  entry.driveConfiguration = chunk.driveConfiguration;
+  entry.emissionStage = chunk.emissionStage;
+  return published && Object.isFrozen(entry.pages) && Object.isFrozen(entry.roles) ? Object.freeze(entry) : entry;
 }
 
 // Do not build a complete part directory for a request for 20 titles.
@@ -718,7 +735,7 @@ function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters):
       if (previous) displayed?.set(row, prior);
       return prior;
     }
-    const entry = asEntry(row);
+    const entry = projectEntry(row, current.publishedEntries);
     if (Object.isFrozen(row)) displayed?.set(row, entry);
     return entry;
   });

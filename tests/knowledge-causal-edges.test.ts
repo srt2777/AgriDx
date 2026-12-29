@@ -22,7 +22,9 @@ const SHA = /^[a-f0-9]{64}$/;
 test('snapshot arrays match the full JSON digest across row boundaries, escapes and editions', () => {
   const rows = Array.from({ length: 1025 }, (_, index) => [index, '轮距🚜\r\n"\\', undefined, { scope: ['EU', 'NA'] }]);
   for (const tables of [[[], []], [rows, []], [rows, rows.slice(0, 512), ['edition', '副册']]]) {
-    assert.equal(hashKnowledgeSnapshotRows(...tables), sha256Hex(tables.map(table => JSON.stringify(table)).join('')));
+    const expected = sha256Hex(tables.map(table => JSON.stringify(table)).join(''));
+    assert.equal(hashKnowledgeSnapshotRows(...tables), expected);
+    assert.equal(hashKnowledgeSnapshotRows(...tables.map(table => table.values())), expected);
   }
 });
 

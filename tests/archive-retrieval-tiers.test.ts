@@ -48,6 +48,17 @@ test('approved manual page text is recognized without inferring inspection or fi
   assert.equal(referenceVerification('项目方审核通过。证据页文本待核验。'), 'pending');
   assert.equal(referenceVerification('项目方审核通过。计划证据页文本已核验。'), 'unspecified');
   assert.equal(referenceVerification('证据页文本已核验。证据与原文不符。'), 'failed');
+  const status = '证据页文本已核验。';
+  for (let index = 0; index < 2200; index++) {
+    const note = '第' + index + '页。' + status;
+    assert.equal(referenceVerification(note), 'verified');
+    assert.equal(referenceVerification(note + '尚未完成。'), 'pending');
+    assert.equal(referenceVerification(note + '核对失败。'), 'failed');
+  }
+  const long = '沿用原件。'.repeat(110) + status;
+  assert.equal(referenceVerification(long), 'verified');
+  assert.equal(referenceVerification(long + '来源错误。'), 'failed');
+  assert.equal(referenceVerification(status), 'verified');
 });
 
 test('requires the correct MF300 steering configuration for parts and pressure evidence', () => {
