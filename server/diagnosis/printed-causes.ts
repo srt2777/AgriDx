@@ -27,6 +27,9 @@ export function causeRequest(question: string, scope: RetrievalContext) {
     q = q.slice(plate.length).replace(/^[,:的]/, '');
     break;
   }
+  // “制动力不足的原因有哪些” names the same field in reverse order.
+  // Keep every other word for the exact printed-subject comparison.
+  q = q.replace(/的(?:可能)?原因(?:都?有|是)(哪些|什么|哪几种)$/, '$1原因');
   const match = /^(?:(?:手册|说明书|故障表|原表)(?:里|上|中)?(?:写的|列的|说的|说|[:，,])?(.+?)|(.+?)[,]?(?:手册|说明书|故障表|原表)(?:里|上|中)?(?:写了|列了|列出|提到|说的)?)(?:的)?(?:有|是|都有)?(?:哪些|什么|哪几种)(?:可能的?)?原因$/.exec(q);
   if (!match) return;
   const subject = (match[1] ?? match[2]).replace(/^「(.+)」$|^“(.+)”$/, '$1$2');

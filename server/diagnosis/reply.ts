@@ -31,6 +31,8 @@ export function hasReliableManualEvidence(chunks: readonly KnowledgeChunk[]): bo
 }
 
 export interface DiagnosticReplyInput {
+  /** Only for a local, unresolved maintenance request, after manual readers. */
+  intervalPrompt?: DiagnosticReply;
   query: string;
   currentQuery?: string;
   reportedQuestion?: string;
@@ -900,6 +902,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     }
     reply.suggestions.push({ text: SAFE_SERVICE, kind: 'professional', evidenceIds: [], priority: 1 });
   } else {
+    // Verified service table answers returned above. A fault row or
+    // unrelated general principle cannot establish a service interval.
+    if (coordination.route === 'local' && input.intervalPrompt && !tableLookup) return input.intervalPrompt;
     // An explicit fault-table lookup is about the matched symptom. Other
     // candidates can concern a different system on the very same tractor.
     if (tableLookup) reply.sourceNote = citation();
@@ -946,6 +951,12 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       for (const field of fields(chunk.text)) {
         if (!/安全|限制|禁令|维护注意|操作注意/.test(field.label) && !(chunk.entryType === '安全操作' && field.label === '事实概述')) continue;
         for (const text of clauses(field.text)) if (/不要|禁止|不得|切勿|严禁/.test(text) && !assessSuggestedAction(text).restricted) {
+          // A nearby component hit does not make a fuse or wiring
+          // prohibition relevant to a mechanical complaint. Keep exact
+          // evidence and every generic stop instruction unchanged.
+          if (/熔断器|保险丝|熔丝|导线代替|增大额定电流/.test(text) &&
+              !/保险|熔断|熔丝|电|灯|短路|导线|线束|仪表|线路|马达|[启起]动|打不着|接线|开关|照明|喇叭|钥匙|不亮|断路|fuse/i.test([query, input.reportedQuestion, input.currentQuery, progress].join(' ')) &&
+              !(chunk.entryId && [query, input.reportedQuestion, input.currentQuery].join(' ').toUpperCase().includes(chunk.entryId.toUpperCase()))) continue;
           reply.suggestions.push({ text, kind: 'professional', evidenceIds: [chunk.entryId!], priority: 0 });
         }
       }

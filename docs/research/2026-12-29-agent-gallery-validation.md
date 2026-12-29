@@ -7,6 +7,9 @@
 | 现象 | 修正与回归检查 |
 | --- | --- |
 | 用户只说“抬不起来”时，把下降故障、动力不足或相反的动作混入回答 | 区分起动、转动、升降、制动和方向。换车、否定以及“没看清”各走自己的分支。复测“挂上犁它就抬不上去，不是不能放下来”和“我已经停好了，就是想知道有啥原因”。已停车时保留危险边界、手册的可能原因和报修依据，不能把某项原因说成已经确诊。 |
+| 司机说“踩脚刹才响”，回答给出了保险丝禁令 | 只确认响声与制动的时间关系，先确认是否安全停车。停稳后只问先前留意到的变化。车辆重新滑动时撤回停稳状态。确有电路问题时仍保留禁令。 |
+| “刹车时不响，只有转弯时响”被当成制动故障，“没卷到人”触发了人员急救 | 将否定与相应现象一起处理。覆盖“转弯响、直行不响”以及同一句话中另一人确实被卷入的反例。保留停机、远离、救援的优先级。 |
+| 仅询问保养周期，却回答机油泵原理或问故障报警 | 分开补充机型和保养项目。没有匹配周期时请用户核对手册版次，不借用其他机型或编造小时数。 |
 | 为了缩短答复漏掉原因，或用通用推测补齐手册没有的内容 | 对照原表检查 3045B 的 OMSU47928 I8 第 136 个 PDF 页的 6 项带载原因，以及 TF1000 批次中 LF804S 手册第 64 个 PDF 页的 4 项制动原因。先核对机型、配置和条件，再核对原表顺序和引用。对应问题可以切至单条证据。 |
 | 单一机型的短问题也会加载大索引，切换分片时产生全库大小的临时数组 | 先用小词表和已核验的整表入口匹配。资料不足就回到完整检索。对分片数少的选择按全局序号排序，核对分数、同分顺序、部件与未命中情况。手册换版后复测缓存失效。 |
 | 图谱载入时长时间无反应，旋转时标签落后，图形上下文失效时留下空画布 | 分批交出主线程，跟随同一帧的三维投影。1366 和 390 像素宽的 Chromium 中检查首帧、旋转、搜品牌、翻页、只看正式记录。筛选久保田命中 6,795 条。另测没有 WebGL 和运行中丢失上下文两种情况，均可回到单画布。 |
@@ -16,7 +19,9 @@
 
 ### 检索与内存的测量边界
 
-以本地构建的浏览器快照回放 204 组口述场景、323 轮问答。其中 109 轮返回共 451 次条目引用。其余轮次包括追问、纠正和安全响应。逐轮比较编号与次序，另抽查前述两张原表。引用数量不能衡量诊断正确率。规则和窗口重排的适用边界见[Agent 开发说明](../agent-development.md)。
+使用本地构建的浏览器快照回放 204 组口述场景、323 轮问答，逐轮比较回复和返回的条目编号。原先 109 轮带有 451 个编号，修正后为 105 轮、432 个编号。减少的 19 次命中来自 4 轮无关或不应先查表的问题，包括农具意外掉落、制动时异响、多处小毛病，以及制动正常而发动机无力。保留了同机型独立的 4 条沉降原因及其适用条件。
+
+另用 100 组口语、否定、故障切换和保养咨询做边界检查，共 184 轮。两组均为构造问句和真实知识索引的回放，未使用私人对话。返回编号包含参考候选，不能当作正式引用量或准确率。逐项核对的原表包括上述 3045B、LF804S 两例。规则和窗口重排的适用边界见[Agent 开发说明](../agent-development.md)。
 
 同一台 Linux 机器，使用 Chromium 独立页面，每次以新会话加载。运行中从 `/proc/*/smaps_rollup` 汇总浏览器所属渲染进程的比例分摊内存（PSS），与 JavaScript 堆、GPU 进程、浏览器总内存分别计量。下列数字为该轮样本，受主机负载、浏览器和网络影响。
 
@@ -39,7 +44,8 @@
 在已有项目依赖的工作区根目录运行。完整测试会读大库，适合分组执行。
 
 ```sh
-node --import tsx --test tests/diagnosis-field-observations.test.ts tests/operator-language.test.ts tests/observation-windows.test.ts
+node --import tsx --test tests/agent-consultation.test.ts tests/diagnosis-field-observations.test.ts tests/operator-language.test.ts tests/diagnosis-reply.test.ts tests/diagnosis-router.test.ts
+node --import tsx --test tests/observation-windows.test.ts
 node --import tsx --test tests/compiled-retrieval.test.ts tests/chat-answer-display.test.ts tests/chat-thread-tools.test.ts
 node --import tsx --test tests/knowledge-hand-focus.test.ts tests/knowledge-point-cloud-canvas.test.ts tests/knowledge-atlas.test.ts tests/knowledge-point-stream.test.ts
 node --import tsx --test tests/hall-assets.test.ts tests/dimension-inquiry.test.ts tests/exhibit-inquiry.test.ts

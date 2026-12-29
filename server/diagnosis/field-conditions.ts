@@ -1,5 +1,5 @@
 import { emptyLiftAnswer, hitchObservation, implementRemoved, slowLinkage, slowerHitchDirection, starterFreeSpin, unloadedLift } from '../knowledge/operator-language';
-import { underImplement } from './operator-risk';
+import { looseImplement, underImplement } from './operator-risk';
 import { risingCoolantGauge } from '../../shared/coolant-observation';
 import type { FieldReport } from './field-observations';
 
@@ -107,7 +107,10 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (/^(?:手册|说明书|规程|培训|安全标识)/.test(t) && !/刚刚|刚才|现在|已经|正在/.test(t)) return;
   // A terse report may name a casualty without a pronoun or a PTO.
   // Keep the emergency independent of the preceding topic or machine.
-  if (/(?:人|工友|师傅|司机|同事)(?:已经|现在|刚才|刚|正)?(?:被|叫|让|给)(?:传动轴|机器|刀轴|皮带|转轴|轴|农具|旋耕机)?(?:卷|绞|缠)(?:进|入|住|上|到)|(?:绞|卷|缠)(?:住|到|进)(?:了)?(?:一个|个)?人/.test(t) &&
+  // Negation belongs to the particular catch, not to the rest of
+  // the report. “没卷到人，另一边有人被卷进去” is still a rescue.
+  const reportedCatch = t.replace(/(?:并没(?:有)?|没(?:有)?|未(?:曾)?|不是|并非|无|不会|没有发生|不曾)(?:再|真|真的|实际|直接)?(?:绞|卷|缠)(?:住|到|进)(?:了)?(?:一个|个)?人/g, ' ');
+  if (/(?:人|工友|师傅|司机|同事)(?:已经|现在|刚才|刚|正)?(?:被|叫|让|给)(?:传动轴|机器|刀轴|皮带|转轴|轴|农具|旋耕机)?(?:卷|绞|缠)(?:进|入|住|上|到)|(?:绞|卷|缠)(?:住|到|进)(?:了)?(?:一个|个)?人/.test(reportedCatch) &&
       !noIncident.test(t) && !/差点|险些|没(?:有)?人|并非人|(?:并)?不是人|谁也没|没人|无人|演练|举例|例子|电影|新闻|视频里|故事|假设|会不会|担心|怎么防/.test(t)) return 'entrapment';
   // A short first-person emergency can interrupt a manual lookup. It need
   // not repeat the shaft name. Exclude reports of a near miss or an exercise.
@@ -132,7 +135,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
     const actual = !/(?:如果|万一|防止|避免|假如|演习|培训|预防|差点|险些|禁止|安全标识)/.test(t);
     const material = /(?:卷|裹|绞|缠).{0,4}(?:草|绳|藤|杂物|秸秆)|被(?:草|绳|藤|杂物|秸秆)缠/.test(t);
     const caughtPerson = /(?:衣服|袖口|衣袖|裤腿|手套|头发|裤脚|衣角|胳膊).{0,10}(?:裹住|被卷|卷进|缠上|绞住|卷入|缠住)|(?:卷住|卷进|缠住|绞住|缠上|裹住|卷入).{0,3}(?:了人|衣服|衣袖|裤腿|袖口|胳膊)/.test(t);
-    if (actual && person.test(t) && (!material || caughtPerson) &&
+    if (actual && caught.test(reportedCatch) && person.test(reportedCatch) && (!material || caughtPerson) &&
         !/(?:没人|没有人|人没|人没有|不是人|没被|没有被|没缠|没卷|未被|无人|没.{0,2}卷到人)/.test(t)) return 'entrapment';
     if (actual && /草|绳|秸秆|藤|杂物/.test(t)) return 'rotation';
   }
@@ -149,7 +152,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if ((liftPart.test(t) || last === 'lift' || /提升|抬到一半/.test(t)) &&
       /(?:上面|上边|上头|上边儿|上)(?:还有|还|正)?(?:站着|坐着|站了|坐了|站有|坐有|有)(?:一[个位])?人|有人(?:坐|站)在.{0,8}(?:农具|机具|犁|铲斗|提升臂)上/.test(t) &&
       !/没有人|没人|不是|禁止|不能|不要|不许|并不|不得|已离开|预防/.test(t)) return 'suspended';
-  if (unsupportedLoad.test(t)) return 'suspended';
+  if (unsupportedLoad.test(t) || looseImplement(t, last)) return 'suspended';
   if (last === 'suspended' && /(?:已经|已)?放(?:在|到)?地上了|已(?:经)?落地/.test(t) &&
       /(?:人(?:没|不|没有)(?:站)?在|没人|没有人|人都离开)/.test(t) && !/还在|又升|又抬|被压|受伤/.test(t)) return 'suspended';
   if ((last === 'lift' || last === 'rear' || last === 'suspended' || liftPart.test(t)) && underImplement(t)) return 'suspended';
@@ -282,6 +285,7 @@ export function conditionFollowUp(t: string, last?: Family) {
     case 'lift': return /挂上|热了|干上半天|空的能|升得|方向盘|方向一直|后面的犁|往下掉|熄了火|刚换|刚开始/.test(t);
     case 'power': return implementRemoved(t) || speedDefinition.test(t) || slip.test(t) || /柴油滤芯|烟是|黑烟|蓝烟|白烟|挠地|不是刨土|表上转速|拉犁|哪看|换一个|换滤芯|没注意转速/.test(t);
     case 'noise': return /只要转弯|一拐弯|农具那边|旋耕刀|地头|松开|换挡的地方|离合器/.test(t);
+    case 'brakeNoise': return /往旁边跑|踩|踏板|脚感|更难停住|难刹|刹得住|停车|停稳|停好|停住了|停下|跑偏|往[左右]偏|偏一边|开回去|只听到|试试|松开|响声|响了|听到声音/.test(t);
     case 'brakes': return /踩到底|溜一段|左右两边|偏一边|不一样|停车|还能|开回去/.test(t);
     case 'steering': return /装载机.{0,5}慢|热车|冷车|提升.{0,3}慢|转弯|安全停/.test(t);
     case 'stall': return /带农具|再启动|重新打火|熄火|又能跑/.test(t);
@@ -302,6 +306,7 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
     s.risingGauge = true;
   }
   const o = s.observed;
+  if (s.family === 'suspended' && looseImplement(t, prior?.family)) o.other = '农具下落，挂接状态待核实';
   if (s.family === 'suspended' && unsupportedLoad.test(t)) {
     o.other = '仅靠液压或千斤顶支撑';
   }
@@ -403,6 +408,21 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
     if (/有时轻有时重|忽轻忽重|一会轻一会重/.test(t)) o.motion = '转向时轻时重';
     else if (steeringHeavy.test(t) && !noSteeringIssue.test(t) && !/(?:不是|并非|没说)(?:方向|转向)/.test(t)) o.motion = '转向沉重';
   }
+  if (s.family === 'brakeNoise') {
+    if (/^(?:车|我|车子|我这边|人和车)?(?:已|已经|刚刚|现在)?(?:安全)?(?:停好了|停好车了|停稳了|停车了|停住了|停下了)/.test(t) &&
+        !/没停|没(?:有)?停稳|还在走|还在开|没说|又动了|还在行驶|又在动|没停住/.test(t)) o.parked = '已停稳';
+    // Resolve negation next to each observation. A denial of drift must
+    // not erase a report of a soft pedal elsewhere in the same answer.
+    for (const part of statement.split(/[，,。；;！？!?]|可是|但是|不过|就是|而且|同时/)) {
+      const line = part.replace(/\s/g, '');
+      if (!line || !t.includes(line) || /假设|如果|听说|不知道|好像没有|不清楚|不确定|没说|并非/.test(line)) continue;
+      if (/更难停住|不太刹得住|不好停住|难刹住/.test(line) && !/没有|不是|不比/.test(line)) o.motion = '制动比平常困难';
+      else if (/(?:踏板|脚感).{0,8}(?:软|比以前轻)/.test(line) && !/不软|没变软|没发软|没有|不是|不会|没感觉|没那么软/.test(line)) o.motion = '制动踏板偏软';
+      if (/漏油|漏液|滴.{0,4}油/.test(line) && !/没(?:有)?漏|不漏|不滴|没滴|没有|已解决/.test(line)) o.liquid = '另有油液泄漏，来源待核实';
+      if (/往[左右]偏|往旁边跑|偏一边|跑偏/.test(line) && !/没有|没往|不偏|不跑偏|没偏|没跑偏|不是|不会/.test(line)) o.other = '制动时还会跑偏';
+      else if (/^只(?:有|听到|听见)(?:响声|声音|异响)$|^没(?:啥别的|别的|其他|注意别的)(?:感觉|异常|情况)?$/.test(line)) o.other = '只注意到响声';
+    }
+  }
   if (s.family === 'brakes') {
     if (/(?:挂车|拖车|拖斗|挂斗)(?:没|没装|没有|无)(?:独立)?(?:刹车|制动)/.test(t)) o.other = '挂车缺少独立制动';
     if (/(?:脚刹|制动(?:踏板)?|刹车(?:踏板)?|脚踩下去|踏板).{0,5}(?:偏软|软乎乎|很软|发软|软绵绵)/.test(t) &&
@@ -412,10 +432,14 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
   }
   if (s.family === 'wheelIssue' && /(?:螺丝|螺母|螺栓).{0,4}(?:不见|松了|掉了|少了|断了)/.test(t) && !/不是|没有|没掉/.test(t)) o.motion = '车轮紧固件异常';
   if (s.family === 'noise') {
-    if (/(?:转弯|一拐弯|拐弯时).{0,5}(?:响|咯噔)/.test(t) && !/转弯不响/.test(t)) o.when = '转弯时响';
+    // Match a positive sound in the reported manoeuvre itself, so
+    // “一拐弯就响，直走不响” and the reverse do not cancel each other.
+    if (/(?:转弯|拐弯)(?:时|的时候|才|会|也|就|有|发生|出现|听到|开始|老是|一直|嘎吱|吱吱){0,5}(?:响|咯噔|声音|异响)/.test(t) &&
+        !/(?:不是|并非|没)(?:在|一)?(?:转弯|拐弯)/.test(t)) o.when = '转弯时响';
     if (/后轴|后桥/.test(t)) o.where = '后桥附近';
     if (/农具那边|旋耕刀/.test(t)) o.where = '农具附近';
-    if (/一踩离合.{0,4}响/.test(t)) o.when = '踩下离合时响';
+    if (/(?:松开离合器?|离合器?松开)(?:踏板|时|的时候|会|就|才|有|开始|出现){0,5}(?:响|异响|吱吱)/.test(t) && !/(?:没|不是)松开离合/.test(t)) o.when = '松开离合时响';
+    else if (/踩(?:下)?离合(?:器|踏板|时|的时候|会|就|才|有|开始|出现){0,5}(?:响|异响|吱吱)/.test(t) && !/(?:没|不是)踩(?:下)?离合/.test(t)) o.when = '踩下离合时响';
     if (/松开.{0,3}不响/.test(t) && o.when === '踩下离合时响') o.when = '踩下离合时响，松开就不响';
     if (/换[挡档]的地方/.test(t)) o.where = '换挡机构附近';
     if (/吱吱叫/.test(t)) o.symptom = '吱吱响';
@@ -576,6 +600,7 @@ export function contrastAdvice(s: FieldReport): string | undefined {
     case 'emission':
       return '先停止作业，按本机规程安全停车。保留仪表原文，不要屏蔽排放提示或绕过保护。尿素相关提示有多种含义，单凭图案不能确定是液位低还是系统故障。';
     case 'suspended':
+      if (o.other === '农具下落，挂接状态待核实') return '请按本机规程安全停车、停机，提醒旁人远离农具、挂接处和可能滑动的范围。不要钻到下方、徒手托扶或重新举升。请专业人员现场核对农具是否仍可靠连接。';
       if (o.other === '仅靠液压或千斤顶支撑') return '不能只靠液压或千斤顶支撑，机具或车辆可能突然落下。人员立即远离下方和夹挤区，禁止钻入、松油管或操作升降。按本机应急规程安全停机，请专业人员现场处理。';
       if (o.motion === '回中位后悬挂仍在动作' && !o.other) return '操纵回中后仍有动作，请立即让所有人撤离农具下方和连杆夹挤区。按本机应急规程安全停机，防止误启动。不要压住提升臂、操作升降或松开油管，请专业人员现场处理。';
       if (o.motion === '悬挂自行抬升' && !o.other) return '悬挂可能意外动作。让所有人远离农具和连杆夹挤区，不要站在下方、压住提升臂或松开油管。按本机规程安全停机，防止误启动，请专业人员现场处理。';
@@ -614,6 +639,17 @@ export function contrastAdvice(s: FieldReport): string | undefined {
     case 'steering':
       if (o.other && /提升|装载机/.test(o.other)) return '转向和' + (o.other.includes('装载机') ? '装载机动作' : '提升') + '都出现变化。先按本机规程安全停车、停机，远离农具，不要继续行驶或试车。报修时请同时说明这两项变化，让专业人员按本机油路图确认有无共用供油环节。';
       return;
+    case 'brakeNoise': {
+      const details = [o.symptom, o.motion, o.other, o.liquid].filter(Boolean).join('，');
+      const warning = o.liquid ? '远离漏油处，不要用手找漏点或松开接头。' : '';
+      if (o.parked !== '已停稳') {
+        if (!details) return;
+        return '制动时有异响，' + details + '。提醒周围人避让，按本机应急规程安全停车，停稳后安全停机。' +
+          warning + '不要试刹或继续行驶，请联系现场救援。';
+      }
+      return warning + '保持停机，不要试刹或开回去。请报修时说明“踩制动时有异响”' + (details ? '，' + details : '') +
+        '。请维修人员到场核查制动系统，仅凭响声不能确定是哪一个部件。';
+    }
     case 'brakes':
       if (o.other === '挂车缺少独立制动') return '不要牵引没有独立制动的挂车。已经在行驶时提醒旁人避让，按本机应急规程安全停车、停机，联系专业人员。不要靠试刹判断能不能拉。';
       if (o.parked === '已停稳') {

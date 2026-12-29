@@ -62,6 +62,17 @@ test('同一原因和观察步骤只列一次并保留所有出处，方向和�
     [rows.map(row => row.entryId)]);
 });
 
+test('宽泛部件命中不能给机械异响附上无关电路禁令，电气问题和通用禁令仍保留', () => {
+  const fuse = { ...manual, entryType: '安全操作', retrieval: { tier: 'component' as const, basis: ['匹配部件'], referenceOnly: true },
+    text: '- 安全提醒：禁止用导线代替保险丝；禁止靠近转动部件。' };
+  const cautions = (query: string) => buildDiagnosticReply({ query, chunks: [fuse], coordination: route, scope: {} })
+    .suggestions.map(s => s.text).join('\n');
+  assert.doesNotMatch(cautions('车后面有怪声'), /保险丝/);
+  assert.match(cautions('车后面有怪声'), /禁止靠近转动部件/);
+  assert.match(cautions('仪表灯不亮'), /禁止用导线代替保险丝/);
+  assert.match(cautions('查阅 TEST-001'), /禁止用导线代替保险丝/);
+});
+
 test('component evidence retains a real prohibition without acquiring diagnostic or parameter authority', () => {
   const component = { ...manual, retrieval: { tier: 'component' as const, basis: ['匹配部件'], referenceOnly: true } };
   const reply = plan([component]);

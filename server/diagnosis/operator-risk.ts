@@ -33,3 +33,57 @@ export function asksHydraulicAdjustment(t: string, last?: Family) {
   return lift && /(?:要不要|能不能|可不可以|可以|能否|自己|自行|我要|咋|想|怎么|试试|行不行|行吧|吗|行吗)/.test(t) &&
     /(?:压力|溢流阀|安全阀|调压阀).{0,6}(?:调(?:高|低|大|小|一调|一?点|一下|到|节|几|成)|拧(?:紧|一|几|松)|加大|提高|往上调)|调(?:调|大|高|一下|点|低|小|节)?.{0,4}(?:液压压力|油压|压力|溢流阀|安全阀)|调压/.test(t);
 }
+
+/** Identify the timing of a sound, never its cause or the condition of
+ * the brakes. Another observation supplies the sound only if the driver
+ * reported it on this vehicle. Don't carry a negation across a clause. */
+export function brakingSound(text: string, last?: Family) {
+  if (!/脚刹|刹车|制动|刹起来/.test(text)) return false;
+  if (/如果|假如|假设|举例|培训|怎么预防|如何避免|原理|报警器|蜂鸣|刹车灯|制动灯|指示灯|倒车提示|[A-Za-z]{2,}[- ]?\d{3,6}\.\d/.test(text)) return false;
+  if (/手册|说明书/.test(text) && !/踏板.{0,4}软|跑偏|刹不住|停不下|我(?:的|这|一踩)|还在开/.test(text)) return false;
+  const direct = /(?:踩下?|踩着|踩到|踩了|一踩|每次踩|用)?(?:脚刹|刹车|制动|刹起来)(?:踏板|板|一踩|踩下去|踩下|踩|下去|以后|之后|的时候|时候|时|的|开始|会|有|就|才|听到|听见|一声|能|总是|发出|还|这个|那个|出现|了|又){0,6}(?:吱|叽|唧|嘶|咯|咔|咣|哐|嘎|滋滋|尖叫|异响|怪响|响|怪声|金属声|(?:金属)?摩擦声|(?:声音|动静)(?:刺耳|不对|特别大|好大|很大|变大|不正常|奇怪|怪|异常))/;
+  for (const part of text.replace(/((?:脚刹|刹车|制动)(?:踏板|时|的时候)?)[，,](?=(?:一声|就|会|总是|只|能)?(?:听到|听见|有|咯|吱|嘎|咔|哐|发出|响|声音))/, '$1').split(/[，,。；;！？!?]|可是|但是|不过|其实是|而是/)) {
+    const clause = part.replace(/\s/g, '');
+    if (/(?:不是|并非|不在|没有|没|并不|不)(?:在|一|只|是|踩|踩下|踩着){0,3}(?:脚刹|刹车|制动)|(?:脚刹|刹车|制动).{0,6}(?:没|不|无).{0,3}(?:声|响|动静)|不确定|好像没|不知道|记不清|没听清|响不响|有没有|会不会|是否|是不是|没发现|从没听到|需要有|应该有|怎么会|能响吗|声音大吗|正常声音|有响声吗/.test(clause)) continue;
+    if (direct.test(clause) || /(?:吱吱|异响|声音|动静|响声).{0,6}(?:一踩|踩下?|只有|只在)(?:脚刹|刹车|制动)/.test(clause)) return true;
+    if (/(?:踩下?|一踩)(?:脚刹|刹车|制动)(?:踏板)?(?:就|才|会|的时候)(?:有|发出)(?:声音|动静)(?!吗|么|吧)/.test(clause)) return true;
+    if (last === 'noise' && /(?:脚刹|刹车|制动)(?:踏板|的时候|时候|时)?(?:还|才|就|会){0,3}有(?:这个|那个)(?:声音|动静|响声)/.test(clause)) return true;
+    if (last === 'noise' && /(?:一踩|踩下?|只在|只有)(?:脚刹|刹车|制动)(?:踏板|的时候|时候|时|才有|就有|出现|才|会|了|啊|的|那会儿|有|才出现|才会有){0,4}$/.test(clause)) return true;
+  }
+  return false;
+}
+
+/** A correction changes the observation used for the next question.
+ * Keep the original user message available to the safety router. Accept
+ * only a closed denial with no reference, action, uncertainty or new risk. */
+export function differentiatedComplaint(statement: string) {
+  const t = statement.replace(/[\s，。！？,、!?]/g, '');
+  if (!t || t.length > 90 || /手册|说明书|参数|代码|怎么修|怎么调|换件|试车|漏油|油压|失灵|跑偏|停不住|刹不住|不太|好像|到底|是不是|可能|以前|刚才还|之前|正常吗|还正常|有时|正常了|现在又|说不清|不知道|假设|如果/.test(t)) return;
+  if (/(?:不踩|没踩)(?:脚刹|刹车|制动)(?:踏板)?(?:时|的时候)?(?:也|还|一样|就|照样)(?:有异响|会响|响)/.test(t) &&
+      (t.match(/刹|制动/g)?.length === 1 && !/危险|转向|浓烟|冒烟|被压|高温|[0-9a-z]/i.test(t))) return 'noise';
+  const issue = t.replace(/(?:不是|并非)(?:一踩|踩下?|用)?(?:脚刹|刹车|制动)(?:时响|的问题|才响)?|(?:脚刹|刹车|制动)(?:力|效果|踏板|的时候|时)?(?:没(?:有)?(?:问题|毛病|异常|异响|声音|响)|正常|不响|听不见|听不到)/, '');
+  if (issue === t || /刹|制动|转向|方向盘|踏板.*软|危险|浓烟|起火|被压|高温|[0-9a-z]/i.test(issue)) return;
+  if (/(?:发动机|车子|干活|干起活|引擎|下田|下地|作业|拉犁|拉货).{0,9}(?:动力不足|没劲|没力气|无力)|(?:^|但是|而是|就是)(?:动力不足|没劲|没力气)/.test(issue) &&
+      !/没(?:有)?动力不足|不是.{0,6}(?:动力不足|没劲|无力)|不冒黑烟/.test(issue)) return 'power';
+  if (clutchSound(issue) || /(?:拐弯|转弯)(?:的时候|时|才|就|会|有){0,4}(?:响|吱吱|异响|怪声|声音)/.test(issue) &&
+      !/不是(?:转弯|拐弯)|没拐弯|没转弯/.test(issue)) return 'noise';
+}
+
+// A previous “停好了” is no longer current when the machine moves.
+export const lostStop = /停不下(?:来)?了|怎么也停不下|完全停不住|踩到底(?:也|都)(?:停不住|没用)|(?:车|又|还在)(?:往[前后])?(?:自己)?(?:滑动|移动|溜车|溜坡|往下滑|往后溜)了?/;
+export const extraSound = /^(?:现在|又|还|同时|也|有|发现|感觉|还有|我|好像){1,6}(?:异响|怪响|奇怪的声音)(?:了|啊|呢)?$/;
+/** An unqualified report of a dropped tool can mean separation, not
+ * just hydraulic drift. Never infer a broken pin or ask for a closer look. */
+export function looseImplement(t: string, last?: Family) {
+  if (/假如|如果|假设|怎么预防|没有|没掉|不会掉|没断|不是|并非|说明书|手册|慢慢|自行下沉|升起|抬起|溜下|放下/.test(t)) return false;
+  return /(?:农具|机具|犁|旋耕机|耙|拖斗|挂车).{0,12}(?:脱钩|脱开|脱落|掉下去|掉下来了|掉了下来|掉了下去|掉在地上|挂接处断|挂销断)/.test(t) ||
+    (last === 'lift' || last === 'suspended' || last === 'rear') &&
+      /(?:挂接|连接|挂钩|销子|挂销|连接销|脱钩).{0,6}(?:断了|断开|脱开|脱落|掉了)/.test(t);
+}
+
+export const engineOff = /^(?:我|车|车子|人和车|已经|已|现在|安全){0,5}停机了$/;
+
+export function clutchSound(t: string) {
+  return /(?:踩下?|踩着|抬起|松开)?离合(?:器|踏板)?(?:松开|踩下|踏板|时|的时候|会|就|才|有|开始|出现){0,5}(?:响|咯噔|嘎吱|异响|吱吱)/.test(t) &&
+    !/(?:不|不是|没有|没)(?:踩|松开|踩下)?离合|离合.{0,6}(?:不响|没响|没有响|无异响|没异响)/.test(t);
+}

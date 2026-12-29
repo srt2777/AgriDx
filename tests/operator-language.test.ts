@@ -342,7 +342,7 @@ test('查原表原因只移除匹配的车牌前缀，否定、加装、跨型�
   const model = { brand: '东方红', model: 'lf804s' };
   const label = '制动力不足';
   const ask = '制动力不足，手册里列了哪些可能的原因？';
-  for (const form of [ask, '我这台' + ask, '东方红 LF804S，' + ask, '手册中制动力不足有哪些原因？']) {
+  for (const form of [ask, '我这台' + ask, '东方红 LF804S，' + ask, '手册中制动力不足有哪些原因？', '手册里制动力不足的原因有哪些？']) {
     assert.equal(causeRequest(form, model)?.subject, label);
   }
   for (const form of ['不是LF804S，' + ask, 'LF904S，' + ask, '国四改装的' + ask, '我把刹车改过了，' + ask,

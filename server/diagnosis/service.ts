@@ -1,3 +1,5 @@
+import { lostStop } from './operator-risk';
+import { SAFE_STOP } from '../../shared/diagnostic-presentation';
 import { observationDetail, observationEvidence, observationField, observationFollowUp, rankOperatorEvidence } from './observation-ranking';
 import { dimensionConflict, dimensionInquiry } from './dimension-inquiry';
 import { exhibitInquiry } from './exhibit-inquiry';
@@ -9,7 +11,7 @@ import { wheelInquiry } from './wheel-inquiry';
 import { isWheelTable } from '../knowledge/wheel-table';
 import { figureLabelQuery, isFigureLabel } from '../knowledge/figure-legend';
 import { parkedSubject } from './parked-reference';
-import { asksForStartPage, coldSmokeExplanation, coldSmokeFollowUp, coldSmokeId, compatibleStart, isStartPage, startPageReply } from './operator-principles';
+import { asksForStartPage, asksServiceInterval, coldSmokeExplanation, coldSmokeFollowUp, coldSmokeId, compatibleStart, isStartPage, serviceIntervalPrompt, startPageReply } from './operator-principles';
 import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
 import { manualReferenceReply } from './manual-reference';
@@ -391,7 +393,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A named vehicle does not supply an unreported comparison. A manual
     // request is accepted here only for a closed, single-load report.
     const narrowObservation = canIntake && !controller && !context.completedLookup && !chart && !edition &&
-      (unknownLoad || report?.family === 'unclear' && report.observed.motion === '车起不来' ||
+      (unknownLoad || report?.brakeCorrection ||
+        report?.family === 'start' && !report.observed.crank &&
+          (report.observed.engineSound === '起动时听到一声响' || report.observed.engineSound === '打火时没有动静') &&
+          !/参数|原理|查阅|手册|说明书|维修|原因|代码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery)) ||
+        report?.family === 'lift' && report.observed.motion === '升起后自行下沉' &&
+          !observationField(report, currentQuery) &&
+          !/手册|说明书|查阅|原因|根据|资料|检查|维修|故障表|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery)) ||
+        report?.family === 'unclear' && report.observed.motion === '车起不来' ||
         report?.family === 'power' && !clutchRisk && !pumpRisk && driveObservation(report, queryWithoutIdentity(currentQuery)) ||
         report?.family === 'lift' && (report.observed.motion === '空载可以提升' ||
         report.observed.motion === '悬挂动作慢' ||
@@ -425,7 +434,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // lookup. Require a recognized safety report and a current loss of
     // braking, not a chart topic or an assistant's earlier warning.
     const brakeEmergency = report?.family === 'brakes' && report.observed.parked !== '已停稳' &&
-      /刹不住|停不住车|(?:现在|正在|突然|一下子|完全|彻底).{0,6}(?:没(?:有)?刹车|(?:刹车|制动)(?:失灵|失效))/.test(currentQuery);
+      (lostStop.test(currentQuery) || /刹不住|停不住车|(?:现在|正在|突然|一下子|完全|彻底).{0,6}(?:没(?:有)?刹车|(?:刹车|制动)(?:失灵|失效))/.test(currentQuery));
     // Keep the router, planner and session ownership checks in all cases.
     // A live wheel hazard can accompany a fully specified chart lookup.
     // Give the stop instruction before any table download. Denied or
@@ -447,7 +456,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       report?.family === 'stall' && (report.observed.assembly || report.observed.when === '犁作业时熄火' ||
         /带负荷.{0,6}熄火/.test(currentQuery))) &&
       report.observed.parked !== '已停稳' && !/手册|资料|[A-Za-z0-9]/.test(currentQuery);
-    const immediateRisk = !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
+    const immediateRisk = report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
       report?.family === 'heat' && !/查阅|手册|说明书|参数/.test(currentQuery) ||
       report?.family === 'oilLight' && /滴油|油滴|滴着油/.test(currentQuery);
     const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
@@ -460,8 +469,20 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const priorList = position && !context.switchedMachine && !context.completedLookup &&
       history.at(-3)?.role === 'user' && history.at(-2)?.role === 'assistant'
       ? symptomRequest(history.at(-3)!.content, scope) : undefined;
+    // An interval varies by model, part and duty cycle. A driver asking
+    // about routine servicing has not reported a fault. No arbitrary row
+    // from a different book can supply the missing selector.
+    const missingSchedule = canIntake && !report && !scope.faultCodes?.length && !controller &&
+      !context.switchedMachine && !context.completedLookup && !telemetrySummary && !edition && !chart && !boltQuery &&
+      (asksServiceInterval(currentQuery) || !!scope.model && !queryWithoutIdentity(currentQuery).trim() &&
+        history.at(-3)?.role === 'user' && asksServiceInterval(history.at(-3)!.content));
+    const intervalPrompt = canIntake && !missingSchedule && !scope.faultCodes?.length && !report && !controller &&
+      !context.switchedMachine && !context.completedLookup && !telemetrySummary && !edition && !chart && !boltQuery &&
+      !/手册|说明书|[A-Za-z]{2,}[-_]\d{3,}|国[三四]|改装|[Kk][Bb]-/.test(currentQuery)
+      ? serviceIntervalPrompt(queryWithoutIdentity(currentQuery),
+        history.slice(-5, -1).filter(turn => turn.role === 'user').map(turn => turn.content), scope.model) : undefined;
     const missingList = !!position && history.length === 1 && !memory?.session.progress;
-    const skipRetrieval = !!exhibit || !!dimensions || newVehicle || missingList || clutchRisk || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    const skipRetrieval = !!exhibit || !!dimensions || newVehicle || missingList || missingSchedule || clutchRisk || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     // Expand only a complete request for an indexed symptom table. The
     // additional matching rows never enlarge the external prompt or a search
     // that cannot be resolved as one complete, verified symptom group.
@@ -630,7 +651,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const labelMiss = labelRequest && !stopReason && !planner?.questions?.length &&
       !retrieved.some(row => isFigureLabel(row) && row.applicability === 'matched' &&
         referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
-    if (canClarify && (newVehicle || missingList || incomplete || labelMiss || wheelMiss || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+    if (canClarify && (newVehicle || missingList || missingSchedule || incomplete || labelMiss || wheelMiss || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
     const boltClarification = canIntake && canClarify && !chart && !controller && !stopReason && !fieldDanger(report) &&
@@ -837,6 +858,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         questions: [{ text: '这台车有什么表现？说看到或听到的现象就行。' }],
         supportLevel: 'none' as const, suggestions: [], causes: [], sourceNote: '',
       };
+      if (missingSchedule && route.route === 'local' && !stopReason && !planner?.questions?.length) return {
+        topic: '核对保养周期', understanding: '保养间隔要按这台车的保养表核对，首次保养和后续保养的时间可能不同。',
+        questions: [{ text: scope.model ? '想先核对哪一项？比如发动机机油、滤芯或液压油。'
+          : scope.brand ? '铭牌上的完整机型是什么？' : '铭牌上写的品牌和完整机型是什么？' }],
+        supportLevel: 'none' as const, suggestions: [], causes: [], sourceNote: '',
+      };
       if (missingList && route.route === 'local' && !stopReason && !planner?.questions?.length) return {
         topic: '确认所指条目', understanding: '我还不知道你说的是哪份列表。',
         questions: [{ text: '能说一下那一项的几个字，或者车上出现的现象吗？' }],
@@ -932,6 +959,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       const reply = buildDiagnosticReply({
         query, currentQuery: lookupQuestion, reportedQuestion: history.at(-1)?.content, symptomQuery, chunks: displayed,
         focusedObservation, scope, coordination: route, faultCodeClarification,
+        intervalPrompt: !stopReason && !planner?.questions?.length && !faultCodeAmbiguity.length && !faultCodeClarification
+          ? intervalPrompt : undefined,
         // User observations guide follow-up selection; they are not verified repair evidence.
         progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
         priorReports: memory?.priorReports,
@@ -986,6 +1015,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
                 : '能看到随车手册封面上的编号、语言或印次吗？只说已有信息就行。' }],
           sourceNote: '报码来自你的描述，尚未匹配到适用于这台车的已核验代码行。',
         };
+      }
+      // A hazard word inside an explicit correction still goes to the
+      // original router. Do not import brake evidence into the clarified
+      // symptom or change an existing safety instruction.
+      if (askFirst && skipRetrieval && report?.brakeCorrection && !fieldDanger(report) && route.route === 'safe' &&
+          !stopReason && !planner?.questions?.length && !reply.causes.length && reply.supportLevel === 'none') {
+        const detail = fieldReply(report);
+        return { ...reply, topic: detail.topic, questions: detail.questions,
+          understanding: [SAFE_STOP, detail.understanding].join('\n'), sourceNote: detail.sourceNote };
       }
       // Mixed reports can include a safety keyword even when the operator
       // denies that symptom. Keep every restriction and the safe route.
@@ -1077,7 +1115,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           safety.questions = [];
         }
       }
-      if (diagnosticReply === guided || labelMiss || wheelMiss || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
+      if (diagnosticReply === intervalPrompt || diagnosticReply === guided || labelMiss || wheelMiss || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'

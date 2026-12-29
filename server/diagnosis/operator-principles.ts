@@ -97,6 +97,35 @@ function terms(text: string) {
     .match(/[\u3400-\u9fff]{2,}|[a-z]{2,}/g) ?? [];
 }
 
+/** A bare interval request has no part, fluid, hour mark or edition.
+ * Preserve explicit service questions and codes for the manual reader. */
+export function asksServiceInterval(text: string) {
+  if (text.length > 68) return false;
+  const query = text.replace(/[\s，,。.!！?？]/g, '');
+  if (!/保养|维护/.test(query)) return false;
+  return /^(?:我|我们|这台|我的|的|车子?|这车|拖拉机|没(?:有)?(?:什么|啥)?(?:问题|毛病|故障)|请|请问|就是|只是|就|想|看一下|看看|查一?下|查查|查|问一?下|保养手册|正常|日常|定期|常规|不知道|不清楚){0,9}(?:保养周期|保养间隔|维护周期|多久保养|多长时间保养)(?:一般|是|多长|多久|多少|时间|一次|呢|啊|呀|吗|小时){0,5}$/.test(query);
+}
+
+/** A component can be named after the model. Only user turns may
+ * supply the service request. Do not interpret a symptom (such as oil
+ * pressure loss) as an interval question, or transfer across machines. */
+export function serviceIntervalPrompt(question: string, recent: string[], model?: string): DiagnosticReply | undefined {
+  if (question.length > 90 || !/油|滤|冷却液/.test(question)) return;
+  const q = question.replace(/[\s，,。.!！?？]/g, '');
+  const parts = /^(?:(?:我|想|查|问|看|核对|的是|是|一下|请问|什么时候|多久|多长时间|多少小时|换|更换){0,7})((?:发动机)?机油(?:和机油滤芯)?|液压油|机油滤芯|柴油滤芯|空气滤芯|冷却液)(?:的|更换|换|保养|维护|周期|间隔|是|多久|多长|多长时间|多少|小时|一次|才|什么时候|呢|啊|呀|吗){0,8}$/.exec(q);
+  if (!parts || !/周期|间隔|多久|多长|多少小时|什么时候/.test(q) && !recent.some(asksServiceInterval)) return;
+  const item = parts[1];
+  return {
+    topic: item + '保养周期', supportLevel: 'none', causes: [], suggestions: [],
+    understanding: model
+      ? '还没查到适用于 ' + model.toUpperCase() + ' 的' + item + '保养间隔。需同时核对首次保养、常规保养和特殊工况。'
+      : item + '的保养间隔要按机型和工况核对。',
+    questions: [{ text: model ? '随车手册封面的编号和版次是什么？也可以提供保养表里这一行的原文。'
+      : '铭牌上的品牌和完整机型是什么？' }],
+    sourceNote: '',
+  };
+}
+
 export function supportsReportedTopic(question: string, row: KnowledgeChunk) {
   if (!row.entryId || !/^TK-\d{4}$/.test(row.entryId)) return true;
   if (question.toUpperCase().match(/\bTK-\d{4}\b/g)?.includes(row.entryId)) return true;
