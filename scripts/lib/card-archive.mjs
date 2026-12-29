@@ -1,14 +1,18 @@
 // The legacy set and each dated supplement share one index. A staged card can never displace a formal ID.
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { createHash } from 'node:crypto';
+import { hash } from 'node:crypto';
+import { isUtf8 } from 'node:buffer';
 import { gzipSync } from 'node:zlib';
 import release from '../../shared/card-archive-release.json' with { type: 'json' };
 
 export const cardDirectory = release.legacy;
 export const supplementDirectory = release.addition;
 export const cardAssetDir = release.assets;
-const digest = text => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
+// Compare the exact UTF-8 representation on a canonical checkout. Keep
+// the historical replacement-character and CRLF semantics for other inputs.
+const digest = (bytes, text) => hash('sha256', !bytes.includes(13) && isUtf8(bytes)
+  ? bytes : text.replace(/\r\n/g, '\n'));
 const slug = /^[a-z0-9-]+\.md$/;
 async function readJson(root, metadataRoot, name) {
   return JSON.parse(await readFile(path.join(root, metadataRoot, name), 'utf8'));
@@ -16,8 +20,9 @@ async function readJson(root, metadataRoot, name) {
 async function metadata(root, metadataRoot, filename, info) {
   if (!info) throw Error('Missing card manifest: ' + filename);
   const file = path.join(root, metadataRoot, '附件元数据', filename.slice(0,-3) + '.jsonl');
-  const content = (await readFile(file)).toString('utf8');
-  if (info.metadataSha256 && digest(content) !== info.metadataSha256) throw Error('Changed card metadata: ' + filename);
+  const bytes = await readFile(file);
+  const content = bytes.toString('utf8');
+  if (info.metadataSha256 && digest(bytes, content) !== info.metadataSha256) throw Error('Changed card metadata: ' + filename);
   const rows = content.trim().split(/\r?\n/).map(line => JSON.parse(line));
   const byId = new Map(rows.map(row => [row.entry_id, row]));
   if (rows.length !== info.count || byId.size !== rows.length) throw Error('Card manifest count mismatch: ' + filename);
@@ -89,7 +94,7 @@ export async function buildCardCatalog(root, emitDocument) {
     if (supplement && files.length !== Object.keys(manifest.documents).length) throw Error('Missing card documents');
     for await (const { filename, info, byId, bytes } of cardDocuments(root, directory, files, names, metadataRoot, supplement ? manifest : undefined)) {
       const markdown = bytes.toString('utf8');
-      if (batch && (!info.cardFileSha256 || !info.metadataSha256 || digest(markdown) !== info.cardFileSha256)) {
+      if (batch && (!info.cardFileSha256 || !info.metadataSha256 || digest(bytes, markdown) !== info.cardFileSha256)) {
         throw Error('Changed source document: ' + filename);
       }
       const cards = [];

@@ -125,7 +125,7 @@ def fold_templates(entries):
     return clusters, member_of
 
 
-def classify(relations, entries, member_of, threshold, *, reasons_for=None):
+def classify(relations, entries, member_of, threshold, *, reasons_for=None, precompute=False):
     normalized = {}
 
     # Same-source comparisons dominate for long tables. Each source gets
@@ -164,6 +164,16 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
     def sh(eid):
         return set(encoded[eid])
 
+    # Each distinct shingle toggles one bit. Applying XOR to two
+    # signatures cancels shared shingles. Collisions only reduce the
+    # count, so the exact intersection can never exceed this upper bound.
+    @functools.lru_cache(maxsize=65536)
+    def signature(eid):
+        flags = bytearray(256)
+        for slot in encoded[eid]:
+            flags[(slot >> 3) & 255] ^= 1 << (slot & 7)
+        return int.from_bytes(flags, 'little')
+
     pairs = {}
     if reasons_for is None:
         candidates = ((r['left_entry_id'], r['right_entry_id'], r.get('reasons', []), r.get('semantic_similarity'))
@@ -175,6 +185,11 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
         if e['body']:
             normalized[eid] = norm(e['body'])
             exact[normalized[eid]].append(eid)
+    if precompute:
+        # Overlap shingle generation with lexical scoring. The candidate
+        # test, exact pairs, scores and safety filters below are unchanged.
+        for key in normalized:
+            encode(key)
     exact_pairs = ((a, b, [], None) for ids in exact.values() for a, b in itertools.combinations(ids, 2))
     for a, b, reasons, cosine in itertools.chain(candidates, exact_pairs):
         if a > b:
@@ -194,6 +209,9 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
             shared = (ma & mb).bit_count()
             score = shared / (n + m - shared) if shared else 0.0
         else:
+            delta = (signature(a) ^ signature(b)).bit_count()
+            if n + m and (n + m - delta) / (n + m + delta) < threshold:
+                continue
             score = jaccard(sh(a), sh(b))
         if score < threshold:
             continue
@@ -211,6 +229,7 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
             'pair_id': 'DP-' + hashlib.sha256(f'{a}\n{b}'.encode()).hexdigest()[:16], 'a': a, 'b': b,
             'jaccard': round(score, 4), 'cosine': cosine,
             'cross_source': cross, 'tier': tier}
+    signature.cache_clear()
     sh.cache_clear()
     return sorted(pairs.values(), key=lambda p: p['pair_id'])
 
@@ -293,6 +312,51 @@ def ensure_valid(quality):
         raise RuntimeError(f'质量检查存在错误，预审中止：{json.dumps(errors, ensure_ascii=False)[:600]}')
 
 
+def _can_overlap(count):
+    # A fork shares the checked archive but scoring dirties many pages.
+    # Reserve a separate budget for that copy and for the product arrays.
+    # Never fork threaded, non-Linux or memory-constrained applications.
+    if sys.platform != 'linux' or count < 200000:
+        return False
+    try:
+        if len(os.listdir('/proc/self/task')) != 1 or len(os.sched_getaffinity(0)) < 2:
+            return False
+        available = next(int(s.split()[1]) for s in Path('/proc/meminfo').read_text().splitlines()
+                         if s.startswith('MemAvailable:')) * 1024
+        group = Path('/sys/fs/cgroup')
+        if (group / 'memory.max').is_file():
+            limit = (group / 'memory.max').read_text().strip()
+            if limit != 'max':
+                used = dict(line.split() for line in (group / 'memory.stat').read_text().splitlines())
+                available = min(available, int(limit) - sum(int(used[k]) for k in ('anon', 'shmem', 'kernel')))
+        return available >= max(4 * 1024 ** 3, count * 12500)
+    except (AttributeError, KeyError, OSError, ValueError, StopIteration):
+        return False
+
+
+def _unpack_candidates(keys, blocks):
+    for first, data in zip(range(0, len(keys), 1024), blocks, strict=True):
+        offsets = memoryview(data).cast('I')
+        end = min(first + 1024, len(keys))
+        slot = 0
+        rows = []
+        for _ in range(first, end):
+            if slot >= len(offsets) or slot + offsets[slot] >= len(offsets):
+                raise RuntimeError('Incomplete candidate block')
+            size = offsets[slot]
+            rows.append(offsets[slot + 1:slot + 1 + size])
+            slot += 1 + size
+        if slot != len(offsets):
+            raise RuntimeError('Unexpected candidate offsets')
+        for index, neighbours in enumerate(rows, first):
+            if neighbours:
+                key = keys[index]
+                for other in sorted(set(neighbours)):
+                    if not index < other < len(keys):
+                        raise RuntimeError('Invalid candidate position')
+                    yield key, keys[other]
+
+
 def screen(repo, threshold):
     """Same rules and candidates as scan() without materializing a second report.
 
@@ -314,8 +378,6 @@ def screen(repo, threshold):
         section = audit.document(row['knowledge_path'])[identity]
         return semantic.extract_features(row, by_source[row['source_id']], section, recall_only=True)
 
-    candidates = semantic.lexical_candidates(by_id, semantic.DEFAULT_TOP_K, pairs_only=True,
-                                             ordered=True, feature_for=feature)
 
     @functools.lru_cache(maxsize=16384)
     def protections(identity):
@@ -327,16 +389,52 @@ def screen(repo, threshold):
         # negations and safety constraints can yield a conflict candidate.
         return protection_reasons(protections(a), protections(b))
 
-    entries = load_entries(repo, indexed=by_id)
-    del by_id
-    # The audit also retains card bodies for the safety check. Share equal
-    # immutable strings only after both readers chose their own boundaries.
-    for key, row in entries.items():
-        checked = audit.document(row['knowledge_path'])[key]['body']
-        if checked == row['body']:
-            row['body'] = checked
-    clusters, member_of = fold_templates(entries)
-    pairs = classify(candidates, entries, member_of, threshold, reasons_for=reasons_for)
+    def compute(sink=None):
+        return semantic.lexical_candidates(by_id, semantic.DEFAULT_TOP_K, pairs_only=True,
+                                           ordered=True, feature_for=feature, ordered_sink=sink)
+
+    parallel = _can_overlap(len(by_id))
+    if parallel:
+        import multiprocessing
+        ctx = multiprocessing.get_context('fork')
+        reader, writer = ctx.Pipe(duplex=False)
+        keys = sorted(by_id)
+        worker = ctx.Process(target=compute, args=(writer,))
+        worker.start()
+        writer.close()
+
+        def receive():
+            # Let the worker exit and release the postings before building
+            # the much larger pair report. No files or pickled data.
+            try:
+                blocks = [reader.recv_bytes() for _ in range(0, len(keys), 1024)]
+            except EOFError as error:
+                raise RuntimeError('Incomplete candidate stream') from error
+            worker.join()
+            if worker.exitcode != 0:
+                raise RuntimeError('Candidate scoring process failed')
+            yield from _unpack_candidates(keys, blocks)
+        candidates = receive()
+    else:
+        candidates = compute()
+    try:
+        entries = load_entries(repo, indexed=by_id)
+        del by_id
+        # The audit also retains card bodies for the safety check. Share equal
+        # immutable strings only after both readers chose their own boundaries.
+        for key, row in entries.items():
+            checked = audit.document(row['knowledge_path'])[key]['body']
+            if checked == row['body']:
+                row['body'] = checked
+        clusters, member_of = fold_templates(entries)
+        pairs = classify(candidates, entries, member_of, threshold, reasons_for=reasons_for, precompute=parallel)
+    finally:
+        if parallel:
+            reader.close()
+            if worker.is_alive():
+                worker.terminate()
+            worker.join()
+            worker.close()
     semantic.assert_stable(audit, hash_content=True)
     return entries, clusters, pairs
 

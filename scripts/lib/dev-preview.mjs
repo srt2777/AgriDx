@@ -17,7 +17,9 @@ export function createKnowledgeSnapshot(root = rootDir) {
     if (boundary.startsWith(`..${path.sep}`) || boundary === '..' || path.isAbsolute(boundary)) {
       throw new Error(`Knowledge snapshot escapes the checkout: ${relative}`);
     }
-    return readFileSync(file, 'utf8');
+    // Decode once from the raw bytes, avoiding the slow large-string
+    // reader on multi-megabyte CJK documents. Retains replacement and BOM.
+    return readFileSync(file).toString('utf8');
   };
   const add = (relative) => {
     snapshot[`/${relative.replace(/\\/g, '/')}`] = read(relative);

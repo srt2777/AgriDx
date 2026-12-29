@@ -15,6 +15,13 @@ const root = path.resolve('知识库/整理后的知识库/农用拖拉机知识
 const versionFile = path.join(root, 'kb-version.json');
 const collectionFile = path.join(root, '采集记录/拖拉机手册清点.json');
 
+// Walking the entire point set can outlive the server's idle keep-alive
+// window while the event loop is busy. Check each response over a fresh
+// loopback connection without retrying or changing the snapshot instance.
+function localResponse(url: string | URL) {
+  return fetch(url, { headers: { Connection: 'close' } });
+}
+
 test('目录HTTP使用同一快照版次，重复请求不再独立读取元数据', async t => {
   const original = fs.readFileSync;
   let reads = 0;
@@ -38,7 +45,7 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
   const address = server.address();
   assert.ok(address && typeof address !== 'string');
   for (const query of ['', '?brand=东方红&model=LF804S', '?collection=learning&page=2']) {
-    const response = await fetch('http://127.0.0.1:' + address.port + '/api/knowledge/catalog' + encodeURI(query));
+    const response = await localResponse('http://127.0.0.1:' + address.port + '/api/knowledge/catalog' + encodeURI(query));
     assert.equal(response.status, 200);
     assert.equal(response.headers.get('cache-control'), 'no-store');
     const catalog = await response.json();
@@ -48,21 +55,21 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
     assert.deepEqual(catalog.manualCollection, manualCollection);
   }
   const rootUrl = 'http://127.0.0.1:' + address.port + '/api/knowledge';
-  const probe = await fetch(new URL('/probe/knowledge/graph-version', rootUrl));
+  const probe = await localResponse(new URL('/probe/knowledge/graph-version', rootUrl));
   assert.equal(probe.status, 200);
   assert.equal(probe.headers.get('cache-control'), 'no-store');
   assert.deepEqual(await probe.json(), {
     kbVersion: snapshot.kbVersion, snapshotSha256: snapshot.snapshotSha256,
     archivedEntries: snapshot.archivedEntries, learningEntries: snapshot.learningEntries,
   });
-  const version = await fetch(rootUrl + '/graph-version');
+  const version = await localResponse(rootUrl + '/graph-version');
   assert.equal(version.status, 200);
   assert.equal(version.headers.get('cache-control'), 'no-store');
   assert.deepEqual(await version.json(), {
     kbVersion: snapshot.kbVersion, snapshotSha256: snapshot.snapshotSha256,
     archivedEntries: snapshot.archivedEntries, learningEntries: snapshot.learningEntries,
   });
-  const response = await fetch(rootUrl + '/graph-points');
+  const response = await localResponse(rootUrl + '/graph-points');
   assert.equal(response.status, 200);
   const graph: KnowledgePoints = await response.json();
   assert.equal(graph.kbVersion, snapshot.kbVersion);
@@ -77,7 +84,7 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
       ids.add(id);
     }
     const [entry, title] = entries[0];
-    const detail = await fetch(rootUrl + '/catalog?' + new URLSearchParams({ entry }));
+    const detail = await localResponse(rootUrl + '/catalog?' + new URLSearchParams({ entry }));
     const { library } = await detail.json();
     assert.equal(library.total, 1);
     assert.equal(library.entries[0].entryId, entry);
@@ -105,7 +112,7 @@ test('两个目录路由实例尊重各自注入的版本，不读取隐式全�
   const address = server.address();
   assert.ok(address && typeof address !== 'string');
   for (const [route, version] of [['left', '2026.10.101'], ['right', '2026.10.102']]) {
-    const response = await fetch('http://127.0.0.1:' + address.port + '/' + route + '/knowledge/catalog');
+    const response = await localResponse('http://127.0.0.1:' + address.port + '/' + route + '/knowledge/catalog');
     assert.equal(response.status, 200);
     assert.equal((await response.json()).kbVersion, version);
   }
@@ -169,4 +176,3 @@ test('可选版本记录缺失、损坏或非字符串时仍按原契约返回nu
     assert.equal(getKnowledgeCatalog({ collection: 'archive' }).kbVersion, null, mode);
   }
 });
-

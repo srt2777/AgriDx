@@ -81,12 +81,41 @@ class PrereviewTest(unittest.TestCase):
                 expected = pr.classify(result['relations'], entries, member, threshold)
                 self.assertTrue(expected)
                 self.assertEqual(pr.screen(f.root, threshold), (entries, clusters, expected))
+                if sys.platform == 'linux':
+                    with patch.object(pr, '_can_overlap', return_value=True):
+                        self.assertEqual(pr.screen(f.root, threshold), (entries, clusters, expected))
             with patch.object(pr.semantic, 'assert_stable', side_effect=RuntimeError('changed input')):
                 with self.assertRaisesRegex(RuntimeError, 'changed input'):
                     pr.screen(f.root, 0.8)
             (f.root / f.sources[0]['path']).write_text('changed', encoding='utf8')
             with self.assertRaisesRegex(RuntimeError, '质量检查存在错误'):
                 pr.screen(f.root, 0.8)
+
+    def test_compact_candidate_stream_preserves_offsets_and_rejects_short_results(self):
+        import array
+        keys = [f'行{i:04}' for i in range(2071)]
+        data = {k: {'case_key': str(i % 384), 'title': '转向限位 ' + str(i % 400)}
+                for i, k in enumerate(reversed(keys))}
+        class Blocks(list):
+            def send_bytes(self, value):
+                self.append(value.tobytes())
+
+        pipe = Blocks()
+        expected = list(pr.semantic.lexical_candidates(data, 4, pairs_only=True, ordered=True))
+        pr.semantic.lexical_candidates(data, 4, pairs_only=True, ordered=True, ordered_sink=pipe)
+        self.assertEqual(list(pr._unpack_candidates(keys, pipe)), expected)
+        self.assertEqual(len(pipe), 3)
+        for bad in (pipe[:-1], [b''] + pipe[1:], [pipe[0][:-1]] + pipe[1:],
+                    [array.array('I', [1, len(keys)] + [0] * 1023).tobytes()] + pipe[1:]):
+            with self.assertRaises((TypeError, ValueError, RuntimeError)):
+                list(pr._unpack_candidates(keys, bad))
+
+    def test_only_large_single_threaded_linux_checks_can_use_a_second_process(self):
+        self.assertFalse(pr._can_overlap(99))
+        with patch.object(pr.sys, 'platform', 'win32'):
+            self.assertFalse(pr._can_overlap(500000))
+        with patch.object(pr.os, 'listdir', return_value=['a', 'b']):
+            self.assertFalse(pr._can_overlap(500000))
 
     def test_streamed_pairs_keep_exact_buckets_ties_and_lexical_order(self):
         data = {f'行{i:04}': {
