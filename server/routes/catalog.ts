@@ -7,6 +7,7 @@ import express, { Router } from 'express';
 import { createHash, type Hash } from 'node:crypto';
 import { canonicalCatalogBrand, readCatalogFilters, type CatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
 import type { ServerRuntime } from '../runtime';
+import { getKnowledgeCatalog } from '../knowledge/catalog';
 import { peekKnowledgeSnapshot } from '../knowledge/snapshot';
 import { getCausalEdges } from '../knowledge/causal';
 import { readCatalogRelations } from '../knowledge/relations';
@@ -38,9 +39,21 @@ function representation(tree: Tree, prefix: string, tail: Iterable<string | Buff
   return { size, tag: (isWeak ? 'W/' : '') + '"' + size.toString(16) + '-' + digest + '"' };
 }
 
+// A single selection can exceed 200 MiB. Own only the current chunk
+// while the socket applies backpressure. The repeated brand tree is
+// immutable and owned by this route, never by the writable stream.
+function* responseBytes(catalog: KnowledgeCatalog, tree: Tree) {
+  for (const part of catalogJsonParts(catalog, tree.bytes)) {
+    yield typeof part === 'string' ? Buffer.from(part) : part;
+  }
+}
+
 export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], getGraphVersion?: ServerRuntime['getGraphVersion']): Router {
   const router = Router();
   const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Tree>();
+  // A HEAD immediately followed by GET, a conditional request, or a retry
+  // can reuse the exact size and validator. Never store encoded selections.
+  const headers = new WeakMap<KnowledgeCatalog, { weak: boolean; size: number; tag: string }>();
   // Check the generation before transferring a potentially multi-megabyte point set.
   router.get('/knowledge/graph-version', (_req, res) => {
     try {
@@ -139,7 +152,7 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], get
       if (!req.aborted && !res.destroyed) throw error;
     }
   });
-  router.get('/knowledge/catalog', (req, res) => {
+  router.get('/knowledge/catalog', async (req, res) => {
     res.set('Cache-Control', 'no-store');
     let filters: CatalogFilters;
     try { filters = readCatalogFilters(new URL(req.originalUrl, 'http://localhost').searchParams); }
@@ -165,27 +178,41 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], get
       const parts = catalogJsonParts(catalog, tree.bytes);
       const generator = req.app.get('etag fn');
       res.type('application/json; charset=utf-8');
-      if (req.method === 'HEAD' && res.statusCode === 200 && !res.get('ETag') &&
+      // Only the canonical reader guarantees a deeply frozen selection
+      // across both passes. Respect custom encoders and ETag policies.
+      const stream = req.method === 'GET' && getCatalog === getKnowledgeCatalog &&
+        (catalog.selected?.entries.length ?? 0) > 128;
+      if ((req.method === 'HEAD' || stream) && res.statusCode === 200 && !res.get('ETag') &&
           (generator === strong || generator === weak)) {
         const prefix = parts.next().value;
         if (typeof prefix !== 'string' || parts.next().value !== tree.bytes) {
           res.json(catalog);
           return;
         }
-        const { size, tag } = representation(tree, prefix, parts, generator === weak);
+        const isWeak = generator === weak;
+        let info = getCatalog === getKnowledgeCatalog ? headers.get(catalog) : undefined;
+        if (!info || info.weak !== isWeak) {
+          info = { weak: isWeak, ...representation(tree, prefix, parts, isWeak) };
+          if (getCatalog === getKnowledgeCatalog) headers.set(catalog, info);
+        }
+        const { size, tag } = info;
         res.set('ETag', tag);
         if (req.fresh) {
           res.status(304).removeHeader('Content-Type');
           res.removeHeader('Content-Length');
           res.removeHeader('Transfer-Encoding');
-        } else {
-          res.set('Content-Length', String(size));
+          res.end();
+          return;
         }
-        res.end();
+        res.set('Content-Length', String(size));
+        if (!stream) { res.end(); return; }
+        await pipeline(Readable.from(responseBytes(catalog, tree), { objectMode: false }), res);
         return;
       }
       res.send(Buffer.concat(Array.from(parts, part => typeof part === 'string' ? Buffer.from(part) : part)));
     } catch (error) {
+      if (req.aborted || res.destroyed) return;
+      if (res.headersSent) { res.destroy(); return; }
       if (error instanceof RangeError) {
         res.status(404).json({ error: error.message, code: 'knowledge_not_found' });
         return;

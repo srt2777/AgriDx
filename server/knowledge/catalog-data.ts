@@ -1,3 +1,4 @@
+import { CatalogWindow } from './catalog-window';
 import type {
   CatalogBrand, CatalogComponent, CatalogCounts, CatalogEntry, CatalogFilters,
   CatalogModel, CatalogPart, KnowledgeCatalog,
@@ -30,7 +31,6 @@ interface SearchableLibraryEntry {
   entry?: LibraryEntry;
   raw?: KnowledgeChunk;
   models?: string[];
-  searchable?: string;
 }
 
 function titleOf(chunk: KnowledgeChunk) {
@@ -62,10 +62,8 @@ function filterFields(row: SearchableLibraryEntry) {
   const chunk = row.raw!;
   return { collection: 'archive' as const, brand: chunk.brand!, models: row.models!, entryType: chunk.entryType!, roles: chunk.roles };
 }
-// Avoid retaining a second copy of every body on catalogue, graph and
-// citation-only requests. The normalized text is local to this generation.
-function searchableText(row: SearchableLibraryEntry) {
-  return row.searchable ??= normalizedRow(row);
+function searchableText(state: CatalogState, row: SearchableLibraryEntry) {
+  return state.searchText.get(row) ?? state.searchText.remember(row, normalizedRow(row));
 }
 type LibraryRow = SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] };
 interface CatalogState {
@@ -76,10 +74,11 @@ interface CatalogState {
   commonDefinition: CommonFrameworkDefinition;
   projectCommon: typeof buildCommonFramework;
   library: ReturnType<typeof catalogLibrary>;
-  modelLibraryRows: WeakMap<KnowledgeChunk[], readonly LibraryRow[]>;
+  modelLibraryRows: CatalogWindow<KnowledgeChunk[], readonly LibraryRow[]>;
+  searchText: CatalogWindow<SearchableLibraryEntry, string>;
   browsing?: {
     rows: KnowledgeChunk[];
-    components: Map<string, { all: KnowledgeChunk[]; parts: Map<string, KnowledgeChunk[]> }>;
+    components?: Map<string, { all: KnowledgeChunk[]; parts: Map<string, KnowledgeChunk[]> }>;
     displayed: Map<KnowledgeChunk, CatalogEntry>;
   };
   categoryPage?: { collection: KnowledgeLibrary['collection']; kind: CatalogFilters['kind']; matches: SearchableLibraryEntry[] };
@@ -396,7 +395,10 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   };
   catalog.organization = organizeLibrary(chunks, learning);
   const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, projectCommon,
-    library: catalogLibrary(chunks, learning, sources), modelLibraryRows: new WeakMap() };
+    library: catalogLibrary(chunks, learning, sources),
+    // Both halves together retain at most eight candidate lists, 100,000
+    // references to rows, and 64 Mi UTF-16 units of normalized text.
+    modelLibraryRows: new CatalogWindow(4, 50_000), searchText: new CatalogWindow(49_152, 32 * 1024 * 1024) };
   const recentModels = new Map<string, KnowledgeCatalog>();
   // Keep a row budget as well as a model limit. A family with many
   // editions can otherwise leave hundreds of thousands of rendered
@@ -521,8 +523,7 @@ function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?:
   // Keep the existing row order and the set of IDs from every applicable edition.
   const ids = new Set(views.map(chunk => chunk.entryId!));
   const candidates = [...ids].map(id => state.library.get(id)!);
-  state.modelLibraryRows.set(views, candidates);
-  return candidates;
+  return state.modelLibraryRows.remember(views, candidates);
 }
 
 // For a corpus-wide text search, retain a compact negative filter per
@@ -530,7 +531,7 @@ function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?:
 // probe still needs all terms in one edition. Folded filter bytes are
 // copied so sparse blocks do not keep the 64 KiB scratch buffer alive.
 const textBlocks = new WeakMap<readonly LibraryRow[], Uint8Array[]>();
-function* broadSearch(rows: readonly LibraryRow[], terms: string[], matches: (row: SearchableLibraryEntry) => boolean) {
+function* broadSearch(state: CatalogState, rows: readonly LibraryRow[], terms: string[], matches: (row: SearchableLibraryEntry) => boolean) {
   const probes = searchProbes(terms);
   const blockSize = 384;
   let blocks = textBlocks.get(rows);
@@ -543,7 +544,7 @@ function* broadSearch(rows: readonly LibraryRow[], terms: string[], matches: (ro
       const row = rows[j];
       let found: SearchableLibraryEntry | undefined;
       for (const candidate of row.editions ? [row, ...row.editions] : [row]) {
-        const text = candidate.searchable ?? normalizedRow(candidate);
+        const text = state.searchText.get(candidate) ?? normalizedRow(candidate);
         collect?.push(text);
         if (!found && terms.every(term => text.includes(term)) && matches(candidate)) {
           found = candidate;
@@ -561,7 +562,7 @@ function* broadSearch(rows: readonly LibraryRow[], terms: string[], matches: (ro
 // The array identity ties the index to the current immutable snapshot and model.
 const idOccurrences = new WeakMap<readonly LibraryRow[], { token: string; position: number }[]>();
 
-function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string[]): readonly LibraryRow[] {
+function narrowByKnowledgeId(state: CatalogState, rows: readonly LibraryRow[], terms: readonly string[]): readonly LibraryRow[] {
   const prefix = terms.find(isKnowledgeIdTerm);
   if (!prefix || rows.length < 64) return rows;
   let sorted = idOccurrences.get(rows);
@@ -573,7 +574,7 @@ function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string
         // Reading a pasted ID must not populate the full-text cache for
         // the entire collection. A RegExp match can also hold its parent
         // string in V8. Keep only the independent, short ASCII identifier.
-        const text = candidate.searchable ?? normalizedRow(candidate);
+        const text = state.searchText.get(candidate) ?? normalizedRow(candidate);
         const id = rowId(candidate).toLowerCase();
         for (const token of knowledgeIdTokens(text)) {
           occurrences.push({ token: token === id ? id : token.split('').join(''), position });
@@ -605,10 +606,14 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
   const matchesScope = (row: SearchableLibraryEntry) =>
     (!filters.entry || rowId(row) === filters.entry) && matchesLibraryFilters(filterFields(row), filters, brand);
-  const matchesView = (row: SearchableLibraryEntry) => matchesScope(row) &&
-    (citation ? rowId(row) === citation.entry && (row.entry ? row.entry.collection === 'archive'
-      && row.entry.sourceId === citation.source : row.raw!.sourceId === citation.source)
-      : terms.every(term => searchableText(row).includes(term)));
+  const matchesView = (row: SearchableLibraryEntry) => {
+    if (!matchesScope(row)) return false;
+    if (citation) return rowId(row) === citation.entry && (row.entry ? row.entry.collection === 'archive'
+      && row.entry.sourceId === citation.source : row.raw!.sourceId === citation.source);
+    if (!terms.length) return true;
+    const text = searchableText(state, row);
+    return terms.every(term => text.includes(term));
+  };
   const unfiltered = collection === 'all' && !filters.model && !filters.kind && !filters.topic &&
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
   // A page change need not scan the whole collection again. Keep only one
@@ -621,9 +626,9 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   if (!unfiltered && !listing) {
     const rows = citation ? libraryCandidates(state, { entry: citation.entry }) : libraryCandidates(state, filters, brand);
     if (rows.length > 8192 && terms.length && !filters.model) {
-      for (const hit of broadSearch(rows, terms, matchesScope)) matches.push(hit);
+      for (const hit of broadSearch(state, rows, terms, matchesScope)) matches.push(hit);
     } else {
-      for (const row of narrowByKnowledgeId(rows, terms)) {
+      for (const row of narrowByKnowledgeId(state, rows, terms)) {
         const match = matchesView(row) ? row : row.editions?.find(matchesView);
         if (match) matches.push(match);
       }
@@ -653,20 +658,11 @@ export function asEntry(chunk: KnowledgeChunk): CatalogEntry {
   };
 }
 
-// Keep the row lists of just the most recently browsed model. Selecting
-// a new part then reads its own links, instead of filtering a full manual
-// for every click. Each view keeps its own edition and original order.
-function browseModel(current: CatalogState, rows: KnowledgeChunk[]) {
-  if (current.browsing?.rows === rows) return current.browsing;
+// Do not build a complete part directory for a request for 20 titles.
+// A component or part lookup builds it once for the current model only.
+function modelComponents(current: CatalogState, rows: KnowledgeChunk[]) {
   const components = new Map<string, { all: KnowledgeChunk[]; parts: Map<string, KnowledgeChunk[]> }>();
-  // Adjacent models often share pages. Reuse a published projection only
-  // for the identical immutable edition object in the NEW model's own rows.
-  // Never carry over the old list, component assignments or scope filters.
-  const previous = current.browsing?.displayed;
-  const displayed = new Map<KnowledgeChunk, CatalogEntry>();
   for (const row of rows) {
-    const cached = previous?.get(row);
-    if (cached && Object.isFrozen(cached) && Object.isFrozen(row)) displayed.set(row, cached);
     for (const link of linksForSource(current.links.get(row.entryId!)!, row.sourceId!)) {
       let component = components.get(link.component_id);
       if (!component) {
@@ -681,18 +677,24 @@ function browseModel(current: CatalogState, rows: KnowledgeChunk[]) {
       }
     }
   }
-  return current.browsing = { rows, components, displayed };
+  return components;
 }
 
 function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters): KnowledgeCatalog {
   let displayed: Map<KnowledgeChunk, CatalogEntry> | undefined;
+  let previous: Map<KnowledgeChunk, CatalogEntry> | undefined;
   const { result, selectedRows } = selectCatalogScope(current.catalog, current.commonDefinition, filters,
     (brand, model) => {
       if (!brand || !model) return current.chunks;
       const rows = current.chunksByModel.get(brand)!.get(model)!;
-      const view = browseModel(current, rows);
+      if (current.browsing?.rows !== rows) {
+        previous = current.browsing?.displayed;
+        current.browsing = { rows, displayed: new Map() };
+      }
+      const view = current.browsing;
       displayed = view.displayed;
       if (!filters.component) return rows;
+      view.components ??= modelComponents(current, rows);
       const group = view.components.get(filters.component);
       return (filters.part ? group?.parts.get(filters.part) : group?.all) ?? [];
     },
@@ -709,8 +711,13 @@ function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters):
   if (result.selected) result.selected.entries = visible.map(row => {
     // The server freezes published responses deeply. Standalone, mutable
     // consumers must still receive a new projection on every selection.
-    const prior = displayed?.get(row);
-    if (prior && Object.isFrozen(prior) && Object.isFrozen(row)) return prior;
+    // Only identical immutable edition objects in the new selection
+    // may reuse a projection. Never retain the previous model's list.
+    const prior = displayed?.get(row) ?? previous?.get(row);
+    if (prior && Object.isFrozen(prior) && Object.isFrozen(row)) {
+      if (previous) displayed?.set(row, prior);
+      return prior;
+    }
     const entry = asEntry(row);
     if (Object.isFrozen(row)) displayed?.set(row, entry);
     return entry;

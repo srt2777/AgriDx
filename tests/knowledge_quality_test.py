@@ -3,6 +3,7 @@ import copy
 import importlib.util
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -20,6 +21,17 @@ from knowledge_quality import RULES, body_checks, fingerprint, markdown_report, 
 
 
 class QualityTests(unittest.TestCase):
+    def test_source_literal_requires_exact_identifier_boundaries(self):
+        source = 'SRC-JD-6M-100001'
+        original = re.compile(r'(?<![A-Za-z0-9_-])' + re.escape(source) + r'(?![A-Za-z0-9_-])')
+        for before in ['', '：', '_', 'a', '-', '中', '３', '9', 'X', 'é']:
+            for after in ['', '中', 'Y', '_', '0', '-', '/', '.', '\n']:
+                body = before + source + after
+                self.assertEqual(validator.cites_source(body, source), bool(original.search(body)), body)
+                self.assertTrue(validator.cites_source(body + '\n证据：' + source, source))
+        self.assertFalse(validator.cites_source('SRC-JD-6M-10000', source))
+        self.assertTrue(validator.cites_source('A-A-A-A', 'A-A-A-A'))
+
     def test_fender_multimodel_pages(self):
         base = 'KB-JD-6R-OMAL211531-L3-RIM-'
         for column in ['COL1', 'COL2', 'COL3', 'COL4', 'COL5', 'COL6', 'DIM', 'STOP0', 'STOP1']:
@@ -499,6 +511,79 @@ class QualityTests(unittest.TestCase):
         self.sources[0]['emission_stage_unknown'] = 'true'
         self.write()
         self.assertIn('scope.condition', self.rules(self.scan()))
+
+    def write_framework(self):
+        from 校验通用框架 import STAGES
+        def save(name, contents):
+            path = self.index / name
+            path.parent.mkdir(exist_ok=True)
+            path.write_text(json.dumps(contents), encoding='utf8')
+            return path
+        rows = [{'entry_id': e['entry_id'], 'components': [{'component_id': 'c'}]} for e in self.entries]
+        save('通用框架.json', {
+            'schemaVersion': 1, 'purpose': 'test', 'questions': ['Q'],
+            'stages': [{'id': k, 'name': k} for k in sorted(STAGES)],
+            'systems': [{'id': 's', 'name': 'S', 'componentIds': ['c'], 'configurationNotes': 'M1',
+                         'performanceTargets': [{'id': 't', 'name': 'T'}]}],
+            'symptoms': [{'id': 'a', 'name': 'A', 'questions': ['Q'], 'aliases': [],
+                          'systemIds': ['s'], 'performanceIds': ['t']}],
+            'links': [{'entryId': self.entries[1]['entry_id'], 'performanceIds': ['t'], 'symptomIds': ['a'],
+                       'stages': [{'id': 'check', 'evidenceTerms': ['条件仍需核对']}]}]})
+        save('hierarchy.json', {'components': [{'id': 'c'}], 'entries': rows[:1]})
+        return save('hierarchy.d/part-000001.json', {
+            'schema_version': 1, 'updated_at': '2026-12-28', 'entries': rows[1:]})
+
+    def test_every_framework_part_is_tracked_and_both_readers_verify_linked_evidence(self):
+        from 校验通用框架 import validate_common_framework
+        part = self.write_framework()
+        expected = validate_common_framework(self.root)
+        self.assertEqual(expected['linked_entries'], 1)
+        with patch('校验通用框架.archive_entry_rows', side_effect=AssertionError('second read')):
+            report = self.scan()
+        self.assertEqual(report['errors'], [])
+        self.assertEqual(report['common_framework'], expected)
+        key = part.relative_to(self.root).as_posix()
+        self.assertEqual(report['snapshot']['files'][key], validator.digest(part))
+        self.card(1, '缺少关联依据。')
+        self.assertIn('index.json', self.rules(self.scan()))
+        with self.assertRaisesRegex(ValueError, '缺少阶段依据'):
+            validate_common_framework(self.root)
+
+    def test_navigation_shard_changes_and_new_index_shards_invalidate_an_inflight_audit(self):
+        part = self.write_framework()
+        for name in ['modified', 'removed', 'appended', 'index']:
+            with self.subTest(name=name):
+                audit = validator.ArchiveAudit(self.root, {}, None, False)
+                from 校验通用框架 import validate_common_framework
+                def mutate(*args, **kwargs):
+                    result = validate_common_framework(*args, **kwargs)
+                    if name == 'modified':
+                        part.write_text(part.read_text('utf8') + '\n', encoding='utf8')
+                    elif name == 'removed':
+                        part.unlink()
+                    elif name == 'appended':
+                        part.with_name('part-000002.json').write_bytes(part.read_bytes())
+                    else:
+                        (self.index / 'entries.d').mkdir()
+                        (self.index / 'entries.d/part-000001.jsonl').write_bytes(b'\n')
+                    return result
+                with patch('校验通用框架.validate_common_framework', mutate):
+                    self.assertIn('snapshot.changed', self.rules(audit.run()))
+                part.with_name('part-000002.json').unlink(missing_ok=True)
+                self.write_framework()
+
+    def test_framework_duplicate_or_missing_reference_is_rejected_even_outside_linked_subset(self):
+        from 校验通用框架 import validate_common_framework
+        part = self.write_framework()
+        content = json.loads(part.read_text(encoding='utf8'))
+        content['entries'].append({'entry_id': self.entries[0]['entry_id'], 'components': []})
+        part.write_text(json.dumps(content), encoding='utf8')
+        with self.assertRaisesRegex(ValueError, '一一对应'):
+            validate_common_framework(self.root)
+        self.assertIn('index.json', self.rules(self.scan()))
+        self.write_framework()
+        (self.index / 'hierarchy.json').write_text('{"components":[{"id":"c"}],"entries":[]}', encoding='utf8')
+        self.assertIn('index.json', self.rules(self.scan()))
 
     def test_broken_common_framework_is_an_error_in_the_same_snapshot(self):
         framework = self.index / '通用框架.json'

@@ -168,6 +168,53 @@ function requestCatalog(query: string | URLSearchParams) {
   });
 }
 
+test('large model GET streams the same bytes, length and cache validator as HEAD and conditional GET', async () => {
+  const item = catalog.brands.flatMap(b => b.models.map(m => ({
+    brand: b.name, model: m.name, size: m.entryCount,
+  }))).filter(row => row.size > 128).sort((a, b) => a.size - b.size)[0];
+  assert.ok(item);
+  const filters = { brand: item.brand, model: item.model };
+  const full = getKnowledgeCatalog(filters);
+  assert.ok(full.selected!.entries.length > 128);
+  assert.equal(getKnowledgeCatalog({ ...filters }), full);
+  const expected = Buffer.from(JSON.stringify(full));
+  const path = '/api/knowledge/catalog?' + new URLSearchParams(filters);
+  function request(method: 'GET' | 'HEAD', etag?: string, suffix = '') {
+    return new Promise<http.IncomingMessage>((resolve, reject) => {
+      const req = http.request({ hostname: '127.0.0.1', port, method, path: path + suffix, agent: false,
+        headers: etag ? { 'If-None-Match': etag } : {} }, resolve);
+      req.on('error', reject);
+      req.end();
+    });
+  }
+  const head = await request('HEAD');
+  assert.equal(head.statusCode, 200);
+  assert.equal(head.headers['content-length'], String(expected.length));
+  const tag = head.headers.etag;
+  assert.ok(tag);
+  head.resume();
+  const get = await request('GET');
+  assert.equal(get.statusCode, 200);
+  assert.equal(get.headers['content-length'], String(expected.length));
+  assert.equal(get.headers.etag, tag);
+  let offset = 0;
+  for await (const part of get) {
+    assert.ok(expected.subarray(offset, offset + part.length).equals(part));
+    offset += part.length;
+  }
+  assert.equal(offset, expected.length);
+  const unchanged = await request('GET', tag);
+  assert.equal(unchanged.statusCode, 304);
+  assert.equal(unchanged.headers.etag, tag);
+  assert.equal(unchanged.headers['content-length'], undefined);
+  assert.equal(unchanged.headers['content-type'], undefined);
+  for await (const part of unchanged) assert.equal(part.length, 0);
+  const different = await request('HEAD', tag, '&evidencePage=1');
+  assert.equal(different.statusCode, 200);
+  assert.notEqual(different.headers.etag, tag);
+  different.resume();
+});
+
 test('model query keeps the original scope for deferred navigation and still rejects a missing model', () => {
   const brand = catalog.brands.find(row => row.models.length)!;
   const model = brand.models[0].name;

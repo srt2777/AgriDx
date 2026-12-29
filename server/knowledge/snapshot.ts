@@ -261,6 +261,9 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   }
   let baseCatalog: KnowledgeCatalog | undefined;
   let catalog: KnowledgeCatalog | undefined;
+  // A repeated model navigation can keep its published identity while
+  // resident. No raw selection outlives the bounded navigation window.
+  const publishedModels = new WeakMap<KnowledgeCatalog, KnowledgeCatalog>();
   const kbVersion = readVersionMetadata();
   const manualCollection = freezeData(readManualCollection());
   const catalogMetadata = { kbVersion, snapshotSha256, manualCollection };
@@ -322,7 +325,13 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
           get selected() { return freezeData(selected.selected); },
           library: freezeData(selected.library), ...catalogMetadata });
       }
-      return freezeData({ ...selected, ...catalogMetadata });
+      if (!selected.selected || selected.library) return freezeData({ ...selected, ...catalogMetadata });
+      let view = publishedModels.get(selected);
+      if (!view) {
+        view = freezeData({ ...selected, ...catalogMetadata });
+        publishedModels.set(selected, view);
+      }
+      return view;
     },
   });
   // The archive loader's standalone API still configures models by default. Here it
