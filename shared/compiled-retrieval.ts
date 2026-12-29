@@ -163,6 +163,15 @@ export function modelParts(data: CompiledRetrieval, model: string, ids?: number[
   return candidates.length ? candidates : undefined;
 }
 
+/** Each exported entry and all of its edition views occupy one shard.
+ * This selector is only for explicit document reads. Diagnostic retrieval
+ * still needs model-wide and global evidence even if it mentions an ID. */
+export function directEntryParts(data: CompiledRetrieval, id: string) {
+  const position = data.vocabulary.referenceIds.indexOf(id);
+  const part = data.locationsById[position];
+  return position >= 0 && Number.isSafeInteger(part) && part >= 0 && part < data.parts.length ? [part] : [];
+}
+
 /** A superset of all eligible evidence, before the regular retriever applies
  * full model, edition, component, region and serial-number checks. */
 export function relevantParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, 'models' | 'brand'>, requested: Set<string>,

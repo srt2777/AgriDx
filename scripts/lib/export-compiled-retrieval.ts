@@ -1,3 +1,4 @@
+import { manualDirectory, type ManualLibrary } from '../../shared/retrieval-manual';
 import { isPrintedCause, isTableSource, packFaultTables } from '../../shared/retrieval-symptoms';
 import { MANUAL_TOPIC } from '../../server/knowledge/manual-topic';
 import { selectionBand, indexedCell } from '../../server/knowledge/table-selection';
@@ -29,7 +30,8 @@ import { controllerRowKey, figureBucket, packView, rimTyreKey, tableRowKey, type
 
 /** Compile only public, validated evidence. Neither diagnostic questions nor
  * browser sessions are inputs, and no original PDF is embedded. */
-export function exportCompiledRetrieval(snapshot: RetrievalData, sources: ArchiveSource[], directory: string, onIntake?: (digest: string) => void) {
+export function exportCompiledRetrieval(snapshot: RetrievalData, sources: ArchiveSource[], directory: string,
+  onIntake?: (digest: string) => void, library?: ManualLibrary) {
   const emit = (value: unknown) => {
     const bytes = gzipSync(JSON.stringify(value));
     const sha = createHash('sha256').update(bytes).digest('hex');
@@ -153,7 +155,8 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     archivedEntries, learningEntries, retrievalOrganization, manualSourceIds, sources,
     profiles, parts, perPart, vocabulary, locationsById, ranges, tableRows, figures, ordinals: order.map(row => row.position),
     vectors: compileVectorStatistics(texts), causal: causalEdgesForSnapshot(snapshot) };
-  const digest = exportRetrievalManifest(data, emit);
+  let profileDigest = '';
+  const digest = exportRetrievalManifest(data, emit, value => { profileDigest = value; });
   if (onIntake) {
     const positions = emit(packPositionComponents(data, snapshot.chunks));
     const intake = packIntake(data, digest, positions);
@@ -165,6 +168,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       const bundle = packFaultTables(data, digest, tables.map(prepareChunk));
       intake.faultTables = { digest: emit(bundle), count: tables.length };
     }
+    if (library) intake.manual = emit(manualDirectory(intake, library, locations, { profiles: profileDigest, perPart, parts }));
     onIntake(emit(intake));
   }
   return digest;

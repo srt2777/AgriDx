@@ -14,7 +14,7 @@ import { parkedSubject } from './parked-reference';
 import { asksForStartPage, asksServiceInterval, coldSmokeExplanation, coldSmokeFollowUp, coldSmokeId, compatibleStart, isStartPage, serviceIntervalPrompt, startPageReply } from './operator-principles';
 import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
-import { manualReferenceReply } from './manual-reference';
+import { manualReferenceReply, oilManualRequest } from './manual-reference';
 import { pneumaticDiagram, publicationReply, publicationTurn } from './publication-reply';
 import { axleInquiry } from './axle-inquiry';
 import { isAxleEntry, axleReference } from '../knowledge/axle-chart';
@@ -102,6 +102,8 @@ export interface DiagnosticDependencies {
   cardArchive?: CardArchive;
   retrieve?: typeof retrieve;
   manualEntries?: typeof manualEntryViews;
+  /** Preview can open a verified record without initializing model-wide retrieval. */
+  readManual?: (id: string, signal?: AbortSignal) => Promise<ReturnType<typeof manualEntryViews> | undefined>;
   /** Static previews can fetch evidence after identity and history resolution.
    * The regular server already has its complete immutable snapshot in memory. */
   /** Optional small read for the two closed, numbered symptom tables. */
@@ -221,13 +223,22 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const style = isAnswerStyle(answerStyle) ? answerStyle : 'balanced';
     const question = history.at(-1)!.content;
     let safetyPublication: ReturnType<typeof publicationTurn>;
-    const manual = parseManualReference(question);
+    const oilLookup = !memory?.plannerCheckpoint && !telemetrySummary && (!dependencies.retrieve || dependencies.manualEntries)
+      ? oilManualRequest(history, { machineType, brand, model, engineModel, faultCodes }) : undefined;
+    if (oilLookup && 'choices' in oilLookup) return oilLookup;
+    const manual = oilLookup ?? parseManualReference(question);
     if (manual) {
       // Resolve a stable ID in the active snapshot, independently of any
       // edition or model names printed in the directory title.
-      await dependencies.prepareRetrieval?.('查阅 ' + manual.entryId, { brand, model }, signal);
+      const selection = oilLookup ? { brand: '约翰迪尔', model: '1054' } : { brand, model };
+      const direct = await dependencies.readManual?.(manual.entryId, signal);
       signal?.throwIfAborted();
-      return manualReferenceReply(manual, (dependencies.manualEntries ?? manualEntryViews)(manual.entryId), { brand, model });
+      if (direct) return manualReferenceReply(manual, direct, selection);
+      const query = '查阅 ' + manual.entryId;
+      await dependencies.prepareRetrieval?.(query, selection, signal,
+        { kind: 'id', id: manual.entryId, keys: [], question: query, identity: '' });
+      signal?.throwIfAborted();
+      return manualReferenceReply(manual, (dependencies.manualEntries ?? manualEntryViews)(manual.entryId), selection);
     }
     if (!memory?.plannerCheckpoint && !telemetrySummary && !dependencies.retrieve && !dependencies.manualEntries) {
       const selected = { machineType, brand, model, engineModel, faultCodes };

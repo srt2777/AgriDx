@@ -1,12 +1,14 @@
 import { publicationReply } from './publication-reply';
 import { handoffKind } from '../knowledge/publication-lookup';
 import type { ChatKnowledgeSource, ChatResponse } from '../../shared/chat';
-import { manualFocusAnswer, manualReferenceType, type parseManualReference } from '../../shared/manual-reference';
+import { manualFocusAnswer, manualReferenceType, oilComparison, type parseManualReference } from '../../shared/manual-reference';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { archiveModelKey, archiveModelKeys, canonicalBrand } from '../knowledge/scope';
 import { isRimTreadEntry, rimTreadLocator, rimTreadReference } from '../knowledge/rim-tread';
 import { sriSpeedReference } from '../knowledge/sri-speed';
 import { axleReference } from '../knowledge/axle-chart';
+import { printedOilTurn } from './printed-oil';
+import type { RetrievalContext } from '../knowledge/scope';
 import { parsePages } from '../knowledge/pages';
 import type { KnowledgeChunk } from '../knowledge/types';
 
@@ -18,6 +20,12 @@ function response(content: string, knowledgeSources: ChatKnowledgeSource[] = [])
     model: 'manual-reference', answerMode: 'local-evidence', fellBack: false,
     knowledgeChunks: knowledgeSources.length, knowledgeSources,
   };
+}
+
+export function oilManualRequest(history: { role: string; content: string }[], selected: RetrievalContext) {
+  const turn = printedOilTurn(history, selected);
+  if (turn?.clarification) return response(turn.clarification);
+  if (turn?.entryId) return { entryId: turn.entryId, sourceId: oilComparison.source, filters: [], english: false };
 }
 
 /** Explain the record the reader opened, without treating a handbook edition,
@@ -33,6 +41,17 @@ export function manualReferenceReply(ref: Reference, candidates: KnowledgeChunk[
       !row.locator || !row.version || !row.scopeBoundary?.trim()) {
     return response(t('这条手册资料当前没有可引用的已核验原页。请回到机型目录核对编号、来源和复核状态。',
       'No verified manual page is available for this selection. Check the entry, source and review status in the model directory.'));
+  }
+
+  const comparison = row.entryId === oilComparison.housing || row.entryId === oilComparison.hub;
+  if (comparison && (row.entryType !== '资料核验' || row.sourceId !== oilComparison.source || rows.length !== candidates.length ||
+      row.requiredManualNumber !== 'OMSJ16422' || row.requiredManualIssue !== 'L4' || !/^OMSJ16422 L4(?:，|$)/.test(row.version) ||
+      row.models?.length !== 1 || row.models[0] !== '1054' || row.model !== '1054' || row.brand !== '约翰迪尔' ||
+      row.pages.pdf !== '159' || row.pages.printed !== '125-3' || ref.filters.length ||
+      row.locator !== 'PDF物理第159页，印刷第125-3页；PDF物理第129页，印刷第95-8页' ||
+      !row.scopeBoundary.includes('请核准实际前桥型号及对应的厂家技术资料。'))) {
+    return response(t('两处原印的资料不完整，请先核对前桥铭牌和厂家对应技术资料。',
+      'The comparison is incomplete. Check the axle plate and the applicable manufacturer documentation.'));
   }
 
   const filters = ref.filters;
@@ -82,6 +101,15 @@ export function manualReferenceReply(ref: Reference, candidates: KnowledgeChunk[
     scopeBoundary: row.scopeBoundary, answerScope: scope, sourceTitle: row.sourceTitle,
     pages: locator === row.locator ? row.pages : parsePages(locator), models: row.models, status: row.status,
   };
+  if (comparison) {
+    // The original point already carries this exact warning. Preserve all
+    // other limits and keep the unabridged scope in the evidence panel.
+    const limits = scope.split(/\n+/).filter(line =>
+      line !== '针对1054型核对 OMSJ16422 L4 中两处原印。请核准实际前桥型号及对应的厂家技术资料。');
+    return response([t('**两处原印不一致，先别按其中一个数加油。**',
+      '**The two pages disagree. Do not choose either amount for filling.**'), point,
+      ...limits, edition + ' · ' + locator].join('\n\n'), [citation]);
+  }
   return response([point, t('**适用条件**　', '**Scope**  ') + scope,
     edition + ' · ' + locator,
     t('仅供查阅。作业前请核对本机配置、序列号和随车手册印次。', 'Reference only. Check the configuration, serial number and edition supplied with your machine before use.'),

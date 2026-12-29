@@ -1,3 +1,5 @@
+import { readManualEntry } from '../../shared/retrieval-manual';
+import { parseManualReference } from '../../shared/manual-reference';
 import { readFaultTables } from '../../shared/retrieval-symptoms';
 import { selectionBand, cellRequest } from '../../server/knowledge/table-selection';
 import { publicationPositions, type PublicationRequest } from '../../server/knowledge/publication-lookup';
@@ -12,7 +14,7 @@ import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
 import { axleSubjects } from '../../server/knowledge/axle-chart';
 import { sriSpeedSubjects } from '../../server/knowledge/sri-speed';
 import { requestedFaultCodes, asksForPrintedFaultCodeComparison } from '../../server/knowledge/fault-codes';
-import { compiledReader, modelParts, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
+import { compiledReader, directEntryParts, modelParts, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import { archiveApplicability, configureModelVocabulary, queryWithoutIdentity, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
 import { loadAsset } from '../features/knowledge/view-assets';
@@ -35,7 +37,7 @@ let recognition: Intake | undefined;
 export async function prepareCompiledRetrieval(signal?: AbortSignal, input?: DiagnosticRequest) {
   if (registry && !recognition) return;
   const intake = __AGRIDX_KNOWLEDGE_VIEW__.intake;
-  const initial = intake && input && canIdentifyTurn(input);
+  const initial = intake && input && (canIdentifyTurn(input) || parseManualReference(input.history.at(-1)?.content ?? ''));
   if (recognition && initial) return;
   const timeout = AbortSignal.timeout(45_000);
   const deadline = signal ? AbortSignal.any([signal, timeout]) : timeout;
@@ -81,6 +83,18 @@ export async function prepareFaultTables(signal?: AbortSignal) {
   return true;
 }
 
+export async function readCompiledManual(entryId: string, signal?: AbortSignal) {
+  const identity = recognition;
+  if (!identity?.manual) return;
+  const deadline = AbortSignal.timeout(45_000);
+  const timeout = signal ? AbortSignal.any([deadline, signal]) : deadline;
+  const rows = await readManualEntry(entryId, __AGRIDX_KNOWLEDGE_VIEW__, identity.retrieval, identity.manual,
+    sha => loadAsset(sha, timeout, 'knowledge-retrieval-'), sha => loadAsset(sha, timeout));
+  timeout.throwIfAborted();
+  if (recognition !== identity) throw new Error('Manual directory released');
+  return rows;
+}
+
 export async function prepareCompiledTurn(query: string, context: RetrievalContext, signal?: AbortSignal,
   publication?: PublicationRequest) {
   // Internal readers can introduce an explicit ID after user input was parsed.
@@ -108,7 +122,8 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
     const scope = resolveScope(query, context);
     // Trial samples are evidence-level fields and must be checked on the rows.
     const requested = requestedEntryIds(query);
-    let exact: number[] | undefined;
+    let exact = publication?.kind === 'id' && publication.id && requested.size === 1 && requested.has(publication.id)
+      ? directEntryParts(data, publication.id) : undefined;
     const cell = cellRequest(query);
     if (cell && data.tableRows && !requested.size && !context.faultCodes?.length && !scope.trial &&
         !scope.ambiguous && !scope.identityConflict && !scope.customBuild && scope.models.length === 1) {

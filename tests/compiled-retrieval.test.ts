@@ -1,3 +1,5 @@
+import { indexLibraryEntries } from '../shared/library-entry-index';
+import { manualDirectory, readManualEntry } from '../shared/retrieval-manual';
 import assert from 'node:assert/strict';
 import { packFaultTables, readFaultTables, seriesFaultTable } from '../shared/retrieval-symptoms';
 import { canIdentifyTurn, packIntake, packPositionComponents, readIntake, readSearchIndex } from '../shared/retrieval-intake';
@@ -13,7 +15,7 @@ import { buildVectorIndex, compileVectorStatistics, rankVectorCandidates } from 
 import { collectIndexedModels } from '../server/knowledge/scope';
 import { prepareChunk } from '../server/knowledge/retriever';
 import { isControllerCell } from '../server/knowledge/fault-codes';
-import { compiledReader, controllerParts, controllerRowKey, figureBucket, figureParts, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
+import { compiledReader, directEntryParts, controllerParts, controllerRowKey, figureBucket, figureParts, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
 import type { KnowledgeViewManifest } from '../shared/knowledge-view';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
@@ -127,6 +129,54 @@ test('按候选正文扫描的余弦分与完整倒排表逐位一致，保留�
       }
     }
   }
+});
+
+test('单条手册查询不取向量和全库编号，保留同条各版的全部字段，拒绝错位的分片和过期目录', async () => {
+  const { data, files } = fixture();
+  const assets = new Map<string, string>();
+  const emit = (value: unknown) => {
+    const raw = JSON.stringify(value), sha = createHash('sha256').update(raw).digest('hex');
+    assets.set(sha, raw);
+    return sha;
+  };
+  const seen: string[] = [];
+  const read = async (key: string) => {
+    seen.push(key);
+    return JSON.parse(assets.get(key)!);
+  };
+  data.parts = data.parts.map(name => emit(files.get(name)));
+  let profiles = '';
+  const retrieval = exportRetrievalManifest(data, emit, hash => { profiles = hash; });
+  const ids = ['TK-1234', 'KB-A'];
+  const library = { catalog: view.catalog, ids, entryRanges: indexLibraryEntries(ids, emit) };
+  const filesById = new Map(ids.map(id => [id, 0]));
+  const output = manualDirectory({ ...data, retrieval }, library, filesById, { ...data, profiles });
+  const directory = emit(output);
+  const load = (id: string, key = directory) => readManualEntry(id, view, retrieval, key, read, read);
+  assert.deepEqual(roundTrip(await load('KB-A')), roundTrip([prepareChunk(fact).chunk, prepareChunk(alternate).chunk]));
+  assert.deepEqual(seen, [directory, library.entryRanges[0].digest, data.parts[0], profiles]);
+  seen.length = 0;
+  assert.deepEqual(await load('KB-UNKNOWN'), []);
+  assert.ok(!seen.includes(profiles) && !seen.some(key => data.parts.includes(key)));
+  assert.throws(() => manualDirectory({ ...data, retrieval }, library, new Map(), { ...data, profiles }));
+  for (const changed of [{ retrieval: '0'.repeat(64) }, { catalog: '0'.repeat(64) }, { snapshotSha256: '0'.repeat(64) },
+    { count: data.count - 1 }, { entryRanges: [] }, { byPosition: [0, 1] }, { byPosition: [0, -1] }]) {
+    await assert.rejects(load('KB-A', emit({ ...output, ...changed })));
+  }
+  const first = files.get('first')!;
+  for (const changed of [[first[0]], [first[0], first[0]], [[first[0][0], first[1][0]], first[1]]]) {
+    const key = emit({ ...output, parts: [emit(changed), data.parts[1]] });
+    await assert.rejects(load('KB-A', key));
+  }
+});
+
+test('目录按编号直读只加载唯一分片，不附带可匹配本机的其他分片或全局分片', () => {
+  const { data } = fixture();
+  assert.deepEqual(directEntryParts(data, 'KB-A'), [0]);
+  assert.deepEqual(directEntryParts(data, 'SRC-A'), []);
+  assert.deepEqual(directEntryParts(data, 'KB-UNKNOWN'), []);
+  data.locationsById[0] = data.parts.length;
+  assert.deepEqual(directEntryParts(data, 'KB-A'), []);
 });
 
 test('按原文机型、其他分册或精确编号加载分片，缺少机型时保留完整检索范围', () => {

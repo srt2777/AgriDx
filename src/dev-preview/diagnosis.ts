@@ -1,4 +1,4 @@
-import { prepareCompiledTurn, prepareFaultTables } from './compiled-retrieval';
+import { prepareCompiledTurn, prepareFaultTables, readCompiledManual } from './compiled-retrieval';
 import { previewTractorCards } from './reference-cards';
 import { requestLiterature } from '../features/knowledge/literature-api';
 import { createDiagnosticService } from '../../server/diagnosis/service';
@@ -18,6 +18,7 @@ export async function runDiagnosis({ request, memory, status }: PreviewDiagnosis
   const service = createDiagnosticService(previewAiProvider(status, signal), {
     config: { logDecisions: false },
     cardArchive: previewTractorCards,
+    readManual: typeof __AGRIDX_RETRIEVAL__ === 'undefined' ? undefined : readCompiledManual,
     prepareFaultTables: typeof __AGRIDX_RETRIEVAL__ === 'undefined' ? undefined : prepareFaultTables,
     prepareRetrieval: typeof __AGRIDX_RETRIEVAL__ === 'undefined' ? undefined : prepareCompiledTurn,
     literatureSearch: (params, signal) => requestLiterature(params, signal ?? new AbortController().signal),

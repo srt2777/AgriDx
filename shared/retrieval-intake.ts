@@ -11,6 +11,8 @@ export interface Intake extends GraphRevision {
   retrieval: string;
   positions: string;
   faultTables?: SymptomDirectory;
+  /** Optional single-record addressing in the same immutable generation. */
+  manual?: string;
   locations: number[];
   vocabulary: CompiledRetrieval['vocabulary'];
   sources: IdentitySource[];
@@ -82,6 +84,7 @@ export function readIntake(value: unknown, expected: KnowledgeViewManifest, retr
   const data = value as Intake;
   const v = data?.vocabulary;
   if (data?.schema !== 1 || !sameRevision(data, expected) || data.count !== expected.chunks ||
+      (data.manual !== undefined && !/^[a-f0-9]{64}$/.test(data.manual)) ||
       (data.faultTables !== undefined && (!/^[a-f0-9]{64}$/.test(data.faultTables?.digest) ||
         !Number.isSafeInteger(data.faultTables.count) || data.faultTables.count < 1 || data.faultTables.count > expected.chunks)) ||
       data.retrieval !== retrieval || !Array.isArray(data.sources) || !Array.isArray(v?.referenceIds) ||
