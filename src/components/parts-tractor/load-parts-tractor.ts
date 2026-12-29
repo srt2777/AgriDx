@@ -1,6 +1,7 @@
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import * as THREE from 'three';
+import { viewerLighting } from '../../lib/viewer-lighting';
 import { catalogByName, type CatalogPart } from './parts-catalog';
 
 export type CatalogLookup = (name: string) => { node: CatalogPart } | null;
@@ -13,7 +14,7 @@ export type PartRecord = {
   base: THREE.Vector3;
   dir: THREE.Vector3;
   slots: MaterialSlot[];
-  edges: THREE.LineSegments[];
+  setOutline: (visible: boolean) => void;
 };
 
 type MaterialSlot = {
@@ -30,6 +31,7 @@ type MaterialSlot = {
 export type PreparedTractor = {
   root: THREE.Group;
   records: PartRecord[];
+  lighting: ReturnType<typeof viewerLighting>;
   dispose: () => void;
 };
 
@@ -67,8 +69,7 @@ function slotFor(material: THREE.Material): MaterialSlot {
   };
 }
 
-function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, edgesMaterial: THREE.Material): THREE.LineSegments | null {
-  if (!mesh.geometry) return null;
+function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, lighting: PreparedTractor['lighting']) {
   const source = mesh.material;
   const list = (Array.isArray(source) ? source : [source]).filter(Boolean);
   const clones = list.map(material => {
@@ -77,22 +78,38 @@ function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, edgesMate
     // Hunyuan part splits wrote COLOR_0 over the photo albedo. Clones ignore vertex
     // colors so a returning attribute cannot repaint the shell; the texture stays in front.
     const paint = clone as THREE.MeshStandardMaterial;
-    if (paint.isMeshStandardMaterial) paint.vertexColors = false;
+    if (paint.isMeshStandardMaterial) {
+      paint.vertexColors = false;
+      paint.onBeforeCompile = lighting.bind;
+    }
     return clone;
   });
   mesh.material = Array.isArray(source) ? clones : clones[0];
   mesh.castShadow = true;
   mesh.receiveShadow = true;
-  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry, 28), edgesMaterial);
-  edges.visible = false;
-  edges.raycast = () => undefined;
-  mesh.add(edges);
-  return edges;
+}
+
+// The T70 contains almost 250,000 triangles. Most parts are never highlighted.
+// Build each outline only on first use and retain it with its original mesh.
+function outlineController(meshes: THREE.Mesh[], material: THREE.Material) {
+  const outlines: THREE.LineSegments[] = [];
+  return (visible: boolean) => {
+    if (visible && !outlines.length) {
+      for (const mesh of meshes) {
+        const line = new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry, 28), material);
+        line.raycast = () => undefined;
+        mesh.add(line);
+        outlines.push(line);
+      }
+    }
+    for (const line of outlines) line.visible = visible;
+  };
 }
 
 export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name => catalogByName(name)): PreparedTractor {
   const originals = new Set<THREE.Material>();
   const edgesMaterial = makeEdgeMaterial();
+  const lighting = viewerLighting();
   const records: PartRecord[] = [];
   root.traverse(object => {
     const partId = object.userData?.part_id;
@@ -100,12 +117,12 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
     const catalog = lookup(object.name);
     const dir = asVec3(object.userData.explode_dir, catalog?.node.explodeDir ?? [0, 0, 0]);
     const slots: MaterialSlot[] = [];
-    const edges: THREE.LineSegments[] = [];
+    const meshes: THREE.Mesh[] = [];
     object.traverse(child => {
       const mesh = child as THREE.Mesh;
-      if (!mesh.isMesh) return;
-      const line = prepareMesh(mesh, originals, edgesMaterial);
-      if (line) edges.push(line);
+      if (!mesh.isMesh || !mesh.geometry) return;
+      prepareMesh(mesh, originals, lighting);
+      meshes.push(mesh);
       const mats = mesh.material;
       for (const material of (Array.isArray(mats) ? mats : [mats])) slots.push(slotFor(material));
     });
@@ -117,7 +134,7 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
       base: object.position.clone(),
       dir: new THREE.Vector3(dir[0], dir[1], dir[2]),
       slots,
-      edges,
+      setOutline: outlineController(meshes, edgesMaterial),
     });
   });
 
@@ -137,13 +154,14 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
         }
       }
     });
+    lighting.dispose();
     materials.add(edgesMaterial);
     for (const geometry of geometries) geometry.dispose();
     for (const material of materials) material.dispose();
     for (const texture of textures) texture.dispose();
   };
 
-  return { root, records, dispose };
+  return { root, records, lighting, dispose };
 }
 
 /**
@@ -159,6 +177,15 @@ export async function loadPartsTractor(url: string, lookup?: CatalogLookup): Pro
   loader.setMeshoptDecoder(MeshoptDecoder);
   const gltf = await loader.loadAsync(url);
   return preparePartsRoot(gltf.scene, lookup ?? (name => catalogByName(name)));
+}
+
+/** Raycaster tests invisible descendants as well. Ignore an isolated-away
+ * assembly even if its original geometry is still in front of the selection. */
+export function visiblePartHit(object: THREE.Object3D) {
+  for (let node: THREE.Object3D | null = object; node; node = node.parent) {
+    if (!node.visible) return false;
+  }
+  return true;
 }
 
 export function partOwner(object: THREE.Object3D | null): THREE.Object3D | null {

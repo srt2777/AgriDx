@@ -1,4 +1,4 @@
-import type { IUniform, PerspectiveCamera, Texture } from 'three';
+import type { PerspectiveCamera } from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 
 /** Three r185 binds Control to the root at connect time. By the time a
@@ -18,32 +18,5 @@ export function attachInspectionOrbit(camera: PerspectiveCamera, canvas: HTMLCan
       if (controls._interceptControlDown) root.removeEventListener('keydown', controls._interceptControlDown, { capture: true });
       if (controls._interceptControlUp) root.removeEventListener('keyup', controls._interceptControlUp, { capture: true });
     },
-  };
-}
-
-/** Three r185 sets a shared 16 × 16 specular lookup on each draw. Its
- * texture's dispose listeners otherwise keep every old WebGL context and
- * canvas alive. Share the pixels, but give each renderer its own texture
- * and listeners. Other scenes can keep using the global texture. */
-export function inspectionLighting() {
-  let original: Texture | null = null;
-  let local: Texture | null = null;
-  const lookup = {
-    get value() { return local; },
-    set value(source: Texture | null) {
-      if (source === original) return;
-      local?.dispose();
-      original = source;
-      local = source?.clone() ?? null;
-    },
-  };
-  return {
-    bind({ uniforms }: { uniforms: Record<string, IUniform> }) {
-      const lut = uniforms.dfgLUT;
-      if (!lut) return;
-      if (lut.value) lookup.value = lut.value;
-      uniforms.dfgLUT = lookup;
-    },
-    dispose() { lookup.value = null; },
   };
 }

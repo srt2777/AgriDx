@@ -30,6 +30,20 @@
 .fault-model-tools label { flex: 1; }
 .fault-model-tools select { width: 100%; }
 .fault-model-stage { position: relative; height: clamp(330px, 38vw, 570px); background: #edf2ef; }
+.fault-model-stage .fault-model-preview {
+  display: grid; justify-items: center; align-items: end; width: 100%; height: 100%;
+  padding: 0; border: 0; border-radius: 0; overflow: hidden; background: #313b46; color: #fff;
+}
+.fault-model-preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fault-model-preview span {
+  position: relative; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 6%;
+  min-height: 44px; padding: 0 18px; border-radius: 8px; background: #153932; border: 1px solid #9adac2;
+}
+.fault-model-preview:focus-visible span { outline: 3px solid #fff; outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .fault-model-preview img { transition: transform .5s cubic-bezier(.2,.7,.25,1); }
+  .fault-model-preview:is(:hover,:focus-visible) img { transform: scale(1.04); }
+}
 .fault-model-stage .tractor-canvas { width: 100% !important; height: 100% !important; }
 .fault-model-stage .parts-preview-fallback { height: 100%; display: grid; place-items: center; padding: 18px; }
 .fault-model-stage .parts-preview-fallback svg { max-height: 65%; width: 100%; }

@@ -1,11 +1,13 @@
 import { lazy, Suspense, useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { useReducedMotion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, Pause, Play, RotateCcw, TriangleAlert } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Box, Pause, Play, RotateCcw, TriangleAlert } from 'lucide-react';
 import { useLang } from '@/hooks/useLang';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
 import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import { catalogParts, partTitle, resolveSelection, selectionForPart } from '@/components/parts-tractor/parts-catalog';
+import { lightStudio } from '@/components/parts-tractor/parts-interaction';
+import modelPreview from './diesel-preview.webp';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { CHECKS, DEMO_RECORD_KEY, EVIDENCE_QUERY, SCENARIOS,
   demoEvidence, diagnosisDraft, parseRecords, type DemoRecord, type Scenario } from './demo';
@@ -29,6 +31,9 @@ export default function FaultDetectionPage() {
   const [selection, setSelection] = useState<string | null>(null);
   const [isolate, setIsolate] = useState(false);
   const [modelOpen, setModelOpen] = useState(() => window.matchMedia('(min-width: 1000px)').matches);
+  const [modelMode, setModelMode] = useState<'preview' | 'defer' | 'active'>(() =>
+    modelOpen ? (lightStudio() ? 'preview' : 'defer') : 'active');
+  const partControl = useRef<HTMLSelectElement>(null);
   const [checksOpen, setChecksOpen] = useState(false);
   const [evidenceOpen, setEvidenceOpen] = useState(false);
   const [checkId, setCheckId] = useState<DemoRecord['checkId']>('scope');
@@ -39,6 +44,16 @@ export default function FaultDetectionPage() {
   const [storageMessage, setStorageMessage] = useState('');
   const checksRef = useRef<HTMLDetailsElement>(null);
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(EVIDENCE_QUERY);
+  // The desktop panel opens automatically. Let the manual and controls paint
+  // first. Slow or offline lookups never block an explicit part selection.
+  useEffect(() => {
+    if (modelMode !== 'defer') return;
+    const timer = window.setTimeout(() => setModelMode('active'), loading ? 2500 : 100);
+    return () => window.clearTimeout(timer);
+  }, [modelMode, loading]);
+  const modelPlaceholder = <div className="fault-model-stage">
+    <span className="fault-model-loading" role="status">{t('正在准备结构示意…', 'Preparing schematic…')}</span>
+  </div>;
   const telemetry = useTelemetry({ modelId: 'diesel', partId: 'engine', window: '1h' });
   const evidence = failed ? null : demoEvidence(catalog);
   const [cursor, setCursor] = useState<ReplayCursor>(resetForRun);
@@ -93,7 +108,7 @@ export default function FaultDetectionPage() {
   function selectAlert() {
     setPlaying(false); setMetric('temperature'); setCursor(cursorAt(timeline, 45000));
     setSelection(selectionForPart('radiator')); setIsolate(true); setChecksOpen(true); setEvidenceOpen(true);
-    setModelOpen(true);
+    setModelMode('active'); setModelOpen(true);
     window.setTimeout(() => checksRef.current?.focus({ preventScroll: true }), 0);
   }
   function saveCheck(event: FormEvent) {
@@ -126,12 +141,25 @@ export default function FaultDetectionPage() {
           : <p>{t('当前已收到历史没有仿真告警；不表示实车正常。', 'No simulated alert is present in received history; this says nothing about a real machine.')}</p>}</div>
         <div className="fault-metrics">{displayRows.map(({ id, row }) => <button key={row.channel.id} type="button" aria-pressed={metric === id} onClick={() => setMetric(id!)}><span>{row.channel.name[zh ? 'zh' : 'en']}</span><strong>{id === metric ? selectedPoint?.value ?? '—' : row.latest?.value ?? '—'} <small>{row.channel.unit}</small></strong><small>{sample.offline ? t('最后历史样本', 'Last historical sample') : t('已收到仿真样本', 'Received simulated sample')}</small></button>)}</div>
       </section>
-      <details className="fault-model-panel fault-panel" open={modelOpen} onToggle={event => setModelOpen(event.currentTarget.open)}>
+      <details className="fault-model-panel fault-panel" open={modelOpen} onToggle={event => {
+        setModelOpen(event.currentTarget.open);
+        if (!event.currentTarget.open) setModelMode('active');
+      }}>
         <summary><span>02 / {t('柴油拖拉机结构示意', 'DIESEL STRUCTURE SCHEMATIC')}</span><span>{modelOpen ? '−' : '+'}</span></summary>
         {modelOpen && <><p>{t('通用柴油结构模型，不是久保田 LX2620 的精确模型；高亮仅表示关联部件，不表示已确认损坏。', 'Generic diesel schematic, not an exact Kubota LX2620 model. Highlighting indicates association, not confirmed damage.')}</p>
-          <div className="fault-model-tools"><label>{t('选择部件', 'Select part')}<select aria-label={t('选择部件', 'Select part')} value={selection ?? ''} onChange={e => setSelection(e.target.value || null)}><option value="">{t('整机', 'Whole machine')}</option>{catalogParts('diesel').map(part => <option key={part.name} value={selectionForPart(part.partId)}>{partTitle(part, zh ? 'zh' : 'en')}</option>)}{selection && selectedPart && !catalogParts('diesel').some(part => selectionForPart(part.partId) === selection) && <option value={selection}>{partTitle(selectedPart.node, zh ? 'zh' : 'en')}</option>}</select></label>
-            <button type="button" aria-pressed={isolate} onClick={() => setIsolate(v => !v)}>{t('隔离选中部件', 'Isolate selection')}</button></div>
-          <Suspense fallback={<p role="status">{t('加载模型组件…', 'Loading model component…')}</p>}><FaultModel selection={selection} onSelect={setSelection} reduced={reduced} zh={zh} isolate={isolate} /></Suspense>
+          <div className="fault-model-tools"><label>{t('选择部件', 'Select part')}<select ref={partControl} aria-label={t('选择部件', 'Select part')} value={selection ?? ''} onChange={e => { setModelMode('active'); setSelection(e.target.value || null); }}><option value="">{t('整机', 'Whole machine')}</option>{catalogParts('diesel').map(part => <option key={part.name} value={selectionForPart(part.partId)}>{partTitle(part, zh ? 'zh' : 'en')}</option>)}{selection && selectedPart && !catalogParts('diesel').some(part => selectionForPart(part.partId) === selection) && <option value={selection}>{partTitle(selectedPart.node, zh ? 'zh' : 'en')}</option>}</select></label>
+            <button type="button" aria-pressed={isolate} onClick={() => { setModelMode('active'); setIsolate(v => !v); }}>{t('隔离选中部件', 'Isolate selection')}</button></div>
+          {modelMode === 'preview' ? <div className="fault-model-stage">
+            <button type="button" className="fault-model-preview" onClick={() => {
+              setModelMode('active');
+              partControl.current?.focus({ preventScroll: true });
+            }}>
+              <img src={modelPreview} width="715" height="570" alt="" />
+              <span><Box size={18} aria-hidden />{t('打开三维交互', 'Open interactive 3D')}</span>
+            </button>
+          </div> : modelMode === 'defer' ? modelPlaceholder : <Suspense fallback={modelPlaceholder}>
+            <FaultModel selection={selection} onSelect={setSelection} reduced={reduced} zh={zh} isolate={isolate} />
+          </Suspense>}
           <p className="fault-model-selection">{t('当前选择', 'Selection')}: {selectedPart ? partTitle(selectedPart.node, zh ? 'zh' : 'en') : t('整机', 'Whole machine')} · <Link to="/models">{t('打开完整模型工坊', 'Open model studio')}</Link></p></>}
       </details>
       <section className="fault-chart-panel fault-panel"><p className="fault-eyebrow">03 / TELEMETRY</p><h2>{t('参数趋势', 'Parameter trend')} · {activeMetric?.name[zh ? 'zh' : 'en'] ?? t('暂无已收到通道', 'No received channel')}</h2>

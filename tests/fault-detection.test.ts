@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { readFileSync } from 'node:fs';
+import { readCatalogFilters } from '../shared/knowledge-catalog';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
-import { ALARM_AT, CHECKS, DEMO_RECORD_KEY, DURATION, EVIDENCE_ID, OUTAGE_AT, clampTime,
+import { ALARM_AT, CHECKS, DEMO_RECORD_KEY, DURATION, EVIDENCE_ID, EVIDENCE_QUERY, OUTAGE_AT, clampTime,
   demoEvidence, diagnosisDraft, frame, parseRecords, type DemoRecord } from '../src/pages/FaultDetectionPage/demo';
 import { catalogParts, resolveSelection, selectionForPart } from '../src/components/parts-tractor/parts-catalog';
 import { canAutoReload, registerUpdateGuard } from '../src/features/updates/update-safety';
@@ -27,7 +28,10 @@ test('断流后只保留最后样本时间和值，当前状态未知，回放�
 });
 test('资料使用实际归档接口，核对原条目、范围、页码及来源，不回填其他机型', () => {
   loadKnowledgeCatalog();
-  const catalog = getKnowledgeCatalog({ collection: 'archive', q: EVIDENCE_ID });
+  const filters = readCatalogFilters(new URLSearchParams(EVIDENCE_QUERY));
+  assert.deepEqual(filters, { collection: 'archive', entry: EVIDENCE_ID });
+  const catalog = getKnowledgeCatalog(filters);
+  assert.equal(catalog.library?.total, 1);
   const entry = demoEvidence(catalog);
   assert.ok(entry, '演示资料必须在实际目录中可读取');
   assert.match(entry.content, /冷却|过热/);
@@ -35,6 +39,9 @@ test('资料使用实际归档接口，核对原条目、范围、页码及来�
   assert.ok(entry.scopeBoundary);
   assert.ok(entry.sourceUrl);
   assert.equal(demoEvidence(null), null);
+  for (const change of [{ models: ['LX26200'] }, { sourceId: 'OTHER' }, { status: '核验失败' }]) {
+    assert.equal(demoEvidence({ ...catalog, library: { ...catalog.library!, entries: [{ ...entry, ...change }] } }), null);
+  }
   assert.equal(demoEvidence({ ...catalog, library: { ...catalog.library!, entries: [{ ...entry, brand: '其他品牌' }] } }), null);
   assert.equal(demoEvidence({ ...catalog, library: { ...catalog.library!, entries: [] } }), null);
 });

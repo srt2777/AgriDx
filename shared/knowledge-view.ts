@@ -1,3 +1,4 @@
+import { ENTRY_RANGE_SIZE, type EntryRange } from './library-entry-index';
 import type { LibraryFiltersRow } from './catalog-selection';
 import type { CommonFrameworkDefinition } from './common-knowledge';
 import type { CatalogEntry, KnowledgeCatalog, LibraryEntry } from './knowledge-catalog';
@@ -26,6 +27,8 @@ export interface PublishedCatalog {
   rowsPerShard: number;
   // ID order follows the unfiltered public library, including the interleaved learning rows.
   directory: string;
+  /** Older publications have only the full directory used by advanced search. */
+  entryRanges?: EntryRange[];
   shards: string[];
   filters: string;
   search: string[];
@@ -161,6 +164,10 @@ export function assertCatalogGeneration(data: PublishedCatalog, expected: Knowle
       !count(data.rowsPerSearchBlock) || !data.rowsPerSearchBlock || !Array.isArray(data.search) ||
       data.search.length !== Math.ceil(base.totals.entries / data.rowsPerSearchBlock) || !data.search.every(digest) ||
       (data.searchIndex !== undefined && !digest(data.searchIndex)) ||
+      (data.entryRanges !== undefined && (!Array.isArray(data.entryRanges) ||
+        data.entryRanges.length !== Math.ceil(base.totals.entries / ENTRY_RANGE_SIZE) ||
+        !data.entryRanges.every((range, i, ranges) => range && typeof range.first === 'string' &&
+          range.first > (i ? ranges[i - 1].first : '') && digest(range.digest)))) ||
       !digest(data.directory) || !Array.isArray(data.shards) ||
       data.shards.length !== Math.ceil(base.totals.entries / data.rowsPerShard) || !data.shards.every(digest)) {
     throw new Error('Knowledge catalog generation mismatch');

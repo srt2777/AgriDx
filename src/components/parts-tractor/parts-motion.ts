@@ -6,6 +6,7 @@ export type PartVisual = {
   desaturate: number;
   pulse: boolean;
   outline: boolean;
+  accent: boolean;
 };
 
 /** Diesel shells that hide the powertrain. Fault mode turns these into a faint x-ray. */
@@ -29,6 +30,11 @@ export function clamp01(value: number): number {
   if (value <= 0) return 0;
   if (value >= 1) return 1;
   return value;
+}
+
+/** Progress since the interaction, independent of frame rate and idle time. */
+export function studioTransition(start: number, now: number, duration: number) {
+  return clamp01((now - start) / duration);
 }
 
 /** Smoothstep. The exploded offset uses this, so the ends ease in and out. */
@@ -65,26 +71,29 @@ export function partVisual(input: {
   const { partId, selected, hovered, hasSelection, presentation, faultPartId } = input;
   const occluding = input.occluding ?? OCCLUDING_PARTS;
   const internal = input.internal ?? INTERNAL_PARTS;
-  const outline = input.outlineEnabled !== false && (selected || hovered);
+  const isolatedAway = presentation === 'isolate' && hasSelection && !selected && !faultPartId;
+  const outline = !isolatedAway && input.outlineEnabled !== false && (selected || hovered);
+  const accent = selected || outline;
   if (faultPartId) {
     const faulted = partId === faultPartId;
     const open = internal.has(faultPartId) && occluding.has(partId) && !faulted;
-    if (faulted) return { opacity: 1, depthWrite: true, desaturate: 0, pulse: true, outline };
-    if (open) return { opacity: 0.15, depthWrite: false, desaturate: 0.35, pulse: false, outline: false };
+    if (faulted) return { opacity: 1, depthWrite: true, desaturate: 0, pulse: true, outline, accent: false };
+    if (open) return { opacity: 0.15, depthWrite: false, desaturate: 0.35, pulse: false, outline: false, accent: false };
     return {
       opacity: presentation === 'xray' ? 0.22 : 0.42,
       depthWrite: presentation !== 'xray',
       desaturate: 0.72,
       pulse: false,
       outline,
+      accent,
     };
   }
   if (presentation === 'isolate' && hasSelection) {
-    return { opacity: selected ? 1 : 0, depthWrite: selected, desaturate: 0, pulse: false, outline };
+    return { opacity: selected ? 1 : 0, depthWrite: selected, desaturate: 0, pulse: false, outline, accent };
   }
   if (presentation === 'xray') {
     const solid = !hasSelection || selected;
-    return { opacity: solid && hasSelection ? 1 : 0.22, depthWrite: solid && hasSelection, desaturate: 0, pulse: false, outline };
+    return { opacity: solid && hasSelection ? 1 : 0.22, depthWrite: solid && hasSelection, desaturate: 0, pulse: false, outline, accent };
   }
-  return { opacity: 1, depthWrite: true, desaturate: 0, pulse: false, outline };
+  return { opacity: 1, depthWrite: true, desaturate: 0, pulse: false, outline, accent };
 }

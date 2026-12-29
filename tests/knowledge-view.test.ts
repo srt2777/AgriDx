@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
+import { ENTRY_RANGE_SIZE, indexLibraryEntries, locateLibraryEntry } from '../shared/library-entry-index';
 import { filteredCatalog } from '../src/features/knowledge/published-filters';
 import { decodeSearchIndex, indexSearchBlock, mayContain, searchProbes } from '../shared/library-search-index';
 import { libraryTerms, librarySearchText } from '../shared/catalog-selection';
@@ -46,6 +47,11 @@ test('归档和学习分页均可还原到交错目录，覆盖空库和数量�
   }
 });
 
+const roleCoverage = { symptom: 0, cause: 0, check: 0, action: 0, retest: 0, tagged: 0, untagged: 0 };
+const model = (name: string) => ({ roleCoverage, name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
+  entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ roleCoverage, id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
+    sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
+
 function fixture() {
   const files = new Map<string, Uint8Array>();
   const save = (input: unknown) => {
@@ -83,6 +89,28 @@ test('跳过重复版本和滞后缓存，条目数不变时仍能切换修改�
   assert.ok(isNewerView(view, { ...next, snapshotSha256: '5'.repeat(64) }));
   assert.throws(() => assertCatalogGeneration({ ...published, shards: [] }, view));
   assert.throws(() => assertCatalogGeneration(published, { ...view, learningEntries: 2 }));
+});
+
+test('单条直达只查命中范围，按原交错位置还原，兼容边界并拒绝破损目录', async () => {
+  const ids = Array.from({ length: ENTRY_RANGE_SIZE * 2 + 1 }, (_, i) => 'KB-' + String(i).padStart(5, '0')).reverse();
+  const blocks: [string, number][][] = [];
+  const ranges = indexLibraryEntries(ids, rows => String(blocks.push(rows) - 1));
+  assert.deepEqual(ranges.map(r => r.first), ['KB-00000', 'KB-08192', 'KB-16384']);
+  for (const [index, id, expected] of [[0, 'KB-08191', 8193], [1, 'KB-08192', 8192],
+    [2, 'KB-16384', 0], [1, 'KB-08192-x', -1], [2, 'KB-99999', -1]] as const) {
+    const reads: string[] = [];
+    const pos = await locateLibraryEntry(ranges, ids.length, id, async key => {
+      reads.push(key); return blocks[Number(key)];
+    });
+    assert.equal(pos, expected);
+    assert.deepEqual(reads, [String(index)]);
+  }
+  assert.equal(await locateLibraryEntry(ranges, ids.length, 'A', async () => assert.fail()), -1);
+  assert.throws(() => indexLibraryEntries(['甲', '乙', '甲'], () => ''), /Duplicate/);
+  const tiny = [{ first: 'A', digest: '0' }];
+  for (const bad of [null, [], [['Z', 1], ['A', 0]], [['A', 1], ['A', 0]], [['A', 0], ['B', 0]], [['A', 1], ['B', 2]]]) {
+    await assert.rejects(locateLibraryEntry(tiny, 2, 'A', async () => bad), /library ID range/);
+  }
 });
 
 test('压缩点云及目录同版校验，定位单条按需加载，损坏后可恢复', async t => {
@@ -125,6 +153,22 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   const one = parseKnowledgeCatalog(await publishedCatalog('entry=B', signal, view));
   assert.equal(one.library?.entries[0].title, '后桥');
   assert.deepEqual(reads, [published.directory, published.shards[0]]);
+  const entryRanges = indexLibraryEntries(['A', 'C', 'B'], save);
+  const fast = { ...view, catalog: save({ ...published, entryRanges }) };
+  assert.throws(() => assertCatalogGeneration({ ...published, entryRanges: [] }, view));
+  assert.throws(() => assertCatalogGeneration({ ...published, entryRanges: [{ first: 'A', digest: '../invalid' }] }, view));
+  reads.length = 0;
+  const hit = await publishedCatalog('collection=archive&entry=B', signal, fast);
+  assert.deepEqual(hit?.library?.entries, one.library?.entries);
+  assert.deepEqual(reads, [fast.catalog, entryRanges[0].digest, published.shards[0]]);
+  assert.equal((await publishedCatalog('collection=archive&entry=C', signal, fast))?.library?.total, 0);
+  assert.equal((await publishedCatalog('collection=learning&entry=C', signal, fast))?.library?.entries[0].entryId, 'C');
+  assert.equal((await publishedCatalog('entry=missing', signal, fast))?.library?.total, 0);
+  const wrong = { ...view, catalog: save({ ...published, entryRanges: indexLibraryEntries(['B', 'C', 'A'], save) }) };
+  await assert.rejects(publishedCatalog('entry=A', signal, wrong), /point and evidence differ/);
+  corrupt = entryRanges[0].digest;
+  await assert.rejects(publishedCatalog('entry=B', signal, fast), /digest mismatch/);
+  corrupt = '';
   const all = parseKnowledgeCatalog(await publishedCatalog('collection=all', signal, view));
   assert.deepEqual(all.library?.entries.map(x => x.entryId), ['A', 'C', 'B']);
   const subset = parseKnowledgeCatalog(await publishedCatalog('collection=archive&page=4', signal, view));
@@ -189,10 +233,7 @@ test('紧凑筛选按分册选择型号和出处，搜索正文仍按编号去�
   const read = async (key: string) => JSON.parse(gunzipSync(files.get(key)!).toString());
   const [primary, learning, other] = await read(published.shards[0]);
   const second = { ...primary, sourceId: 'second', models: ['X'], locator: '第 71 页', content: '分册专用证据，另见 KB-TEST-001', configuration: 'CAB' };
-  const model = (name: string) => ({ name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
-    entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
-      sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
-  published.catalog.brands = [{ name: '测试', id: 'test', entryCount: 2, sourceCount: 2, faultCount: 0,
+  published.catalog.brands = [{ roleCoverage, name: '测试', id: 'test', entryCount: 2, sourceCount: 2, faultCount: 0,
     models: [model('M'), model('X')] }];
   published.shards = [save([[primary, second], learning, other])];
   published.search = [save([[librarySearchText(primary), librarySearchText(second)], librarySearchText(learning), librarySearchText(other)])];
@@ -315,10 +356,7 @@ test('正文搜索跳过无关分片，翻页复用命中位置，跨分册不�
         componentIds: ['front'], configurationNotes: '限手册列明的型号' }],
       symptoms: [{ id: 'noise', name: '异响', aliases: [], systemIds: ['system'], performanceIds: ['run'], questions: ['何时发生'] }],
     } });
-  const model = (name: string) => ({ name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
-    entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
-      sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
-  published.catalog.brands = [{ name: '测试', id: 'test', entryCount: 6, sourceCount: 2, faultCount: 0,
+  published.catalog.brands = [{ roleCoverage, name: '测试', id: 'test', entryCount: 6, sourceCount: 2, faultCount: 0,
     models: [model('M'), model('X')] }];
   published.pageSize = 1;
   published.catalog.totals.entries = published.catalog.totals.archivedEntries = ids.length;
@@ -339,11 +377,14 @@ test('正文搜索跳过无关分片，翻页复用命中位置，跨分册不�
   assert.equal(first.total, 3);
   assert.equal(first.entries[0].entryId, 'A');
   assert.equal(texts().length, 3);
-  const next = await lookup({ q: '前轮', page: 2 });
+  const next = await lookup({ q: '前轮', page: '2' });
+  assert.ok(next.entries[0].collection === 'archive');
   assert.equal(next.entries[0].locator, '第 71 页');
   assert.equal(texts().length, 0);
   assert.equal((await lookup({ q: '前轮 液压泵' })).total, 0);
-  assert.equal((await lookup({ q: '前轮', model: 'X', brand: '测试' })).entries[0].locator, '第 71 页');
+  const matched = (await lookup({ q: '前轮', model: 'X', brand: '测试' })).entries[0];
+  assert.ok(matched.collection === 'archive');
+  assert.equal(matched.locator, '第 71 页');
   assert.deepEqual(texts(), [published.search[1]]);
   assert.equal((await lookup({ q: '前轮', model: 'M', brand: '测试' })).total, 2);
   for (const searchIndex of [undefined, save({ version: 1, blocks: [...published.search].reverse(), bytes }), 'missing']) {

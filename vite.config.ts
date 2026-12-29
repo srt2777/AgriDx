@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { manualPageTotals } from './shared/manual-page-ledger';
+import { releaseFiberFrame } from './scripts/lib/fiber-frame';
 import { handAssets } from './scripts/lib/hand-assets';
 import { literatureAssetsPlugin } from './scripts/lib/literature-assets.mjs';
 import { defineConfig } from 'vite';
@@ -25,7 +26,7 @@ const pageTotals = manualPageTotals(JSON.parse(readFileSync(ledgerPath, 'utf8'))
 
 export default defineConfig({
   define: { __AGRIDX_PAGE_TOTALS__: JSON.stringify(pageTotals), __AGRIDX_DEV_PREVIEW__: 'false', __AGRIDX_BUILD_COMMIT__: JSON.stringify(buildCommit), __AGRIDX_GATEWAY_REQUIRED__: JSON.stringify({ minimumSchema: 2, capabilities: ['onboarding', 'modelList', 'validationState', 'readiness', 'customEndpoint'], sourceHash: gatewaySourceHash() }) },
-  plugins: [handAssets(__dirname), literatureAssetsPlugin(__dirname), react(), tailwindcss(), versionHistoryPlugin(__dirname), {
+  plugins: [releaseFiberFrame(), handAssets(__dirname), literatureAssetsPlugin(__dirname), react(), tailwindcss(), versionHistoryPlugin(__dirname), {
     name: 'agridx-build-identity',
     apply: 'build',
     transformIndexHtml: () => buildCommit ? [{ tag: 'meta', attrs: { name: 'agridx-build-commit', content: buildCommit }, injectTo: 'head' as const }] : [],

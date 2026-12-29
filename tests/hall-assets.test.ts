@@ -11,7 +11,8 @@ import { assemblyLabel, assemblies, exhibit, exhibitPath, hallAssets, isDevice, 
 import { cameraDirection, fitPerspective, glideView, type VertexGroup } from '../src/features/campus-equipment/camera-fit';
 import { exhibitDimensions } from '../src/features/campus-equipment/exhibit-dimensions';
 import { HALL_EXAMPLE_DEVICES } from '../src/features/campus-equipment/hall-example-data';
-import { attachInspectionOrbit, inspectionLighting } from '../src/features/campus-equipment/inspection-resources';
+import { attachInspectionOrbit } from '../src/features/campus-equipment/inspection-resources';
+import { viewerLighting } from '../src/lib/viewer-lighting';
 
 test('leaving the gallery releases the original keyboard target, even mid-Control or after detachment', () => {
   const root = new EventTarget();
@@ -38,7 +39,7 @@ test('leaving the gallery releases the original keyboard target, even mid-Contro
 
 test('the specular lookup shares pixel data but has separate lifetimes for concurrent renderers', () => {
   const shared = new DataTexture(new Uint8Array([45, 90, 180, 255]), 1, 1);
-  const left = inspectionLighting(), right = inspectionLighting();
+  const left = viewerLighting(), right = viewerLighting();
   const first = { uniforms: { dfgLUT: { value: shared } } };
   const second = { uniforms: { dfgLUT: { value: shared } } };
   const sibling = { uniforms: { dfgLUT: { value: shared } } };

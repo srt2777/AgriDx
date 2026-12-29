@@ -1,3 +1,4 @@
+import { locateLibraryEntry } from '../../../shared/library-entry-index';
 import { filteredCatalog, materialize } from './published-filters';
 import { decodeView, inflateView, type DecodeJob } from './decode-view';
 import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
@@ -153,6 +154,12 @@ async function readIds(data: PublishedCatalog, signal: AbortSignal) {
   return ids;
 }
 
+async function positionOf(data: PublishedCatalog, id: string, signal: AbortSignal) {
+  const ids = indexes.get(data);
+  if (ids || !data.entryRanges) return (ids ?? await readIds(data, signal)).indexOf(id);
+  return locateLibraryEntry(data.entryRanges, data.catalog.totals.entries, id, sha => loadAsset(sha, signal));
+}
+
 // Keep direct opens and unfiltered pagination independent of the search index.
 export async function publishedCatalog(query: string | CatalogFilters, signal: AbortSignal, view = current): Promise<KnowledgeCatalog | undefined> {
   if (!view) return;
@@ -169,10 +176,9 @@ export async function publishedCatalog(query: string | CatalogFilters, signal: A
     collection === 'learning' ? view.learningEntries : data.catalog.totals.entries;
   const page = filters.entry ? 1 : Math.min(Number(filters.page ?? 1), Math.max(1, Math.ceil(total / pageSize)));
   const start = (page - 1) * pageSize;
-  const ids = filters.entry ? await readIds(data, signal) : undefined;
-  const positions = filters.entry && ids ? [ids.indexOf(filters.entry)].filter(index => index >= 0)
+  const positions = filters.entry ? [await positionOf(data, filters.entry, signal)].filter(index => index >= 0)
     : Array.from({ length: Math.min(pageSize, total - start) }, (_, i) => libraryPosition(start + i, collection, view));
-  const entries = await materialize(data, positions.map(position => ({ position, edition: 0 })), loadAsset, signal, ids);
+  const entries = await materialize(data, positions.map(position => ({ position, edition: 0 })), loadAsset, signal);
   if (filters.entry) {
     if (entries.length && entries[0].entryId !== filters.entry) throw new Error('Knowledge point and evidence differ');
     if (collection !== 'all' && entries[0]?.collection !== collection) entries.length = 0;

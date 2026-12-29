@@ -14,6 +14,7 @@ import { knowledgeIdTokens, librarySearchText } from '../shared/catalog-selectio
 import type { CatalogProfile, LibraryRecord, LibraryText, PublishedFilters } from '../shared/knowledge-view';
 import { knowledgePointsJson } from '../server/knowledge/points';
 import type { LibraryEntry } from '../shared/knowledge-catalog';
+import { indexLibraryEntries } from '../shared/library-entry-index';
 import { assertCatalogGeneration, checkedPoints, isViewManifest, libraryPosition, type KnowledgeViewManifest } from '../shared/knowledge-view';
 
 // Run in a separate process so Vite never retains the offline index alongside its own bundle.
@@ -119,6 +120,7 @@ if (sourceText !== readFileSync(join(root, 'sources.json'), 'utf8') ||
 if (titles.size || ids.length !== entries) throw new Error('Incomplete graph index');
 const searchIndex = emit({ version: 1, blocks: search, bytes: bitsets });
 const published = { catalog, pageSize, rowsPerShard, directory: emit(ids), shards,
+  entryRanges: indexLibraryEntries(ids, emit),
   filters: emit(filters), search, searchIndex, rowsPerSearchBlock };
 const manifest: KnowledgeViewManifest = { schema: 1, builtAt, ...revision, chunks: snapshot.chunks.length,
   catalog: emit(published), points: emitJson(graphText) };

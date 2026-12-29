@@ -1,3 +1,12 @@
+/** Read inexpensive browser hints without creating a GPU context or importing Three. */
+export function lightStudio(
+  coarse = window.matchMedia('(pointer: coarse)').matches,
+  cores = navigator.hardwareConcurrency,
+  ram = (navigator as Navigator & { deviceMemory?: number }).deviceMemory,
+) {
+  return coarse || cores <= 6 || (ram !== undefined && ram <= 4);
+}
+
 /** A manual choice wins over responsive defaults for this visit only. */
 export function partOutlines(mobile: boolean, coarse: boolean, choice: boolean | null): boolean {
   return choice ?? (!mobile && !coarse);

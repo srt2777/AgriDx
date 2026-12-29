@@ -1,5 +1,6 @@
 import * as T from 'three';
-import { attachInspectionOrbit, inspectionLighting } from './inspection-resources';
+import { attachInspectionOrbit } from './inspection-resources';
+import { viewerLighting } from '../../lib/viewer-lighting';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { publicAsset } from '@/lib/public-asset';
@@ -165,7 +166,7 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       renderer.dispose();
       if (!canvas.isConnected) renderer.forceContextLoss();
     });
-    const lighting = inspectionLighting();
+    const lighting = viewerLighting();
     cleanup.push(lighting.dispose);
     for (const { paints } of groups) {
       for (const { material } of paints) material.onBeforeCompile = lighting.bind;
