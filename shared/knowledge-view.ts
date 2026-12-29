@@ -81,22 +81,54 @@ export function isNewerView(current: KnowledgeViewManifest, next: KnowledgeViewM
     (!sameRevision(current, next) || current.catalog !== next.catalog || current.points !== next.points);
 }
 
+// The public count is known before the first block arrives. For large
+// releases keep just one reference per slot and no insertion-order list.
+// The hash only selects a starting slot. Equality is always full ID equality.
+function pointIds(expected: number): (id: string) => boolean {
+  const overflow = new Set<string>();
+  const insert = (id: string) => {
+    const before = overflow.size;
+    return overflow.add(id).size !== before;
+  };
+  // Never size an unbounded allocation from a server-supplied number.
+  if (!Number.isSafeInteger(expected) || expected < 32768 || expected > 1_500_000) return insert;
+  const size = 2 ** Math.ceil(Math.log2(expected * 4 / 3));
+  const slots = new Array<string | undefined>(size);
+  return id => {
+    let hash = 2166136261;
+    for (let i = 0; i < id.length; i++) hash = Math.imul(hash ^ id.charCodeAt(i), 16777619);
+    const start = hash ^ (hash >>> 16);
+    // A long probe chain falls back to Set. Slots never move or clear
+    // during validation, so a repeated ID will follow the same path.
+    for (let probe = 0; probe < 32; probe++) {
+      const index = (start + probe) & (size - 1);
+      const prior = slots[index];
+      if (prior === id) return false;
+      if (prior === undefined) {
+        slots[index] = id;
+        return true;
+      }
+    }
+    return insert(id);
+  };
+}
+
 /** Accept complete groups or small runs from the same group. Both the
  * static build and the streaming client check every public ID exactly once. */
 export function checkPointBlocks(expected: GraphRevision) {
-  const ids = new Set<string>();
-  let archived = 0;
+  const unique = pointIds(expected.archivedEntries + expected.learningEntries);
+  let archived = 0, total = 0;
   return {
     add(group: KnowledgePointGroup) {
       if (!group || (group.collection !== 'archive' && group.collection !== 'learning') ||
           typeof group.label !== 'string' || !Array.isArray(group.entries)) throw new Error('Invalid knowledge point group');
       for (const row of group.entries) {
         if (!Array.isArray(row) || row.length !== 2 || !row[0] || typeof row[0] !== 'string' ||
-            typeof row[1] !== 'string' || !row[1].trim() || ids.has(row[0])) throw new Error('Invalid or repeated knowledge point');
-        ids.add(row[0]);
+            typeof row[1] !== 'string' || !row[1].trim() || !unique(row[0])) throw new Error('Invalid or repeated knowledge point');
+        total++;
       }
       if (group.collection === 'archive') archived += group.entries.length;
-      if (archived > expected.archivedEntries || ids.size - archived > expected.learningEntries) {
+      if (archived > expected.archivedEntries || total - archived > expected.learningEntries) {
         throw new Error('Too many knowledge points');
       }
     },
@@ -104,7 +136,7 @@ export function checkPointBlocks(expected: GraphRevision) {
       if (points.kbVersion !== expected.kbVersion || points.snapshotSha256 !== expected.snapshotSha256) {
         throw new Error('Knowledge graph generation mismatch');
       }
-      if (archived !== expected.archivedEntries || ids.size - archived !== expected.learningEntries) {
+      if (archived !== expected.archivedEntries || total - archived !== expected.learningEntries) {
         throw new Error('Knowledge point totals disagree with the catalog');
       }
     },

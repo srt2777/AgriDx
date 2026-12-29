@@ -1,8 +1,10 @@
 import { Matrix4, type Object3D, type PerspectiveCamera } from 'three';
+import { PHASE_STEPS, pointPhases } from './cloud-space';
 import { focusRadius, lensScale } from './cloud-lens';
 import type { Focus } from './hand-focus';
 
-export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: Float32Array, tints: Uint8Array, pointExtent: 0 | 1 = 1) {
+export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: Float32Array, tints: Uint8Array,
+  pointExtent: 0 | 1 = 1, phases = pointPhases(positions)) {
   const context = canvas.getContext('2d', { alpha: true });
   if (!context) throw new Error('Canvas 2D is unavailable');
 
@@ -12,20 +14,9 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
   const total = positions.length / 3;
   // Phase addresses, never coordinates. Tabulate the two periodic light
   // curves once per frame, then reuse them at every projected point.
-  const phases = new Uint8Array(total * 2);
   const radial = new Float32Array(256);
   const sparkle = new Float32Array(256);
-  const steps = 128 / Math.PI;
   const dense = !pointExtent && total > 240_000;
-
-  for (let i = 0; i < total; i++) {
-    const offset = i * 3;
-    const x = positions[offset], y = positions[offset + 1], z = positions[offset + 2];
-    const radiusPhase = 2 * Math.atan2(y, x) - 7.1 * Math.sqrt(Math.hypot(x, y, z)) + z * 2;
-    const sparklePhase = x * 87 + y * 151 + z * 59;
-    phases[i * 2] = Math.round(radiusPhase * steps);
-    phases[i * 2 + 1] = Math.round(sparklePhase * steps);
-  }
 
   // At archive scale every point still receives the exact screen and
   // lens transform. One pixel per sample avoids reblending the same
@@ -102,7 +93,7 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
       const brightness = Math.min(1.4, Math.max(.77, Math.sqrt(width * height / (3 * total))));
       data.fill(0);
       for (let phase = 0; phase < 256; phase++) {
-        const angle = phase / steps;
+        const angle = phase / PHASE_STEPS;
         radial[phase] = (.5 + .5 * Math.cos(angle - time * 1.48)) ** 7;
         sparkle[phase] = (.5 + .5 * Math.sin(angle + time * 1.3)) ** 14;
       }

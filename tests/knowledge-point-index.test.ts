@@ -72,3 +72,18 @@ test('分片扫描保留位边界、整组匹配和跨组顺序，翻页不再�
   }
   assert.equal(reads, expected.length * 4);
 });
+
+test('标题筛选逐项等于原文检索，允许任意长度，兼容跨前缀查询和补充平面', () => {
+  const samples = ['前轮距 １５００ mm', '同一行🚜举升', '同一行🚛制动', '𠀀滑移', 'ＡＢＣ－４５', 'fiﬂ', 'Ⅰ档，Ⅱ档',
+    '左右制动／脚踏板', '启动电机 ８.８ kW', '发动机 E\u0301tude', 'Ａ', 'İ', '温度 0℃', '英文 Manual 1.2 版本', '𠀀𠀁', '转向灯'];
+  const entries: [string, string][] = Array.from({ length: 4231 }, (_, i) =>
+    ['ID-' + i, '前检查项 ' + samples[i % samples.length] + ' — ' + i]);
+  const groups = indexPoints({ ...points, groups: [{ collection: 'archive', label: '机型甲', entries }] }).groups;
+  for (const query of [...samples, '项 左右', '— 4187', 'ID-12', 'ABC-45', '电机 8', 'é', '°C', '𠀁', '行🚛', '前检查项', '轮胎']) {
+    const expected = entries.filter(row => row.some(value => value.normalize('NFKC').toLowerCase()
+      .includes(query.normalize('NFKC').toLowerCase())));
+    const actual = findPoints(groups, query, 0, entries.length);
+    assert.equal(actual.total, expected.length, query);
+    assert.deepEqual(actual.rows.map(r => [r.id, r.title]), expected, query);
+  }
+});

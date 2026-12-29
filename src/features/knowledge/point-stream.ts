@@ -1,4 +1,5 @@
 import type { KnowledgePointGroup, KnowledgePoints } from '../../../shared/knowledge-points';
+import { titleAt } from './point-titles';
 import { yieldGraph } from './yield-graph';
 import { appendPoints, indexPoints, type PointColumns, type PointIndex } from './point-index';
 import { checkPointBlocks, checkedPoints, type GraphRevision } from '../../../shared/knowledge-view';
@@ -35,7 +36,7 @@ function withoutComma(line: string, required: boolean) {
 
 function copyPrefix(group: PointColumns, prior: PointColumns, count: number) {
   group.ids = prior.ids.slice(0, count);
-  group.titles = prior.titles.slice(0, count);
+  group.titles = Array.isArray(prior.titles) ? prior.titles.slice(0, count) : prior.titles.prefix(count);
   group.uppercaseIds = prior.uppercaseIds || group.ids.every(id => /^[A-Z0-9._-]+$/.test(id));
 }
 
@@ -101,7 +102,7 @@ export async function readPointStream(response: Response, expected: GraphRevisio
         const row = rows[i], at = offset + i;
         if (Array.isArray(row) && typeof row[0] === 'string' && row[0] === prior.ids[at]) {
           row[0] = prior.ids[at];
-          if (row[1] !== prior.titles[at]) identical = false;
+          if (row[1] !== titleAt(prior.titles, at)) identical = false;
         } else identical = false;
       }
       check.add({ collection: group.collection, label: group.label, entries: rows });
@@ -116,7 +117,7 @@ export async function readPointStream(response: Response, expected: GraphRevisio
         if (prefix && prior) copyPrefix(group, prior, prefix);
         prefix = 0;
         appendPoints(group, rows, prior);
-        for (let i = offset; i < group.titles.length; i++) {
+        if (Array.isArray(group.titles)) for (let i = offset; i < group.titles.length; i++) {
           const title = group.titles[i];
           let slot = title.length;
           for (let j = 0; j < title.length; j++) slot = (31 * slot + title.charCodeAt(j)) & 65535;

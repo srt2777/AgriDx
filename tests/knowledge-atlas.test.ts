@@ -18,6 +18,14 @@ test('后台分段排列与同步布局逐坐标一致，切换筛选后不会�
   const signal = new AbortController().signal;
   const ready = await prepareCloudSpace(groups, signal);
   assert.deepEqual(ready, cloudSpace(groups));
+  assert.equal(ready.phases.length, ready.count * 2);
+  for (let i = 0; i < ready.count; i++) {
+    const [x, y, z] = ready.position.subarray(i * 3, i * 3 + 3);
+    const wave = 2 * Math.atan2(y, x) - 7.1 * Math.sqrt(Math.hypot(x, y, z)) + z * 2;
+    const spark = x * 87 + y * 151 + z * 59;
+    assert.equal(ready.phases[i * 2], Math.round(wave * (128 / Math.PI)) & 255);
+    assert.equal(ready.phases[i * 2 + 1], Math.round(spark * (128 / Math.PI)) & 255);
+  }
   assert.equal(await prepareCloudSpace(groups, signal), ready);
   assert.deepEqual(await prepareCloudSpace([b], signal), cloudSpace([b], true));
   const stopped = AbortSignal.abort();

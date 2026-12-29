@@ -1,8 +1,9 @@
 import type { KnowledgePointGroup, KnowledgePoint, KnowledgePoints } from '../../../shared/knowledge-points';
+import { PACK_TITLES_AT, PointTitles, titleAt, titleProbes, normalizePoint as normalize, type TitleColumn } from './point-titles';
 
 export interface PointColumns extends Pick<KnowledgePointGroup, 'collection' | 'label'> {
   ids: string[];
-  titles: string[];
+  titles: TitleColumn;
   uppercaseIds: boolean;
 }
 export type PointIndex = Omit<KnowledgePoints, 'groups'> & { groups: PointColumns[] };
@@ -11,12 +12,16 @@ export type PointIndex = Omit<KnowledgePoints, 'groups'> & { groups: PointColumn
  * can share immutable strings. Never reuse an ID or title by position alone. */
 export function appendPoints(group: PointColumns, entries: KnowledgePoint[], previous?: PointColumns) {
   const offset = group.ids.length;
+  if (Array.isArray(group.titles) && offset + entries.length >= PACK_TITLES_AT) {
+    group.titles = new PointTitles(group.titles);
+  }
   for (let i = 0; i < entries.length; i++) {
     const [id, title] = entries[i];
     const at = offset + i;
     const unchanged = previous?.ids[at] === id;
     group.ids[at] = unchanged ? previous.ids[at] : id;
-    group.titles[at] = unchanged && previous.titles[at] === title ? previous.titles[at] : title;
+    const prior = unchanged && Array.isArray(previous.titles) ? previous.titles[at] : undefined;
+    group.titles.push(prior === title ? prior : title);
     if (group.uppercaseIds && !/^[A-Z0-9._-]+$/.test(id)) group.uppercaseIds = false;
   }
 }
@@ -35,7 +40,7 @@ export function resolvePoint(groups: readonly PointColumns[], id: string) {
   let offset = 0;
   for (const group of groups) {
     const local = group.ids.indexOf(id);
-    if (local !== -1) return { index: offset + local, id, title: group.titles[local], label: group.label, collection: group.collection };
+    if (local !== -1) return { index: offset + local, id, title: titleAt(group.titles, local)!, label: group.label, collection: group.collection };
     offset += group.ids.length;
   }
   return undefined;
@@ -53,8 +58,6 @@ export function pointIdAt(groups: readonly PointColumns[], index: number) {
   return undefined;
 }
 
-const normalize = (text: string) => text.normalize('NFKC').toLowerCase();
-
 /** Store only offsets. A cancelled search cannot pin an obsolete graph.
  * A dense result costs one bit per point plus a small directory of blocks. */
 const BLOCK = 512;
@@ -67,6 +70,7 @@ export function* scanPoints(groups: readonly PointColumns[], query: string): Gen
   if (!needle) return hits;
   const idQuery = /^[a-z0-9._-]+$/.test(needle) ? needle.toUpperCase() : '';
   const hasDash = needle.includes('-');
+  const probes = titleProbes(needle);
   for (const [group, { label, ids, titles, uppercaseIds }] of groups.entries()) {
     if (normalize(label).includes(needle)) {
       hits.total += ids.length;
@@ -78,8 +82,10 @@ export function* scanPoints(groups: readonly PointColumns[], query: string): Gen
       const stop = Math.min(ids.length, start + BLOCK);
       let bits: Uint32Array | undefined;
       for (let i = start; i < stop; i++) {
-        const id = ids[i], title = titles[i];
+        const id = ids[i];
         if (!(uppercaseIds ? idQuery && id.includes(idQuery) : normalize(id).includes(needle))) {
+          if (!Array.isArray(titles) && !titles.mayContain(i, probes)) continue;
+          const title = titleAt(titles, i)!;
           if (hasDash && !/[-﹣－]/.test(title)) continue;
           if (!normalize(title).includes(needle)) continue;
         }
@@ -107,7 +113,7 @@ export function pointPage(groups: readonly PointColumns[], hits: PointHits, page
       const stop = bits ? Math.min(BLOCK, ids.length - start) : ids.length;
       for (let n = first; n < stop && rows.length < limit; n++) {
         if (bits && !(bits[n >>> 5] & (1 << (n & 31)))) continue;
-        if (!bits || previous++ >= offset) rows.push({ id: ids[start + n], title: titles[start + n], label });
+        if (!bits || previous++ >= offset) rows.push({ id: ids[start + n], title: titleAt(titles, start + n)!, label });
       }
       if (rows.length === limit) break;
     }

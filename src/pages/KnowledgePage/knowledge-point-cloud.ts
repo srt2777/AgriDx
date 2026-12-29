@@ -11,6 +11,7 @@ import type { Focus } from './hand-focus';
 
 const vertexShader = /* glsl */ `
   attribute vec3 tint;
+  attribute vec2 phaseSteps;
   uniform float time;
   uniform float size;
   uniform float intensity;
@@ -36,12 +37,9 @@ const vertexShader = /* glsl */ `
     clip.xy += 2. * delta * (scale - 1.) / screenSize * clip.w;
     gl_Position = clip;
 
-    float radius = length(position);
-    // A current of light sweeps the spiral. Positions remain identical
-    // to the points projected for picking, including during playback.
-    float phase = 2. * atan(position.y, position.x) - 7.1 * sqrt(radius) + position.z * 2.;
-    float wave = pow(.5 + .5 * cos(phase - time * 1.48), 7.);
-    float glint = pow(.5 + .5 * sin(dot(position, vec3(87., 151., 59.)) + time * 1.3), 14.);
+    vec2 phase = phaseSteps * (3.141592653589793 / 128.);
+    float wave = pow(.5 + .5 * cos(phase.x - time * 1.48), 7.);
+    float glint = pow(.5 + .5 * sin(phase.y + time * 1.3), 14.);
     float selected = step(distance(position, selectedPosition), .000001);
     float depth = clamp(3.1 / max(.1, -view.z), .54, 1.56);
     float sweep = rim * rim * (.45 + .55 * wave);
@@ -103,24 +101,28 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     gl.deleteSync(fence);
     fence = null;
     // A long pause or hidden tab is not evidence that the GPU is slow.
-    if (latency < 1200) {
-      if (controlled && latency >= 170 || state === gl.WAIT_FAILED) slowFrames = 3;
+    // A timed-out draw is still queued. Switch once without submitting
+    // another full point set to a GPU that has not finished the first one.
+    if (state === gl.TIMEOUT_EXPIRED || state === gl.WAIT_FAILED) slowFrames = 3;
+    else if (latency < 1200) {
+      if (controlled && latency >= 170) slowFrames = 3;
       else slowFrames = latency > 100 ? slowFrames + 1 : 0;
     }
     return true;
   }
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
-  const { position, tints, count, anchors } = layout;
+  const { position, tints, phases, count, anchors } = layout;
   const markers = Array.from(labels?.querySelectorAll('button') ?? [], button => {
     const slot = anchors.get(groups[Number(button.dataset.group)]);
     return { button, slot, x: 0, y: 0 };
   });
   const pin = labels?.querySelector<HTMLElement>('.cloud-pin');
-  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 80_000 ? 0 : 1);
+  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 80_000 ? 0 : 1, phases);
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(position, 3));
   geometry.setAttribute('tint', new BufferAttribute(tints, 3, true));
+  geometry.setAttribute('phaseSteps', new BufferAttribute(phases, 2));
   const material = new ShaderMaterial({
     vertexShader, fragmentShader, transparent: true, depthWrite: false, depthTest: false,
     uniforms: {
