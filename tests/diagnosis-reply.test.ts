@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { buildDiagnosticReply, renderDiagnosticReply, hasReliableManualEvidence } from '../server/diagnosis/reply';
 import type { CoordinationDecision, DiagnosticReply } from '../shared/diagnosis';
-import { SAFE_SERVICE, SAFE_STOP, safetyOpening } from '../shared/diagnostic-presentation';
+import { SAFE_SERVICE, SAFE_STOP, safetyOpening, singlePrecaution } from '../shared/diagnostic-presentation';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
 const route: CoordinationDecision = { requestedMode: 'knowledge_only', effectiveMode: 'knowledge_only', route: 'local', reason: 'local_requested', evidenceLevel: 'partial', llmConfigured: false };
@@ -265,6 +265,22 @@ test('只查蓝烟故障表时，仅保留同色通识与出处，追问版次�
   const missing = buildDiagnosticReply({ ...input, chunks: [black] });
   assert.equal(missing.supportLevel, 'none');
   assert.doesNotMatch(JSON.stringify(missing), /黑烟|OTHER-TEST/);
+});
+
+test('现场单条预防提示直接呈现，仍保留专业限制和追问，不合并带引用或多步操作', () => {
+  const step = { text: '禁止靠近转动部位。', kind: 'professional' as const, evidenceIds: [], priority: 0 };
+  const reply: DiagnosticReply = {
+    understanding: '先安全停机。', supportLevel: 'none', questions: [{ text: '当时有报警吗？' }],
+    causes: [], suggestions: [step], sourceNote: '现场安全提示。',
+  };
+  assert.equal(singlePrecaution(reply), step.text);
+  assert.equal(renderDiagnosticReply(reply), '先安全停机。\n\n禁止靠近转动部位。\n\n当时有报警吗？\n\n现场安全提示。');
+  const cited = { ...step, evidenceIds: ['KB-TEST-011'] };
+  assert.match(renderDiagnosticReply({ ...reply, suggestions: [cited] }), /禁止靠近转动部位。.*KB-TEST-011/);
+  for (const variant of [{ suggestions: [step, step] }, { suggestions: [cited] },
+    { suggestions: [{ ...step, priority: 1 }] }, { aiSupplement: '需复核' }, { supportLevel: 'reference_only' as const }]) {
+    assert.equal(singlePrecaution({ ...reply, ...variant }), undefined);
+  }
 });
 
 test('故障表安全提示置顶，单页引用去重，保留每条证据、适用条件和原文', () => {

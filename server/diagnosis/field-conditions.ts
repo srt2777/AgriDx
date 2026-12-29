@@ -297,7 +297,7 @@ export function conditionFollowUp(t: string, last?: Family) {
 }
 
 /** Keep the difference between an observation, a comparison and an inference. */
-export function captureConditions(s: FieldReport, t: string, prior?: FieldReport) {
+export function captureConditions(s: FieldReport, t: string, prior?: FieldReport, statement = t) {
   if (s.family === 'hot' && (risingCoolantGauge(t) || (prior?.family === 'hot' && prior.risingGauge))) {
     s.risingGauge = true;
   }
@@ -458,13 +458,25 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
   }
   if ((s.family === 'hot' || s.family === 'heat') && /(?:空车|没带农具).{0,6}(?:没事|正常).{0,9}(?:犁地|干活|作业)/.test(t)) o.when = '空车正常，作业时升温';
   if (s.family === 'rotation') {
-    if (shaftLoad.test(t.replace(deniedIncident, ''))) {
+    if (/(?:断开|切断|分离|脱开).{0,12}(?:还在转|还转着|还没停|仍在转|不停转|没停转)/.test(t) &&
+        !/不是|没(?:有)?断开|还没分离|如果|假如|会不会|是否/.test(t)) {
+      o.motion = '断开后仍在转动';
+      delete o.speed;
+    } else if (shaftLoad.test(t.replace(deniedIncident, ''))) {
       o.when = '动力输出接合期间';
       if (/行走|车速/.test(t) && /同时变慢|一块变慢/.test(t)) o.motion = '行走和动力输出同时变慢';
       else if (/熄火|憋(?:灭|熄|停)/.test(t)) o.motion = /差点|快要|感觉要|就要|就会|会熄火/.test(t) ? '有熄火迹象' : '出现熄火';
       else o.motion = /没劲/.test(t) ? '接合后动力不足' : '接合后转速下降';
     }
-    if (/转速没变|转速正常/.test(t) && /发动机|拖拉机/.test(t)) o.speed = '发动机转速未明显变化';
+    // The compact form has already stripped question marks. A question
+    // about the engine, or a reported change of implement rpm, is not a reading.
+    if (!/[?？]|吗|没留意|不清楚|不确定|没看|好像|是不是|不是|是否|并非|如果|假如|没说|不知道/.test(statement)) {
+      if (/(?:发动机|柴油机|拖拉机)(?:的)?转速(?:也|当时)?(?:没(?:有)?(?:变|掉|降)|不变|正常|稳定)/.test(t)) {
+        o.speed = '发动机转速未明显变化';
+      } else if (/(?:发动机|柴油机)(?:的)?转速(?:也|同时|跟着|也跟着)?(?:掉了|下降|降了|往下掉)/.test(t)) {
+        o.speed = '发动机转速同时下降';
+      }
+    }
     if (/有时候转有时候不转|时转时停/.test(t)) o.motion = '时转时停';
     if (/缠住|缠草/.test(t) && !/没|不是/.test(t)) o.other = '转动部位有缠绕物';
     if (/轴慢了|轴转得慢/.test(t)) o.motion = '轴转得慢';
@@ -631,12 +643,16 @@ export function contrastAdvice(s: FieldReport): string | undefined {
       }
       if (o.crank?.includes('能转') && (o.change === '长时间停放过' || s.purpose === 'summary')) return '马达转和发动机实际被带动是两件事。若当时发动机确实跟着转却没着火，请维修人员核对起动许可和燃油供给。不要再次启动、拆油管或短接。';
       return;
-    case 'rotation':
-      if (o.when === '动力输出接合期间' && !o.other) return '先按本机规程安全停车、断开动力输出并停机，防止误启动。远离传动轴和农具，不要重新接合试转或绕过联锁。' +
+    case 'rotation': {
+      const stop = o.parked === '已停稳' ? '车已停稳，仍有卷入风险。按本机规程' : '先按本机规程安全停车、';
+      if (o.motion === '断开后仍在转动') return stop + '停机并防止误启动。断开后仍在转动，不能据此确认动力已经隔离。' +
+        '所有人远离转动部件，不要靠近查看、用手制停或重新接合试转。请专业人员现场核实。';
+      if (o.when === '动力输出接合期间' && !o.other) return stop + '断开动力输出并停机，防止误启动。远离传动轴和农具，不要重新接合试转或绕过联锁。' +
         '报修时说明动力输出接合时的表现' + (o.motion ? '（' + o.motion + '）' : '') + '，请专业人员一起核对发动机和农具负载。';
-      if (o.other || o.motion === '时转时停' || o.motion === '轴转得慢') return '先按本机规程安全停车、停机并防止误启动。所有人远离传动轴和农具。' +
+      if (o.other || o.motion === '时转时停' || o.motion === '轴转得慢') return stop + '停机并防止误启动。所有人远离传动轴和农具。' +
         [o.motion, o.other, o.speed].filter(Boolean).join('，') + '。请专业人员核对动力输出和农具传动。不要安排旁人靠近观察、试转或徒手清理。';
       return;
+    }
     case 'power':
       if (s.purpose === 'rpm') return '转速是发动机每分钟转多少圈，表上常写 rpm 或 r/min。它和车速不同。只要回忆干活时指针有没有往下走，没看也没关系，不用再开车。';
       if (s.purpose === 'summary') {

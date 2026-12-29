@@ -76,7 +76,7 @@ html:root .new-version-shell[data-ui-version][data-route='/chat'] .new-version-w
 .chat-answer :is(li,ol,ul) { line-height: 1.75; }
 .chat-answer li { padding-inline-start: .18rem; }
 .chat-answer li::marker { font-weight: var(--ui-medium); color: var(--surface-blue); }
-.chat-answer .chat-steps li[data-urgent], .chat-safety {
+.chat-answer .chat-steps li[data-urgent], .chat-answer .chat-precaution, .chat-safety {
   color: var(--field-amber-ink); font-weight: var(--ui-strong);
 }
 .chat-safety { margin-block-end: .65rem; font-size: var(--ui-label); }

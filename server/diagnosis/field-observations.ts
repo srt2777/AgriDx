@@ -153,6 +153,11 @@ function next(s: FieldReport): Question | undefined {
       return pick(ask('motion', '回想当时，农具是升降完全不动、升得很慢、升起后自己往下掉，还是能升降但干活带不动？',
         '升降完全不动', '升得很慢', '升起后自己往下掉', '能升降但带不动'), warning, change);
     case 'rotation':
+      if (o.motion === '断开后仍在转动') return pick(parked);
+      if (o.parked === '已停稳' && o.motion === '转了一会儿又停了' && !seen(s, 'speed')) {
+        return pick(ask('speed', '只回想停转那一刻，发动机转速也掉了，还是发动机转速没变？没留意也没关系，不用试车。',
+          '发动机转速也掉了', '发动机转速没变', '没留意'), warning, change);
+      }
       return o.parked === '已停稳' ? pick(
         ask('motion', '只回想刚才的表现，转动部分是没转、转得很慢，还是在转但有怪声？',
           '没转', '转得很慢', '在转但有怪声', '没看清'), warning, change) : pick(parked);
@@ -819,7 +824,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   // A terse answer is only about rpm when the last question actually asked
   // about rpm. Never turn a change of sound into an observed gauge reading.
   const t = short ?? (asked?.slot === 'speed' && /^(?:也|是|是的)?(?:往下掉|掉了|降了|往下降了|没掉|没降|没变|没怎么降|没怎么掉|没怎么变)(?:啊|呀|一点|好多)?$/.test(raw)
-    ? '转速' + raw : asked?.slot === 'speed' && /^(?:没看|没看过|我没看)$/.test(raw) ? '没看转速表' : raw);
+    ? (prior?.family === 'rotation' ? '发动机转速' : '转速') + raw : asked?.slot === 'speed' && /^(?:没看|没看过|我没看)$/.test(raw) ? '没看转速表' : raw);
   // A standalone question about a printed failure row still goes through
   // the high-risk router (steering), without overriding its safety reply
   // with an invented report of an active incident. No prior field history,
@@ -1067,7 +1072,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
     s.skipped = s.skipped.filter(slot => slot !== 'mark' && slot !== 'side');
     s.offered = s.offered?.filter(question => !/胎侧|双胎/.test(question));
   }
-  captureConditions(s, reported, prior);
+  captureConditions(s, reported, prior, statement);
   if (s.family === 'tyreSize' && /胎压|多少气|几个气|打啥气|打多大气|[打充]几(?:个)?压|(?:轮胎|车胎|[前后][轮胎]).{0,7}(?:充多少|打多少|气压|压力)/.test(t)) s.observed.measure = '核对胎压';
   if (s.family === 'start') {
     const o = s.observed;
@@ -1150,7 +1155,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   // can confirm an existing observation without changing any fields.
   const confirmation: FieldReport = { family: s.family, observed: {}, skipped: [], turns: 1 };
   if (!asksClutch) capture(confirmation, reported);
-  captureConditions(confirmation, reported);
+  captureConditions(confirmation, reported, undefined, statement);
   if (!family && !s.purpose && !unknownSlot && !s.askedAboutSlip && !proposedPart && !unsure.test(t) && !inputChanged && !Object.keys(confirmation.observed).length &&
     !(previous && seen(s, previous.slot) && previous.options.includes(t)) &&
     !/^(?:然后呢|那怎么办|还有呢|下一步呢|怎么弄|咋办|怎么办|那咋办|还有什么办法|是的)$/.test(t)) return;
@@ -1304,7 +1309,9 @@ function focusAdvice(s: FieldReport) {
   if (s.family === 'rotation' && o.parked === '已停稳') {
     const report = o.motion ? '你提到' + o.motion + '。' : '';
     return '车已停稳，转动部件仍有卷入风险。按本机规程安全停机，防止意外启动。不要靠近传动轴或刀具，也不要重新接合试转。' +
-      report + '请专业人员核对转动部位。若当时挂着农具，报修时说明农具类型和转停情况。';
+      report + (o.speed === '发动机转速未明显变化' ? '当时发动机转速没变，报修时请专业人员重点核对动力输出和农具传动。'
+        : o.speed === '发动机转速同时下降' ? '当时发动机也掉转速，请专业人员一起核对发动机出力和农具负载。'
+        : '请专业人员核对转动部位。若当时挂着农具，报修时说明农具类型和转停情况。');
   }
   if (s.family === 'rotation' && o.motion) return '你提到' + o.motion + '。' + reminders.rotation;
   if (s.family === 'unidentified' && o.assembly === '组装情况待核实') return '先停用，核实整机来历和安全状态。价格或厂家规模不能判断车辆是否合法。只说已经知道的情况。';
@@ -1371,7 +1378,8 @@ export function fieldReply(s: FieldReport): DiagnosticReply {
   return {
     topic: observedTerms(s) || '异常表现', understanding, supportLevel: 'none', causes: [],
     suggestions: fieldDanger(s) && s.family !== 'rescueQuestion' && s.family !== 'injury' && s.family !== 'acid' && s.family !== 'crushQuestion' && s.family !== 'crush' && s.family !== 'starterRunOn' && s.family !== 'entrapment' ? [{
-      text: '停止危险作业，不安排试车、拆检或调压。', kind: 'professional', priority: 0, evidenceIds: [],
+      text: s.family === 'rotation' ? '不要自行拆检、调压或解除安全联锁。' : '停止危险作业，不安排试车、拆检或调压。',
+      kind: 'professional', priority: 0, evidenceIds: [],
     }] : [],
     questions: q ? [{ text: q.text, options: q.options }] : [],
     sourceNote: s.family === 'smokeTerm' ? '通用词义，尚未定位原文。' : fieldDanger(s) ? '现场安全提示，未判定具体故障。' : '依据你的现场描述。',

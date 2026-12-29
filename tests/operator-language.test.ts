@@ -504,6 +504,38 @@ test('手册原因需要已停稳的原话和独立的追问。驾驶、假设�
   }
 });
 
+test('轴先转后停只在停车后询问事发时的发动机转速，已知读数和不确定回答分开保留', () => {
+  const first = observeTurn(undefined, '后头那个输出转的轴转一会就自己停了')!;
+  assert.equal(first.family, 'rotation');
+  assert.match(fieldReply(first).questions[0].text, /停稳/);
+  const stopped = observeTurn(first, '车已经停稳了，农具也放地上了')!;
+  const reply = fieldReply(stopped);
+  assert.match(reply.questions[0].text, /回想.*发动机转速.*不用试车/);
+  assert.equal(reply.suggestions.length, 1);
+  assert.match(reply.suggestions[0].text, /不要自行拆检、调压/);
+  assert.doesNotMatch(reply.suggestions[0].text, /停止危险作业/);
+  for (const [answer, mention] of [['发动机转速没变', /动力输出和农具传动/], ['发动机转速也掉了', /发动机出力和农具负载/]] as const) {
+    const next = observeTurn(stopped, answer)!;
+    assert.equal(next.family, 'rotation');
+    const result = fieldReply(next);
+    assert.match(result.understanding, mention);
+    assert.match(result.understanding, /卷入风险.*不要重新接合/);
+    assert.doesNotMatch(result.questions[0]?.text ?? '', /停转那一刻/);
+    assert.equal(result.causes.length, 0);
+  }
+  const coasting = fieldReply(observeTurn(stopped, '断开动力后还在转', reply.questions[0].text)!);
+  assert.match(coasting.understanding, /断开后仍在转动.*远离.*不要靠近/);
+  assert.doesNotMatch(coasting.understanding, /转了一会儿又停了/);
+  assert.equal(coasting.questions.length, 0);
+  const tool = fieldReply(observeTurn(stopped, '农具转速下降', reply.questions[0].text)!);
+  assert.doesNotMatch(tool.questions[0]?.text ?? '', /停转那一刻/);
+  assert.equal(observeTurn(stopped, '没变', reply.questions[0].text)?.observed.speed, '发动机转速未明显变化');
+  for (const answer of ['没留意', '不确定发动机转速也掉了', '发动机转速没变吗？', '发动机转速也掉了?', '农具转速下降']) {
+    const next = observeTurn(stopped, answer)!;
+    assert.equal(next?.observed.speed, undefined);
+  }
+});
+
 test('完整控制器读数才接受口语补充，数字和设备切换不拼成一个代码', () => {
   const t = 'ECU 000097.03，这串数字是什么意思';
   assert.equal(isBareControllerQuestion(t), true);

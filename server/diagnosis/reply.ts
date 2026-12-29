@@ -6,7 +6,7 @@ import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
 import { axleReading, axleReference } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
-import { SAFE_SERVICE, SAFE_STOP, safetyOpening } from '../../shared/diagnostic-presentation';
+import { SAFE_SERVICE, SAFE_STOP, safetyOpening, singlePrecaution } from '../../shared/diagnostic-presentation';
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { spokenEntryId, manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
@@ -1022,9 +1022,12 @@ export function renderDiagnosticReply(reply: DiagnosticReply): string {
   if (reply.causes.length) sections.push('可能原因（待验证）\n' +
     reply.causes.map(cause => '- ' + cause.text + cite(cause.evidenceIds)).join('\n'));
   if (reply.aiSupplement) sections.push('AI补充分析（推断，需核对）\n' + reply.aiSupplement);
-  if (!opening && reply.suggestions.length) sections.push('建议按以下顺序处理\n' + reply.suggestions.map((suggestion, i) =>
+  const precaution = singlePrecaution(reply);
+  if (precaution) sections.push(precaution);
+  else if (!opening && reply.suggestions.length) sections.push('建议按以下顺序处理\n' + reply.suggestions.map((suggestion, i) =>
     (i + 1) + '. ' + suggestion.text + cite(suggestion.evidenceIds)).join('\n'));
-  if (reply.questions.length) sections.push('需要确认\n' + reply.questions.map((question, i) =>
+  if (precaution && reply.questions.length === 1) sections.push(reply.questions[0].text);
+  else if (reply.questions.length) sections.push('需要确认\n' + reply.questions.map((question, i) =>
     (i + 1) + '. ' + question.text).join('\n'));
   sections.push(reply.sourceNote);
   return sections.filter(Boolean).join('\n\n');

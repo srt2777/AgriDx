@@ -7,7 +7,7 @@ import { DiagnosticTractor } from './DiagnosticTractor';
 import { ThreadTools } from './ThreadTools';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
-import { safetyOpening } from '../../../shared/diagnostic-presentation';
+import { safetyOpening, singlePrecaution } from '../../../shared/diagnostic-presentation';
 import { useRef, useLayoutEffect, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
 import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer, Activity, ChevronDown } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
@@ -619,7 +619,8 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
   const finding = opening?.finding ?? originalFinding;
   const instructionsFirst = style === 'steps' || reply?.suggestions.some(step => step.priority === 0);
   const generalCauses = reply?.causes.every(cause => cause.basis === 'general_hypothesis');
-  const steps = !opening && reply?.suggestions.length ? <section className="chat-steps mt-4">
+  const precaution = reply && singlePrecaution(reply);
+  const steps = precaution ? <p className="chat-precaution">{precaution}</p> : !opening && reply?.suggestions.length ? <section className="chat-steps mt-4">
     <h3 className="mb-2 font-semibold">{t('建议先做', 'Suggested next steps')}</h3>
     <ol className="list-decimal space-y-2 pl-5">{[...reply.suggestions].sort((a, b) => a.priority - b.priority)
       .map((suggestion, index) => <li key={index} data-urgent={suggestion.priority === 0 || undefined}>{suggestion.text}</li>)}</ol>
