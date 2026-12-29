@@ -1,0 +1,17 @@
+{
+  "source_sha256": "75cd2f874ca940413f3abd2127e99577a70c201a78652394c1e642e274f2fbf4",
+  "physical_page": 31,
+  "original_draft_count": 7,
+  "overlaps": [
+    {
+      "draft_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P031-02",
+      "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-012",
+      "reason": "同一手册图75和同一100小时换机滤条件，沿用已归档条目。"
+    },
+    {
+      "draft_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P031-06",
+      "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-021",
+      "reason": "同一手册动力下降、负压灯与空滤维护触发条件，沿用已归档条目。"
+    }
+  ]
+}
