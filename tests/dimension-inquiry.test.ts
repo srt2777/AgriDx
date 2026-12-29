@@ -149,3 +149,48 @@ test('closed LF captions preserve field, source limits and independent machine i
   assert.equal(ask('不知道啥型号', '车宽是多少')?.reply?.questions.length, 1);
   assert.equal(ask('其实我是国四的', '轴距是多少')?.reply?.supportLevel, 'none');
 });
+
+test('when the driver has no handbook, stop before choosing an edition or asking for the known machine again', async t => {
+  configureIndexedModels([{ source: 'fixture', text: 'fixture', heading: 'fixture', brand: '约翰迪尔', models: ['6M-2104'] }]);
+  t.after(() => configureIndexedModels([]));
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: () => assert.fail('unexpected search'),
+  });
+  const request = { machineType: '拖拉机', diagnosisMode: 'knowledge_only' as const };
+  const start = user('约翰迪尔 6M-2104 轴距多少');
+  const first = await run({ ...request, history: [start] });
+  assert.match(first.diagnosticReply!.questions[0].text, /手册/);
+  const prev = [start, { role: 'assistant' as const, content: first.choices[0].message.content }];
+  for (const term of ['不清楚', '手边没有', '不知道是哪一版', '没带手册']) {
+    const end = await run({ ...request, history: [...prev, user(term)] });
+    assert.match(end.diagnosticReply!.understanding, /核对封面.*序列号/);
+    assert.doesNotMatch(end.choices[0].message.content, /看清哪些字母|2685|2800/);
+    assert.equal(end.diagnosticReply!.questions.length, 0);
+    assert.equal(end.knowledgeSources.length, 0);
+  }
+  assert.equal(measurementTurn([...prev, user('不清楚，前轮在冒烟')], scope), undefined);
+});
+
+test('a missing tyre size closes the wheel chart without asking for an already known model', async t => {
+  configureIndexedModels([{ source: 'fixture', text: 'fixture', heading: 'fixture', brand: '约翰迪尔', models: ['6145R'] }]);
+  t.after(() => configureIndexedModels([]));
+  const run = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: () => assert.fail('no tyre data'),
+    prepareRetrieval: async () => assert.fail('incomplete chart'),
+  });
+  for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+    for (const side of ['前', '后']) {
+      const opening = user('约翰迪尔 6145R ' + side + '轮距多少');
+      const start = await run({ history: [opening], machineType: '拖拉机', diagnosisMode });
+      assert.match(start.diagnosticReply!.questions[0].text, /胎侧/);
+      const prompt = { role: 'assistant' as const, content: start.choices[0].message.content };
+      for (const missing of ['不清楚', '不知道', '看不清']) {
+        const end = await run({ history: [opening, prompt, user(missing)], machineType: '拖拉机', diagnosisMode });
+        assert.equal(end.diagnosticReply!.questions.length, 0, end.diagnosticReply!.understanding);
+        assert.match(end.diagnosticReply!.understanding, /不用开车或拆轮/);
+        assert.equal(end.knowledgeSources.length, 0);
+        assert.equal(end.diagnosisTrace?.aiAttempts, 0);
+      }
+    }
+  }
+});

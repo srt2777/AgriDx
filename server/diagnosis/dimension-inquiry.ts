@@ -21,10 +21,13 @@ function formatMillimetres(mm: number, requested: string) {
   return original;
 }
 
+const chooseBook = '随车手册封面是哪一版？';
+const confirmBook = '随车手册封面上的编号和版次是什么？';
+
 function clarification(understanding: string): DiagnosticReply {
   return {
     topic: '6M-2104 · 外形尺寸', understanding, supportLevel: 'none', causes: [], suggestions: [],
-    questions: [{ text: '随车手册封面上的编号和版次是什么？' }], sourceNote: '',
+    questions: [{ text: confirmBook }], sourceNote: '',
   };
 }
 
@@ -96,7 +99,7 @@ export function dimensionInquiry(history: readonly DiagnosticHistoryMessage[], s
     topic: '6M-2104 · 外形尺寸', supportLevel: 'reference_only',
     understanding: (compare ? '两版手册的尺寸不同。\n' : '') + rows.join('\n'),
     causes: [], suggestions: [],
-    questions: compare ? [{ text: '随车手册封面是哪一版？', options: books.map(b => b.book) }] : [],
+    questions: compare ? [{ text: chooseBook, options: books.map(b => b.book) }] : [],
     sourceNote: books.map(b => dimensionCitation(b) + ' · ' + b.source).join('\n'),
   };
 }
@@ -142,6 +145,15 @@ export function measurementTurn(history: readonly DiagnosticHistoryMessage[], sc
     return { reply: { ...clarification('版本或改装情况会影响尺寸。请先核对随车资料，不要沿用其他配置的数值。'),
       topic: '核对尺寸表适用条件' } };
   }
+  // Declining to identify the book is different from being unsure of the
+  // machine. Don't ask for a second plate or select a print on the user's behalf.
+  const promptText = history.at(-2)?.role === 'assistant' ? history.at(-2)!.content : '';
+  if (lastMeasure && (promptText.includes(chooseBook) || promptText.includes(confirmBook)) &&
+      /^(?:补充:)?(?:不清楚|不知道|不记得|没看清|看不清|不确定|手边没有|没带|没有|找不到)(?:是哪一版|手册|说明书|版次|版本)?$/.test(tidy(last.content))) {
+    return { reply: { topic: '核对尺寸表适用条件', supportLevel: 'none', sourceNote: '',
+      understanding: '先不选用具体尺寸。找到随车手册后，核对封面的编号、版次和适用机型。若标有序列号范围，也要与本机核对。',
+      questions: [], suggestions: [], causes: [] } };
+  }
   if (before && /^(?:不知道|不清楚|不记得|看不清)(?:啥|什么|是啥)?(?:牌子|机型|型号)?$/.test(tidy(last.content))) {
     return { reply: { topic: '核对' + before.label, understanding: '先找随车说明书封面，或在安全停机后查看整机铭牌。',
       questions: [{ text: '能看清哪些字母或数字？请按原样发来，不必提供完整出厂编号。' }],
@@ -160,7 +172,7 @@ export function measurementTurn(history: readonly DiagnosticHistoryMessage[], sc
   if (current && machines.length === 2) return prompt('你问到了两台车，' + label + '要按各自的手册核对。',
     '先查哪台车？请说一下完整型号。');
   if (!model) return prompt(label + '随车型和配置变化。', '铭牌上的品牌和完整型号是什么？');
-  const missing = { missing: prompt('还没有核对到这台车在当前配置下的' + label + '。', '随车手册封面上的编号和版次是什么？').reply };
+  const missing = { missing: prompt('还没有核对到这台车在当前配置下的' + label + '。', confirmBook).reply };
   const compact = (s: string) => s.replace(/[-()]/g, '');
   if (!current && (!selected || compact(selected[1]) !== compact(model))) return missing;
   if (current && machines.length && compact(oneMachine.exec(machines[0])![1]) !== compact(model)) return missing;

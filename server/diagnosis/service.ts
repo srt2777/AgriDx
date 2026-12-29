@@ -296,10 +296,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const canReadTable = !prior && !scope.engineModel && !scope.faultCodes?.length &&
       !telemetrySummary && !clarificationNeeded;
     const directCell = canReadTable && history.length === 1 && !!cellRequest(currentQuery);
-    const measure = canReadTable && !directCell && !report && !context.switchedMachine &&
+    const measurement = canReadTable && !directCell && !report && !context.switchedMachine &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted'
       ? measurementTurn(history, scope) : undefined;
-    const exactCellRequest = directCell || !!measure?.question;
+    const exactCellRequest = directCell || !!measurement?.question;
     const localIntake = !prior && !tyreField && !exactCellRequest &&
       !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
@@ -322,6 +322,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
     const boltQuery = canReadChart && !chart && !context.switchedMachine ? gradeFollowUp(history) : undefined;
+    // A specialist chart knows which value was requested. For example,
+    // “不清楚” after a tyre-size prompt is about the tyre, not the tractor.
+    const measure = chart || boltQuery ? undefined : measurement;
     const clutchRisk = clutchServiceRisk(currentQuery);
     const pumpRisk = pumpServiceRisk(currentQuery);
     // Keep the existing multi-turn quantity check for an unspecified oil

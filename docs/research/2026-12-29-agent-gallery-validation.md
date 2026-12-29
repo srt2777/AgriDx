@@ -10,6 +10,7 @@
 | 司机说“踩脚刹才响”，回答给出了保险丝禁令 | 只确认响声与制动的时间关系，先确认是否安全停车。停稳后只问先前留意到的变化。车辆重新滑动时撤回停稳状态。确有电路问题时仍保留禁令。 |
 | “刹车时不响，只有转弯时响”被当成制动故障，“没卷到人”触发了人员急救 | 将否定与相应现象一起处理。覆盖“转弯响、直行不响”以及同一句话中另一人确实被卷入的反例。保留停机、远离、救援的优先级。 |
 | 整库词典把轴距值 2800、图中配置 MR47 和印刷页 500A-1 当成另外三台车 | 只在尺寸数值、图中配置和手册页码所在的位置排除误判。保留约翰迪尔 2800 这个真实机型。查 6M-2104 时对比 H1 和 G4 两版，补充版次后只引用一版。 |
+| 说了“约翰迪尔 6145R 前轮距多少”，回答“不清楚”胎号后又被要求找铭牌 | 恢复轮距表自己的追问顺序。前轮、后轮各用“不清楚”“不知道”“看不清”测试自动和仅本地模式。没有胎号就停在这里，不报数、不要求开车或拆轮。另测 6M-2104 查轴距但手边没有手册，不替车主选印次。 |
 | 设备栏已有 LF804S，直接问轴距却返回无关通识 | 补全封闭的尺寸问题，使用现有查表索引，按条件读取 2017 年 1 月版表 2-1。核对单位换算、追问“那轴距呢”、更正机型、国四和改装例外。对不同机型或无法确定的型号先问清设备。 |
 | 手机工具栏截断型号，回答正文重复下载校验与配置说明 | 机型按钮优先显示型号，完整信息保留在设备面板和无障碍名称。查 LF804S 轴距后追问车长，保留前配重、悬挂、国四和改款限制。故意改动范围和原文时不消掉条件。原始来源仍可查看。 |
 | 用户在查尺寸途中报告“车上有人受伤了”，仍延续机械问答 | 立即转入现场急救提示。单独测试否定、假设、另一人受伤、卷夹、喷射伤和后续求助，不猜测致伤原因。 |
@@ -91,6 +92,7 @@ node --import tsx --test tests/knowledge-hand-focus.test.ts tests/knowledge-poin
 node --import tsx --test tests/knowledge-handoff.test.ts
 python3 -B tests/handoff_reader.py
 node --import tsx --test --test-name-pattern='按设备栏|新会话保留完整条件|整机号、配置' tests/retrieval-conversation.test.ts
+node --import tsx --test --test-name-pattern='轮子隔多远' tests/knowledge-manual-editions.test.ts
 node --import tsx --test tests/hall-assets.test.ts tests/dimension-inquiry.test.ts tests/exhibit-inquiry.test.ts
 node --import tsx --test tests/deere-6e-fault-lookup.test.ts
 npm run verify
