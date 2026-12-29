@@ -1,0 +1,875 @@
+[
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-01",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-02",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-03",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-04",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-05",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-06",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-07",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-08",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-09",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-10",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P013-11",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-01",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-02",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-03",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-04",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-05",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-06",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-07",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-08",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-09",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-10",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-01",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-02",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-03",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-04",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-05",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-06",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-07",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-08",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-09",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-10",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-11",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-12",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-13",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-14",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-15",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-16",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-17",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-18",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-19",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-20",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-21",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-22",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-23",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-24",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-25",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-01",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-02",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-03",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-04",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-05",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-06",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-07",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-08",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-09",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-11",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-12",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-13",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-14",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-15",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-16",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-17",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-18",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-19",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-20",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-21",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-22",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-23",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-24",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-25",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-26",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-27",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-28",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-29",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-30",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-31",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-32",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P014-33",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-10",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-11",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-12",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-13",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-14",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-15",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-16",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-17",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-18",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-19",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-20",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-21",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-22",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-23",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-24",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-25",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-26",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-27",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P016-28",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  }
+]
