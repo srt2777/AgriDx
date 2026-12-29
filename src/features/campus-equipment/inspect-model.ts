@@ -206,6 +206,11 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
         const { from, to } = next.dimension;
         geometry.push({ xyz: Float32Array.from([...from, ...to], x => x * scale), shift: origin });
       }
+      // Both seeders have 24 rows. For the pitch show the two central
+      // contact bands at readable scale, retaining all rows for panning.
+      if (next.dimension?.key === 'pitch') {
+        return fitPerspective([geometry[geometry.length - 1]], cameraDirection('rear', id), camera.aspect, camera.fov, .38);
+      }
       if (next.spinning) {
         const box = new T.Box3();
         const v = new T.Vector3();

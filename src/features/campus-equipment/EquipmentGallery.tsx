@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, BookOpen, Box, Boxes, ChevronLeft, ChevronRight, CircleHelp,
@@ -103,17 +103,32 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
   }, []);
   const select = useCallback((key: string | null) => {
     setManual(false);
-    setView(old => ({ ...old, selected: key, spinning: false, dimension: undefined, isolated: !!key && old.isolated,
+    setView(old => ({ ...old, selected: key, spinning: false, dimension: undefined, isolated: !!key && (old.isolated || key === 'threshing'),
       view: key ? assemblies[key].view ?? 'angle' : 'angle', revision: old.revision + 1 }));
   }, []);
   const pose = (angle: CameraView) => {
     setManual(false);
     setView(old => ({ ...old, view: angle, spinning: false, dimension: undefined, revision: old.revision + 1 }));
   };
+  // Each inspection is a separate exhibit, even though the route only
+  // changes its query string. A scrolled catalogue may be several screens long.
+  useLayoutEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }); }, [id]);
+  function revealModel(event: MouseEvent<HTMLDivElement>) {
+    // Keep focused controls in view during keyboard and assistive navigation.
+    if (!event.detail || !(event.target instanceof Element) || !ready) return;
+    const button = event.target.closest('button:enabled');
+    if (!button?.closest('.machine-dimensions, .machine-modes, .machine-parts, .machine-description')) return;
+    const stage = canvas.current;
+    if (!stage) return;
+    const { top, height } = stage.getBoundingClientRect();
+    if (top >= 56 - height * .15) return;
+    stage.scrollIntoView({ block: 'start', behavior: reduce ? 'instant' : 'smooth' });
+  }
   const measure = (dimension: Dimension) => {
     if (view.dimension === dimension) return reset();
     setManual(false);
-    setView(old => ({ ...assetState(), dimension, view: dimension.view, revision: old.revision + 1 }));
+    setView(old => ({ ...assetState(), dimension, view: dimension.view, selected: dimension.part ?? null,
+      isolated: !!dimension.part, revision: old.revision + 1 }));
   };
   useEffect(() => {
     const controller = new AbortController();
@@ -187,9 +202,9 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
     </header>
     <div className="machine-banner">
       <h1>{heading}</h1>
-      <span>{group.id} · {zh ? group.zh : group.en}{layout?.referenceModel && ' · ' + t(...layout.variant)}</span>
+      <span>{group.id} · {zh ? group.zh : group.en}{(layout?.referenceModel || layout?.illustrative) && ' · ' + t(...layout.variant)}</span>
     </div>
-    <div className={'machine-bay' + (enlarged ? ' is-large' : '')}>
+    <div className={'machine-bay' + (enlarged ? ' is-large' : '')} onClickCapture={revealModel}>
       <div className="machine-display">
         <div className="machine-stage" data-state={status}>
           <div className="machine-watermark" aria-hidden="true">{id.toUpperCase()}</div>
@@ -229,7 +244,7 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
             <button type="button" onClick={() => { setStatus('loading'); setAttempt(n => n + 1); }}>{t('重试', 'Retry')}</button>
           </div>}
         </div>
-        {layout && <div className="machine-dimensions" role="group" aria-label={t('外廓与轴距参考（毫米）', 'Reference dimensions in millimetres')}>
+        {layout && <div className="machine-dimensions" role="group" aria-label={t('尺寸参考（毫米）', 'Reference dimensions in millimetres')}>
           {layout.measurements.map(m => <button type="button" key={m.key} disabled={!ready}
             data-measure={m.key} onClick={() => measure(m)} aria-pressed={view.dimension === m}>
             <span>{t(m.zh, m.en)}</span>
@@ -265,7 +280,7 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
             'Drag to rotate, scroll or pinch to zoom. Select a part here or tap the model to focus.') :
             t('点选部件查看结构说明。', 'Choose an assembly to read its description.')}</p>
           {active && ready && <button type="button" aria-pressed={view.isolated} onClick={() => {
-            setManual(false); setView({ ...view, isolated: !view.isolated, spinning: false });
+            setManual(false); setView({ ...view, dimension: undefined, isolated: !view.isolated, spinning: false });
           }}><Focus size={16} />{view.isolated ? t('显示周边部件', 'Show context') : t('单独查看', 'Isolate')}</button>}
         </div>
         {layout && <details className="machine-specs">

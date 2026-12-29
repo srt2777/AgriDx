@@ -24,6 +24,10 @@
 
 参考 Lucene 的 [DocIdSetBuilder](https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/util/DocIdSetBuilder.java) 依据结果密度切换表示的做法。浏览器按品牌、机型、手册版本选分片。若所选分片可容纳的行数少于全集的 1/32，只排序这些行的位置，按原有全局序号还原。范围大时仍用线性排布。阈值是本项目的取舍。两种路径都必须保留并列分数的顺序、词频统计、部件与证据编号。可运行 `node --import tsx --test tests/compiled-retrieval.test.ts` 对照。
 
+在服务端和浏览器共用的 `server/knowledge/vectorRecall.ts` 中，参考了 Lucene 的 [ConjunctionDISI](https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/search/ConjunctionDISI.java) 和 [TopScoreDocCollector](https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/search/TopScoreDocCollector.java)。先按机型、版次和适用条件缩小范围。若文档超过 16,384 条且允许检索的位置至多 256 个，在有序倒排中逐个定位。其余情况沿用密集计分或按需读取。只保留可能进入前列的候选，分数相同按原序号排列。小范围阈值、分批大小和取舍来自本项目。此处没有改变故障码精确匹配、风险限制、审核状态或证据要求。
+
+可用 `node --import tsx --test tests/knowledge-hybrid-retrieval.test.ts` 核对稀疏与密集路径、重复位置、并列分数以及无效位置。切换快照会释放旧向量索引，避免用户打开新页面后同时驻留两代倒排。
+
 ## 从哪里开始
 
 | 参与工作 | 先读 | 交付重点 |

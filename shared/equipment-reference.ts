@@ -7,7 +7,7 @@ export const hallAssets = files;
 /** Display names for the catalogue. The model code remains literal for evidence searches. */
 export const english: Record<DeviceId, string> = {
   a1: 'YTO LX2204', a2: 'John Deere 6M-2104', a3: 'Lovol P7000',
-  b1: 'World 2BF-24', b2: 'Lovol M2004', b3: '24-row vacuum planter',
+  b1: '2BF-24 grain drill', b2: 'Lovol M2004', b3: '24-row vacuum planter',
   c1: 'Kubota PRO688Q', c2: 'John Deere S760', c3: 'Lovol GE80',
   d1: 'T60 spray drone', d2: 'Guidance terminal', d3: 'Field rover',
 };
@@ -15,7 +15,7 @@ export const chinese: Record<DeviceId, string> = {
   a1: '东方红 LX2204',
   a2: '约翰迪尔 6M-2104',
   a3: '雷沃 P7000',
-  b1: '沃得 2BF-24',
+  b1: '2BF-24 谷物条播机',
   b2: '雷沃 M2004',
   b3: '气吸播种机 24 行',
   c1: '久保田 PRO688Q',
@@ -50,6 +50,10 @@ export const assemblies: Record<string, Description> = {
   cab: part('驾驶室', 'Cab', '观察立柱、顶棚、玻璃与整机视野的关系。', 'Trace the pillars, roof and glazing around the operator’s field of view.', [0, .36, -.08]),
   interior: part('驾驶操纵区', 'Operator station', '在单独查看中辨认座椅、方向盘与操纵台。', 'Isolate this group to see the seat, steering wheel and console.', [-.29, .13, 0]),
   hitch: part('后三点悬挂', 'Rear linkage', '上拉杆和两根下拉杆构成连接机具的三个挂接点。', 'An upper link and two lower links form three implement mounting points.', [0, .05, -.43], 'rear'),
+  drive: part('地轮传动', 'Ground drive', '从地轮轴向上观察传动链和排种轴的位置。', 'Follow the chain from the ground wheel to the metering shaft.', [.32,.19,.16], 'side'),
+  feeder: part('喂入段', 'Feeder', '连接割台与机体。观察作物从割台中心进入喂入通道的方向。', 'See how the feeder carries the crop from the centre of the header into the combine.', [0,.07,.31], 'angle'),
+  knife: part('割刀', 'Cutter bar', '沿割台前缘查看切割区。这里标出的割幅不包含两端的分禾器。', 'Inspect the cutting edge. The indicated working width excludes the outer dividers.', [0,-.07,.26], 'angle'),
+  threshing: part('脱粒滚筒', 'Threshing rotor', '滚筒位于外罩内。螺旋段与脱粒元件只展示相对布置，不能用来确定间隙或拆装顺序。', 'The rotor sits under the covers. Flighting and elements illustrate the layout only. Consult the machine manual for clearances and service.', [.31,.33,.05], 'side'),
   wheel: part('支撑轮', 'Support wheels', '从侧面观察轮组如何支承横向机架。', 'See how the wheels support the transverse frame.', [.1, -.075, -.18], 'side'),
   hopper: part('种箱', 'Seed hopper', '种箱位于排种单元上方，沿机架横向分布。', 'The seed supply sits above the metering units across the frame.', [0, .22, 0]),
   meter: part('排种单元', 'Metering units', '排种单元把种子从种箱送往各行的开沟位置。', 'The meters feed seed from the hoppers to each planting row.', [0, .055, .13]),
@@ -76,6 +80,12 @@ export const assemblies: Record<string, Description> = {
 };
 
 export function assemblyLabel(key: string, zh: boolean, device?: DeviceId) {
+  if (key === 'wheel' && device === 'b1') return zh
+    ? ['钢质地轮', '从侧面比较钢圈、辐条与传动轴的位置。']
+    : ['Steel ground wheels', 'Inspect the rim, spokes and drive shaft from the side.'];
+  if (key === 'body' && device === 'c2') return zh
+    ? ['收获机机体', '机罩覆盖脱粒区域。点选脱粒滚筒可单独查看内部结构示意。']
+    : ['Combine body', 'The covers enclose the threshing area. Select the rotor to inspect it separately.'];
   if (key === 'cab' && device === 'c1') return zh
     ? ['驾驶台', '这台履带机展示带顶棚的开放驾驶台，可见座椅和操纵手柄。']
     : ['Operator platform', 'A canopy covers this open platform. Look for its seat and control levers.'];
@@ -83,7 +93,9 @@ export function assemblyLabel(key: string, zh: boolean, device?: DeviceId) {
 }
 
 export interface Dimension {
-  key: 'length' | 'width' | 'height' | 'wheelbase' | 'diagonal';
+  key: 'length' | 'width' | 'height' | 'wheelbase' | 'diagonal' | 'pitch' | 'swath' | 'span' | 'cut' |
+    'axis' | 'feed' | 'panel' | 'rise' | 'depth' | 'diameter' | 'track';
+  part?: string;
   mm: number;
   zh: string;
   en: string;
@@ -95,6 +107,8 @@ export interface Dimension {
 interface Layout {
   measurements: Dimension[];
   referenceModel?: string;
+  /** Exhibit reference, kept separate from the archive's machine filter. */
+  illustrative?: boolean;
   variant: [string, string];
   scope: [string, string];
   source: [string, string];
@@ -126,6 +140,19 @@ function axles(mm: number, width: number, rearZ: number): Dimension {
 const difference = (3.295 - 2.870) / 2;
 const rotorX = (Math.sqrt(2 * 1.135 ** 2 - difference ** 2) + difference) / 2;
 const rotorZ = rotorX - difference;
+function spacing(pitch: number, height: number, rear: number): Dimension {
+  const half = pitch / 2000;
+  return { key: 'pitch', part: 'press', zh: '行距', en: 'Row spacing', mm: pitch, view: 'rear',
+    from: [-half, height, rear], to: [half, height, rear] };
+}
+
+// Use the same pivot and 0.14 radian tilt as the display mount. The
+// front face is offset along the panel normal, not the world Z axis.
+function panel(x: number, y: number, depth: number): Offset {
+  const c = Math.cos(.14), s = Math.sin(.14);
+  return [.0875 + x, .214 + y * c + depth * s, depth * c - y * s];
+}
+
 const g4 = sixM.g4;
 
 export const exhibitDimensions: Partial<Record<DeviceId, Layout>> = {
@@ -162,6 +189,85 @@ export const exhibitDimensions: Partial<Record<DeviceId, Layout>> = {
     source: ['雷沃与潍柴动力产品规格', 'Lovol and Weichai Power specifications'],
     links: [{ title: 'Lovol · P2404-7V', href: 'https://www.lovol.com/m_agricultural/m_pro-detail-848.htm' },
       { title: 'Weichai Power · P2404-7V', href: 'https://www.weichaipower.com/eportal/ui?pageId=829777433d50486ea5c023c4fa1af631&articleKey=54fa814e8e7647fabf57ed1111df23ea&columnId=f2e59eb1bc804df09b36526256211092' }],
+  },
+  b1: {
+    illustrative: true,
+    variant: ['新明 2BF-24 · 牵引式', 'Xinming 2BF-24 · Trailed'],
+    measurements: [
+      spacing(150, .155, -1.370), ...envelope(2740, 4200, 1250),
+      { key: 'swath', zh: '工作幅宽', en: 'Working width', mm: 3600, view: 'rear',
+        from: [-1.8, .404, -1.370], to: [1.8, .404, -1.370] },
+      { key: 'diameter', zh: '地轮直径', en: 'Wheel Ø', mm: 900, view: 'side', part: 'wheel',
+        from: [2.1, 0, -.15], to: [2.1, .9, -.15] },
+    ],
+    scope: ['以新明 2BF-24 的工作状态为例。24 行，双圆盘开沟，钢质地轮。工作幅宽按 24 个行距计，不等于整机宽度。其他厂家同号机具须另行核对。',
+      'Xinming 2BF-24 in working position. 24 rows with double discs and steel ground wheels. Working width is 24 spacings. Other makers also use this model number.'],
+    source: ['农机通 · 新明产品参数表', 'Nongjitong · Xinming specifications'],
+    links: [{ title: '新明 · 2BF-24', href: 'https://www.nongjitong.com/product/jcxinming_2bf-24_seeder.html' }],
+  },
+  b3: {
+    illustrative: true,
+    variant: ['1795 · 24Row20 布局', '1795 · 24Row20 layout'],
+    measurements: [spacing(508, .154, -2.0745),
+      { key: 'span', zh: '首末行中心距', en: 'Outer rows', mm: 11684, view: 'rear', part: 'press',
+        from: [-5.842, .154, -2.0745], to: [5.842, .154, -2.0745] }],
+    scope: ['对照 1795 的 24 行、20 英寸行距配置。1 英寸为 25.4 毫米，首末行中心距按 23 个行距计算。布局示意不代表折叠运输尺寸。',
+      'Based on the 1795 with 24 rows on 20-inch centres. The first and last centres are 23 intervals apart at 25.4 mm/in. Folded transport dimensions are not shown.'],
+    source: ['约翰迪尔 · 2022 年播种设备配置表', 'John Deere · 2022 seeding equipment'],
+    links: [{ title: '1795 · 24Row20 · PDF 1376', href: 'https://www.deere.com/assets/pdfs/region-4/industries/government-and-military-sales/contracts/price-pages/agricultural/Seeding_Jan_2022.pdf#page=1376' }],
+  },
+  c2: {
+    illustrative: true,
+    variant: ['S760 · 巴西版 35 英尺', 'S760 · Brazil, 35 ft'],
+    measurements: [
+      { key: 'cut', zh: '名义割幅', en: 'Cut width', mm: 10668, view: 'front',
+        from: [-5.334, .427, 5.91], to: [5.334, .427, 5.91] },
+      { key: 'feed', zh: '喂入宽度', en: 'Feed width', mm: 1397, view: 'front', part: 'feeder',
+        from: [-.6985, .938, 4.235], to: [.6985, .938, 4.235] },
+      { key: 'axis', zh: '滚筒长度', en: 'Rotor length', mm: 3124, view: 'side', part: 'threshing',
+        from: [.381, 1.861, -1.836483], to: [.381, 1.861, 1.287517] },
+      { key: 'diameter', zh: '滚筒直径', en: 'Rotor Ø', mm: 762, view: 'front', part: 'threshing',
+        from: [0, 1.48, 1.196517], to: [0, 2.242, 1.196517] },
+    ],
+    scope: ['巴西版 S760 展示配置。35 英尺为名义割幅，按 304.8 毫米每英尺换算。喂入段和滚筒尺寸见系列表第 22 页。外饰和内部排列为示意，不能据此确定通行宽度或装配间隙。',
+      'S760 example for Brazil. The 35 ft cutting width uses 304.8 mm/ft. See the series table, p. 22, for the feeder and rotor. Do not infer transport width or assembly clearances.'],
+    source: ['约翰迪尔巴西 · S 系列', 'John Deere Brazil · S series'],
+    links: [{ title: 'S760 · 35 ft', href: 'https://www.deere.com.br/pt/colheitadeiras/s%C3%A9rie-s/' },
+      { title: 'Série S · p. 22', href: 'https://secure.viewer.zmags.com/static/production.zmags/YK0_pdf_60ad328010cdaf9debe5d938e65347a4#page=23' }],
+  },
+  d2: {
+    illustrative: true,
+    variant: ['FJD AT2 · 尺寸对照', 'FJD AT2 · Reference'],
+    measurements: [
+      { key: 'panel', zh: '终端宽', en: 'Panel width', mm: 275, view: 'front', part: 'display',
+        from: panel(-.1375, -.08, .018), to: panel(.1375, -.08, .018) },
+      { key: 'rise', zh: '终端高', en: 'Panel height', mm: 180, view: 'front', part: 'display',
+        from: panel(.121, -.09, .018), to: panel(.121, .09, .018) },
+      { key: 'depth', zh: '终端厚', en: 'Depth', mm: 40, view: 'side', part: 'display',
+        from: panel(.13, 0, -.02), to: panel(.13, 0, .02) },
+      { key: 'diameter', zh: '接收机宽', en: 'Receiver width', mm: 162, view: 'top', part: 'receiver',
+        from: [-.225, .336, 0], to: [-.063, .336, 0] },
+    ],
+    scope: ['按 FJD AT2 的控制终端与 GNSS 接收机分别标注。外壳尺寸不含支架。导航界面、安装姿态和接线均为示意。',
+      'FJD AT2 control terminal and GNSS receiver measured separately. The mount is excluded. Screen, position and cables are illustrative.'],
+    source: ['FJDynamics · AT2 产品规格', 'FJDynamics · AT2 specifications'],
+    links: [{ title: 'FJD AT2', href: 'https://agriculture.fjdynamics.com/products/fjd-at2-auto-steer-system-specs' }],
+  },
+  d3: {
+    illustrative: true,
+    variant: ['Husky A300 Observer · 尺寸对照', 'Husky A300 Observer · Reference'],
+    measurements: [
+      { key: 'wheelbase', zh: '轴距', en: 'Wheelbase', mm: 512, view: 'side',
+        from: [.349, .168, -.256], to: [.349, .168, .256] }, ...envelope(990, 698, 1074),
+      { key: 'track', zh: '轮距', en: 'Track', mm: 566, view: 'front',
+        from: [-.283, .168, .424], to: [.283, .168, .424] },
+      { key: 'diameter', zh: '名义胎径', en: 'Tyre Ø', mm: 336, view: 'side', part: 'front',
+        from: [.349, 0, .256], to: [.349, .336, .256] },
+    ],
+    scope: ['外廓和轮组对照 Husky A300 Observer。轮距按左右轮胎中心计。轮胎按名义直径显示，传感器和支杆仅示意相对位置。',
+      'Envelope and wheels refer to the Husky A300 Observer. Track is centre to centre. The tyre diameter is nominal. Sensor and mast details are schematic.'],
+    source: ['Clearpath Robotics · Observer 尺寸表', 'Clearpath Robotics · Observer dimensions'],
+    links: [{ title: 'Husky A300 Observer', href: 'https://docs.clearpathrobotics.com/docs_robots/solutions/husky_a300_observer/' }],
   },
   b2: {
     referenceModel: 'M2004-5RP',

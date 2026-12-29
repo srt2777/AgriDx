@@ -87,6 +87,7 @@ test('twelve curated exhibits each have a real local poster, decodable model and
     for (const m of exhibitDimensions[id]?.measurements ?? []) {
       const distance = new Vector3(...m.from).distanceTo(new Vector3(...m.to));
       near(distance, m.mm / 1000);
+      if (m.part) assert.ok(scene.getObjectByName(m.part), id + ' · ' + m.part);
       if (m.key === 'length') near(distance, size.z);
       if (m.key === 'width') near(distance, size.x);
       if (m.key === 'height') near(distance, size.y);
@@ -136,6 +137,36 @@ test('twelve curated exhibits each have a real local poster, decodable model and
       const a = caps.get('1/1')!.getCenter(new Vector3()), b = caps.get('-1/-1')!.getCenter(new Vector3());
       near(Math.hypot(a.x - b.x, a.z - b.z), 2.27);
     }
+    if (id === 'c2') {
+      const rotor = bounds('threshing').getSize(new Vector3());
+      near(rotor.z, 3.124); near(rotor.y, .762); near(rotor.x, .762);
+      near(bounds('knife').getSize(new Vector3()).x, 10.668);
+      near(bounds('feeder').getSize(new Vector3()).x, 1.397);
+      near(bounds('front').min.y, 0); near(bounds('rear').min.y, 0);
+    }
+    if (id === 'b1') {
+      near(bounds('wheel').max.y, .9);
+      near(bounds('wheel').min.y, 0);
+      assert.ok(scene.getObjectByName('drive'));
+    }
+    if (id === 'd2') {
+      const panel = pointsIn(scene.getObjectByName('display')!).xyz;
+      const local = new Box3();
+      for (let i = 0; i < panel.length; i += 3) {
+        local.expandByPoint(new Vector3().fromArray(panel, i).applyAxisAngle(new Vector3(1, 0, 0), .14));
+      }
+      const dims = local.getSize(new Vector3());
+      near(dims.x, .275); near(dims.y, .18); near(dims.z, .04);
+      near(bounds('receiver').getSize(new Vector3()).x, .162);
+      near(bounds('receiver').getSize(new Vector3()).y, .0645);
+    }
+    if (id === 'd3') {
+      near(bounds('frame').min.y, .13);
+      for (const name of ['front', 'rear']) {
+        near(bounds(name).min.y, 0); near(bounds(name).max.y, .336);
+        near(bounds(name).getSize(new Vector3()).z, .336);
+      }
+    }
     if (id === 'b1' || id === 'b3') {
       // The 24 separate rubber contact bands retain their row spacing.
       const xs: number[] = [];
@@ -148,6 +179,9 @@ test('twelve curated exhibits each have a real local poster, decodable model and
       xs.sort((a, b) => a - b);
       const faces = xs.filter((val, i) => !i || val - xs[i - 1] > .001);
       assert.equal(faces.length, 48);
+      near(bounds('press').min.y, 0);
+      const spacing = id === 'b1' ? .15 : .508;
+      for (let i = 2; i < faces.length; i += 2) near(faces[i] - faces[i - 2], spacing);
       for (let i = 0; i < faces.length; i += 2) near(faces[i + 1] - faces[i], .103);
     }
   }
@@ -162,6 +196,8 @@ test('zone and ID lookup, NFKC model filtering and handbook scope follow the sam
   assert.deepEqual(matchingEquipment('A', 'P2404 7v').map(m => m.id), ['a3']);
   assert.deepEqual(matchingEquipment('B', 'Ｍ２００４５ＲＰ').map(m => m.id), ['b2']);
   assert.equal(matchingEquipment('all', 'M2004-6W').length, 0);
+  for (const [query, id] of [['FJD AT2', 'd2'], ['A300', 'd3'], ['1795', 'b3'], ['新明', 'b1']])
+    assert.deepEqual(matchingEquipment('all', query).map(m => m.id), [id]);
   assert.equal(modelQuery(exhibit('a3')!), 'P2404-7V');
   assert.equal(modelQuery(exhibit('b2')!), 'M2004-5RP');
   assert.deepEqual(matchingEquipment('C', 'Kubota').map(m => m.id), ['c1']);

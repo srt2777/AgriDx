@@ -23,6 +23,13 @@ function drafts() {
       }
     }
   }
+  // Older bookmarks used an unverified manufacturer label. Resolve
+  // only those exact exhibit drafts. Never use it to select a manual.
+  for (const [text, choice] of [...choices]) {
+    if (choice.id !== 'b1' || choice.dimension) continue;
+    const old = choice.zh ? '沃得 2BF-24' : 'World 2BF-24';
+    choices.set(text.replace(choice.zh ? chinese.b1 : english.b1, old), choice);
+  }
   return new Map([...choices].map(([key, selection]) => [normalized(key), selection]));
 }
 
@@ -30,6 +37,10 @@ function checkFor(part: string, zh: boolean) {
   if (['front', 'rear', 'wheel', 'tracks'].includes(part)) {
     return zh ? '核对铭牌和行走装置规格。轮胎看胎侧完整标记及单双轮，履带看型号。' :
       'Check the model plate and running gear. Record full sidewall markings and single or dual fitment, or the track model.';
+  }
+  if (['threshing', 'feeder', 'knife', 'drive', 'reel', 'header'].includes(part)) {
+    return zh ? '核对整机、割台或机具型号和防护配置。先停机、隔离动力并等运动部件停稳，保持远离切割和卷入区域。' :
+      'Check the machine, attachment and guarding. Shut down, isolate power and wait for all motion to stop. Stay clear of cutting and entanglement zones.';
   }
   if (['hitch', 'frontHitch', 'opener', 'meter'].includes(part)) {
     return zh ? '记录主机和农具型号、安装位置及连接方式。不要进入悬起的农具下方。' :
@@ -60,7 +71,7 @@ export function exhibitInquiry(question: string): DiagnosticReply | undefined {
   };
   if (dimension && layout) {
     const value = (zh ? dimension.zh : dimension.en) + ' ' + dimension.mm + (zh ? ' 毫米。' : ' mm. ');
-    const display = layout.referenceModel ? layout.variant[lang] : title;
+    const display = layout.referenceModel || layout.illustrative ? layout.variant[lang] : title;
     reply.understanding = display + ' · ' + value + layout.scope[lang];
     reply.supportLevel = 'reference_only';
     if (id === 'a2') {

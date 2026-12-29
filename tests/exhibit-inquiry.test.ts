@@ -48,6 +48,9 @@ test('each assembly and dimension opens its own bilingual gallery reference, nev
 });
 
 test('old hall drafts keep the same part, edited repair questions return to normal routing', () => {
+  assert.match(exhibitInquiry('沃得 2BF-24的开沟器，有哪些需要核对的资料？')!.topic, /2BF-24 谷物条播机/);
+  assert.equal(exhibitInquiry('沃得 2BF-24的开沟器使用时经常堵，怎么维修？'), undefined);
+  assert.match(exhibitInquiry(exhibitQuestion('c2', true, 'threshing'))!.understanding, /隔离动力/);
   const old = exhibitInquiry('约翰迪尔 6M-2104的发动机罩，有哪些需要核对的资料？');
   assert.match(exhibitInquiry('约翰迪尔 6M-2104 的前悬挂，有哪些需要核对的资料？')!.understanding, /选装/);
   assert.match(old!.understanding, /格栅.*\n.*铭牌/);

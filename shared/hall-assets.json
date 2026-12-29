@@ -46,12 +46,13 @@
     ]
   },
   "b1": {
-    "model": "01900dddb674",
-    "poster": "5645451d6330",
-    "triangles": 27616,
+    "model": "f7922f1c29ed",
+    "poster": "5e4b7044492c",
+    "triangles": 67052,
     "assemblies": [
       "frame",
       "wheel",
+      "drive",
       "hopper",
       "meter",
       "opener",
@@ -74,9 +75,9 @@
     ]
   },
   "b3": {
-    "model": "9323cc2a68f4",
-    "poster": "b502e2513cd4",
-    "triangles": 51612,
+    "model": "0cfd5b60d62b",
+    "poster": "90950f3f2c82",
+    "triangles": 56540,
     "assemblies": [
       "frame",
       "wheel",
@@ -102,9 +103,9 @@
     ]
   },
   "c2": {
-    "model": "b78009f51e46",
-    "poster": "acdaf9c941d4",
-    "triangles": 47532,
+    "model": "708b76d7356e",
+    "poster": "987b995be801",
+    "triangles": 115832,
     "assemblies": [
       "frame",
       "front",
@@ -114,7 +115,10 @@
       "cab",
       "interior",
       "auger",
+      "threshing",
+      "feeder",
       "header",
+      "knife",
       "reel"
     ]
   },
@@ -150,9 +154,9 @@
     ]
   },
   "d2": {
-    "model": "dcb92cd7c064",
-    "poster": "fcefda50f390",
-    "triangles": 5412,
+    "model": "8a8d2def613a",
+    "poster": "c358a78291a1",
+    "triangles": 4484,
     "assemblies": [
       "mount",
       "display",
@@ -162,9 +166,9 @@
     ]
   },
   "d3": {
-    "model": "f2ef157150c1",
-    "poster": "21940f029fea",
-    "triangles": 16352,
+    "model": "6b98b0472f10",
+    "poster": "dc709adbab99",
+    "triangles": 38820,
     "assemblies": [
       "frame",
       "front",

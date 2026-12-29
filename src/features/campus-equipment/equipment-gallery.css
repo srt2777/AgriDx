@@ -94,7 +94,7 @@
 }
 .machine-stage canvas, .machine-loading { position: absolute; inset: 0; width: 100%; height: 100%; }
 .machine-loading { padding: 11% 6% 6%; pointer-events: none; }
-.machine-stage canvas { opacity: 0; pointer-events: none; }
+.machine-stage canvas { opacity: 0; pointer-events: none; scroll-margin-top: 5rem; }
 .machine-stage[data-state='ready'] canvas { opacity: 1; cursor: grab; pointer-events: auto; }
 .machine-stage[data-state='ready'] canvas:active { cursor: grabbing; }
 .machine-stage[data-state='ready'] .machine-loading { opacity: 0; }
@@ -150,6 +150,7 @@
   position: relative; flex: 1 1 0; min-width: 0; gap: .16rem .68rem; padding: .52rem .18rem;
   flex-wrap: wrap; font-variant-numeric: tabular-nums;
 }
+.machine-dimensions:has(button:nth-child(5)) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .machine-dimensions span, .machine-dimensions small { color: var(--surface-sub); font-size: .78rem; font-weight: 500; }
 .machine-dimensions strong { font-size: .95rem; font-weight: 640; white-space: nowrap; }
 .machine-dimensions small { font-size: .72rem; }

@@ -26,5 +26,6 @@ const key = (text: string) => text.normalize('NFKC').toLowerCase().replace(/[\sÂ
 export function matchingEquipment(zone: string, query: string) {
   const needle = key(query);
   return HALL_EXAMPLE_DEVICES.filter(item => (zone === 'all' || item.zone === zone) &&
-    [item.name, deviceTitle(item, false), item.specZh, item.specEn, item.id, modelQuery(item)].some(value => key(value).includes(needle)));
+    [item.name, deviceTitle(item, false), item.specZh, item.specEn, item.id, modelQuery(item),
+      ...isDevice(item.id) ? exhibitDimensions[item.id]?.variant ?? [] : []].some(value => key(value).includes(needle)));
 }

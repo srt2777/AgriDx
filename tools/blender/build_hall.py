@@ -434,10 +434,10 @@ def tractor(wheelbase=2.8, rear_radius=.963, front_radius=.739, wheel_track=1.90
         disc((x*.53,rear+.75,1.188),Y,.066,.041,"red")
 
 
-def combine(tracked=False, large=False):
+def combine(tracked=False):
     # A full-feed rice harvester uses two track frames and a canopy.
     # Wheeled grain combines put the driven axle near the header.
-    wheel = .716 if large else .565
+    wheel = .565
     part("frame")
     box((0,.284,.794),(1.74,3.525,.488),"axle",.072)
     if tracked:
@@ -465,7 +465,7 @@ def combine(tracked=False, large=False):
                     box((x,start+.437*sin(a),.449+.437*cos(a)),(.471,.058,.024),"lug",.008,rot(x=-a),1)
             box((x,.436,.963),(.555,2.675,.107),"black",.026)
     else:
-        for axle, y, rad, width, track in [('front',-.707,wheel,.573,1.986),('rear',1.773,.524 if large else .401,.433 if large else .364,1.932)]:
+        for axle, y, rad, width, track in [('front',-.707,wheel,.573,1.986),('rear',1.773,.401,.364,1.932)]:
             part(axle)
             disc((0,y,rad),X,track,.125,"axle")
             for s in SIGNS:
@@ -522,7 +522,7 @@ def combine(tracked=False, large=False):
         disc((-1.106,y,pipe_z+.032),Y,.061,.161,"axle",32)
     part("header")
     # A feederhouse connects the cutter to the threshing body.
-    span = 2.137 if tracked else 5.251 if large else 3.06
+    span = 2.137 if tracked else 3.06
     center=-2.729
     box((0,-1.729,.827),(1.074,1.523,.47),"axle",.054,rot(x=.192))
     box((0,center,.405),(span,1.003,.212),"paint",.054)
@@ -531,7 +531,7 @@ def combine(tracked=False, large=False):
         box((s*span*.491,center,.653),(.104,1.139,.475),"paint",.042)
         cylinder((s*span*.491,center-.196,.73),(s*span*.491,center-.971,.407),.137,"trim",12,.023)
         rod([(s*span*.486,center+.419,.725),(s*span*.486,center-.369,1.224)],.046,"black")
-    cutting = span if tracked or large else 2.927
+    cutting = span if tracked else 2.927
     teeth=round(cutting/.069)
     for i in range(teeth):
         x=(i+.5)*cutting/teeth-cutting/2
@@ -565,10 +565,228 @@ def combine(tracked=False, large=False):
             last=p
 
 
-def seeder(pneumatic=False):
-    # Row centre count and row pitch are independent. These are classroom
-    # layouts, not farm calibration values. Exactly 24 individual outlets.
-    pitch = .51 if pneumatic else .157
+def threshing_unit():
+    # In-line rotor. Keep the envelope fixed at 762 x 3124 mm. Pitch,
+    # rasp bars and end connections are diagrammatic, not service geometry.
+    part("threshing")
+    z=1.861
+    c=Vector((0,.56,z))
+    disc(c,Y,3.124,.094,"steel",48)
+    disc(c,Y,3.021,.313,"axle",72)
+    for y in (-.912,-.103,.601,1.381,2.035):
+        disc((0,y,z),Y,.047,.381,"steel",80)
+        ring((0,y,z),.331,.021,"light",Y,64)
+    for j in range(3):
+        prev=None
+        for i in range(41):
+            a=TAU*(j/3+i/46)
+            y=-.926+i*.0197
+            x,h=sin(a),cos(a)
+            p=(x*.35,y,z+h*.35)
+            if prev:
+                cylinder(prev,p,.03,"trim",12)
+            prev=p
+    for i in range(8):
+        for j in range(6):
+            a=TAU*(j/6+i*.038)
+            box((.335*sin(a),.052+i*.236,z+.335*cos(a)),(.115,.172,.057),
+                "light" if i<5 else "paint",.012,rot(y=a)@rot(z=.18),2)
+    for y in (-.964,2.087):
+        disc((0,y,z),Y,.025,.169,"paint",40)
+        for i in range(8):
+            a=TAU*i/8
+            disc((.131*sin(a),y,z+.131*cos(a)),Y,.051,.018,"light",6)
+
+
+def grain_combine():
+    # S760. Dimensions constrain the 35 ft cutting zone and axial rotor.
+    # Wheels, chute position, bodywork and ladders illustrate the layout.
+    part("frame")
+    for x in (-.787,.787):
+        box((x,.41,1.159),(.224,5.96,.347),"axle",.037)
+    box((0,.163,1.208),(1.833,4.674,.427),"black",.05)
+    for axle,y,r,track in [("front",-1.511,.971,3.13),("rear",2.693,.772,3.201)]:
+        part(axle)
+        disc((0,y,r),X,track,.178,"axle",40)
+        for side in SIGNS:
+            if axle=="front":
+                # Dual fronts with a visible gap and a bolted spacer.
+                tire((side*1.565,y,r),r,.582,side,lugs=23,bolts=10,detailed=False)
+                disc((side*1.906,y,r),X,.514,.337,"steel",32)
+                tire((side*2.223,y,r),r,.582,side,lugs=23,bolts=10)
+            else:
+                tire((side*track*.5,y,r),r,.635,side,lugs=21)
+    part("body")
+    box((0,.517,1.99),(2.518,4.637,1.393),"paint",.165,n=6)
+    box((0,2.317,2.672),(2.663,2.491,1.156),"paint",.17,n=5)
+    box((0,3.442,2.128),(2.262,.437,1.672),"black",.124,n=5)
+    box((0,3.619,2.315),(2.033,.133,.657),"paint",.064)
+    for j in range(13):
+        box((0,3.691,2.005+.051*j),(1.828,.031,.027),"axle",.012,n=2)
+    for side in SIGNS:
+        x=side*1.31
+        box((x,.994,2.473),(.139,4.585,.926),"paint",.061,n=4)
+        box((x*1.059,.808,2.717),(.018,4.163,.109),"trim",.008)
+        for j in range(16):
+            box((x*1.059,2.143+j*.064,2.304),(.02,.032,.384),"black",.008,rot(x=.145),2)
+        box((x,3.324,2.567),(.161,.146,.171),"red",.031)
+    # Open upper tank and folded panel seams behind the cab.
+    part("bin")
+    box((0,.043,2.986),(2.45,2.046,.717),"paint",.093)
+    for s in SIGNS:
+        box((s*1.273,.023,3.427),(.067,2.162,.939),"axle",.026,rot(y=s*.154))
+        box((0,.023+1.071*s,3.427),(2.637,.066,.94),"black",.026,rot(x=-s*.106))
+        cylinder((s*1.344,-1.114,3.894),(s*1.344,1.16,3.894),.036,"steel")
+        cylinder((-1.344,.023+s*1.137,3.894),(1.344,.023+s*1.137,3.894),.036,"steel")
+    cab(-2.018,2.094,1.799,2.167,1.757)
+    part("frame")
+    box((0,-1.981,2.037),(2.886,2.138,.126),"paint",.048)
+    for i in range(7):
+        z=.341+.249*i
+        y=-2.994+.042*i
+        box((1.584,y,z),(.469,.154,.052),"steel",.016)
+    for x in (1.354,1.821):
+        rod([(x,-3.05,.317),(x,-2.727,2.055),(x,-2.643,2.71),
+             (x,-2.272,2.74),(x,-2.188,2.023)],.035,"paint")
+    box((1.446,-2.507,2.029),(.812,.746,.126),"axle",.028)
+    part("auger")
+    cylinder((-1.22,-.413,1.681),(-1.52,-.413,3.337),.193,"paint",40)
+    disc((-1.52,-.413,3.344),Z,.319,.226,"axle",40)
+    cylinder((-1.52,-.413,3.415),(-1.56,6.19,3.614),.17,"paint",40)
+    for y in (-.301,.937,3.196,6.06):
+        q=(y+.413)/6.603
+        disc((-1.52-.04*q,y,3.415+.199*q),Y,.081,.187,"axle",36)
+    rod([(-1.56,6.157,3.614),(-1.56,6.36,3.55),(-1.56,6.496,3.212)],.176,"black",32)
+    cylinder((-1.56,6.48,3.214),(-1.56,6.531,3.088),.178,"black",32,.211)
+    threshing_unit()
+    part("feeder")
+    box((0,-3.103,1.044),(1.397,1.727,.549),"paint",.044,rot(x=.289))
+    for side in SIGNS:
+        x=.609*side
+        cylinder((x,-2.233,.89),(x,-4.164,.502),.083,"axle",24)
+        cylinder((x,-3.482,.638),(x,-4.166,.501),.057,"light",24)
+    part("header")
+    cutting=35*.3048
+    span=cutting+.224
+    y=-4.714
+    box((0,y,.347),(span,1.422,.172),"paint",.065)
+    box((0,y+.651,.792),(span,.126,.846),"paint",.035)
+    # Draper belts draw the two halves inwards toward the feeder.
+    for s in SIGNS:
+        box((s*3.099,y,.452),(4.589,1.171,.061),"black",.013)
+        for j in range(19):
+            box((s*(.902+j*.239),y,.492),(.031,1.082,.029),"axle",.009,n=2)
+        x=s*(cutting/2+.073)
+        box((x,y,.626),(.109,1.57,.514),"paint",.043)
+        cylinder((x,y-.467,.683),(x,y-1.432,.284),.153,"trim",16,.025)
+        rod([(x,y+.559,.947),(x,y-.049,1.611),(x,y-.493,1.376)],.061,"paint")
+    disc((0,y+.174,.774),X,1.551,.264,"steel",40)
+    for i in range(11):
+        ring((-.70+.14*i,y+.174,.774),.263,.016,"black",X,32)
+    part("knife")
+    box((0,y-.691,.427),(cutting,.127,.059),"steel",.014)
+    for i in range(140):
+        x=(i+.5)*cutting/140-cutting/2
+        cylinder((x,y-.727,.425),(x,y-.973,.365),.037,"light",4,.005)
+    part("reel")
+    # Six transverse bars; radial supports carry the centre and both ends.
+    ry,rz=y-.456,1.344
+    disc((0,ry,rz),X,span,.095,"black",48)
+    for j in range(6):
+        a=TAU*j/6
+        yy=ry+.578*sin(a)
+        zz=rz+.578*cos(a)
+        disc((0,yy,zz),X,cutting,.031,"black",16)
+        for i in range(9):
+            x=(i-4)*1.303
+            cylinder((x,ry,rz),(x,yy,zz),.028,"axle",12)
+            if not j:
+                ring((x,ry,rz),.561,.018,"axle",X,48)
+        for i in range(106):
+            x=(i/105-.5)*(cutting-.092)
+            cylinder((x,yy,zz),(x,yy-.043,zz-.179),.009,"black",8)
+
+
+def drill():
+    # Xinming 2BF-24. The metering train and hoses are teaching details.
+    # Place the 24 centres independently of the outer ground wheels.
+    pitch=.15
+    part("frame")
+    for y in (-.305,.159):
+        box((0,y,.544),(3.697,.084,.107),"paint",.012)
+    for i in range(9):
+        x=(i-4)*.448
+        box((x,-.087,.552),(.072,.643,.092),"axle",.009)
+    for s in SIGNS:
+        cylinder((s*1.229,-.324,.53),(s*.052,-1.265,.398),.055,"paint",12)
+        cylinder((s*.58,-.328,.525),(s*.073,-1.096,.426),.039,"axle",12)
+        box((s*1.833,-.065,.665),(.099,.592,.438),"paint",.022)
+        box((s*1.781,.269,.854),(.106,.042,.072),"red",.014)
+    box((0,-1.066,.401),(.141,.608,.1),"axle",.013)
+    ring((0,-1.40,.403),.09,.03,"steel",Z,64)
+    part("wheel")
+    for s in SIGNS:
+        # Diameter 900 mm, tread and rim entirely within 4.2 m overall.
+        x=s*1.976
+        spin((x,0,.45),[(-.124,.426),(-.124,.45),(.124,.45),(.124,.426)],"steel",72)
+        for sign in SIGNS:
+            ring((x+.097*sign,0,.45),.419,.012,"paint",X,64)
+        disc((x,0,.45),X,.187,.083,"paint",40)
+        disc((x+s*.094,0,.45),X,.042,.049,"axle",32)
+        for i in range(12):
+            a=TAU*i/12
+            cylinder((x,0,.45),(x,.434*sin(a),.45+.434*cos(a)),.017,"paint",12)
+        cylinder((0,0,.45),(x,0,.45),.042,"axle",24)
+    part("drive")
+    # Drive wheels transmit motion through the chain and shaft.
+    for y,z,r in ((0,.45,.161),(.039,.7,.094)):
+        disc((1.819,y,z),X,.036,r,"axle",48)
+        ring((1.839,y,z),r*.87,.011,"trim",X)
+        for i in range(18):
+            a=i*TAU/18
+            box((1.819,y+r*sin(a),z+r*cos(a)),(.028,.017,.024),"steel",.003,rot(x=-a),1)
+    for side in SIGNS:
+        cylinder((1.819,side*.167,.45),(1.819,.039+side*.1,.7),.013,"black")
+    disc((0,.039,.7),X,3.629,.02,"steel",32)
+    part("hopper")
+    # Separate seed and fertilizer compartments, transverse lid hinges.
+    for y in (-.214,.103):
+        box((0,y,.966),(3.568,.296,.23),"paint",.025)
+        box((0,y,1.085),(3.614,.309,.048),"trim",.012)
+        for x in (-1.486,-.493,.493,1.486):
+            rod([(x-.053,y,1.104),(x-.053,y,1.145),(x+.053,y,1.145),(x+.053,y,1.104)],.009,"black")
+            box((x,y-.147,.969),(.407,.015,.037),"shell",.006)
+    for x in (-1.685,-.549,.549,1.685):
+        cylinder((x,.336,.826),(x,.336,1.233),.017,"steel")
+    disc((0,.336,1.233),X,3.508,.017,"black",32)
+    box((0,.369,.801),(3.536,.205,.058),"steel",.009)
+    for i in range(24):
+        x=(i-11.5)*pitch
+        y=.676-(i%2)*.254
+        part("meter")
+        for line in (-.214,.103):
+            box((x,line,.779),(.097,.133,.154),"axle",.012,n=2)
+            disc((x,line,.753),X,.102,.054,"steel",24)
+            for j in range(8):
+                a=TAU*j/8
+                disc((x,line+.051*sin(a),.753+.051*cos(a)),X,.103,.01,"trim",8)
+            rod([(x,line,.74),(x,line+.06,.652),(x,y*.682,.435),(x,y,.197)],.017,"rubber",10)
+        cylinder((x,-.12,.536),(x,y,.215),.022,"paint")
+        part("opener")
+        for s in SIGNS:
+            disc((x+s*.026,y,.174),Vector((s,-.081,-.084)),.012,.17,"steel" if s>0 else "axle",36)
+            disc((x+s*.039,y,.174),X,.018,.057,"black",18)
+        part("press")
+        cylinder((x,y,.223),(x,1.065,.155),.015,"axle")
+        disc((x,1.065,.155),X,.103,.155,"rubber",40)
+        for s in SIGNS:
+            disc((x+s*.051,1.065,.155),X,.014,.095,"rim",28)
+
+
+def planter():
+    # Illustrative 1795 24Row20 configuration. Four centre wheels and
+    # a pair on each folding wing. 20 in between row centres.
+    pitch = 20 * .0254
     width = 24 * pitch
     part("frame")
     for y in [-.21,.247]:
@@ -581,63 +799,41 @@ def seeder(pneumatic=False):
         box((s*(width/2+.055),.091,.975),(.058,.861,.406),"paint",.024)
         rod([(s*width*.164,-.26,.86),(s*.098,-1.459,.694),(s*.098,-2.185,.534)],.079,"axle")
         cylinder((s*width*.133,-.215,.84),(s*.048,-1.396,.681),.061,"paint",16)
-        if pneumatic:
-            rod([(s*width*.43,-.326,1),(s*width*.31,-1.218,1.121),
-                 (s*width*.153,-.952,1.081)],.071,"paint")
-            box((s*width*.242,0,.977),(.258,.796,.357),"black",.04)
-            disc((s*width*.242,-.412,1.027),Y,.071,.103,"steel")
+        rod([(s*width*.43,-.326,1),(s*width*.31,-1.218,1.121),
+             (s*width*.153,-.952,1.081)],.071,"paint")
+        box((s*width*.242,0,.977),(.258,.796,.357),"black",.04)
+        disc((s*width*.242,-.412,1.027),Y,.071,.103,"steel")
     box((0,-1.077,.743),(.217,1.885,.193),"paint",.025,rot(x=.141))
     ring((0,-2.221,.519),.107,.044,"black",Z)
     part("wheel")
-    if pneumatic:
-        for side in SIGNS:
-            for x in (1.031,1.401,4.928):
-                tire((side*x,-.777,.512),.512,.281,side,lugs=12,detailed=False)
-                rod([(side*x,-.76,.531),(side*x,-.539,.831),(side*x,-.191,.85)],.071,"axle")
-    else:
-        for side in SIGNS:
-            x=side*(width*.5+.237)
-            tire((x,.068,.542),.542,.281,side,lugs=14,detailed=False)
-            cylinder((0,.07,.561),(x,.07,.542),.083,"axle")
+    for side in SIGNS:
+        for x in (1.031,1.401,4.73,5.053):
+            tire((side*x,-.777,.512),.512,.281,side,lugs=12,detailed=False)
+            rod([(side*x,-.76,.531),(side*x,-.539,.831),(side*x,-.191,.85)],.071,"axle")
     part("hopper")
-    if pneumatic:
-        for side in SIGNS:
-            x=side*.844
-            # Central seed bins, manifold and assisted delivery fan.
-            box((x,-.139,1.743),(1.355,1.249,1.333),"shell",.265,n=5)
-            box((x,-.148,1.834),(1.364,1.261,.193),"trim",.061)
-            disc((x,-.147,2.436),Z,.106,.472,"black",44)
-            ring((x,-.147,2.488),.374,.032,"steel",Z)
-            cylinder((x,-.139,1.276),(x,-.139,.943),.446,"axle",24,.188)
-            disc((x,-.863,1.333),Y,.286,.323,"paint",36)
-            for j in range(4):
-                ring((x,-1.02,1.333),.069*(j+1),.012,"black",Y,24)
-            for j in range(10):
-                a=j*TAU/10
-                cylinder((x,-1.028,1.333),(x+.28*cos(a),-1.028,1.333+.28*sin(a)),.008,"black",6)
-    else:
-        for s in SIGNS:
-            x=width*.247*s
-            box((x,-.035,1.372),(width*.482,.979,.641),"paint",.057)
-            box((x,-.035,1.732),(width*.49,1.034,.089),"trim",.033)
-            box((x,-.534,1.484),(width*.398,.026,.044),"shell")
-            box((x,-.035,1.789),(.21,.073,.07),"black",.019)
-        box((0,.765,1.102),(width,.343,.071),"steel",.016)
-        for j in range(5):
-            cylinder(((j-2)*width*.24,.86,1.123),((j-2)*width*.24,.86,1.832),.021,"black",12)
-        disc((0,.86,1.832),X,width,.021,"black",12)
+    for side in SIGNS:
+        x=side*.844
+        # Central seed bins, manifold and assisted delivery fan.
+        box((x,-.139,1.743),(1.355,1.249,1.333),"shell",.265,n=5)
+        box((x,-.148,1.834),(1.364,1.261,.193),"trim",.061)
+        disc((x,-.147,2.436),Z,.106,.472,"black",44)
+        ring((x,-.147,2.488),.374,.032,"steel",Z)
+        cylinder((x,-.139,1.276),(x,-.139,.943),.446,"axle",24,.188)
+        disc((x,-.863,1.333),Y,.286,.323,"paint",36)
+        for j in range(4):
+            ring((x,-1.02,1.333),.069*(j+1),.012,"black",Y,24)
+        for j in range(10):
+            a=j*TAU/10
+            cylinder((x,-1.028,1.333),(x+.28*cos(a),-1.028,1.333+.28*sin(a)),.008,"black",6)
     for i in range(24):
         x=(i-11.5)*pitch
-        y=1.248 if pneumatic else .843-(i%2)*.362
+        y=1.248
         part("meter")
-        if pneumatic:
-            box((x,.768,1.041),(.316,.587,.493),"paint",.051,n=2)
-            box((x,.778,1.328),(.349,.612,.075),"trim",.021,n=2)
-            disc((x,.769,.75),X,.298,.189,"axle",20)
-            rod([(.834 if x>0 else -.834,.291,1.234),(x*.76,.337,1.456),
-                 (x,.462,1.397),(x,.583,1.215)],.024,"rubber",8)
-        else:
-            box((x,.282,.738),(.102,.293,.231),"black",.018,n=1)
+        box((x,.768,1.041),(.316,.587,.493),"paint",.051,n=2)
+        box((x,.778,1.328),(.349,.612,.075),"trim",.021,n=2)
+        disc((x,.769,.75),X,.298,.189,"axle",20)
+        rod([(.834 if x>0 else -.834,.291,1.234),(x*.76,.337,1.456),
+             (x,.462,1.397),(x,.583,1.215)],.024,"rubber",8)
         rod([(x,.221,.727),(x,y*.743,.514),(x,y,.261)],.033,"axle",8)
         rod([(x-.028,.264,.718),(x-.031,y*.714,.481),(x-.021,y,.261)],.018,"trim",8)
         part("opener")
@@ -733,88 +929,117 @@ def drone():
 
 
 def terminal():
-    # Separate receiver, mast and bracket. Decorative guidance graphic,
-    # no telemetry and no numeric position or accuracy claim.
+    # Reference component sizes are independent of the display stand.
+    # In the front view the panel is centred at X=.0875, Z=.214.
     part("mount")
-    disc((.116,.058,.019),Z,.038,.089,"black",52)
-    disc((.116,.058,.087),Z,.127,.028,"axle",36)
-    cylinder((.116,.058,.111),(.103,.012,.21),.029,"steel",32)
-    disc((.103,.008,.209),X,.163,.033,"black",42)
+    disc((.0875,.02,.012),Z,.024,.059,"black",52)
+    disc((.0875,.026,.076),Z,.113,.019,"axle",36)
+    cylinder((.0875,.026,.117),(.0875,.036,.193),.024,"steel",32)
+    disc((.0875,.032,.18),X,.104,.021,"black",42)
     for s in SIGNS:
-        disc((.103+s*.081,.008,.209),X,.007,.025,"trim",24)
+        disc((.0875+s*.052,.032,.18),X,.006,.015,"trim",28)
     part("display")
-    pivot = Vector((.103,-.015,.264))
-    tilt=rot(x=-.18)
+    pivot=Vector((.0875,.0,.214))
+    tilt=rot(x=-.14)
     def screen(x,z,depth):
         return pivot+tilt@Vector((x,-depth,z))
-    box(pivot,(.435,.053,.277),"black",.021,tilt,5)
-    box(screen(0,0,.028),(.39,.012,.231),"screen",.0058,tilt,2)
-    for i in range(7):
-        box(screen(.041*i-.123,0,.035),(.020,.002,.193),"paint",.0007,tilt,1)
+    # Outside shell including the flush screen. Sharp corners are bevelled
+    # inside the 275 x 180 x 40 mm reference box.
+    box(screen(0,0,-.0002),(.275,.0396,.180),"black",.013,tilt,6)
+    # A 10.1 inch diagonal at 1280:800, using the pixel aspect to illustrate
+    # the active area. Recessed glass and markings are not additional depth.
+    pixel=10.1*.0254 / math.hypot(1280,800)
+    box(screen(0,0,.0192),(pixel*1280,.0016,pixel*800),"screen",.0007,tilt,3)
     part("guidance")
-    for x in [-.083,.081]:
-        box(screen(x,.002,.037),(.003,.002,.192),"track",.0007,tilt,1)
-    box(screen(0,.001,.037),(.004,.002,.193),"trim",.0007,tilt,1)
+    for i in range(7):
+        box(screen(.024*i-.072,0,.02025),(.012,.00018,.132),"paint",0,tilt)
+    for x in (-.048,.048):
+        box(screen(x,0,.0205),(.0018,.00025,.119),"track",0,tilt)
+    box(screen(0,0,.0205),(.002,.00025,.119),"trim",0,tilt)
     for s in SIGNS:
-        box(screen(s*.012,-.056,.041),(.008,.002,.041),"shell",.0007,tilt@rot(y=-s*.6),1)
-    box(screen(0,.099,.039),(.138,.003,.019),"axle",.001,tilt)
+        box(screen(s*.007,-.035,.021),(.005,.0005,.024),"shell",0,tilt@rot(y=-s*.6))
+    box(screen(0,.056,.0207),(.082,.0004,.015),"axle",0,tilt)
     for i in range(11):
-        box(screen((i-5)*.011,.099,.042),(.007,.002,.008),"trim" if i==5 else "track")
+        box(screen((i-5)*.006,.056,.0211),(.004,.0004,.006),"trim" if i==5 else "track",0,tilt)
     for i in range(4):
-        box(screen(.172,.072-i*.039,.038),(.025,.003,.024),"steel",.001,tilt)
-        box(screen(.172,.072-i*.039,.042),(.015,.002,.004),"light",0,tilt)
+        box(screen(.096,.041-i*.024,.0206),(.015,.0005,.014),"steel",0,tilt)
+        box(screen(.096,.041-i*.024,.021),(.009,.0003,.002),"light",0,tilt)
+    part("mount")
+    disc((-.144,0,.008),Z,.016,.055,"black",52)
+    disc((-.144,0,.156),Z,.288,.011,"steel",32)
+    disc((-.144,0,.295),Z,.028,.025,"black")
     part("receiver")
-    disc((-.263,.061,.011),Z,.022,.085,"black",52)
-    disc((-.263,.061,.266),Z,.507,.017,"steel",32)
-    disc((-.263,.061,.53),Z,.047,.038,"black")
-    disc((-.263,.061,.577),Z,.049,.122,"paint",64)
-    disc((-.263,.061,.604),Z,.012,.123,"trim",64)
-    cylinder((-.263,.061,.607),(-.263,.061,.648),.122,"shell",56,.092)
-    disc((-.263,.061,.654),Z,.021,.092,"shell",56)
+    disc((-.144,0,.321),Z,.024,.08,"paint",64)
+    disc((-.144,0,.336),Z,.006,.081,"trim",64)
+    cylinder((-.144,0,.339),(-.144,0,.3685),.080,"shell",64,.063)
+    disc((-.144,0,.371),Z,.005,.063,"shell",64)
     for i in range(4):
-        box((-.29+i*.017,-.061,.574),(.01,.005,.008),"track",.002)
+        box((-.159+i*.01,-.079,.321),(.006,.003,.004),"track",.0009)
     part("cable")
-    rod([(-.228,.066,.553),(-.201,.069,.447),(-.253,.069,.167),
-         (-.182,.079,.035),(-.087,.106,.032),(.062,.074,.112),(.026,.027,.206)],.008,"rubber",12)
+    rod([(-.122,.015,.31),(-.116,.03,.254),(-.136,.032,.083),
+         (-.107,.04,.031),(-.014,.042,.028),(.069,.051,.074),(.052,.028,.14)],.005,"rubber",12)
+
+
+def rover_tire(x,y,side):
+    # The bounding box includes tread and hub. Correct the tyre itself,
+    # not the axle stations or the mounting points of the sensors.
+    verts=INDEX[ACTIVE][0]
+    start=len(verts)
+    tire((0,0,0),.168,.111,side,lugs=20,bolts=6)
+    lo,hi=[Vector([fn(v[i] for v in verts[start:]) for i in range(3)]) for fn in (min,max)]
+    scale=Matrix.Diagonal(Vector([d/(hi[i]-lo[i]) for i,d in enumerate((.132,.336,.336))]))
+    mid=(lo+hi)*.5
+    offset=Vector((x,y,.168))
+    for j in range(start,len(verts)):
+        verts[j]=tuple(offset+scale@(Vector(verts[j])-mid))
 
 
 def rover():
+    # Husky A300 Observer reference, with an illustrative sensor payload.
     part("frame")
-    box((0,0,.361),(.624,.808,.276),"axle",.069,n=5)
-    box((0,0,.492),(.705,.926,.163),"paint",.056,n=4)
+    box((0,0,.238),(.434,.836,.216),"axle",.043,n=5)
+    box((0,0,.343),(.497,.858,.077),"paint",.031,n=5)
+    box((0,0,.388),(.446,.766,.022),"shell",.008)
     for s in SIGNS:
-        box((s*.324,0,.423),(.077,.691,.055),"trim",.015)
-        rod([(s*.293,-.416,.339),(s*.316,-.562,.34),
-             (-s*.293,-.562,.34)],.023,"steel",16)
-        for j in range(6):
-            box((s*.348,-.184+.063*j,.513),(.027,.033,.041),"black",.009,n=2)
+        box((s*.233,0,.358),(.035,.836,.046),"trim",.012)
+        box((0,s*.465,.258),(.449,.060,.069),"black",.021)
+        for x in (-.155,.155):
+            cylinder((x,s*.391,.227),(x,s*.457,.259),.022,"steel",20)
+            box((x,s*.435,.329),(.078,.021,.036),"red" if s>0 else "lamp",.006)
+        for j in range(10):
+            box((s*.174,-.306+j*.068,.4),(.032,.024,.005),"black",.002,n=2)
     for dy in SIGNS:
         part("rear" if dy==1 else "front")
-        disc((0,dy*.341,.209),X,.838,.058,"axle")
+        y=dy*.256
+        disc((0,y,.168),X,.566,.038,"axle")
         for s in SIGNS:
-            tire((s*.397,dy*.341,.208),.208,.153,s,lugs=16,detailed=False)
-            rod([(s*.259,dy*.159,.269),(s*.35,dy*.325,.205)],.033,"steel")
-            cylinder((s*.344,dy*.31,.194),(s*.286,dy*.146,.429),.016,"trim")
+            rover_tire(s*.283,y,s)
+            cylinder((s*.202,y,.16),(s*.202,dy*.122,.279),.018,"steel")
+            cylinder((s*.202,y,.162),(s*.202,dy*.191,.225),.022,"trim")
     part("sensor")
-    box((0,-.441,.452),(.414,.106,.123),"black",.039,n=4)
-    for x in [-.134,.134]:
-        disc((x,-.498,.453),Y,.044,.041,"light",32)
-        disc((x,-.523,.453),Y,.021,.028,"screen",24)
-    disc((0,-.496,.453),Y,.01,.047,"steel",36)
-    disc((0,-.512,.453),Y,.014,.039,"screen",32)
-    disc((0,-.21,.632),Z,.144,.099,"axle",36)
-    disc((0,-.21,.689),Z,.089,.108,"screen",44)
-    disc((0,-.21,.75),Z,.048,.108,"shell",44)
+    box((0,-.408,.401),(.314,.075,.081),"black",.022,n=5)
+    for x in [-.111,.111]:
+        disc((x,-.443,.401),Y,.033,.03,"light",40)
+        disc((x,-.463,.401),Y,.014,.022,"screen",40)
+    disc((0,-.452,.401),Y,.029,.031,"steel",36)
+    disc((0,-.47,.401),Y,.012,.021,"screen",36)
+    disc((0,-.232,.465),Z,.133,.072,"axle",44)
+    disc((0,-.232,.54),Z,.074,.078,"screen",48)
+    disc((0,-.232,.59),Z,.039,.078,"shell",48)
     part("mast")
-    disc((0,.202,.789),Z,.48,.036,"steel",20)
-    disc((0,.202,.586),Z,.061,.104,"black",32)
-    box((0,.202,1.058),(.32,.141,.094),"shell",.033,n=4)
+    disc((0,.168,.674),Z,.55,.026,"steel",32)
+    disc((0,.168,.424),Z,.051,.077,"black",32)
+    for z in (.55,.82,.923):
+        disc((0,.168,z),Z,.024,.032,"axle")
+    box((0,.168,.974),(.251,.123,.079),"shell",.022,n=5)
     for s in SIGNS:
-        disc((s*.104,.14,1.06),Y,.041,.035,"black")
-        disc((s*.104,.109,1.06),Y,.037,.024,"screen")
-        disc((s*.196,.346,.767),Z,.393,.008,"black")
-        disc((s*.196,.346,.61),Z,.094,.024,"axle")
-    disc((0,.202,1.13),Z,.054,.076,"trim")
+        disc((s*.088,.114,.974),Y,.048,.029,"black")
+        disc((s*.088,.083,.974),Y,.026,.021,"screen")
+        disc((s*.154,.311,.58),Z,.343,.006,"black")
+        disc((s*.154,.311,.431),Z,.052,.019,"axle")
+        rod([(s*.102,.16,.4),(s*.102,.16,.462),(s*.026,.168,.532)],.011,"steel")
+    disc((0,.168,1.031),Z,.043,.053,"black")
+    disc((0,.168,1.062),Z,.024,.059,"trim")
 
 
 def create_meshes():
@@ -930,10 +1155,10 @@ MODELS = {
     'd1': (drone, ("e7e8df","e9eeeb","f5a12c"), (0,0,.9)),
     'd2': (terminal, ("236552","245447","e9ac32"), (0,0,0)),
     'd3': (rover, ("31755b","d4d9d5","ebac3a"), (0,0,0)),
-    'b1': (seeder, ("b9382a","e2dcd0","f5c451"), (0,0,0)),
-    'b3': (lambda: seeder(pneumatic=True), ("237253","f7c438","f4bd31"), (0,0,0)),
+    'b1': (drill, ("b9382a","e2dcd0","f5c451"), (0,0,0)),
+    'b3': (planter, ("237253","f7c438","f4bd31"), (0,0,0)),
     'c1': (lambda: combine(tracked=True), ("ea612b","eeeeea","f1bf40"), (2.42,5.19,2.8)),
-    'c2': (lambda: combine(large=True), ("35703c","efb221","f7c13b"), (0,0,0)),
+    'c2': (grain_combine, ("35703c","efb221","f7c13b"), (0,0,0)),
     'c3': (combine, ("d64025","e8e4d5","f3b738"), (3.08,6.8,3.44)),
     # X width, Y length, Z roof height. Zero means retain the modelled
     # envelope. The four tractors have fixed axle positions and matching
@@ -968,13 +1193,20 @@ def build(key, out):
     builder()
     objects = create_meshes()
     lengths = {'a1': 5.43, 'a2': 5.58, 'a3': 5.71, 'b2': 5.4}
-    if key in lengths:
+    if key in lengths or key == "c2":
         # Seat both tread patterns on the plane without deforming the wheels.
         for o in objects:
             if o.name in ('front', 'rear'):
                 o.data.transform(Matrix.Translation(-Z * min(v.co.z for v in o.data.vertices)))
                 o.data.update()
+    if key == "b3":
+        tyre = next(o for o in objects if o.name == "wheel")
+        tyre.data.transform(Matrix.Translation(-Z * min(v.co.z for v in tyre.data.vertices)))
+        tyre.data.update()
     extent = fit(objects,target)
+    fixed = {"b1": (4.2, 2.74, 1.25), "d2": (.45, .162, .3735), "d3": (.698, .99, 1.074)}
+    if key in fixed:
+        assert (extent-Vector(fixed[key])).length < .0001, extent
     if key in lengths:
         assert (extent - Vector((target[0], lengths[key], target[2] or 3.05))).length < .0001, extent
     scene.frame_set(1)
