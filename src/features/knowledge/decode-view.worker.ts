@@ -3,7 +3,7 @@ import { decodeView, type DecodeJob } from './decode-view';
 const port = globalThis as unknown as Pick<Worker, 'postMessage' | 'onmessage'>;
 port.onmessage = async ({ data }: MessageEvent<DecodeJob>) => {
   try {
-    const result = await decodeView(data, new AbortController().signal, rows => port.postMessage({ rows }));
+    const result = await decodeView(data, new AbortController().signal);
     port.postMessage({ result });
   } catch (error) {
     port.postMessage({ error: error instanceof Error ? error.message : 'Invalid knowledge asset' });

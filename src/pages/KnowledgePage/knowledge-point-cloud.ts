@@ -72,7 +72,8 @@ const fragmentShader = /* glsl */ `
 
 export interface CloudPose { x: number; y: number; zoom: number; time: number; drift: number }
 
-export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas', preferCanvas?: () => void, labels?: HTMLElement | null) {
+export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas',
+  preferCanvas?: () => void, labels?: HTMLElement | null, layout = cloudSpace(groups, groups.every(g => g.collection === 'learning'))) {
   // A transparent particle field has no occluding surfaces. Allocate only
   // the colour buffer and only on this canvas. A failed context switches
   // directly to the 2D path, without constructing a partially bound renderer.
@@ -110,7 +111,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   }
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
-  const { position, tints, count, anchors } = cloudSpace(groups, groups.every(g => g.collection === 'learning'));
+  const { position, tints, count, anchors } = layout;
   const markers = Array.from(labels?.querySelectorAll('button') ?? [], button => {
     const slot = anchors.get(groups[Number(button.dataset.group)]);
     return { button, slot, x: 0, y: 0 };

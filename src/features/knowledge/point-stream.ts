@@ -1,4 +1,5 @@
 import type { KnowledgePointGroup, KnowledgePoints } from '../../../shared/knowledge-points';
+import { yieldGraph } from './yield-graph';
 import { appendPoints, indexPoints, type PointColumns, type PointIndex } from './point-index';
 import { checkPointBlocks, checkedPoints, type GraphRevision } from '../../../shared/knowledge-view';
 
@@ -45,6 +46,9 @@ export async function readPointStream(response: Response, expected: GraphRevisio
   signal.throwIfAborted();
   if (!response.body) throw new Error('Empty knowledge graph');
   const check = checkPointBlocks(expected);
+  // Intern only exact repeats, one slot per hash for this stream. This
+  // avoids a second pass over every title after the last block arrives.
+  const titles: string[] = [];
   let points: PointIndex | undefined;
   let group: PointColumns | undefined;
   // Most updates leave the large brand groups untouched. Keep a count of
@@ -112,11 +116,18 @@ export async function readPointStream(response: Response, expected: GraphRevisio
         if (prefix && prior) copyPrefix(group, prior, prefix);
         prefix = 0;
         appendPoints(group, rows, prior);
+        for (let i = offset; i < group.titles.length; i++) {
+          const title = group.titles[i];
+          let slot = title.length;
+          for (let j = 0; j < title.length; j++) slot = (31 * slot + title.charCodeAt(j)) & 65535;
+          if (titles[slot] === title) group.titles[i] = titles[slot];
+          else titles[slot] = title;
+        }
       }
       // Stream reads can finish in consecutive microtasks. Let the existing
       // graph react to user input and cancellation while the next one loads.
-      if (performance.now() - lastYield >= 16 && typeof document !== 'undefined' && !document.hidden) {
-        await new Promise<void>(resolve => setTimeout(resolve, 0));
+      if (performance.now() - lastYield >= 8 && typeof document !== 'undefined' && !document.hidden) {
+        await yieldGraph();
         lastYield = performance.now();
       }
     }

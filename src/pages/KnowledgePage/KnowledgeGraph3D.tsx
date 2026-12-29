@@ -7,7 +7,7 @@ import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import { announceGraphRevision, fetchPreviewRevision, previewManifest, readDisplayPoints } from '@/features/knowledge/view-assets';
 import { isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
 import { useUiCopy } from '@/ui/useUiCopy';
-import { rankedGroups } from './cloud-space';
+import { prepareCloudSpace, rankedGroups } from './cloud-space';
 import { pointPage, scanPoints, resolvePoint, type PointColumns, type PointHits, type PointIndex } from '@/features/knowledge/point-index';
 import { LibraryCard } from './KnowledgeLibraryBrowser';
 import { createKnowledgePointCloud, type CloudPose } from './knowledge-point-cloud';
@@ -265,23 +265,30 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       event.preventDefault();
       switchToCanvas();
     };
-    try {
-      renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode, switchToCanvas, landmarks.current);
+    const layout = new AbortController();
+    const initialId = selection.current?.id;
+    void prepareCloudSpace(groups, layout.signal).then(space => {
+      if (layout.signal.aborted) return;
+      renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode, switchToCanvas, landmarks.current, space);
       const sameFrame = framing.current === frameKey;
       if (pose.current && sameFrame) renderer.restore(pose.current);
       framing.current = frameKey;
       renderer.highlight(selection.current?.index ?? -1);
       cloud.current = renderer;
       syncControls(sameFrame);
-      if (!sameFrame && selection.current) renderer.locate();
+      if (selection.current && (!sameFrame || selection.current.id !== initialId)) renderer.locate();
       setGraphicsFailed(false);
-    } catch {
+    }).catch(() => {
+      if (layout.signal.aborted) return;
+      renderer?.dispose();
+      renderer = undefined;
       cloud.current = undefined;
       if (renderMode === 'gpu') switchToCanvas();
       else { stopOnLoss(); setGraphicsFailed(true); }
-    }
+    });
     element.addEventListener('webglcontextlost', handleLoss);
     return () => {
+      layout.abort();
       element.removeEventListener('webglcontextlost', handleLoss);
       if (renderer) pose.current = renderer.pose();
       renderer?.dispose();

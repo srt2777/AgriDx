@@ -440,6 +440,7 @@ html:root [data-ui-version][data-route] .knowledge-page .point-cloud .cloud-choo
   letter-spacing: .025em;
   pointer-events: none;
 }
+.point-cloud-stage canvas:not([data-painted]) { opacity: 0; }
 .point-cloud-stage canvas:not([data-painted]) ~ .cloud-landmarks,
 .point-cloud-stage canvas[data-painted] ~ .cloud-painting { visibility: hidden; opacity: 0; }
 @media (prefers-reduced-motion: no-preference) {

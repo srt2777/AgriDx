@@ -66,16 +66,16 @@ async function openAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-v
   return inflateView(await verifiedBytes(sha, signal, prefix), signal);
 }
 
-// Give the large, one-off JSON parse and ID validation set a short lifetime.
-// Live revisions still diff against existing columns on the main thread.
-async function unpack(job: DecodeJob, signal: AbortSignal, progress?: (rows: number) => void) {
+// Catalog validation returns a small receipt to the graph. Only a reader
+// of the directory needs a clone of the validated catalog itself.
+async function unpack(job: DecodeJob, signal: AbortSignal) {
   signal.throwIfAborted();
-  if (typeof document === 'undefined' || typeof Worker === 'undefined') return decodeView(job, signal, progress);
+  if (typeof document === 'undefined' || typeof Worker === 'undefined') return decodeView(job, signal);
   let worker: Worker;
   try {
     worker = new Worker(new URL('./decode-view.worker.ts', import.meta.url), { type: 'module' });
   } catch {
-    return decodeView(job, signal, progress);
+    return decodeView(job, signal);
   }
   let sent = false;
   let abort: () => void;
@@ -89,8 +89,6 @@ async function unpack(job: DecodeJob, signal: AbortSignal, progress?: (rows: num
             worker.postMessage(job, [job.bytes]);
             sent = true;
           } catch { resolve(null); }
-        } else if (job.kind === 'points' && Number.isSafeInteger(data.rows)) {
-          if (!signal.aborted) progress?.(data.rows);
         } else if (data.result) resolve(data.result);
         else reject(new Error(data.error || 'Invalid knowledge asset'));
       };
@@ -101,17 +99,18 @@ async function unpack(job: DecodeJob, signal: AbortSignal, progress?: (rows: num
         else resolve(null);
       };
     });
-    return value ?? decodeView(job, signal, progress);
+    return value ?? decodeView(job, signal);
   } finally {
     worker.terminate();
     signal.removeEventListener('abort', abort!);
   }
 }
 
-async function unpackAsset(kind: 'catalog', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PublishedCatalog>;
-async function unpackAsset(kind: 'points', view: KnowledgeViewManifest, signal: AbortSignal, progress?: (rows: number) => void): Promise<PointIndex>;
-async function unpackAsset(kind: 'catalog' | 'points', view: KnowledgeViewManifest, signal: AbortSignal, progress?: (rows: number) => void) {
-  return unpack({ kind, view, bytes: await verifiedBytes(view[kind], signal) }, signal, progress);
+async function unpackCatalog(view: KnowledgeViewManifest, signal: AbortSignal) {
+  const bytes = await verifiedBytes(view.catalog, signal);
+  const result = await unpack({ kind: 'catalog', view, bytes }, signal);
+  if (result === true) throw new Error('Missing knowledge catalog');
+  return result;
 }
 
 export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
@@ -130,7 +129,7 @@ function readCatalog(view: KnowledgeViewManifest) {
   if (cached) return Promise.resolve(cached);
   let load = catalogLoads.get(view);
   if (!load) {
-    load = unpackAsset('catalog', view, AbortSignal.timeout(40_000)).then(data => {
+    load = unpackCatalog(view, AbortSignal.timeout(40_000)).then(data => {
       if (typeof WeakRef === 'function') catalogRefs.set(view, new WeakRef(data));
       // The directory and its filtered pages share the brands array.
       visibleCatalogs.set(data.catalog.brands, data);
@@ -223,25 +222,10 @@ export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal:
   const input = AbortSignal.any([signal, decoding.signal]);
   try {
     const [data] = await Promise.all([
-      previous
-        ? openAsset(view.points, input).then(response => readPointStream(response, view, input, previous, progress))
-        : unpackAsset('points', view, input, progress),
+      openAsset(view.points, input).then(response => readPointStream(response, view, input, previous, progress)),
       checkGraphCatalog(view, input),
     ]);
     signal.throwIfAborted();
-    // Structured cloning may copy identical titles. Share exact matches in
-    // the new columns only. One slot per hash bounds temporary allocations.
-    const titles: string[] = [];
-    for (const [index, group] of data.groups.entries()) {
-      if (group === previous?.groups[index]) continue;
-      for (let i = 0; i < group.titles.length; i++) {
-        const title = group.titles[i];
-        let slot = title.length;
-        for (let j = 0; j < title.length; j++) slot = (31 * slot + title.charCodeAt(j)) & 65535;
-        if (titles[slot] === title) group.titles[i] = titles[slot];
-        else titles[slot] = title;
-      }
-    }
     return data;
   } finally {
     // A catalog failure must also stop an in-flight download or decode.

@@ -1,4 +1,5 @@
 import type { PointColumns } from '@/features/knowledge/point-index';
+import { yieldGraph } from '../../features/knowledge/yield-graph';
 import { focusRadius, lensScale, projectFocus } from './cloud-lens';
 import type { Focus, XY } from './hand-focus';
 
@@ -24,7 +25,7 @@ export function rankedGroups(groups: readonly PointColumns[]) {
 /** Large groups occupy separate spirals. Smaller ones lie along an outer
  * ellipse. The order of the columns still exactly matches picking and search.
  * Each collection has its own ranking so hiding it never shifts the other. */
-export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
+function* layoutBlocks(groups: readonly PointColumns[], isolate: boolean) {
   const count = groups.reduce((n, group) => n + group.ids.length, 0);
   const position = new Float32Array(count * 3);
   const tints = new Uint8Array(count * 3);
@@ -93,11 +94,43 @@ export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
       tints[at + 1] = archive ? Math.min(255, 254 - 103 * hue + ice * 143) : 167 + ice * 69;
       tints[at + 2] = archive ? 234 + 21 * hue : 67 + ice * 95;
       at += 3;
+      if ((at & 4095) === 0) yield;
     }
   }
   return { position, tints, count, anchors };
 }
 
+
+export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
+  const blocks = layoutBlocks(groups, isolate);
+  let result = blocks.next();
+  while (!result.done) result = blocks.next();
+  return result.value;
+}
+
+// A renderer switch may reuse this exact immutable selection. Never keep
+// positions alive independently of their groups, or cache a partial layout.
+const layouts = new WeakMap<readonly PointColumns[], ReturnType<typeof cloudSpace>>();
+
+export async function prepareCloudSpace(groups: readonly PointColumns[], signal: AbortSignal) {
+  signal.throwIfAborted();
+  const cached = layouts.get(groups);
+  if (cached) return cached;
+  const blocks = layoutBlocks(groups, groups.every(g => g.collection === 'learning'));
+  let start = performance.now();
+  for (;;) {
+    const result = blocks.next();
+    if (result.done) {
+      layouts.set(groups, result.value);
+      return result.value;
+    }
+    if (performance.now() - start >= 8) {
+      await yieldGraph();
+      signal.throwIfAborted();
+      start = performance.now();
+    }
+  }
+}
 
 export interface CloudHit extends XY {
   id: string;

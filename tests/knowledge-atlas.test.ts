@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { shareComponentData } from '../src/features/knowledge/decode-view';
-import { cloudSpace, rankedGroups } from '../src/pages/KnowledgePage/cloud-space';
+import { cloudSpace, prepareCloudSpace, rankedGroups } from '../src/pages/KnowledgePage/cloud-space';
 import { pointIdAt, type PointColumns } from '../src/features/knowledge/point-index';
 import type { CatalogBrand, CatalogComponent } from '../shared/knowledge-catalog';
 
@@ -9,6 +9,20 @@ const group = (label: string, n: number, collection: PointColumns['collection'] 
   collection, label, uppercaseIds: false,
   ids: Array.from({ length: n }, (_, i) => label + i),
   titles: Array.from({ length: n }, () => '同名但不同证据'),
+});
+
+test('后台分段排列与同步布局逐坐标一致，切换筛选后不会复用另一组的结果', async () => {
+  const a = group('轮胎', 21_511);
+  const b = group('液压', 7_001, 'learning');
+  const groups = [a, b];
+  const signal = new AbortController().signal;
+  const ready = await prepareCloudSpace(groups, signal);
+  assert.deepEqual(ready, cloudSpace(groups));
+  assert.equal(await prepareCloudSpace(groups, signal), ready);
+  assert.deepEqual(await prepareCloudSpace([b], signal), cloudSpace([b], true));
+  const stopped = AbortSignal.abort();
+  await assert.rejects(prepareCloudSpace(groups, stopped), { name: 'AbortError' });
+  await assert.rejects(prepareCloudSpace([a], stopped), { name: 'AbortError' });
 });
 
 test('按组聚焦保留同名条目的全部编号，分组顺序与点选编号一致', () => {
