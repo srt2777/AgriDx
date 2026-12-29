@@ -73,7 +73,8 @@ function withoutSelection(text: string): string {
 }
 
 function identityOnly(text: string, model?: string): boolean {
-  const remainder = withoutSelection(text).replace(
+  const selection = withoutSelection(text);
+  const remainder = (model ? selection.replace(/^(?:我(?:的|这台)?)?车(?:子)?是/, '') : selection).replace(
     /尚未核对|尚未确认|待核对|待确认|未核对|未确认|暂时不知道|不清楚|未知|铭牌|发动机(?:型号)?|排放(?:标准|阶段)?|完整|信息|我的|我这台|这台|那台|这辆|那辆|品牌|牌子|型号|机型|系列|平台|欧豹|具体|就是|是|为|用的|换成|换一台|另外一台|另一台|不是|而是|不对|的|[\s，,。.!！?？:：;；/]/g,
     '',
   );
@@ -149,7 +150,7 @@ export function isBareControllerQuestion(text: string) {
     .replace(/^(?:另一个问题|再问一个|请问)?(?:我这个|我这|那个|这个|的)?/, '')
     .replace(/^(?:仪表(?:盘)?|显示屏|屏幕)?(?:上面|上头|上边|上)?(?:显示|说是|报警码|写着|写的|是|跳出|报出|报)(?:了)?(?:一?个)?/, '')
     .replace(/^(?:故障码|报码|报警码|码)(?:是|为)?/, '');
-  return /^[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗|呀)?$/i.test(reading);
+  return /^[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个|串数字|组数字)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗|呀)?$/i.test(reading);
 }
 
 // A user can read the cover in several short turns. A standalone "F5"

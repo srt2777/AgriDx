@@ -5,7 +5,9 @@ import { publicationTurn } from '../server/diagnosis/publication-reply';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { symptomRequest } from '../server/diagnosis/symptom-table';
 import { exhaustColour, differentExhaustColour, exhaustTableQuestion, hitchObservation, spokenNameplate, spokenTableTopic } from '../server/knowledge/operator-language';
-import { resolveDiagnosticContext } from '../server/knowledge/conversation';
+import { parkedSubject } from '../server/diagnosis/parked-reference';
+import { asksForStartPage, coldSmokeExplanation, compatibleStart, startPageReply, supportsReportedTopic } from '../server/diagnosis/operator-principles';
+import { isBareControllerQuestion, resolveDiagnosticContext } from '../server/knowledge/conversation';
 
 test('冒蓝烟不串到冒黑烟或白烟的故障行，比较和否定不强行指定颜色', () => {
   assert.equal(exhaustColour('发动机冒蓝烟，手册里怎么说？'), '蓝烟');
@@ -388,4 +390,187 @@ test('空载和挂载的顺序可颠倒，温度和负载各自独立，明确�
   const report = observeTurn(undefined, warm);
   assert.equal(observeTurn(report, '只在挂上农具后')?.observed.symptom, '只在挂上农具后出现');
   assert.notEqual(observeTurn(undefined, '如果冷车能提升，热了之后抬不动呢')?.observed.when, report?.observed.when);
+});
+
+test('零散仪表读数不补齐为报码，不用看错机型的通识填充追问', async () => {
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: () => assert.fail('没有完整显示和车型时不应拉取整库'),
+  });
+  const history: (ReturnType<typeof user> | ReturnType<typeof assistant>)[] = [];
+  for (const [question, check] of [
+    ['我的车上那个表有几个数字什么意思', /普通读数还是报警码/],
+    ['有点记不得了，感觉是001开头那个', /单位、字母或报警图标/],
+    ['是那个 000097.03，不知道前面那几个字母', /000097\.03.*前缀待核对/s],
+  ] as const) {
+    history.push(user(question));
+    const r = await run({ history, diagnosisMode: 'knowledge_only', machineType: '拖拉机' });
+    const reply = r.choices[0].message.content;
+    assert.match(reply, check);
+    assert.deepEqual(r.knowledgeSources, []);
+    history.push(assistant(reply));
+  }
+  assert.notEqual(observeTurn(undefined, '仪表上显示 ECU 000097.03')?.family, 'unreadCode');
+  assert.notEqual(observeTurn(undefined, '转速表显示 1500 r/min 是什么意思')?.family, 'unreadCode');
+});
+
+test('乡间用语按实际现象追问，打火、行驶和动力输出不混用', () => {
+  const car = observeTurn(undefined, '给油车子不走，光响');
+  const sound = observeTurn(car, '不是，我说的是发动机转得挺快，车不往前走');
+  assert.equal(sound?.family, 'power');
+  assert.match(fieldReply(sound!).questions[0].text, /轮/);
+  const start = observeTurn(undefined, '我那个小四轮子，哪个厂出的我不知道，打火没动静');
+  assert.equal(start?.family, 'start');
+  const click = observeTurn(start, '有那个哒的一声，大灯也暗了');
+  assert.match(fieldReply(click!).understanding, /请先核对起动供电和线路连接/);
+  assert.notEqual(click?.observed.starter, '电起动');
+  assert.equal(observeTurn(car, '打火啊，不是走不动')?.family, 'start');
+  assert.equal(observeTurn(undefined, '拖拉机后头那个输出转的轴，转一会就自己停了')?.family, 'rotation');
+  assert.notEqual(observeTurn(undefined, '我说的是发动机响，不是传动轴转一会就停了')?.family, 'rotation');
+});
+
+test('转向与制动的停稳信息只来自用户，不借停车解释允许试车', () => {
+  const brake = observeTurn(undefined, '刹车没得用，脚踩下去软乎乎的');
+  assert.equal(brake?.family, 'brakes');
+  const safe = observeTurn(brake, '我已经停好了，就是想知道有啥原因');
+  assert.equal(safe?.observed.parked, '已停稳');
+  assert.match(fieldReply(safe!).understanding, /保持停机.*制动踏板偏软/);
+  const heavy = observeTurn(undefined, '方向盘左右打起来费劲');
+  assert.equal(heavy?.observed.motion, '转向沉重');
+  assert.notEqual(observeTurn(heavy, '还没有停好')?.observed.parked, '已停稳');
+  assert.notEqual(observeTurn(undefined, '方向盘左右打起来不费劲')?.family, 'steering');
+  const drift = observeTurn(undefined, '就是刹车往一边跑');
+  assert.equal(drift?.observed.other, '制动时曾经跑偏');
+  assert.notEqual(drift?.observed.when, '制动时才出现');
+  const stopped = observeTurn(drift, '停稳熄火了');
+  assert.equal(observeTurn(stopped, '手册里怎么讲')?.observed.parked, '已停稳');
+});
+
+test('负载口语里“升不了”的了不是语气词，撤销前一个品牌仍须核对完整新机型', () => {
+  const t = '空车抬得起来，带农具就升不了了';
+  assert.equal(hitchObservation(t), 'loaded');
+  for (const prefix of ['不是九宝田那个，是约翰迪尔的3045B，', '不是久保田，我说的是约翰迪尔3045B，', '是约翰迪尔的3045B，']) {
+    assert.equal(symptomRequest(prefix + t, scope)?.subject, '空载能提升带载无力');
+    assert.notEqual(symptomRequest(prefix + t, { ...scope, model: '3050B' })?.subject, '空载能提升带载无力');
+  }
+  for (const wrong of ['空车也升不了', '转速升不了了', t + '，现在能升了', t + '，能钻下去吗']) {
+    assert.notEqual(hitchObservation(wrong), 'loaded');
+  }
+});
+
+test('先回忆驱动轮，区分轮胎和离合器打滑。提问本身不能填入观察值', () => {
+  const drive = observeTurn(undefined, '挂了挡车不动，转速能上去');
+  assert.equal(drive?.observed.speed, '转速能升高');
+  assert.match(fieldReply(drive!).questions[0].text, /驱动轮/);
+  const tentative = observeTurn(drive, '这和离合器有关系不，我这台是');
+  assert.equal(tentative?.observed.grip, undefined);
+  assert.match(fieldReply(tentative!).understanding, /不能判断离合器/);
+  const field = observeTurn(drive, '看见后轮在原地刨土');
+  assert.equal(field?.observed.grip, '车轮打滑');
+  const guess = observeTurn(field, '所以离合器打滑确定了是吧');
+  assert.equal(guess?.observed.grip, '车轮打滑');
+  assert.match(fieldReply(guess!).understanding, /轮胎.*不能据此认定离合器打滑/);
+  const still = observeTurn(drive, '后轮没怎么转');
+  assert.equal(observeTurn(still, '所以离合器打滑确定了是吧')?.observed.grip, '轮子没怎么转');
+  assert.notEqual(observeTurn(undefined, '如果挂了挡车不动，转速能上去')?.observed.speed, '转速能升高');
+  assert.equal(observeTurn(drive, '现在刹车失灵了')?.family, 'brakes');
+});
+
+test('手册原因需要已停稳的原话和独立的追问。驾驶、假设、否定和夹带的操作不放行', () => {
+  const symptom = '刹车没得用，脚踩下去软乎乎的';
+  const incident = observeTurn(undefined, symptom);
+  const explain = '手册里怎么讲';
+  const stopped = observeTurn(incident, '已经停稳了');
+  const request = observeTurn(stopped, explain);
+  assert.equal(parkedSubject(request, '东方红', [symptom, '已经停稳了', explain]), '制动力不足');
+  assert.equal(parkedSubject(request, '约翰迪尔', [symptom, '已经停稳了', explain]), undefined);
+  for (const answer of ['还没有停稳', '如果停稳了', '不是已经停稳了', '我没说已经停稳了', '还在行驶']) {
+    assert.notEqual(observeTurn(incident, answer)?.observed.parked, '已停稳');
+    assert.equal(parkedSubject(request, '东方红', [symptom, answer, explain]), undefined);
+  }
+  for (const answer of ['车没停稳，手册里怎么说', '停稳了怎么开回去', '已经停好了，能试刹吗', '停稳了，有哪些原因，能不能继续开']) {
+    assert.equal(parkedSubject(request, '东方红', [symptom, '已经停稳了', answer]), undefined);
+  }
+  const rotating = observeTurn(observeTurn(undefined, '拖拉机后头那个输出转的轴，转一会就自己停了'), '现在停稳了，农具也放地上了');
+  for (const follow of ['是，想知道可能哪里出问题了', '是LF804S，想知道可能哪里出问题了']) {
+    assert.equal(observeTurn(rotating, follow)?.family, 'rotation');
+  }
+});
+
+test('完整控制器读数才接受口语补充，数字和设备切换不拼成一个代码', () => {
+  const t = 'ECU 000097.03，这串数字是什么意思';
+  assert.equal(isBareControllerQuestion(t), true);
+  for (const wrong of ['000097.03 这串数字是什么意思', t + '和 ECU 000097.04', t + '车在冒烟']) {
+    assert.equal(isBareControllerQuestion(wrong), false);
+  }
+  const vehicle = '车是约翰迪尔7M-2204';
+  const history = [user(t), assistant('说一下车的品牌型号')];
+  assert.match(resolveDiagnosticContext([...history, user(vehicle)], {}).completedLookup ?? '', /ECU 000097\.03/);
+  assert.equal(resolveDiagnosticContext([...history, user('换一台车，' + vehicle)], {}).completedLookup, undefined);
+  assert.equal(resolveDiagnosticContext([...history, user(vehicle + '，现在转向失灵')], {}).completedLookup, undefined);
+});
+
+test('冷起动通识只讲已报告的条件，未核验内容标明来源，核验失败或含操作的卡不引用', () => {
+  const general = { source: 'sample', heading: 'TK-1162｜白烟的物理本质', entryId: 'TK-1162',
+    entryType: '通识学习', generalEvidence: true, diagnosticEvidence: false,
+    text: '冷起动时，白烟可能包含凝结水汽。', status: '未逐条完成原厂手册对照或实车验证' } as const;
+  const answer = coldSmokeExplanation(general);
+  assert.equal(answer?.supportLevel, 'general');
+  assert.match(answer!.sourceNote, /无手册页码.*未逐条/);
+  assert.deepEqual(answer?.background?.[0].evidenceIds, ['TK-1162']);
+  assert.equal(supportsReportedTopic('天冷打不着火，冒白烟', general), true);
+  assert.equal(supportsReportedTopic('起动机能转，就是发动机没着火', general), false);
+  assert.equal(supportsReportedTopic('热车起动时冒白烟', general), false);
+  for (const bad of [{ status: '核验失败' }, { generalEvidence: false as const }, { entryId: 'TK-1163' },
+    { text: general.text + '拆开油管。' }]) assert.equal(coldSmokeExplanation({ ...general, ...bad }), undefined);
+});
+
+test('车起不来先区分起动与行驶，马达转声不代替发动机是否跟转', () => {
+  const which = observeTurn(undefined, '车起不来');
+  const question = fieldReply(which!).questions[0].text;
+  assert.match(question, /打不着火.*走不了/);
+  assert.equal(observeTurn(which, '打不着火', question)?.family, 'start');
+  assert.equal(observeTurn(which, '着了但车不走', question)?.family, 'power');
+  const hearing = observeTurn(undefined, '马达转得很快但没着');
+  const next = fieldReply(hearing!).questions[0].text;
+  assert.match(next, /发动机也跟着转/);
+  assert.equal(observeTurn(hearing, '马达空转，没带动发动机', next)?.observed.crank, '起动机空转，未带动发动机');
+  assert.equal(observeTurn(hearing, '发动机也跟着转', next)?.observed.crank, '起动机能转，发动机没着');
+  assert.notEqual(fieldReply(observeTurn(hearing, '听不出来', next)!).questions[0].text, next);
+  const row = (condition: string) => ({ source: 'sample', heading: '故障表',
+    text: '- 故障现象：' + condition + '。\n- 原表可能原因：蓄电池容量不足。' });
+  for (const condition of ['起动机不运转', '起动机无力，不能起动柴油机', '蓄电池容量不足、柴油机起动困难']) {
+    assert.equal(compatibleStart(hearing, row(condition)), false);
+  }
+  assert.equal(compatibleStart(hearing, row('起动机转动但柴油机不着火')), true);
+  assert.equal(compatibleStart(observeTurn(undefined, '打火时马达转得慢'), row('起动机无力，不能起动柴油机')), true);
+});
+
+test('问起动章节只能定位已核验且匹配的页码，单列该页的适用范围', () => {
+  const prior = observeTurn(undefined, '马达转得很快但没着');
+  assert.equal(asksForStartPage('那说明书怎么看？', prior), true);
+  assert.equal(asksForStartPage('说明书怎么看，能不能接线短接？', prior), false);
+  assert.equal(asksForStartPage('手册看哪页', observeTurn(undefined, '起动机一直不停')), false);
+  const entryId = 'KB-TEST-START-004', sourceId = 'SRC-TEST-START';
+  const row = { source: 'example.md', entryId, sourceId, indexedReference: { entryId, sourceId },
+    heading: entryId + '｜柴油机起动注意事项', locator: '柴油机的启动，PDF 第 25 页，印刷第 19 页',
+    entryType: '安全操作', status: '原文文本及页面图像已核验', version: '测试印次', applicability: 'matched',
+    text: '测试章节，不代表故障原因。', scopeBoundary: '来源审校过程\n仅限 LF804S 原装配置' } as const;
+  const page = startPageReply(row, 'LF804S')!;
+  assert.match(page.understanding, /仅限 LF804S 原装配置/);
+  assert.doesNotMatch(page.understanding + page.sourceNote, /来源审校过程/);
+  assert.equal(page.causes.length, 0);
+  assert.match(page.sourceNote, /PDF 第 25 页.*印刷第 19 页.*KB-TEST-START-004/);
+  for (const change of [{ status: '未核验' }, { locator: '第 5 章' }, { indexedReference: undefined },
+    { applicability: 'pending' as const }, { heading: entryId + '｜离合器注意事项' }]) {
+    assert.equal(startPageReply({ ...row, ...change }, 'LF804S'), undefined);
+  }
+  assert.equal(startPageReply(row, 'LF1004S'), undefined);
+});
+
+test('独立问胎压先确认车轮和已有标记，不混到胎压报警或轮胎受损', () => {
+  const plain = observeTurn(undefined, '换个事，胎压是多少');
+  assert.equal(plain?.family, 'tyreSize');
+  assert.match(fieldReply(plain!).questions[0].text, /前轮.*后轮/);
+  assert.match(fieldReply(observeTurn(plain, '后轮')!).questions[0].text, /胎侧/);
+  assert.notEqual(observeTurn(undefined, '胎压报警，轮胎鼓包了')?.family, 'tyreSize');
 });

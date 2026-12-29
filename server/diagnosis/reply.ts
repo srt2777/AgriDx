@@ -1,3 +1,4 @@
+import { supportsReportedTopic } from './operator-principles';
 import { exhaustColour, exhaustTableQuestion, mentionsExhaustColour } from '../knowledge/operator-language';
 import { figureLabelReference, isFigureLabel } from '../knowledge/figure-legend';
 import { rimTreadSubjects } from '../knowledge/rim-tread';
@@ -479,7 +480,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const exact = chunks.filter(chunk => hasReliableManualEvidence([chunk]) &&
     (!coordination.candidates?.length || coordination.candidates.some(candidate => candidate.entryId === chunk.entryId &&
       !candidate.excluded && candidate.modelMatch === 'exact')));
-  const general = chunks.filter(chunk => chunk.entryType === '通识学习' && (chunk.generalEvidence || chunk.retrieval?.tier === 'general'));
+  const general = chunks.filter(chunk => chunk.entryType === '通识学习' && (chunk.generalEvidence || chunk.retrieval?.tier === 'general') &&
+    (!coordination.candidates?.some(c => c.entryId === chunk.entryId) ||
+      supportsReportedTopic([query, input.reportedQuestion, input.currentQuery].filter(Boolean).join(' '), chunk)));
   const reference = chunks.filter(chunk => hasIndexedReference(chunk));
   // Entries in the same batch often carry the same long review note. Group
   // identical notes while keeping every entry associated with its status.
@@ -904,7 +907,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       for (const field of fields(chunk.text)) {
         if (/^(?:可能原因(?:选摘)?|原表可能原因|故障原因|故障表.*原因)$/.test(field.label)) {
           for (const text of clauses(field.text)) {
-            if (assessSuggestedAction(text).restricted || contradictedByReport(text, progress)) continue;
+            if (assessSuggestedAction(text).restricted || contradictedByReport(text, progress) ||
+                /未把该主题列为独立故障|本页(?:仅|只)?给出操作条件|^须分别核实|^须由(?:合格|专业)人员|^不能据此/.test(text)) continue;
             const prior = reply.causes.find(cause => sameClause(cause.text, text));
             if (prior) {
               if (!prior.evidenceIds.includes(chunk.entryId!)) prior.evidenceIds.push(chunk.entryId!);

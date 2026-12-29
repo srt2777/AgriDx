@@ -85,6 +85,13 @@ export function planDiagnosticTurn(input: {
     if (!prior || explicitNewTopic || ['cancelled', 'resolved_reported', 'escalated', 'exhausted'].includes(prior.state.status)) {
       return { commit: { previous, checkpoint: null }, ...(ambiguityQuestion ? { questions: [{ text: ambiguityQuestion }] } : {}) };
     }
+    // The safety router can recognize a hazard without a planner topic
+    // (e.g. “热车拧水箱盖”). Persist that stop before asking for a new
+    // topic. Scope changes and closed episodes have already returned.
+    if (input.routing?.route === 'safe') {
+      const state = recordDecision(prior.state, { status: 'escalated', reason: 'safety_restriction' });
+      return { restriction: input.routing, commit: { previous, checkpoint: { ...prior, state } } };
+    }
     const updated = reducePlan(prior.state, { type: 'continue', id: `turn-${input.revision}`, episodeId: prior.state.episodeId });
     const state = prior.state.stopReason === 'user_paused' ? updated : recordDecision(updated, { status: 'paused', reason: 'no_progress' });
     return { commit: { previous, checkpoint: { ...prior, state, topicPending: 'topic' } }, questions: prior.state.status === 'paused' ? []

@@ -8,6 +8,8 @@ import { isEngineRow, TROUBLE_LIMIT } from '../knowledge/engine-trouble';
 import { wheelInquiry } from './wheel-inquiry';
 import { isWheelTable } from '../knowledge/wheel-table';
 import { figureLabelQuery, isFigureLabel } from '../knowledge/figure-legend';
+import { parkedSubject } from './parked-reference';
+import { asksForStartPage, coldSmokeExplanation, coldSmokeFollowUp, coldSmokeId, compatibleStart, isStartPage, startPageReply } from './operator-principles';
 import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
 import { manualReferenceReply } from './manual-reference';
@@ -39,7 +41,7 @@ import { sriInquiry, unlistedSriLookup } from './sri-inquiry';
 import { sriMissReason } from '../knowledge/sri-availability';
 import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
-import { fieldDanger, fieldReply, observedTerms } from './field-observations';
+import { driveObservation, fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
 import { buildDiagnosticReply, renderDiagnosticReply } from './reply';
@@ -347,11 +349,18 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A reported tyre failure must keep the stop-first response even when the words match a public card.
     const target = unidentified && !fieldDanger(report) && !tyreFailure(currentQuery) && !pumpRisk && !controller && !chart && !edition && !context.switchedMachine &&
       !context.completedLookup ? smallTractorTarget(currentQuery) : undefined;
-    const lookupScope = target ? resolveScope(query, scope) : undefined;
+    const coldSmoke = unidentified && !context.switchedMachine && !context.completedLookup && !target &&
+      !controller && !chart && !edition && !pumpRisk && !clutchRisk && coldSmokeFollowUp(currentQuery, report);
+    const lookupScope = target || coldSmoke ? resolveScope(query, scope) : undefined;
     const useGuidance = !!target && (!report || report.family === 'unidentified' ||
       report.family === 'start' && ['TK-6893', 'TK-6894', 'TK-6950'].includes(target)) && lookupScope?.openArchive && !lookupScope.models.length &&
       !lookupScope.manualNumbers?.length && !requestedFaultCodes(query, []).length;
-    const evidenceQuery = useGuidance ? `查阅 ${target}` : query;
+    const explainSmoke = coldSmoke && lookupScope?.openArchive && !lookupScope.models.length &&
+      !lookupScope.manualNumbers?.length && !requestedFaultCodes(query, []).length;
+    const locateStart = canIntake && scope.model && !context.switchedMachine && !context.completedLookup && !prior &&
+      !edition && !chart && !controller && !scope.faultCodes?.length && !telemetrySummary && asksForStartPage(currentQuery, report);
+    const evidenceQuery = useGuidance ? `查阅 ${target}` : explainSmoke ? `查阅 ${coldSmokeId}` :
+      locateStart ? query + ' 柴油机起动 发动机启动' : query;
     const askModel = unidentified && !!controller && /^\d{6}\.\d{2}$/.test(controller.number) && !report &&
       (isBareControllerQuestion(currentQuery) || !!context.unavailableLookupTurns);
     // A bare question about an unread display or an unquoted word has no
@@ -382,7 +391,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A named vehicle does not supply an unreported comparison. A manual
     // request is accepted here only for a closed, single-load report.
     const narrowObservation = canIntake && !controller && !context.completedLookup && !chart && !edition &&
-      (unknownLoad || report?.family === 'lift' && (report.observed.motion === '空载可以提升' ||
+      (unknownLoad || report?.family === 'unclear' && report.observed.motion === '车起不来' ||
+        report?.family === 'power' && !clutchRisk && !pumpRisk && driveObservation(report, queryWithoutIdentity(currentQuery)) ||
+        report?.family === 'lift' && (report.observed.motion === '空载可以提升' ||
         report.observed.motion === '悬挂动作慢' ||
         report.observed.when === '冷车能提升，热车时抬不动' && !/查阅|手册|说明书|参数|代码|故障码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery))) || !context.switchedMachine && !!scope.model && observationFollowUp(report,
         history.filter(turn => turn.role === 'user').map(turn => turn.content)) ||
@@ -395,7 +406,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
             report.observed.when === '起步时抖动' && !symptomRequest(currentQuery, scope)?.fold) ||
           report?.family === 'unidentified' && !!report.observed.assembly && context.switchedMachine ||
           report?.family === 'power' && /丢转速|转速.{0,5}掉.{0,5}说错/.test(currentQuery) && report.observed.speed === '转速下降'));
-    const askFirst = !useGuidance && (narrowObservation || !!chart?.reply || !!edition?.reply || askModel || (locationOnly || missingReading || noCodeSeen || summarize || unidentified && !!report &&
+    const askFirst = !useGuidance && !explainSmoke && (narrowObservation || !!chart?.reply || !!edition?.reply || askModel || (locationOnly || missingReading || noCodeSeen || summarize || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(fieldWords)) &&
       !requestedFaultCodes(currentQuery, []).length);
     // A bare size question contains no tyre, manual or axle selector. Ask
@@ -480,9 +491,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const loadText = comparison === 'loaded' ? '空着能升挂上农具就提不起来' :
       comparison === 'both' ? '带不带农具都不升' :
       direction === 'lower' ? '悬挂架下降缓慢' : direction === 'raise' ? '悬挂架不升或升得慢' : undefined;
+    const stopped = canIntake && !skipRetrieval && !context.switchedMachine && !context.completedLookup &&
+      !edition && !chart && !engine?.question && !controller && !boltQuery && !askFirst && !position && !dependencies.retrieve
+      ? parkedSubject(report, scope.brand, history.filter(turn => turn.role === 'user').map(turn => turn.content)) : undefined;
+    const comparisonQuestion = stopped && '手册里' + stopped + '有哪些可能原因？';
     const request = !skipRetrieval && canIntake && (!edition || !!faultBook?.question) && !chart && !controller &&
-      !fieldDanger(report) && !boltQuery && !askFirst
-      ? priorList ?? symptomRequest(context.switchedMachine ? currentQuery : loadText ?? liftReport ?? lookupQuestion, scope,
+      (!fieldDanger(report) || comparisonQuestion) && !boltQuery && !askFirst
+      ? priorList ?? symptomRequest(context.switchedMachine ? currentQuery : comparisonQuestion ?? loadText ?? liftReport ?? lookupQuestion, scope,
         !context.switchedMachine && report?.family === 'lift' && report.turns > 1) : undefined;
     // The operator can pause between "空着能抬" and "挂上农具就不行".
     // Keep the full original report for the router and applicability checks.
@@ -492,9 +507,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // them intact when making the operator's literal reference explicit.
     const recordId = spokenEntryId(currentQuery);
     const printed = canIntake && !skipRetrieval && !dependencies.retrieve && !request && !recordId &&
-      !engine?.question && !edition && !chart && !controller && !askFirst && !boltQuery && !fieldDanger(report)
-      ? causeRequest(currentQuery, scope) : undefined;
-    const searchQuery = request?.fold || request && follow && loadText ? evidenceQuery + ' 故障表 ' + request.subject :
+      !engine?.question && !edition && !chart && !controller && !askFirst && !boltQuery && (!fieldDanger(report) || comparisonQuestion)
+      ? causeRequest(comparisonQuestion ?? currentQuery, scope) : undefined;
+    const searchQuery = comparisonQuestion && (request || printed) ? evidenceQuery + ' ' + comparisonQuestion :
+      request?.fold || request && follow && loadText ? evidenceQuery + ' 故障表 ' + request.subject :
       recordId ? evidenceQuery + ' 查阅 ' + recordId : evidenceQuery;
     const focusedField = report && scope.model && canIntake && !request && !edition && !chart &&
       !controller && !boltQuery && !context.switchedMachine && !askFirst && !skipRetrieval
@@ -512,7 +528,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // keywords. Reserve space for all verified rows of the requested
     // subject before taking top-k. The whole set must still pass below.
     const prefer = field ? (row: KnowledgeChunk) => !!field(row) :
-      request?.fold ? (row: KnowledgeChunk) => !!matchesSymptom(request, row) : focusedField;
+      request?.fold ? (row: KnowledgeChunk) => !!matchesSymptom(request, row) : locateStart ? isStartPage : focusedField;
     // Only a complete, independently verified set may answer without
     // semantic recall. A vector-only hit is never admissible in that set.
     // In particular, do not reuse a partial browser read in open retrieval.
@@ -548,7 +564,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const set = engineSet ?? printedSection ?? (group && priorList ? selectShownItem(group, history.at(-2)!.content, position) : group);
     // A top hit from a partial or conflicting set cannot represent a whole table or its nth item.
     const incomplete = engine?.question && !engineSet || request && !set && (!!priorList || !!request.ordinal || found.some(c => matchesSymptom(request, c)));
-    const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.filter(c => !isEngineRow(c) || /KB-JD-OM[A-Z]+\d+-/i.test(currentQuery)).slice(0, config.topK);
+    const checkStart = report?.family === 'start' && !request && !printed && !controller && !recordId && !edition &&
+      !scope.faultCodes?.length && !/手册|说明书|查阅|故障表|电瓶|蓄电池|参数|原理|故障码|报码/.test(query);
+    const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.filter(c =>
+      (!isEngineRow(c) || /KB-JD-OM[A-Z]+\d+-/i.test(currentQuery)) && (!checkStart || compatibleStart(report, c))).slice(0, config.topK);
     const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval || exactCellRequest
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
@@ -598,7 +617,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
     const section = set && !stopReason && !planner?.questions?.length && !faultCodeAmbiguity.length &&
-      !faultCodeClarification && admissibleGroup(set, coordination) ? set : undefined;
+      !faultCodeClarification && (!stopped || coordination.route === 'safe' && set.title === stopped) &&
+      admissibleGroup(set, coordination) ? set : undefined;
     if (section && coordination.route === 'ai' && canClarify) {
       coordination = { ...coordination, route: 'local', reason: section.items.length ? 'direct_reference' : 'planner_clarify', aiRequired: false };
     }
@@ -878,6 +898,22 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         questions: [], suggestions: [], causes: [], supportLevel: 'none' as const, sourceNote: '暂不引用其他配置的数值。',
       };
       if (guided && (askFirst || fieldDanger(intake))) return guided;
+      if (locateStart && scope.model && route.route === 'local' && !stopReason && !planner?.questions?.length &&
+          !clarificationNeeded && !faultCodeAmbiguity.length && !faultCodeClarification && !route.directEligibleIds?.length) {
+        const pages = displayed.filter(row => isStartPage(row) && row.applicability === 'matched' &&
+          route.candidates?.some(c => !c.excluded && c.modelMatch === 'exact' && c.relevance.level === 'high' && c.entryId === row.entryId));
+        const page = pages.length === 1 && startPageReply(pages[0], scope.model);
+        if (page) {
+          displayed = pages;
+          return page;
+        }
+      }
+      if (explainSmoke && route.route === 'local' && !stopReason && !planner?.questions?.length &&
+          !faultCodeAmbiguity.length && !faultCodeClarification && !route.directEligibleIds?.length &&
+          displayed.length === 1) {
+        const explanation = coldSmokeExplanation(displayed[0]);
+        if (explanation) return explanation;
+      }
       // A standalone safety or reference question is not a report of a
       // breakdown. Keep the restrictive route and provide no operation.
       if (route.route === 'safe' && unidentified && history.length === 1 && !report && !controller &&

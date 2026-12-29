@@ -1,6 +1,6 @@
 import { seriesFaultTable as series, compactFaultTable as compact } from '../../shared/retrieval-symptoms';
 import { printedReadout } from './printed-causes';
-import { spokenTableTopic } from '../knowledge/operator-language';
+import { spokenNameplate, spokenTableTopic } from '../knowledge/operator-language';
 import { engineReadout } from './engine-inquiry';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/types';
@@ -46,8 +46,10 @@ export function symptomRequest(question: string, scope: RetrievalContext, previo
   // only a matching, unbroken nameplate prefix from the observation.
   // Keep the original question intact for all edition and safety checks.
   const badge = /^(?:请问\s*)?(?:我(?:的|家|这台|这辆|这台车|的车)?(?:是|是台)?|这台车?是?)?(?:约翰迪尔|迪尔|JOHN\s*DEERE|JD)(?:的|牌)?\s*(3045B|3050B)(?![A-Z0-9.-])[\s,:、]*/i.exec(question.normalize('NFKC').trim());
+  const corrected = spokenNameplate(question).normalize('NFKC').replace(/^不是久保田,/, '').trim();
   const spokenText = badge?.[1].toUpperCase() === model
-    ? question.normalize('NFKC').trim().slice(badge[0].length) : question;
+    ? question.normalize('NFKC').trim().slice(badge[0].length) : corrected.startsWith('约翰迪尔 ' + model + ',')
+      ? corrected.slice(('约翰迪尔 ' + model + ',').length) : question;
   const spoken = book === series && spokenTableTopic(slot ? q.slice(0, slot.index) : research ? q : spokenText, previousLift);
   if (spoken) return { subject: spoken, fold: true, model, book, factor: undefined, ordinal: ordinalNumber(slot?.[1]),
     explicit: !!research || !!slot || /手册|说明书|查表|故障表|表里|书里/.test(q) };
