@@ -103,8 +103,16 @@ function connect(port, handle) {
   });
 }
 
-export function previewRuntime(api) {
+export function previewRuntime(api, partCount) {
   const worker = new Worker(new URL(import.meta.url), { workerData: { api } });
+  // The Node reader may block its own event loop. Start it only after
+  // *all* successful fixture streams reached the remote consumer.
+  let remaining = partCount;
+  const inputsRead = new Promise(resolve => {
+    worker.on('message', message => {
+      if (message.inputRead && --remaining === 0) resolve();
+    });
+  });
   const previewFetch = connect(worker, url => {
     if (!String(url).startsWith('file:')) throw new Error('Unexpected network request ' + url);
     return globalThis.fetch(url);
@@ -120,7 +128,7 @@ export function previewRuntime(api) {
     assert.equal(result.status, 200);
     return result.json();
   }
-  return { previewFetch, verifyCatalog, verifyChat, close: () => worker.terminate() };
+  return { previewFetch, inputsRead, verifyCatalog, verifyChat, close: () => worker.terminate() };
 }
 
 if (parentPort && workerData?.api) {
@@ -137,5 +145,12 @@ if (parentPort && workerData?.api) {
     }
     return previewFetch(input, ...args);
   });
-  globalThis.fetch = url => load(String(url));
+  globalThis.fetch = async url => {
+    const response = await load(String(url));
+    if (!response.ok || !response.body) return response;
+    const body = response.body.pipeThrough(new TransformStream({
+      flush() { parentPort.postMessage({ inputRead: true }); },
+    }));
+    return new Response(body, { status: response.status, headers: response.headers });
+  };
 }

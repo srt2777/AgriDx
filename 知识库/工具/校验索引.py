@@ -662,6 +662,10 @@ class ArchiveAudit:
         # into another scan or use a path alias as a content fingerprint.
         self.input_paths = {}
         self.input_sets = {}
+        # Only cards whose headings are all literal '## ' followed by
+        # the exact, untrimmed key/title can share section boundaries
+        # with the independent semantic reader.
+        self.canonical_cards = set()
         self.findings = []
         self.entry_locations = {}
         self.hash_bytes = 0
@@ -934,13 +938,21 @@ class ArchiveAudit:
             text = path.read_text('utf8')
             sections = {}
             offset = line = 0
+            canonical = True
             for heading, body, start in card_sections(text):
+                if canonical and (heading != heading.strip() or
+                                  not text.startswith('## ' + heading + '\n', start - 4 - len(heading))):
+                    canonical = False
                 key = heading.split('｜')[0].strip()
                 require(key not in sections, 'entry.section', f'Markdown标题键重复：{key}', 'heading')
                 body_start = start + len(body) - len(body.lstrip())
                 line += text.count('\n', offset, body_start)
                 offset = body_start
                 sections[key] = {'heading': heading.strip(), 'body': body.strip(), 'line': line}
+            # Nested, skipped and unterminated headings each increase this
+            # count without producing a corresponding audited section.
+            if canonical and text.count('\n##') + int(text.startswith('##')) == len(sections):
+                self.canonical_cards.add(path)
             self.documents[path] = sections
         return self.documents[path]
 
@@ -1157,11 +1169,16 @@ class ArchiveAudit:
         report, _, _ = self.run_with_records()
         return report
 
-    def run_with_records(self):
+    def run_with_records(self, *, on_index=None):
         # Subsequent offline checks can consume the rows we actually audited,
         # without decoding all index shards and merging role data twice.
         started = time.perf_counter()
         sources, entries = self.read_indices()
+        # A read-only precheck may prepare candidates from these same
+        # parsed rows. Its output remains provisional until this audit
+        # succeeds. The hook cannot replace the inputs or validation.
+        if on_index is not None:
+            on_index(sources, entries)
         source_map, source_results, checked, seen_sources, seen_entries = {}, {}, [], set(), set()
         kinds, states, formats = collections.Counter(), collections.Counter(), collections.Counter()
         role_counts, risk_counts, role_bases = collections.Counter(), collections.Counter(), collections.Counter()

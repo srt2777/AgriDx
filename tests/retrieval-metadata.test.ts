@@ -8,6 +8,7 @@ import {
   manualEntryViews,
   prepareChunk,
   retrievalStats,
+  vectorRecallStats,
   retrieve,
   selectPromptChunks,
   type KnowledgeChunk,
@@ -120,10 +121,12 @@ test('static retrieval cache separates scope, clones returned metadata and inval
   loadKnowledgeBase();
   assert.equal(retrievalStats().generation, previousGeneration, 'repeated initialization reuses the active snapshot');
   assert.equal(retrievalStats().cacheEntries, previousCacheEntries);
+  assert.ok(vectorRecallStats().documents > 0);
   reloadKnowledgeSnapshot();
   loadKnowledgeBase();
   assert.equal(retrievalStats().generation, previousGeneration + 1);
   assert.equal(retrievalStats().cacheEntries, 0);
+  assert.equal(vectorRecallStats().documents, 0, 'release the previous vector index before the next query');
   const hitsBefore = retrievalStats().cacheHits;
   assert.deepEqual(retrieve(starterQuery, 5, context), expected);
   assert.equal(retrievalStats().cacheHits, hitsBefore);

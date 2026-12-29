@@ -30,10 +30,26 @@ function representation(tree: Tree, prefix: string, tail: Iterable<string | Buff
   }
   let size = tree.head.size;
   const state = tree.head.hash.copy();
+  let scratch: Buffer | undefined;
   for (const chunk of tail) {
-    const bytes = typeof chunk === 'string' ? Buffer.from(chunk) : chunk;
-    size += bytes.byteLength;
-    state.update(bytes);
+    if (typeof chunk !== 'string') {
+      size += chunk.byteLength;
+      state.update(chunk);
+    } else if (chunk.length >= 16384 && chunk.length <= 512 * 1024) {
+      // One UTF-16 code unit emits at most three UTF-8 bytes (a pair
+      // emits four). Hash.update consumes the bytes synchronously. A
+      // large model can reuse this bounded scratch space across hundreds
+      // of blocks without another size pass or retaining the GET body.
+      if (!scratch || scratch.length < chunk.length * 3) {
+        scratch = Buffer.allocUnsafe(chunk.length <= 128 * 1024 ? 384 * 1024 : 1536 * 1024);
+      }
+      const written = scratch.write(chunk);
+      size += written;
+      state.update(scratch.subarray(0, written));
+    } else {
+      size += Buffer.byteLength(chunk);
+      state.update(chunk);
+    }
   }
   const digest = state.digest('base64').slice(0, 27);
   return { size, tag: (isWeak ? 'W/' : '') + '"' + size.toString(16) + '-' + digest + '"' };
