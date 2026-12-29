@@ -167,7 +167,13 @@ test('多分片逐份解析和增量哈希保留原有换行、顺序及跨分�
   const original = fs.readFileSync(first);
   try {
     fs.writeFileSync(first, '{}\n');
+    const inFlight = archive.iterateEntryParts();
+    assert.equal(inFlight.next().value, parts[0]);
     assert.deepEqual(archive.entryParts, parts);
+    assert.deepEqual(Array.from(inFlight), parts.slice(1));
+    assert.deepEqual(Array.from(archive.iterateEntryParts()), parts);
+    assert.equal(hashArchiveParts(Array.from(archive.iterateEntryParts(), part => part.replace(/\r\n/g, '\n'))),
+      hashKnowledgeSnapshotInput(before.replace(/\r\n/g, '\n')));
     assert.strictEqual(archive.entryParts, archive.entryParts);
     assert.equal(archive.indexTexts['entries.jsonl'], before);
   } finally {

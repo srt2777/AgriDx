@@ -47,6 +47,26 @@ function storage() {
   return { getItem: (key: string) => values.get(key) ?? null, setItem: (key: string, value: string) => { values.set(key, value); }, removeItem: (key: string) => { values.delete(key); } };
 }
 
+test('a multi-row manual answer reaches the screen and history with each cause linked', () => {
+  for (const count of [4, 11, 18, 19]) {
+    const background = Array.from({ length: count }, (_, i) => ({
+      text: '原表可能原因 ' + i, evidenceIds: ['TF1000-TEST-' + String(i + 1).padStart(3, '0')],
+    }));
+    const reply = parseChatResponse({ ...payload, diagnosticReply: { ...diagnosticReply, causes: [], background },
+      knowledgeSources: background.map(row => ({ ...source, entryId: row.evidenceIds[0],
+        usage: 'answer-evidence', referenceVerification: 'verified', status: '已核验' })) });
+    assert.deepEqual(reply.diagnosticReply?.background, count <= 18 ? background : undefined);
+    const store = storage();
+    saveHistory([{ id: 'table', ...reply }], store);
+    const restored = loadChatSession(null, store).messages[0];
+    assert.deepEqual(restored.diagnosticReply?.background, reply.diagnosticReply?.background);
+    assert.deepEqual(restored.knowledgeSources?.map(row => row.entryId), background.map(row => row.evidenceIds[0]));
+  }
+  const malformed = Array.from({ length: 5 }, () => ({ text: '无引用', evidenceIds: [] }));
+  const reply = parseChatResponse({ ...payload, diagnosticReply: { ...diagnosticReply, background: malformed } });
+  assert.equal(reply.diagnosticReply?.background, undefined);
+});
+
 test('structured answers retain provenance, guarded AI, review scope and technical metadata through browser history', () => {
   const reply = parseChatResponse({ ...payload, credentials: 'never-retain' });
   assert.deepEqual(reply.diagnosticReply, diagnosticReply);

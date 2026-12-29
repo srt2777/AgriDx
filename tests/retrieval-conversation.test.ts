@@ -22,7 +22,7 @@ const isLearningReference = (chunk: KnowledgeChunk) => chunk.entryType === '通�
 function expectNoManual(chunks: KnowledgeChunk[]) { assert.ok(chunks.every(isLearningReference)); }
 
 function user(content: string) {
-  return { role: 'user', content };
+  return { role: 'user' as const, content };
 }
 
 test('补充完整型号和铭牌待核对信息保留之前的症状，但新症状仍可开启新主题', () => {
@@ -430,6 +430,42 @@ test('新会话保留完整条件和来源，自动模式与仅知识库均可�
   }
   assert.equal(misses.length, 0, misses.join('\n'));
   assert.equal(external, 0);
+});
+
+test('按设备栏和分轮补充的机型读 LF 原厂尺寸，改款与改装不得借用', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => assert.fail('尺寸不需要外部模型'),
+  }, { config: { logDecisions: false } });
+  const selected = { brand: '东方红', machineType: '拖拉机', model: 'LF804S' };
+  for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+    const previous = (content: string) => ({ role: 'assistant' as const, content });
+    for (const [device, history, id, value] of [
+      [selected, [user('轴距是多少米？')], '010', /2185 mm.*2\.185 米/],
+      [selected, [user('这台车的车宽是多少？')], '007', /2100 mm.*后轮外缘/],
+      [selected, [user('这车有多长？')], '006', /4350 mm.*有前配重/],
+      [selected, [user('LF804S车长是多少？'), previous('整机长度'), user('那轴距呢？')], '010', /2185 mm/],
+      [{}, [user('这台的轴距多少厘米？'), previous('完整型号？'), user('东方红 LF954S')], '010', /2185 mm.*218\.5 厘米/],
+      [{}, [user('约翰迪尔 6M-2104 的轴距是 2685 还是 2800？'), previous('哪一版？'),
+        user('更正，我的是东方红 LF804S')], '010', /2185 mm/],
+    ] as const) {
+      const result = await diagnose({ ...device, history: [...history], diagnosisMode });
+      const reply = result.diagnosticReply!;
+      assert.match(reply.understanding, value, history.at(-1)!.content);
+      assert.match(result.choices[0].message.content, /2017 年 1 月版.*原厂配置/);
+      assert.match(reply.sourceNote, /物理第9页.*表 2-1/);
+      assert.deepEqual(result.knowledgeSources.map(row => row.entryId), ['KB-YTO-LF-1701-T2-1-' + id]);
+    }
+    for (const history of [
+      [user('东方红 LF804S 国四的轴距是多少？')],
+      [user('轴距是多少？'), previous('按 2017 年 1 月版原厂配置'), user('其实我是国四的')],
+      [user('那这台的轴距呢？'), previous('2017 年版'), user('我已经改装过了')],
+    ]) {
+      const result = await diagnose({ ...selected, history, diagnosisMode });
+      assert.equal(result.knowledgeSources.length, 0);
+      assert.match(result.choices[0].message.content, /版本|改装/);
+      assert.doesNotMatch(result.choices[0].message.content, /2185|2685|2800|风扇/);
+    }
+  }
 });
 
 test('整机号、配置、机型、市场、版本、改装和安全问题均不得借用邻格', () => {

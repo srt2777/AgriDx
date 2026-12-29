@@ -195,6 +195,39 @@ test('首页、知识库、诊断与工作台只挂载一个新版外框', () =>
 });
 
 const streamEnvelope = { ...answer, provider: 'deepseek', model: 'stream-model', answerMode: 'general-guidance', knowledgeChunks: 2 };
+test('只有换车冲突触发选车入口，普通 HTTP 和流式答复都保留安全提醒', async () => {
+  const notice = '请先安全停机，远离悬起的农具。\n\n请为另一台设备选择独立档案。';
+  const req = { messages: [{ role: 'user' as const, content: '换个车，后面挂的农具往下掉' }] };
+  const signal = new AbortController().signal;
+  const payload = { error: notice, code: 'memory_device_changed' };
+  const conflict: FetchImplementation = async () => Response.json(payload, { status: 409 });
+  const expected = { role: 'error', content: notice, needsDeviceSelection: true };
+  assert.deepEqual(await requestChat(req, signal, '失败', conflict), expected);
+  assert.deepEqual(await requestChatStream(req, signal, '失败', () => {}, conflict), expected);
+  const event = sseFetch('event: error\ndata: ' + JSON.stringify(payload) + '\n\n');
+  assert.deepEqual(await requestChatStream(req, signal, '失败', () => {}, event), expected);
+  for (const [status, code] of [[409, 'memory_conflict'], [503, payload.code], [409, 'bad_request']] as const) {
+    const fetcher: FetchImplementation = async () => Response.json({ ...payload, code }, { status });
+    assert.deepEqual(await requestChat(req, signal, '失败', fetcher), { role: 'error', content: notice });
+  }
+  assert.equal(parseChatResponse({ ...answer, needsDeviceSelection: true }).needsDeviceSelection, undefined);
+});
+
+test('换车被拒的草稿不写入原车历史，也不作为下一轮检索依据', () => {
+  const storage = memoryStorage();
+  const messages = [
+    { id: 'a', role: 'user' as const, content: '原车问题' },
+    { id: 'b', role: 'assistant' as const, content: '已回复' },
+    { id: 'c', role: 'user' as const, content: '换个车，是我的小四轮' },
+    { id: 'd', role: 'error' as const, content: '请选择设备档案', needsDeviceSelection: true as const },
+  ];
+  saveHistory(messages, storage);
+  assert.deepEqual(loadChatSession(null, storage).messages.map(q => q.id), ['a', 'b']);
+  const request = createChatRequest(messages, '还是问原车', context);
+  assert.deepEqual(request.messages.map(q => q.content), ['原车问题', '已回复', '还是问原车']);
+  assert.deepEqual(parseHistory([...messages.slice(0, 3), { id: 'e', role: 'error', content: '请求失败' }]).map(q => q.id), ['a', 'b', 'c']);
+});
+
 function sseFetch(body: string): FetchImplementation {
   return async (_path, options) => {
     assert.equal((options?.headers as Record<string, string>).Accept, 'text/event-stream');

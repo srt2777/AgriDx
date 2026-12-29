@@ -6,7 +6,7 @@ import { runDiagnosis, type PreviewDiagnosis } from './diagnosis';
 const port = globalThis as unknown as Pick<Worker, 'postMessage' | 'onmessage'>;
 port.onmessage = async ({ data }: MessageEvent<PreviewDiagnosis>) => {
   try {
-    await prepareCompiledRetrieval();
+    await prepareCompiledRetrieval(undefined, data.request);
     const payload = await runDiagnosis(data);
     port.postMessage({ payload });
   } catch {

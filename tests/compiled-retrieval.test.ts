@@ -1,4 +1,8 @@
+import { indexLibraryEntries } from '../shared/library-entry-index';
+import { manualDirectory, readManualEntry } from '../shared/retrieval-manual';
 import assert from 'node:assert/strict';
+import { packFaultTables, readFaultTables, seriesFaultTable } from '../shared/retrieval-symptoms';
+import { canIdentifyTurn, packIntake, packPositionComponents, readIntake, readSearchIndex } from '../shared/retrieval-intake';
 import { exportRetrievalManifest, readRetrievalDirectory, readRetrievalIndex, readRetrievalManifest } from '../shared/retrieval-manifest';
 import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
@@ -11,7 +15,7 @@ import { buildVectorIndex, compileVectorStatistics, rankVectorCandidates } from 
 import { collectIndexedModels } from '../server/knowledge/scope';
 import { prepareChunk } from '../server/knowledge/retriever';
 import { isControllerCell } from '../server/knowledge/fault-codes';
-import { compiledReader, controllerParts, controllerRowKey, figureBucket, figureParts, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
+import { compiledReader, directEntryParts, controllerParts, controllerRowKey, figureBucket, figureParts, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
 import type { KnowledgeViewManifest } from '../shared/knowledge-view';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
@@ -127,6 +131,54 @@ test('按候选正文扫描的余弦分与完整倒排表逐位一致，保留�
   }
 });
 
+test('单条手册查询不取向量和全库编号，保留同条各版的全部字段，拒绝错位的分片和过期目录', async () => {
+  const { data, files } = fixture();
+  const assets = new Map<string, string>();
+  const emit = (value: unknown) => {
+    const raw = JSON.stringify(value), sha = createHash('sha256').update(raw).digest('hex');
+    assets.set(sha, raw);
+    return sha;
+  };
+  const seen: string[] = [];
+  const read = async (key: string) => {
+    seen.push(key);
+    return JSON.parse(assets.get(key)!);
+  };
+  data.parts = data.parts.map(name => emit(files.get(name)));
+  let profiles = '';
+  const retrieval = exportRetrievalManifest(data, emit, hash => { profiles = hash; });
+  const ids = ['TK-1234', 'KB-A'];
+  const library = { catalog: view.catalog, ids, entryRanges: indexLibraryEntries(ids, emit) };
+  const filesById = new Map(ids.map(id => [id, 0]));
+  const output = manualDirectory({ ...data, retrieval }, library, filesById, { ...data, profiles });
+  const directory = emit(output);
+  const load = (id: string, key = directory) => readManualEntry(id, view, retrieval, key, read, read);
+  assert.deepEqual(roundTrip(await load('KB-A')), roundTrip([prepareChunk(fact).chunk, prepareChunk(alternate).chunk]));
+  assert.deepEqual(seen, [directory, library.entryRanges[0].digest, data.parts[0], profiles]);
+  seen.length = 0;
+  assert.deepEqual(await load('KB-UNKNOWN'), []);
+  assert.ok(!seen.includes(profiles) && !seen.some(key => data.parts.includes(key)));
+  assert.throws(() => manualDirectory({ ...data, retrieval }, library, new Map(), { ...data, profiles }));
+  for (const changed of [{ retrieval: '0'.repeat(64) }, { catalog: '0'.repeat(64) }, { snapshotSha256: '0'.repeat(64) },
+    { count: data.count - 1 }, { entryRanges: [] }, { byPosition: [0, 1] }, { byPosition: [0, -1] }]) {
+    await assert.rejects(load('KB-A', emit({ ...output, ...changed })));
+  }
+  const first = files.get('first')!;
+  for (const changed of [[first[0]], [first[0], first[0]], [[first[0][0], first[1][0]], first[1]]]) {
+    const key = emit({ ...output, parts: [emit(changed), data.parts[1]] });
+    await assert.rejects(load('KB-A', key));
+  }
+});
+
+test('目录按编号直读只加载唯一分片，不附带可匹配本机的其他分片或全局分片', () => {
+  const { data } = fixture();
+  assert.deepEqual(directEntryParts(data, 'KB-A'), [0]);
+  assert.deepEqual(directEntryParts(data, 'SRC-A'), []);
+  assert.deepEqual(directEntryParts(data, 'KB-UNKNOWN'), []);
+  data.locationsById[0] = data.parts.length;
+  assert.deepEqual(directEntryParts(data, 'KB-A'), []);
+});
+
 test('按原文机型、其他分册或精确编号加载分片，缺少机型时保留完整检索范围', () => {
   const { data } = fixture();
   data.ranges[0].global = false;
@@ -158,6 +210,37 @@ test('切换查询保留全库词频、文档归一化长度和原件次序，�
   await assert.rejects(activate(trace, [1, 0]));
   await assert.rejects(activate(trace, [0, 0]));
   await assert.rejects(activate(trace, [0, 4]));
+});
+
+test('单独查两个小分片时按原件位置恢复分册、组件和向量，末片可以不满', async () => {
+  const { data, files } = fixture();
+  const count = 201;
+  const first = files.get('first')!, last = files.get('last')!;
+  // Fill unused partitions with non-archival hints. The fetched rows
+  // occupy physical slots 0, 1 and 200, in a different original order.
+  data.count = count;
+  data.ordinals = Array.from({ length: count }, (_, i) => count - i - 1);
+  data.vectors.norms = Array.from({ length: count }, (_, i) => i + 1);
+  data.ranges = Array.from({ length: 101 }, (_, i) => data.ranges[i ? 1 : 0]);
+  data.parts = data.ranges.map((_, i) => 'part' + i);
+  const byPosition = new Array<number>(count).fill(-1);
+  byPosition[200] = 0;
+  const load = compiledReader(data, { ...view, chunks: count }, { components: [['front']], byPosition });
+  const calls: string[] = [];
+  const selected = await load(async key => {
+    calls.push(key);
+    if (key === 'part0') return first;
+    if (key === 'part100') return last;
+    assert.fail(key);
+  }, [0, 100]);
+  assert.deepEqual(calls.sort(), ['part0', 'part100']);
+  assert.deepEqual(selected.chunks.map(c => c.entryId), [undefined, 'TK-1234', 'KB-A']);
+  assert.deepEqual(selected.vectorScan?.norms, [1, 200, 201]);
+  assert.equal(selected.vectorScan?.textAt(2), first[0][0][2].heading);
+  assert.deepEqual(selected.retrievalOrganization.entryComponents, { 'KB-A': ['front'] });
+  const next = await load(async () => assert.fail('retained part requested twice'), [100]);
+  assert.deepEqual(next.vectorScan?.norms, [1]);
+  assert.deepEqual(next.retrievalOrganization.entryComponents, {});
 });
 
 test('传输分组还原原件顺序和向量归一化长度，拒绝重复、越界和遗漏位置', async () => {
@@ -284,6 +367,82 @@ test('拒绝同数异版、组件错位及机型模板损坏，任一字典缺�
     }), /Invalid/);
   }
   assert.deepEqual(await readRetrievalIndex(id, view, read), data);
+});
+
+test('初次描述先识别机型，证据目录留给具体提问；保留试验更正与驱动识别', () => {
+  const { data, id } = packedManifest();
+  const source = { source_id: 'SRC-DEMO', path: '', url: '', scope_boundary: '只适用于驾驶室', version: 'E4',
+    verified_pdf_pages: { '7': '无需读取的正文' }, models: ['A1'], brand: '甲', model_drive_types: { A1: '4WD' as const } };
+  const trial = { ...source, source_id: 'SRC-TRIAL', superseded_trial_numbers: ['E2'],
+    document_type: '可靠性报告', trial_samples: { '1': 'T123456' }, verified_pdf_pages: { '1': '更正 E2 为 E4' } };
+  data.sources.push(source, trial);
+  const compact = roundTrip(packIntake(data, id, 'a'.repeat(64)));
+  const { vocabulary, sources } = readIntake(compact, view, id);
+  assert.deepEqual(vocabulary, { ...data.vocabulary, referenceIds: [] });
+  assert.ok(data.vocabulary.referenceIds.length);
+  assert.equal(sources.at(-2)?.verified_pdf_pages, undefined);
+  assert.deepEqual(sources.at(-2)?.model_drive_types, source.model_drive_types);
+  assert.deepEqual(sources.at(-1)?.verified_pdf_pages, trial.verified_pdf_pages);
+  assert.throws(() => readIntake(compact, view, 'b'.repeat(64)));
+  assert.throws(() => readIntake(compact, { ...view, chunks: view.chunks + 1 }, id));
+  assert.throws(() => readIntake(compact, { ...view, snapshotSha256: 'b'.repeat(64) }, id));
+  assert.throws(() => readIntake({ ...compact, vocabulary: data.vocabulary }, view, id));
+  const initial = { role: 'user' as const, content: '车后面挂犁那块不对劲' };
+  const history = [initial];
+  assert.ok(canIdentifyTurn({ history }));
+  for (const content of ['查阅 KB-A', '查阅 ＫＢ－Ａ', '查 SRC-a', '查看 kb–x']) {
+    assert.equal(canIdentifyTurn({ history: [{ ...initial, content }] }), false);
+  }
+  assert.ok(canIdentifyTurn({ history: [initial, initial], model: 'A1', faultCodes: ['100.02'] }));
+  assert.equal(canIdentifyTurn({ history: [{ ...initial, content: '查阅 KB-A' }, initial] }), false);
+  const reply = { role: 'assistant' as const, content: '见 KB-A、SRC-b。' };
+  assert.ok(canIdentifyTurn({ history: [initial, reply, { ...initial, content: '农具下方有人' }] }));
+  assert.equal(canIdentifyTurn({ history: [initial, reply, { ...initial, content: '查 SRC-b' }] }), false);
+  assert.equal(canIdentifyTurn({ history: [reply] }), false);
+});
+
+test('故障表快速读保留原行、机型和部件，不能拼接其他版次、重复行或替代全库目录', () => {
+  const { data } = fixture();
+  const current = { ...fact, sourceId: seriesFaultTable.source };
+  const indexed = prepareChunk(current);
+  const digest = '5'.repeat(64);
+  const compact = roundTrip(packFaultTables(data, digest, [indexed]));
+  const rows = readFaultTables(compact, view, digest, 1);
+  assert.deepEqual(rows.chunks, [roundTrip(indexed.chunk)]);
+  assert.equal(rows.chunks[0].text, current.text);
+  assert.equal(rows.chunks[0].diagnosticMetadata?.riskLevel, indexed.chunk.diagnosticMetadata?.riskLevel);
+  assert.equal(rows.prepared?.length, 1);
+  assert.deepEqual(rows.retrievalOrganization.entryComponents['KB-A'], ['front']);
+  assert.equal(rows.vectorScan, undefined);
+  assert.throws(() => readFaultTables(compact, view, digest, 2), /generation/);
+  assert.throws(() => readFaultTables(compact, view, '6'.repeat(64), 1), /generation/);
+  assert.throws(() => readFaultTables({ ...compact, snapshotSha256: '7'.repeat(64) }, view, digest, 1), /generation/);
+  assert.throws(() => readFaultTables({ ...compact, rows: [indexed, indexed] }, view, digest, 2), /row/);
+  assert.throws(() => readFaultTables({ ...compact, rows: [prepareChunk(fact)] }, view, digest, 1), /row/);
+  const info = { ...packIntake(data, digest, '8'.repeat(64)), faultTables: { count: 1, digest: 'bad' } };
+  assert.throws(() => readIntake(info, view, digest), /dictionary/);
+});
+
+test('按序位加载部件关系与完整 ID 索引一致，不携带上轮未选的条目，缺失或越界拒读', async () => {
+  const { data, id, read } = packedManifest();
+  const { read: part } = fixture();
+  const positions = 'a'.repeat(64);
+  const dictionary = packPositionComponents(data, [fact, learning, hint]);
+  assert.throws(() => packPositionComponents(data, [learning, learning, hint]), /memberships/);
+  const intake = readIntake(packIntake(data, id, positions), view, id);
+  const { data: subset, map } = await readSearchIndex(intake, view, sha => sha === positions ? Promise.resolve(dictionary) : read(sha));
+  const activate = compiledReader(subset, view, map);
+  const regular = compiledReader(data, view);
+  const complete = await activate(part);
+  const baseline = await regular(part);
+  assert.deepEqual(complete.retrievalOrganization, baseline.retrievalOrganization);
+  assert.deepEqual(complete.chunks, baseline.chunks);
+  assert.deepEqual((await activate(part, [1])).retrievalOrganization.entryComponents, {});
+  assert.deepEqual((await activate(part, [0])).retrievalOrganization.entryComponents, { 'KB-A': ['front'] });
+  for (const byPosition of [[], [5, -1, -1], [-1, -1, -2]]) {
+    await assert.rejects(readSearchIndex(intake, view, sha => sha === positions
+      ? Promise.resolve({ ...dictionary, byPosition }) : read(sha)), /component positions/);
+  }
 });
 
 test('仅追问先读两份机型目录，需要证据才补足索引，失败可按同一快照重试', async () => {

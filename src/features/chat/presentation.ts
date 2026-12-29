@@ -36,7 +36,45 @@ export function compactLegacyGeneralSourceNote(note: string): string {
 export function compactAnswerBoundaries(scope: string, answer: string): string[] {
   const seen = new Set<string>();
   const result: string[] = [];
-  for (const line of new Set(scope.split('\n').map(s => s.trim()).filter(Boolean))) {
+  // The original, including download integrity checks, is always available
+  // in EvidenceReview. Never drop a review status, exception or page note.
+  const raw = scope.split('\n').map(s => s.trim()
+    .replace('；完整下载指HTTP长度与MD5一致、可解析至末页；', '；')).filter(Boolean);
+  // Match the cover exactly. A row may cover fewer models and include
+  // conditions such as front weights or factory track width. Omit a row
+  // qualifier only if it is already the full final sentence in the finding.
+  if (raw[0] === '限本文件封面型号及原始配置；当前国四机型和改款适用性待厂家核实；未进行逐页内容审核；前言落款2017年1月；PDF创建2017-06，2021-08上传路径不等于新版本；来源网页介绍LF804S/LF904S/LF954S/LF1004S/LF1104S，原件封面仅前三个机型；不扩展到LF1004S/LF1104S') {
+    const row = raw[1]?.match(/^东方红 (LF(?:804|904|954)S(?:、LF(?:804|904|954)S)*)，2017 年 1 月版原厂配置。(.*)改装车及后续改款另核。$/);
+    const [finding, ...limits] = answer.split('\n');
+    if (row && finding.startsWith('按 2017 年 1 月版原厂配置，' + row[1] + ' ') &&
+        limits.includes('限原厂配置，改款和改装车另核。')) {
+      const detail = row[2] && !finding.endsWith('。' + row[2]) ? row[2] : '';
+      raw.splice(0, 2, detail + '国四机型和改款需厂家核实。本册未涵盖 LF1004S、LF1104S，未做全书逐页审核。');
+    }
+  }
+  // Imported fault tables repeat the same book restriction three times.
+  // Keep the model list, exceptions and any row-specific scope not already
+  // visible in the answer. Unrecognised templates are displayed in full.
+  const [base, models, qualified, complete] = raw;
+  if (raw.length === 4 && models.startsWith('- 型号：') && qualified === '- 仅适用：' + base + '。' &&
+      (complete === base || complete.startsWith(base + '；'))) {
+    const extra = complete.slice(base.length + 1);
+    const show = extra && !answer.split('\n').includes('适用条件为' + extra);
+    return [models.slice(2), base, ...(show ? [extra] : [])];
+  }
+  const lines = [...new Set(raw)];
+  // Some table rows contain both the publication preamble and its
+  // model-qualified form. Collapse only a verbatim, contiguous prefix,
+  // preserving every later condition and the longer model list.
+  if (lines.length === 2) {
+    const qualified = lines.find(line => /^限OM[A-Z]+\d+ /.test(line));
+    const plain = lines.find(line => /^OM[A-Z]+\d+ /.test(line));
+    const parts = qualified?.match(/^限(OM[A-Z]+\d+ [^。，]+)，([A-Z0-9-]+(?:、[A-Z0-9-]+)*)。(.+。)$/);
+    if (qualified && plain && parts && plain.startsWith(parts[1] + '。' + parts[3])) {
+      lines.splice(0, 2, qualified + plain.slice(parts[1].length + 1 + parts[3].length));
+    }
+  }
+  for (const line of lines) {
     const parts = line.split(/(?<=。)/).filter(Boolean);
     let repeated = 0;
     while (repeated < parts.length && seen.has(parts.slice(0, repeated + 1).join(''))) repeated++;

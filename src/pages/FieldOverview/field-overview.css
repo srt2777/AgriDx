@@ -39,7 +39,7 @@
 .fo-point span.align-start {left:0;transform:none}
 .fo-point span.align-end {right:0;left:auto;transform:none}
 .fo-subtle {font-size:var(--ui-caption);color:var(--surface-sub)}
-.fo-status-body {min-height:170px;display:flex;align-items:center;justify-content:space-around;gap:clamp(12px,1.7vw,30px)}
+.fo-status-body {min-height:170px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;gap:clamp(12px,1.7vw,30px)}
 .fo-ring {position:relative;width:clamp(105px,10vw,155px);flex-shrink:0}
 .fo-ring svg {width:100%;height:auto;display:block}
 .fo-ring>div {position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
@@ -129,6 +129,13 @@ html .new-version-shell .new-version-content .fo-integrated .fo-open:hover { bac
   }
   .fo-machine-id > i { flex-shrink: 0; }
   .fo-fleet td .fo-mobile-key { display: block; color: var(--surface-sub); font-size: var(--ui-caption); }
+}
+@media (max-width: 359px) {
+  .fo-integrated > .fo-status { padding-inline: 14px; }
+  .fo-status-body { gap: 8px 12px; }
+}
+@container (max-width: 21rem) {
+  .fo-state { gap: 3px; padding-inline: 4px; }
 }
 @container (max-width: 19rem) {
   .fo-fleet tbody tr { padding-inline: .7rem; }

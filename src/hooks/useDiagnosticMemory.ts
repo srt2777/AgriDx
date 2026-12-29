@@ -14,6 +14,7 @@ import {
   type PendingUnsavedTurn,
   type SyncStatus,
 } from '../features/chat/sync-state';
+import { readMemoryOverview, readSessionDetail } from '../features/chat/memory-response';
 
 const ACTIVE_SESSION = '__agridx_memory_session';
 export async function memoryRequest<T>(url: string, method = 'GET', body?: unknown, signal?: AbortSignal): Promise<T> {
@@ -60,14 +61,15 @@ export function useDiagnosticMemory(onRestore: (detail: SessionDetail | null) =>
     let active = true;
     const initialize = async () => {
       try {
-        const data = await memoryRequest<MemoryOverview>('', 'GET', undefined, controller.signal);
+        const data = readMemoryOverview(await memoryRequest('', 'GET', undefined, controller.signal));
         if (!active) return;
         setOverview(data);
         let id: string | null = null;
         try { id = localStorage.getItem(ACTIVE_SESSION); } catch { /* private mode */ }
         if (resumeOnBoot && id) {
-          if (data.sessions.some((s) => s.id === id)) {
-            const detail = await memoryRequest<SessionDetail>(`/sessions/${id}`, 'GET', undefined, controller.signal);
+          const saved = data.sessions.find(s => s.id === id);
+          if (saved) {
+            const detail = readSessionDetail(await memoryRequest(`/sessions/${id}`, 'GET', undefined, controller.signal), id, saved.deviceId);
             if (!active) return;
             setSession(detail); setDeviceId(detail.deviceId);
             callbacks.current.onDevice(detail.device);
@@ -88,7 +90,7 @@ export function useDiagnosticMemory(onRestore: (detail: SessionDetail | null) =>
     void initialize();
     return () => { active = false; controller.abort(); window.clearTimeout(timeout); };
   }, [boot, resumeOnBoot]);
-  const refresh = useCallback(async () => setOverview(await memoryRequest<MemoryOverview>('')), []);
+  const refresh = useCallback(async () => setOverview(readMemoryOverview(await memoryRequest(''))), []);
   const activate = useCallback((detail: SessionDetail) => {
     setSession(detail); setDeviceId(detail.deviceId); persistSession(detail.id);
     callbacks.current.onDevice(detail.device); callbacks.current.onRestore(detail);
@@ -163,7 +165,7 @@ export function useDiagnosticMemory(onRestore: (detail: SessionDetail | null) =>
     if (!session || !pending || pending.sessionId !== session.id) return null;
     setRecovering(true);
     try {
-      const detail = await memoryRequest<SessionDetail>(`/sessions/${session.id}`);
+      const detail = readSessionDetail(await memoryRequest(`/sessions/${session.id}`), session.id, session.deviceId);
       if (resolvePendingAfterReload(pending, detail.messages) === 'saved') {
         clearPendingTurn(localStorage); setPendingTurn(null);
         activate(detail);
@@ -195,7 +197,7 @@ export function useDiagnosticMemory(onRestore: (detail: SessionDetail | null) =>
       if (pendingAppliesToSession(pendingRef.current, id) && !pendingRef.current!.recovered) {
         throw new Error('本轮未保存到诊断记录，请先重新载入已保存记录。');
       }
-      activate(await memoryRequest<SessionDetail>(`/sessions/${id}`));
+      activate(readSessionDetail(await memoryRequest(`/sessions/${id}`), id, overview.sessions.find(s => s.id === id)?.deviceId));
     }),
     newDiagnosis: () => { setSession(null); persistSession(); callbacks.current.onRestore(null); },
     saveProgress: (progress: string) => action(async () => {
@@ -211,7 +213,8 @@ export function useDiagnosticMemory(onRestore: (detail: SessionDetail | null) =>
       // Clearing deletes the saved record, so the pending copy for this
       // session must go with it and can never be revived afterwards.
       if (session && pendingRef.current?.sessionId === session.id) { clearPendingTurn(localStorage); setPendingTurn(null); }
-      if (session) activate(await memoryRequest<SessionDetail>(`/sessions/${session.id}/clear`, 'POST', { revision: session.revision }));
+      if (session) activate(readSessionDetail(await memoryRequest(`/sessions/${session.id}/clear`, 'POST',
+        { revision: session.revision }), session.id, session.deviceId));
       else callbacks.current.onRestore(null);
     },
     deleteDiagnosis: () => action(async () => {

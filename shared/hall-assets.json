@@ -1,0 +1,180 @@
+{
+  "a1": {
+    "model": "6a80694d0269",
+    "poster": "6b6d3779ccd9",
+    "triangles": 50660,
+    "assemblies": [
+      "frame",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "a2": {
+    "model": "18708f5eed17",
+    "poster": "4e2a9a080822",
+    "triangles": 61936,
+    "assemblies": [
+      "frame",
+      "frontHitch",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "a3": {
+    "model": "6985fad516c0",
+    "poster": "f53e682533dd",
+    "triangles": 50660,
+    "assemblies": [
+      "frame",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "b1": {
+    "model": "f7922f1c29ed",
+    "poster": "5e4b7044492c",
+    "triangles": 67052,
+    "assemblies": [
+      "frame",
+      "wheel",
+      "drive",
+      "hopper",
+      "meter",
+      "opener",
+      "press"
+    ]
+  },
+  "b2": {
+    "model": "5c1c0266b5f4",
+    "poster": "8cb046bdb48f",
+    "triangles": 50660,
+    "assemblies": [
+      "frame",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "b3": {
+    "model": "0cfd5b60d62b",
+    "poster": "90950f3f2c82",
+    "triangles": 56540,
+    "assemblies": [
+      "frame",
+      "wheel",
+      "hopper",
+      "meter",
+      "opener",
+      "press"
+    ]
+  },
+  "c1": {
+    "model": "32dab46d73cf",
+    "poster": "def094e5c634",
+    "triangles": 43604,
+    "assemblies": [
+      "frame",
+      "tracks",
+      "body",
+      "bin",
+      "cab",
+      "auger",
+      "header",
+      "reel"
+    ]
+  },
+  "c2": {
+    "model": "708b76d7356e",
+    "poster": "987b995be801",
+    "triangles": 115832,
+    "assemblies": [
+      "frame",
+      "front",
+      "rear",
+      "body",
+      "bin",
+      "cab",
+      "interior",
+      "auger",
+      "threshing",
+      "feeder",
+      "header",
+      "knife",
+      "reel"
+    ]
+  },
+  "c3": {
+    "model": "8685b411a84d",
+    "poster": "a5925d499a2f",
+    "triangles": 44484,
+    "assemblies": [
+      "frame",
+      "front",
+      "rear",
+      "body",
+      "bin",
+      "cab",
+      "interior",
+      "auger",
+      "header",
+      "reel"
+    ]
+  },
+  "d1": {
+    "model": "5643751fc9fa",
+    "poster": "173fdcc99368",
+    "triangles": 14184,
+    "assemblies": [
+      "frame",
+      "tank",
+      "sensor",
+      "skids",
+      "arms",
+      "rotor",
+      "spray"
+    ]
+  },
+  "d2": {
+    "model": "8a8d2def613a",
+    "poster": "c358a78291a1",
+    "triangles": 4484,
+    "assemblies": [
+      "mount",
+      "display",
+      "guidance",
+      "receiver",
+      "cable"
+    ]
+  },
+  "d3": {
+    "model": "6b98b0472f10",
+    "poster": "dc709adbab99",
+    "triangles": 38820,
+    "assemblies": [
+      "frame",
+      "front",
+      "rear",
+      "sensor",
+      "mast"
+    ]
+  }
+}

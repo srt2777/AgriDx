@@ -1,3 +1,28 @@
+export type StudioLog = { id: number; zh: string; en: string };
+
+/** The small viewport shows only the first two events. Never carry events between machines. */
+export function modelLog(zh: string, en: string): StudioLog[] {
+  return [
+    { id: 2, zh, en },
+    { id: 1, zh: '结构示意 · 未接实车', en: 'Schematic · no live machine' },
+  ];
+}
+
+export function recordStudioEvent(previous: StudioLog[], zh: string, en: string): StudioLog[] {
+  const latest = previous[0];
+  if (latest?.zh === zh && latest.en === en) return previous;
+  return [{ id: (latest?.id ?? 0) + 1, zh, en }, ...previous.slice(0, 3)];
+}
+
+/** Read inexpensive browser hints without creating a GPU context or importing Three. */
+export function lightStudio(
+  coarse = window.matchMedia('(pointer: coarse)').matches,
+  cores = navigator.hardwareConcurrency,
+  ram = (navigator as Navigator & { deviceMemory?: number }).deviceMemory,
+) {
+  return coarse || cores <= 6 || (ram !== undefined && ram <= 4);
+}
+
 /** A manual choice wins over responsive defaults for this visit only. */
 export function partOutlines(mobile: boolean, coarse: boolean, choice: boolean | null): boolean {
   return choice ?? (!mobile && !coarse);

@@ -935,7 +935,7 @@ function WorldScene({
         enabled={mode === 'overview'}
         enablePan={false}
         enableDamping={!reducedMotion}
-        minDistance={9}
+        minDistance={equipmentFocus ? 3 : 9}
         maxDistance={100}
         minPolarAngle={0.15}
         maxPolarAngle={Math.PI / 2.4}

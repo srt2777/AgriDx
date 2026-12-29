@@ -67,6 +67,19 @@ export function projectView(view: KnowledgeChunk, catalog: Catalog, primary: boo
   const lane: 'quarantine' | 'evidence' | 'reference' = !verified ? 'quarantine' : USABLE_TYPES.has(view.entryType ?? '') ? 'evidence' : 'reference';
   const id = view.entryId + '@' + view.sourceId;
   const fields = retrievalFields(view);
+  // Installation publications can share their prefix with part numbers. Only
+  // index the explicit publication on this edition’s own registry record.
+  const { publication_number: publicationNumber, printed_issue: printedIssue } = source;
+  if (publicationNumber) {
+    if (!source.version.startsWith(publicationNumber + ' ') && source.version !== publicationNumber)
+      throw new Error('手册编号与来源版本不符 ' + id);
+    if (view.requiredManualNumber && view.requiredManualNumber !== publicationNumber)
+      throw new Error('分册与来源手册编号不符 ' + id);
+    fields.manuals = distinct([...fields.manuals, publicationNumber]);
+  }
+  if (printedIssue && (!(' ' + source.version + ' ').includes(' ' + printedIssue + ' ') ||
+      (view.requiredManualIssue && view.requiredManualIssue !== printedIssue)))
+    throw new Error('印次与来源版本不符 ' + id);
   const { text, heading, status, source: card, indexedReference, ...conditions } = view;
   const drives = Object.entries(source.model_drive_types ?? {})
     .map(([name, drive]) => [archiveModelKey(name), drive]).filter(([model]) => fields.models.includes(model));
@@ -91,6 +104,7 @@ export function projectView(view: KnowledgeChunk, catalog: Catalog, primary: boo
     ...(locatorsByModel && { locatorsByModel }),
     url: source.verified_html_chapters?.[view.locator]?.url ?? source.url,
     version: source.version, sourceSha256: digest,
+    ...(publicationNumber && { publicationNumber }), ...(printedIssue && { printedIssue }),
     originalSha256: source.manual_sha256 ?? source.verified_html_chapters?.[view.locator]?.sha256 ?? source.html_sha256 ?? registered.storedOriginal ?? null,
   };
   // This scope includes inherited and edition-specific constraints. Never

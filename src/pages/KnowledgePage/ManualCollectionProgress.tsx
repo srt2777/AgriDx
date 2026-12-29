@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { matchingPageTotals } from '@shared/manual-page-ledger';
 import { MANUAL_COLLECTION_TYPES, type ManualCollectionStats } from '@shared/knowledge-catalog';
 import type { ManualProgressFeed } from '@/hooks/useLiveManualProgress';
 
@@ -22,17 +23,24 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
   const largest = byType ? Math.max(1, ...MANUAL_COLLECTION_TYPES.map(type => byType[type]?.[unit] ?? 0)) : 1;
   const ledger = processing?.pageLedger;
   const pages = (count: number) => `${formatCount(count)} ${t('页', 'pages')}`;
-  const blankPages = live?.confirmedBlankPages ?? 0;
-  const footerOnlyPages = live?.confirmedFooterOnlyPages ?? 0;
+  const reviewed = live ?? matchingPageTotals(stats, typeof __AGRIDX_PAGE_TOTALS__ === 'undefined'
+    ? undefined : __AGRIDX_PAGE_TOTALS__);
+  const blankPages = reviewed?.confirmedBlankPages ?? 0;
+  const footerOnlyPages = reviewed?.confirmedFooterOnlyPages ?? 0;
+  const coverage = ledger ? [
+    { label: t('已有正式知识引用', 'Pages cited by published entries'), count: ledger.pagesWithFormalCitations },
+    ...(reviewed?.fullySplitPages === undefined ? [] : [
+      { label: t('已通过全页拆分验收', 'Pages with verified extraction'), count: reviewed.fullySplitPages },
+    ]),
+  ] : [];
   const stages = processing ? [
     [t('已登记物理页', 'PDF pages recorded'), pages(processing.preparedPages)],
     ...(ledger ? [
-      [t('已提取待核正文', 'Pages with text to review'), pages(ledger.pagesWithCandidates)],
+      [t('已提取候选正文', 'Pages with extracted text'), pages(ledger.pagesWithCandidates)],
       [t('待识别图文', 'Pages awaiting image and text recognition'), pages(ledger.pagesAwaitingRecognition - blankPages - footerOnlyPages)],
       ...(blankPages ? [[t('已确认空白', 'Confirmed blank pages'), pages(blankPages)]] : []),
       ...(footerOnlyPages ? [[t('仅有页边标记', 'Pages with only running marks'), pages(footerOnlyPages)]] : []),
       [t('待修正文字层', 'Pages needing text correction'), pages(ledger.pagesAwaitingTextRepair)],
-      [t('已有正式知识引用', 'Pages cited by published entries'), pages(ledger.pagesWithFormalCitations)],
       [t('已有待审知识引用', 'Pages cited by draft entries'), pages(ledger.pagesWithDraftCitations)],
     ] : [
       [t('候选正文选段', 'Candidate passages'), `${formatCount(processing.candidateSections)} ${t('段', 'passages')}`],
@@ -41,19 +49,20 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
     [t('扫描页已产出 OCR 文字', 'Scanned pages with OCR output'), pages(processing.ocrPages)],
     ...(live ? [
       [t('已初筛独立知识点', 'Pages screened for individual facts'), pages(live.independent.pages)],
-      [t('独立知识点待复核', 'Candidate facts to review'), `${formatCount(live.independent.candidates)} ${t('个', 'candidates')}`],
+      [t('初筛独立知识点', 'Candidate facts identified'), `${formatCount(live.independent.candidates)} ${t('个', 'candidates')}`],
       [t('已初筛单句与术语', 'Pages screened for sentences and terms'), pages(live.granular.pages)],
       [t('单句候选', 'Candidate sentences'), `${formatCount(live.granular.sentences)} ${t('句', 'sentences')}`],
       [t('专有名词候选', 'Candidate technical terms'), `${formatCount(live.granular.terms)} ${t('个', 'terms')}`],
       ...(live.specifications ? [
         [t('已定位规格表的页', 'Pages with located specification tables'), pages(live.specifications.tablePages)],
         [t('规格表候选值与配置', 'Candidate specification cells'), `${formatCount(live.specifications.valueCells)} ${t('项', 'cells')}`],
-        [t('按机型和条件去重的规格待核组', 'Specification groups for review'), `${formatCount(live.specifications.scopedReviewGroups)} ${t('组', 'groups')}`],
+        [t('按机型与条件归并的规格组', 'Grouped specification candidates'), `${formatCount(live.specifications.scopedReviewGroups)} ${t('组', 'groups')}`],
       ] : []),
-      ...(live.fullySplitPages === undefined ? [] : [[t('已通过全页拆分验收', 'Pages with verified extraction'), pages(live.fullySplitPages)]]),
-      ...(live.confirmedDuplicatePages === undefined ? [] : [[t('已确认重复页', 'Confirmed duplicate pages'), pages(live.confirmedDuplicatePages)]]),
-      ...(live.confirmedSharedContentPages === undefined ? [] :
-        [[t('跨手册共用内容已核对', 'Shared pages verified across manuals'), pages(live.confirmedSharedContentPages)]]),
+    ] : []),
+    ...(reviewed ? [
+      ...(reviewed.confirmedDuplicatePages === undefined ? [] : [[t('已确认重复页', 'Confirmed duplicate pages'), pages(reviewed.confirmedDuplicatePages)]]),
+      ...(reviewed.confirmedSharedContentPages === undefined ? [] :
+        [[t('跨手册共用内容已核对', 'Shared pages verified across manuals'), pages(reviewed.confirmedSharedContentPages)]]),
     ] : []),
     [t('通过 Agent 验收待入库', 'Agent-checked entries awaiting archive'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
   ] : [];
@@ -80,19 +89,27 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
     </section>}
     {processing && <section aria-labelledby="manual-progress-heading">
       <h3 id="manual-progress-heading">{t('拆分进度', 'Extraction progress')}</h3>
+      {processing.preparedPages > 0 && coverage.map(({ label, count }) => {
+        const percent = (count * 100 / processing.preparedPages).toFixed(2) + '%';
+        return <div className="manual-page-coverage" key={label}>
+          <div><span>{label}</span><strong>{pages(count)} · {percent}</strong></div>
+          <progress aria-label={label} max={processing.preparedPages} value={count}
+            aria-valuetext={`${pages(count)} / ${pages(processing.preparedPages)}`} />
+        </div>;
+      })}
       <ol className="manual-progress-stages">
         {stages.map(([label, value]) => <li key={label}><span>{label}</span><strong>{value}</strong></li>)}
       </ol>
       <p className="manual-progress-note">{t(
-        '按物理页登记，逐项核对原页、机型与适用条件。正式知识引用与待审知识引用可对应同一页。',
-        'Each physical page has a record. Source pages, models, and operating conditions are checked individually. A page can have citations from both published and draft entries.',
+        '覆盖率按原件物理页计算。同一页可支持多条知识，也可能还有内容未拆分。只有整页核对完成才计入全页验收。初筛候选不计入正式归档。',
+        'Coverage counts physical pages. A cited page may support several entries and still need further extraction. Only fully checked pages count as verified. Screened candidates do not count as published entries.',
       )}</p>
       {live?.specifications && <p className="manual-progress-note">{t(
         '规格表候选保留原表行列、机型和脚注，按这些条件归并重复项，再与原图核对。',
         'Specification candidates retain their original rows, model columns, and notes. Matching items are grouped for visual verification.',
       )}</p>}
       {ledger && <p className="manual-progress-note">
-        {t('进度同步于', 'Progress synced')} <time dateTime={live?.observedAt ?? ledger.observedAt}>
+        {live ? t('进度同步于', 'Progress synced') : t('随站点保存的台账', 'Bundled ledger')} <time dateTime={live?.observedAt ?? ledger.observedAt}>
           {new Intl.DateTimeFormat(t('zh-CN', 'en-GB'), {
             dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Shanghai',
           }).format(new Date(live?.observedAt ?? ledger.observedAt))}

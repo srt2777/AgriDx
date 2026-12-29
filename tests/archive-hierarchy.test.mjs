@@ -4,7 +4,7 @@ import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
-import { archiveHierarchyFiles, readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
+import { archiveHierarchyFiles, decodeArchiveHierarchy, iterateArchiveHierarchy, readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 
 const link = id => ({ entry_id: id, components: [{ component_id: 'engine', part_ids: [] }] });
 const format = (data, crlf) => (JSON.stringify(data, null, 2) + '\n').replace(/\n/g, crlf ? '\r\n' : '\n');
@@ -39,9 +39,48 @@ test('导航分片拒绝空行、替换组件词表、非文件和错号', t => 
   for (const invalid of [{ ...part, entries: [] }, { ...part, entries: [{}] }, { ...part, components: [] }, null]) {
     writeFileSync(path.join(dir, 'part-000001.json'), format(invalid, false));
     assert.throws(() => readArchiveHierarchy(root), SyntaxError);
+    assert.throws(() => decode(root), SyntaxError);
   }
   mkdirSync(path.join(dir, 'part-000002.json'));
   assert.throws(() => archiveHierarchyFiles(root), /无效/);
+});
+
+function decode(root) {
+  return decodeArchiveHierarchy(root, name => readFileSync(path.join(root, name), 'utf8'),
+    parts => [...parts].join(''));
+}
+
+test('逐块导航的摘要输入与原有文本逐字节一致，包括空表、CRLF 和大分片', t => {
+  for (const crlf of [false, true]) {
+    const root = fixture(t, crlf);
+    assert.deepEqual(decode(root), { value: base, sha: format(base, crlf) });
+    const empty = { ...base, entries: [] };
+    writeFileSync(path.join(root, 'hierarchy.json'), format(empty, crlf));
+    const entries = Array.from({ length: 4097 }, (_, i) => link('乙\\🚜' + i));
+    mkdirSync(path.join(root, 'hierarchy.d'));
+    writeFileSync(path.join(root, 'hierarchy.d/part-000001.json'), format({ ...part, entries }, !crlf));
+    writeFileSync(path.join(root, 'hierarchy.d/part-000002.json'), format({ ...part, updated_at: base.updated_at }, crlf));
+    const value = { ...empty, updated_at: part.updated_at, entries: [...entries, ...part.entries] };
+    // The old empty array ends in "[]". Preserve its exact closing bytes.
+    const sha = format(value, crlf).replace(/\r?\n  \](?=\r?\n}\s*$)/, ']');
+    assert.deepEqual(decode(root), { value, sha });
+    assert.equal([...iterateArchiveHierarchy(root)].join(''), sha);
+    const normalized = decodeArchiveHierarchy(root, name => readFileSync(path.join(root, name), 'utf8').replace(/\r\n/g, '\n'),
+      parts => [...parts].join(''));
+    assert.deepEqual(normalized, { value, sha: sha.replace(/\r\n/g, '\n') });
+  }
+});
+
+test('保留旧版 JSON 往返、额外字段和末尾其他数组的读法', t => {
+  const root = fixture(t);
+  mkdirSync(path.join(root, 'hierarchy.d'));
+  const raw = JSON.stringify(part).replace('"entry_id"', '"a":-0,"b":1e999,"entry_id"');
+  writeFileSync(path.join(root, 'hierarchy.d/part-000001.json'), raw);
+  for (const value of [base, { ...base, trailing: [1] }, { '': true, ...base }, { ...base, entries: [{ '': true }], extra: [] }]) {
+    writeFileSync(path.join(root, 'hierarchy.json'), format(value));
+    const sha = readArchiveHierarchy(root);
+    assert.deepEqual(decode(root), { value: JSON.parse(sha), sha });
+  }
 });
 
 test('Python 采集增量由同一逻辑导航载入，不覆写历史文件', t => {

@@ -1,4 +1,6 @@
 import type { PointColumns } from '@/features/knowledge/point-index';
+import { titleAt } from '../../features/knowledge/point-titles';
+import { yieldGraph } from '../../features/knowledge/yield-graph';
 import { focusRadius, lensScale, projectFocus } from './cloud-lens';
 import type { Focus, XY } from './hand-focus';
 
@@ -7,6 +9,25 @@ function hash(value: string) {
   for (let i = 0; i < value.length; i++) n = Math.imul(n ^ value.charCodeAt(i), 16777619);
   n = Math.imul(n ^ (n >>> 16), 0x7feb352d);
   return (n ^ n >>> 15) >>> 0;
+}
+
+// The two light cycles depend on the point's position, never on the
+// camera. Store their initial angles as 1/256 turns for both renderers.
+export const PHASE_STEPS = 128 / Math.PI;
+function setPhases(phases: Uint8Array, positions: Float32Array, index: number) {
+  const offset = index * 3;
+  const x = positions[offset], y = positions[offset + 1], z = positions[offset + 2];
+  const wave = 2 * Math.atan2(y, x) - 7.1 * Math.sqrt(Math.hypot(x, y, z)) + z * 2;
+  const sparkle = x * 87 + y * 151 + z * 59;
+  phases[index * 2] = Math.round(wave * PHASE_STEPS);
+  phases[index * 2 + 1] = Math.round(sparkle * PHASE_STEPS);
+}
+
+export function pointPhases(positions: Float32Array) {
+  const count = positions.length / 3;
+  const phases = new Uint8Array(count * 2);
+  for (let i = 0; i < count; i++) setPhases(phases, positions, i);
+  return phases;
 }
 
 const tau = 2 * Math.PI;
@@ -24,10 +45,11 @@ export function rankedGroups(groups: readonly PointColumns[]) {
 /** Large groups occupy separate spirals. Smaller ones lie along an outer
  * ellipse. The order of the columns still exactly matches picking and search.
  * Each collection has its own ranking so hiding it never shifts the other. */
-export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
+function* layoutBlocks(groups: readonly PointColumns[], isolate: boolean) {
   const count = groups.reduce((n, group) => n + group.ids.length, 0);
   const position = new Float32Array(count * 3);
   const tints = new Uint8Array(count * 3);
+  const phases = new Uint8Array(count * 2);
   const anchors = new Map<PointColumns, Slot>();
   const ranks = new Map<PointColumns, number>();
   for (const collection of ['archive', 'learning'] as const) {
@@ -89,15 +111,48 @@ export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
       const shimmer = strand && !orbit ? .34 : 0;
       const ice = Math.min(1, random() ** 4 * .88 + shimmer + .84 * Math.max(0, 1 - r * 3));
       const hue = rank === 0 ? .5 + .5 * Math.cos(a + r * .9) : rank % 2;
-      tints[at] = archive ? Math.min(255, 43 + 111 * hue + ice * 180) : 255;
-      tints[at + 1] = archive ? Math.min(255, 225 - 114 * hue + ice * 139) : 167 + ice * 69;
-      tints[at + 2] = archive ? 255 : 81 + ice * 95;
+      tints[at] = archive ? Math.min(255, 25 + 88 * hue + ice * 183) : 255;
+      tints[at + 1] = archive ? Math.min(255, 254 - 103 * hue + ice * 143) : 167 + ice * 69;
+      tints[at + 2] = archive ? 234 + 21 * hue : 67 + ice * 95;
+      setPhases(phases, position, at / 3);
       at += 3;
+      if ((at & 4095) === 0) yield;
     }
   }
-  return { position, tints, count, anchors };
+  return { position, tints, phases, count, anchors };
 }
 
+
+export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
+  const blocks = layoutBlocks(groups, isolate);
+  let result = blocks.next();
+  while (!result.done) result = blocks.next();
+  return result.value;
+}
+
+// A renderer switch may reuse this exact immutable selection. Never keep
+// positions alive independently of their groups, or cache a partial layout.
+const layouts = new WeakMap<readonly PointColumns[], ReturnType<typeof cloudSpace>>();
+
+export async function prepareCloudSpace(groups: readonly PointColumns[], signal: AbortSignal) {
+  signal.throwIfAborted();
+  const cached = layouts.get(groups);
+  if (cached) return cached;
+  const blocks = layoutBlocks(groups, groups.every(g => g.collection === 'learning'));
+  let start = performance.now();
+  for (;;) {
+    const result = blocks.next();
+    if (result.done) {
+      layouts.set(groups, result.value);
+      return result.value;
+    }
+    if (performance.now() - start >= 8) {
+      await yieldGraph();
+      signal.throwIfAborted();
+      start = performance.now();
+    }
+  }
+}
 
 export interface CloudHit extends XY {
   id: string;
@@ -158,7 +213,7 @@ export function cloudHits(groups: readonly PointColumns[], positions: Float32Arr
     const labelY = (middle + (sorted.indexOf(hit) - (hits.length - 1) * .5) * 28) / height;
     for (const group of groups) {
       if (index < group.ids.length) return {
-        id: group.ids[index], title: group.titles[index], label: group.label, collection: group.collection, x, y, labelX, labelY,
+        id: group.ids[index], title: titleAt(group.titles, index)!, label: group.label, collection: group.collection, x, y, labelX, labelY,
       };
       index -= group.ids.length;
     }

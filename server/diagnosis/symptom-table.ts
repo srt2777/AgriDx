@@ -1,3 +1,6 @@
+import { seriesFaultTable as series, compactFaultTable as compact } from '../../shared/retrieval-symptoms';
+import { printedReadout } from './printed-causes';
+import { spokenNameplate, spokenTableTopic } from '../knowledge/operator-language';
 import { engineReadout } from './engine-inquiry';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/types';
@@ -7,21 +10,51 @@ import { MANUAL_TOPIC } from '../knowledge/manual-topic';
 
 // Only the two reviewed fault tables use this grouping convention. No answers,
 // pressure values or repair steps are copied into the matching code.
-const series = { source: 'SRC-JD-OMSU47928-I8-ASIA', number: 'OMSU47928', issue: 'I8', group: 'A' };
-const compact = { source: 'SRC-JD-OMLVU28671-I5-EXPORT', number: 'OMLVU28671', issue: 'I5', group: 'B' };
 const normalize = (s: string) => s.normalize('NFKC').toUpperCase().replace(/[,\s?。!、]/g, '');
 export const SYMPTOM_LIMIT = 18;
 
+function ordinalNumber(token?: string) {
+  if (!token) return 0;
+  const parts = token.split('十');
+  const digit = (s: string) => '零一二三四五六七八九'.indexOf(s);
+  return parts.length === 2 ? 10 * (digit(parts[0]) || 1) + digit(parts[1]) :
+    digit(token) > 0 ? digit(token) : Number(token);
+}
+
+export function listPosition(question: string) {
+  const match = /^(?:那|所以)?(?:我想问|想问|请问|我说的是|你说的|你刚说的|看一下|看看|那个|就)?第([1-9]\d?|[一二三四五六七八九]|[一二三四五六七八九]?十[一二三四五六七八九]?)(?:项|条|个)(?:呢|啊|是什么|是啥|是什么意思|说的是什么)?$/.exec(normalize(question));
+  return ordinalNumber(match?.[1]);
+}
+
 /** Parsing covers the entire utterance. Any unparsed action, negation or incident
  * prevents a plain table read, even if the search engine still finds the row. */
-export function symptomRequest(question: string, scope: RetrievalContext) {
+export function symptomRequest(question: string, scope: RetrievalContext, previousLift = false) {
   if (scope.brand !== '约翰迪尔' || !scope.model || question.length > 192) return;
   const model = scope.model.toUpperCase();
   const book = model === '3036E' ? compact : ['3045B', '3050B'].includes(model) ? series : undefined;
   if (!book) return;
-  const q = normalize(question).replace(/^(?:换车|换一台|另(?:外)?一台)(?:车|拖拉机)?(?=(?:约翰迪尔|迪尔|JD)30(?:45B|50B|36E))/, '');
+  // A user can ask to read a table without reporting a failure. Only
+  // remove the closed documentary prefix. Any extra assertion, operation,
+  // conflicting scope or denial remains part of the lookup and risk checks.
+  const raw = normalize(question);
+  const research = /^(?:(?:我的?|我家|我这台|这台)(?:车|拖拉机|机器)(?:现在)?(?:没什么问题|没有故障|没故障|没出问题|是好的))?(?:(?:我)?(?:就是|只是|只想|想|就想))?(?:查查|查一下|看看|了解一下|翻一下)(?:资料|说明书|手册|故障表)(?:里|上|中)?(?:说的|提到的|的)?/.exec(raw);
+  const q = raw.slice(research?.[0].length ?? 0).replace(/^(?:换车|换一台|另(?:外)?一台)(?:车|拖拉机)?(?=(?:约翰迪尔|迪尔|JD)30(?:45B|50B|36E))/, '');
+  // A closed paraphrase selects a topic, never a cause. Keep additional
+  // operations, mixed issues and unsupported versions on the ordinary path.
+  const slot = /(?:(?:查表|故障表|手册|表中|表里)(?:的)?)?第([1-9]\d?|[一二三四五六七八九]|[一二三四五六七八九]?十[一二三四五六七八九]?)项(?:是什么|是啥|说的啥)?$/.exec(q);
+  // A caller may say their model and the fault in one breath. Remove
+  // only a matching, unbroken nameplate prefix from the observation.
+  // Keep the original question intact for all edition and safety checks.
+  const badge = /^(?:请问\s*)?(?:我(?:的|家|这台|这辆|这台车|的车)?(?:是|是台)?|这台车?是?)?(?:约翰迪尔|迪尔|JOHN\s*DEERE|JD)(?:的|牌)?\s*(3045B|3050B)(?![A-Z0-9.-])[\s,:、]*/i.exec(question.normalize('NFKC').trim());
+  const corrected = spokenNameplate(question).normalize('NFKC').replace(/^不是久保田,/, '').trim();
+  const spokenText = badge?.[1].toUpperCase() === model
+    ? question.normalize('NFKC').trim().slice(badge[0].length) : corrected.startsWith('约翰迪尔 ' + model + ',')
+      ? corrected.slice(('约翰迪尔 ' + model + ',').length) : question;
+  const spoken = book === series && spokenTableTopic(slot ? q.slice(0, slot.index) : research ? q : spokenText, previousLift);
+  if (spoken) return { subject: spoken, fold: true, model, book, factor: undefined, ordinal: ordinalNumber(slot?.[1]),
+    explicit: !!research || !!slot || /手册|说明书|查表|故障表|表里|书里/.test(q) };
   const related = /(?:是否)?(?:和|与|跟)([^与和的跟]{3,20})(?:有关系|有关)(?:吗|么)?$/.exec(q);
-  const numbered = /(?:查表|故障表|手册|表中|表里)(?:的)?第([1-9]\d?)项(?:是什么)?$/.exec(q);
+  const numbered = slot && !slot[0].startsWith('第') ? slot : undefined;
   const lookup = /(?:按|在)?(?:操作手册|说明书|手册)?(?:(?:故障表|表)(?:中|里|上)?)?(?:列出|列的|列了)?(?:有|是|都有哪些)?(?:什么原因|啥原因|为什么|怎么回事|哪些(?:可能的?)?原因|可能原因是什么|可能原因|哪些核查项|哪些排查方向)$/.exec(q);
   const end = numbered ?? related ?? lookup;
   if (!end && !/离合|脱挡|农具|轻重载|带载|升不|提升|悬挂|马达|发电机|充电|起动|启动|冒[黑灰白]烟|水温|没劲|无力|排气|发动机|打不着/.test(q)) return;
@@ -41,7 +74,7 @@ export function symptomRequest(question: string, scope: RetrievalContext) {
   const folded = /^(?:挂上农具就抬不动|带上农具就升不起来)空着能抬$/.test(subject);
   if (folded) subject = '空着能抬挂上农具就不行';
   const fold = folded || /^(?:空着能抬挂上农具就不行|空载能升挂上农具升不起来|空载重载都升不起来)$/.test(subject);
-  return { subject, fold, model, book, factor: related?.[1], ordinal: Number(numbered?.[1] || 0), explicit: /手册|说明书|查表|故障表|表里|表中/.test(q) };
+  return { subject, fold, model, book, factor: related?.[1], ordinal: ordinalNumber(numbered?.[1]), explicit: !!research || /手册|说明书|查表|故障表|表里|表中/.test(q) };
 }
 
 type Request = NonNullable<ReturnType<typeof symptomRequest>>;
@@ -96,6 +129,17 @@ export function symptomGroup(req: Request, chunks: KnowledgeChunk[], scope: Reso
 
 export type Section = NonNullable<ReturnType<typeof symptomGroup>>;
 
+/** The previous answer can only confirm that this exact list was shown.
+ * Read the item from this turn's newly validated group, never the transcript. */
+export function selectShownItem(section: Section, previous: string, position: number) {
+  if (position < 1 || section.req.factor || section.req.ordinal || !section.items.length ||
+      section.items.length !== section.count || section.req.book.group === 'ENGINE') return;
+  const full = symptomReadout(section);
+  if (!previous.includes(full.understanding) || !previous.includes(full.sourceNote)) return;
+  return { ...section, req: { ...section.req, explicit: true, ordinal: position },
+    items: section.items.slice(position - 1, position) };
+}
+
 // A named electronic chapter has no separately confirmed print date.
 // Read only its listed checks. Never mark the machine as diagnosed or
 // turn this reference into a direct repair recommendation.
@@ -121,7 +165,8 @@ export function admissibleGroup(section: Section, routing: CoordinationDecision)
       row.relevance.level === 'high' && !row.excluded));
 }
 
-export function symptomReadout(section: Section, safety?: DiagnosticReply): DiagnosticReply {
+export function symptomReadout(section: Section, safety?: DiagnosticReply, answeredHitch = false): DiagnosticReply {
+  if (section.group === 'PRINT') return printedReadout(section, safety);
   const { items, group, title, req: { book, model, explicit, ordinal } } = section;
   if (!items.length) return {
     topic: model + ' · ' + title, supportLevel: 'none', causes: [], suggestions: safety?.suggestions ?? [],
@@ -148,7 +193,9 @@ export function symptomReadout(section: Section, safety?: DiagnosticReply): Diag
     understanding: [precaution, model + ' · ' + title + '。' + label + '，需结合实车核实。',
       ...excerpt, boundary && boundary + '。'].filter(Boolean).join('\n'),
     suggestions: safety?.suggestions.filter(step => !step.evidenceIds.length) ?? [],
-    questions: explicit || safety ? [] : [{ text: section.follow }],
+    // The operator has just distinguished a slow hitch from a complete
+    // failure. Repeating that same table prompt would restart the inquiry.
+    questions: explicit || safety || answeredHitch ? [] : [{ text: section.follow }],
     sourceNote: [book.number + ' ' + book.issue, condition, locator, '故障表 ' + group].join(' · '),
   };
 }

@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { buildDiagnosticReply, renderDiagnosticReply, hasReliableManualEvidence } from '../server/diagnosis/reply';
-import type { CoordinationDecision } from '../shared/diagnosis';
+import type { CoordinationDecision, DiagnosticReply } from '../shared/diagnosis';
+import { SAFE_SERVICE, SAFE_STOP, safetyOpening, singlePrecaution } from '../shared/diagnostic-presentation';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
 const route: CoordinationDecision = { requestedMode: 'knowledge_only', effectiveMode: 'knowledge_only', route: 'local', reason: 'local_requested', evidenceLevel: 'partial', llmConfigured: false };
@@ -46,6 +47,30 @@ test('local reply cites only actual matched reviewed candidates and preserves un
     assert.equal(pending.causes.length, 0);
     assert.notEqual(pending.supportLevel, 'manual');
   }
+});
+
+test('同一原因和观察步骤只列一次并保留所有出处，方向和数值差异分别列出', () => {
+  const rows = ['上升油路受阻；负荷超过 1.5 t', '上升油路受阻。；下降油路受阻。；负荷超过 15 t。'].map((causes, i) => {
+    const entryId = 'TEST-00' + (i + 1);
+    return { ...manual, entryId, heading: entryId + '｜合成故障', indexedReference: { entryId, sourceId: manual.sourceId! },
+      text: '- 故障现象：合成灯光不亮。\n- 可能原因：' + causes + '\n- 诊断步骤：记录报警原文' + (i ? '。' : '') };
+  });
+  const reply = plan(rows);
+  assert.deepEqual(reply.causes.map(c => c.text), ['上升油路受阻', '负荷超过 1.5 t', '下降油路受阻。', '负荷超过 15 t。']);
+  assert.deepEqual(reply.causes[0].evidenceIds, rows.map(row => row.entryId));
+  assert.deepEqual(reply.suggestions.filter(s => s.kind === 'record' || s.kind === 'observe').map(s => s.evidenceIds),
+    [rows.map(row => row.entryId)]);
+});
+
+test('宽泛部件命中不能给机械异响附上无关电路禁令，电气问题和通用禁令仍保留', () => {
+  const fuse = { ...manual, entryType: '安全操作', retrieval: { tier: 'component' as const, basis: ['匹配部件'], referenceOnly: true },
+    text: '- 安全提醒：禁止用导线代替保险丝；禁止靠近转动部件。' };
+  const cautions = (query: string) => buildDiagnosticReply({ query, chunks: [fuse], coordination: route, scope: {} })
+    .suggestions.map(s => s.text).join('\n');
+  assert.doesNotMatch(cautions('车后面有怪声'), /保险丝/);
+  assert.match(cautions('车后面有怪声'), /禁止靠近转动部件/);
+  assert.match(cautions('仪表灯不亮'), /禁止用导线代替保险丝/);
+  assert.match(cautions('查阅 TEST-001'), /禁止用导线代替保险丝/);
 });
 
 test('component evidence retains a real prohibition without acquiring diagnostic or parameter authority', () => {
@@ -231,4 +256,68 @@ test('同一条目保留第四项原因、全部禁止事项、数值边界和�
   assert.match(text, /< 5 V 或 > 7 V/);
   assert.equal(text.split('TEST-001').length - 1, 1);
   assert.doesNotMatch(text, /你描述的是|目前还不能只凭/);
+});
+
+test('只查蓝烟故障表时，仅保留同色通识与出处，追问版次，不把通识写成本机结论', () => {
+  const background = (entryId: string, text: string): KnowledgeChunk => ({
+    ...manual, entryId, text, sourceId: undefined, indexedReference: undefined, entryType: '通识学习',
+    diagnosticEvidence: false, retrieval: { tier: 'general', basis: ['通用原理'], referenceOnly: true },
+  });
+  const input = { query: '我想看看手册里对发动机冒蓝烟怎么说。', scope: { brand: '约翰迪尔', model: '5E-1004' }, coordination: route };
+  const black = background('OTHER-TEST', '黑烟可能与进气限制或负荷过大有关。');
+  const blue = background('TK-1164', '蓝烟通常与润滑油进入燃烧室并部分燃烧有关，也可能来自未完全燃烧的燃油。');
+  const reply = buildDiagnosticReply({ ...input, chunks: [black, blue] });
+  assert.equal(reply.supportLevel, 'general');
+  assert.deepEqual(reply.background?.map(x => x.evidenceIds), [['TK-1164']]);
+  assert.match(reply.background![0].text, /蓝烟.*不能确定本机故障/);
+  assert.match(reply.questions[0].text, /编号和版次/);
+  assert.deepEqual(reply.causes, []);
+  assert.deepEqual(reply.suggestions, []);
+  const missing = buildDiagnosticReply({ ...input, chunks: [black] });
+  assert.equal(missing.supportLevel, 'none');
+  assert.doesNotMatch(JSON.stringify(missing), /黑烟|OTHER-TEST/);
+});
+
+test('现场单条预防提示直接呈现，仍保留专业限制和追问，不合并带引用或多步操作', () => {
+  const step = { text: '禁止靠近转动部位。', kind: 'professional' as const, evidenceIds: [], priority: 0 };
+  const reply: DiagnosticReply = {
+    understanding: '先安全停机。', supportLevel: 'none', questions: [{ text: '当时有报警吗？' }],
+    causes: [], suggestions: [step], sourceNote: '现场安全提示。',
+  };
+  assert.equal(singlePrecaution(reply), step.text);
+  assert.equal(renderDiagnosticReply(reply), '先安全停机。\n\n禁止靠近转动部位。\n\n当时有报警吗？\n\n现场安全提示。');
+  const cited = { ...step, evidenceIds: ['KB-TEST-011'] };
+  assert.match(renderDiagnosticReply({ ...reply, suggestions: [cited] }), /禁止靠近转动部位。.*KB-TEST-011/);
+  for (const variant of [{ suggestions: [step, step] }, { suggestions: [cited] },
+    { suggestions: [{ ...step, priority: 1 }] }, { aiSupplement: '需复核' }, { supportLevel: 'reference_only' as const }]) {
+    assert.equal(singlePrecaution({ ...reply, ...variant }), undefined);
+  }
+});
+
+test('故障表安全提示置顶，单页引用去重，保留每条证据、适用条件和原文', () => {
+  const warning = '制动异常会影响安全停车。' + SAFE_STOP;
+  const finding = '手册中“制动力不足”的可能原因，需由维修人员现场核实。\n适用条件为原始配置，不含改款。';
+  const step = { text: SAFE_SERVICE, kind: 'professional' as const, evidenceIds: [], priority: 1 };
+  const reply: DiagnosticReply = {
+    understanding: warning + '\n\n' + finding, supportLevel: 'reference_only', questions: [], causes: [],
+    suggestions: [step], sourceNote: '测试印次 · PDF物理第64页',
+    background: [{ text: '原因甲', evidenceIds: ['TF1000-TEST-001'] }, { text: '原因乙', evidenceIds: ['TF1000-TEST-002'] }],
+  };
+  const original = JSON.stringify(reply);
+  assert.deepEqual(safetyOpening(reply), { warning, advice: SAFE_SERVICE, finding });
+  const compact = renderDiagnosticReply(reply);
+  assert.equal(compact, warning + '\n' + SAFE_SERVICE + '\n\n' + finding + '\n\n- 原因甲\n- 原因乙\n\n' + reply.sourceNote);
+  for (const variant of [{ answerStyle: 'evidence' as const }, { sourceNote: '' }, { sourceNote: '测试印次' },
+    { sourceNote: reply.sourceNote + ' · PDF物理第65页' }, { supportLevel: 'general' as const },
+    { background: [reply.background![0], { text: '另一册', evidenceIds: ['TF1000-DIFF-002'] }] }]) {
+    assert.match(renderDiagnosticReply({ ...reply, ...variant }), /TF1000-TEST-001/);
+  }
+  for (const suggestions of [[], [step, step], [{ ...step, priority: 0 }], [{ ...step, text: SAFE_SERVICE + '另有提醒' }],
+    [{ ...step, evidenceIds: ['TEST-01'] }]]) {
+    assert.equal(safetyOpening({ ...reply, suggestions }), undefined);
+  }
+  for (const text of [warning, warning + '\n ', '前文\n' + reply.understanding, finding]) {
+    assert.equal(safetyOpening(reply, text), undefined);
+  }
+  assert.equal(JSON.stringify(reply), original);
 });

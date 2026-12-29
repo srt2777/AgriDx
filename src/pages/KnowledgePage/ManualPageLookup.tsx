@@ -1,16 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import ledgerUrl from '../../../知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册逐页进度.json?url';
 
-type PageRun = [lastPage: number, state: 0 | 1 | 2 | 3 | 4, formal: number, draft: number, fullySplit?: true];
-type Manual = [sha: string, brand: string, models: string, manual: string, edition: string, runs: PageRun[]];
-type Ledger = {
-  schema: 1;
-  asOf: string;
-  manuals: Manual[];
-  duplicatePages?: Record<string, [page: number, original: number][]>;
-  footerOnlyPages?: Record<string, number[]>;
-  sharedContentPages?: Record<string, [pdfPage: number, printedPage: string][]>;
-};
+import type { Ledger, Manual } from '@shared/manual-page-ledger';
 
 interface Props {
   translate: (zh: string, en: string) => string;

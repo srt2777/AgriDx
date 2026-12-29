@@ -1,15 +1,20 @@
+import { readManualEntry } from '../../shared/retrieval-manual';
+import { parseManualReference } from '../../shared/manual-reference';
+import { readFaultTables } from '../../shared/retrieval-symptoms';
 import { selectionBand, cellRequest } from '../../server/knowledge/table-selection';
-import { publicationPositions, publicationRequest } from '../../server/knowledge/publication-lookup';
+import { publicationPositions, type PublicationRequest } from '../../server/knowledge/publication-lookup';
 import { standaloneTyreField } from '../../server/knowledge/tyre-lookup';
 import { engineRequest } from '../../server/knowledge/engine-trouble';
 import { wheelTableSubjects } from '../../server/knowledge/wheel-table';
 import { figureLabelQuery } from '../../server/knowledge/figure-legend';
+import type { DiagnosticRequest } from '../../server/diagnosis/request';
+import { canIdentifyTurn, needsReferenceDirectory, readIntake, readSearchIndex, type Intake } from '../../shared/retrieval-intake';
 import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
 import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
 import { axleSubjects } from '../../server/knowledge/axle-chart';
 import { sriSpeedSubjects } from '../../server/knowledge/sri-speed';
 import { requestedFaultCodes, asksForPrintedFaultCodeComparison } from '../../server/knowledge/fault-codes';
-import { compiledReader, modelParts, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
+import { compiledReader, directEntryParts, modelParts, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import { archiveApplicability, configureModelVocabulary, queryWithoutIdentity, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
 import { loadAsset } from '../features/knowledge/view-assets';
@@ -25,26 +30,87 @@ export function loadRetrievalData() {
 type Directory = Awaited<ReturnType<typeof readRetrievalDirectory>>;
 type Ready = { data: CompiledRetrieval; activate: ReturnType<typeof compiledReader> };
 let registry: Directory | Ready | undefined;
+let recognition: Intake | undefined;
 
 /** Build identity recognition from the complete vocabulary, before the
  * diagnostic service resolves context from earlier turns. */
-export async function prepareCompiledRetrieval(signal?: AbortSignal) {
-  if (registry) return;
+export async function prepareCompiledRetrieval(signal?: AbortSignal, input?: DiagnosticRequest) {
+  if (registry && !recognition) return;
+  const intake = __AGRIDX_KNOWLEDGE_VIEW__.intake;
+  const initial = intake && input && (canIdentifyTurn(input) || parseManualReference(input.history.at(-1)?.content ?? ''));
+  if (recognition && initial) return;
   const timeout = AbortSignal.timeout(45_000);
   const deadline = signal ? AbortSignal.any([signal, timeout]) : timeout;
+  if (initial && intake) {
+    const value = await loadAsset(intake, deadline, 'knowledge-retrieval-');
+    deadline.throwIfAborted();
+    const identity = readIntake(value, __AGRIDX_KNOWLEDGE_VIEW__, __AGRIDX_RETRIEVAL__);
+    configureModelVocabulary(identity.vocabulary, identity.sources);
+    recognition = identity;
+    return;
+  }
   const data = await readRetrievalDirectory(__AGRIDX_RETRIEVAL__, __AGRIDX_KNOWLEDGE_VIEW__,
     sha => loadAsset(sha, deadline, 'knowledge-retrieval-'));
   deadline.throwIfAborted();
   configureModelVocabulary(data.vocabulary, data.sources);
+  recognition = undefined;
   registry = data;
 }
 
-export async function prepareCompiledTurn(query: string, context: RetrievalContext, signal?: AbortSignal) {
-  if (!registry) throw new Error('Missing compiled model dictionary');
+// The small table snapshot never replaces the general-purpose registry.
+// An unconfirmed group must call prepareCompiledTurn before another search.
+let tableSnapshot: { digest: string; data: RetrievalData } | undefined;
+export async function prepareFaultTables(signal?: AbortSignal) {
+  const identity = recognition;
+  const info = identity?.faultTables;
+  if (!identity || !info) return false;
+  signal?.throwIfAborted();
+  if (tableSnapshot?.digest !== info.digest) {
+    const timeout = AbortSignal.timeout(12_000);
+    const deadline = signal ? AbortSignal.any([signal, timeout]) : timeout;
+    try {
+      const raw = await loadAsset(info.digest, deadline, 'knowledge-retrieval-');
+      deadline.throwIfAborted();
+      if (identity !== recognition) return false;
+      const data = readFaultTables(raw, identity, identity.retrieval, info.count);
+      tableSnapshot = { digest: info.digest, data };
+    } catch {
+      signal?.throwIfAborted();
+      return false; // Old or unavailable optimization. Use the regular shards.
+    }
+  }
+  current = tableSnapshot.data;
+  return true;
+}
+
+export async function readCompiledManual(entryId: string, signal?: AbortSignal) {
+  const identity = recognition;
+  if (!identity?.manual) return;
+  const deadline = AbortSignal.timeout(45_000);
+  const timeout = signal ? AbortSignal.any([deadline, signal]) : deadline;
+  const rows = await readManualEntry(entryId, __AGRIDX_KNOWLEDGE_VIEW__, identity.retrieval, identity.manual,
+    sha => loadAsset(sha, timeout, 'knowledge-retrieval-'), sha => loadAsset(sha, timeout));
+  timeout.throwIfAborted();
+  if (recognition !== identity) throw new Error('Manual directory released');
+  return rows;
+}
+
+export async function prepareCompiledTurn(query: string, context: RetrievalContext, signal?: AbortSignal,
+  publication?: PublicationRequest) {
+  // Internal readers can introduce an explicit ID after user input was parsed.
+  if (recognition && needsReferenceDirectory(query)) await prepareCompiledRetrieval(signal);
   const controller = new AbortController();
   const timeout = AbortSignal.any([controller.signal, AbortSignal.timeout(60_000), ...(signal ? [signal] : [])]);
   try {
     const load = (sha: string) => loadAsset(sha, timeout, 'knowledge-retrieval-');
+    if (!registry && recognition) {
+      const identity = recognition;
+      const { data, map } = await readSearchIndex(identity, __AGRIDX_KNOWLEDGE_VIEW__, load);
+      timeout.throwIfAborted();
+      if (recognition !== identity) throw new Error('Retrieval directory released');
+      registry = { data, activate: compiledReader(data, __AGRIDX_KNOWLEDGE_VIEW__, map) };
+    }
+    if (!registry) throw new Error('Missing compiled model dictionary');
     if ('complete' in registry) {
       const identity = registry;
       const loaded = await identity.complete(load);
@@ -56,7 +122,8 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
     const scope = resolveScope(query, context);
     // Trial samples are evidence-level fields and must be checked on the rows.
     const requested = requestedEntryIds(query);
-    let exact: number[] | undefined;
+    let exact = publication?.kind === 'id' && publication.id && requested.size === 1 && requested.has(publication.id)
+      ? directEntryParts(data, publication.id) : undefined;
     const cell = cellRequest(query);
     if (cell && data.tableRows && !requested.size && !context.faultCodes?.length && !scope.trial &&
         !scope.ambiguous && !scope.identityConflict && !scope.customBuild && scope.models.length === 1) {
@@ -94,7 +161,9 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
         exact = controllerParts(data, scope, requestedFaultCodes(query, []));
       }
     }
-    const publication = publicationRequest(query, context);
+    // An unsuccessful passage lookup falls through to the canonical
+    // diagnostic query, which can have identical text. Only the explicit
+    // document read is allowed to restrict the search to these publications.
     if (!exact && publication?.keys.length && data.tableRows) {
       const filtered = publicationPositions(publication, key => data.tableRows![key] ?? []);
       if (filtered.length || publication.kind === 'kit') exact = filtered;
@@ -113,6 +182,8 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
 /** Called only when the page fallback is idle. */
 export function releaseCompiledRetrieval() {
   registry = undefined;
+  recognition = undefined;
+  tableSnapshot = undefined;
   current = undefined;
 }
 

@@ -107,3 +107,80 @@ test('热更新沿用完整的未变化分组，末块修改、扩容和截短�
   await assert.rejects(replace(), /repeated/);
   assert.deepEqual(old, indexPoints(before));
 });
+
+test('点云加载进度只统计已读的数据块，末尾不完整不报告全部读取', async () => {
+  const seen: number[] = [];
+  const track = (value: string) => readPointStream(new Response(value), revision,
+    new AbortController().signal, undefined, count => seen.push(count));
+  await track(encoded);
+  const total = revision.archivedEntries + revision.learningEntries;
+  assert.ok(seen.length > 1 && seen[0] > 0 && seen[0] < total);
+  assert.equal(seen.at(-1), total);
+  seen.length = 0;
+  await assert.rejects(track(encoded.trimEnd().slice(0, -2)));
+  assert.ok(seen.every(count => count < total));
+});
+
+test('大库跨组逐条查重并保留哈希相同的不同编号，异常计数不触发超大分配', async () => {
+  // More equal starting positions than the direct probe window.
+  const collisions = [
+    53595, 200101, 356341, 455856, 561075, 573672, 632369, 650685, 669071, 778043,
+    903787, 960924, 978854, 1048996, 1063053, 1079637, 1133383, 1155365, 1229876, 1250627,
+    1302660, 1425310, 1442754, 1492562, 1502789, 1518477, 1548317, 1859676, 1890485, 1967968,
+    1985473, 2005192, 2058392, 2301645, 2324316, 2338828, 2356616, 2415198, 2419630, 2455094,
+  ].map(n => 'KB-X-' + n);
+  const names = [...collisions, 'KB-X-𠀀', 'KB-X-𠀁'];
+  const archivedEntries = 32768;
+  const expected = { ...revision, archivedEntries, learningEntries: 1 };
+  const large: KnowledgePoints = { ...data, groups: [
+    { collection: 'archive', label: '甲', entries: Array.from({ length: archivedEntries },
+      (_, i): KnowledgePoint => [names[i] ?? 'KB-A-' + i, '原文']) },
+    { collection: 'learning', label: '乙', entries: [['TK-N-0', '通识']] },
+  ] };
+  const check = (unique: string) => {
+    large.groups[1].entries[0][0] = unique;
+    return readPointStream(new Response(encodeKnowledgePoints(large)), expected, new AbortController().signal);
+  };
+  assert.equal((await check('TK-N-0')).groups[0].ids.length, archivedEntries);
+  for (const id of [names[0], names[38], names[41], 'KB-A-32000']) await assert.rejects(check(id), /repeated/);
+  await assert.rejects(readPointStream(new Response(encoded), { ...revision, archivedEntries: Number.MAX_SAFE_INTEGER },
+    new AbortController().signal), /totals/);
+});
+
+test('大品牌标题按块保存，点选、翻页和热更新仍按原始行顺序取回完整文本', async () => {
+  const { PointTitles } = await import('../src/features/knowledge/point-titles');
+  const { findPoints, resolvePoint } = await import('../src/features/knowledge/point-index');
+  const data: KnowledgePoints = {
+    kbVersion: revision.kbVersion, snapshotSha256: revision.snapshotSha256,
+    groups: [{ collection: 'archive', label: '试验机', entries: Array.from({ length: 6273 },
+      (_, i): KnowledgePoint => ['KB-M-' + i, '车轮🚜 ' + Math.floor(i / 8) + (i % 7 ? ' 暖机前' : ' １２Ｆ 后桥')]) }],
+  };
+  const rows = data.groups[0].entries;
+  rows[0][1] = '车轮🚕 型号';
+  rows[1][1] = '车轮🚜 型号';
+  rows[2][1] = '车轮';
+  rows[514][1] = 'A'.repeat(65536);
+  const read = (previous?: ReturnType<typeof indexPoints>) => readPointStream(new Response(encodeKnowledgePoints(data)),
+    { ...revision, archivedEntries: rows.length, learningEntries: 0 }, new AbortController().signal, previous);
+  const first = await read();
+  const titles = first.groups[0].titles;
+  assert.ok(titles instanceof PointTitles);
+  assert.equal(titles.length, rows.length);
+  for (let i = 0; i < rows.length; i++) assert.equal(titles.at(i), rows[i][1], 'title ' + i);
+  assert.equal(titles.at(rows.length), undefined);
+  const page = findPoints(first.groups, '12F', 44, 13);
+  const matches = rows.filter(([, title]) => title.includes('１２Ｆ'));
+  assert.equal(page.total, matches.length);
+  assert.deepEqual(page.rows, matches.slice(572, 585).map(([id, title]) => ({ id, title, label: '试验机' })));
+  assert.equal((await read(first)).groups[0], first.groups[0]);
+  const previous = rows[5352][1];
+  rows[5352][1] = '改版后的同编号标题';
+  rows.length = 5563;
+  const updated = await read(first);
+  assert.equal(resolvePoint(updated.groups, 'KB-M-5352')?.title, rows[5352][1]);
+  assert.equal(resolvePoint(first.groups, 'KB-M-5352')?.title, previous);
+  assert.equal(resolvePoint(updated.groups, 'KB-M-5563'), undefined);
+  assert.equal(resolvePoint(updated.groups, 'KB-M-5562')?.title, rows[5562][1]);
+  assert.equal(titles.prefix(5121).at(5120), rows[5120][1]);
+  assert.equal(titles.prefix(5121).at(5121), undefined);
+});

@@ -1,8 +1,11 @@
-import { filteredCatalog, materialize } from './published-filters';
+import { locateLibraryEntry } from '../../../shared/library-entry-index';
+import { filteredCatalog, materialize, type ReadAsset } from './published-filters';
+import { recentDetailParts } from './detail-cache';
 import { decodeView, inflateView, type DecodeJob } from './decode-view';
 import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
 import { readCatalogFilters } from '../../../shared/knowledge-catalog';
 import type { PointIndex } from './point-index';
+import { readGraphBytes, type GraphTransfer } from './graph-transfer';
 import { readPointStream } from './point-stream';
 import { checkedPoints, isViewManifest, libraryPosition, isNewerView, sameRevision,
   type GraphRevision, type KnowledgeViewManifest, type PublishedCatalog } from '../../../shared/knowledge-view';
@@ -27,13 +30,14 @@ const assetUrl = (name: string) => typeof document === 'undefined'
 // A new conversation can depend on dozens of immutable parts. A single
 // transient failure should not discard every other successful read. Retry
 // only that public GET, with the original deadline and digest.
-async function fetchPart(url: string, signal: AbortSignal): Promise<ArrayBuffer> {
+async function fetchPart(url: string, signal: AbortSignal, transfer?: (bytes: GraphTransfer) => void): Promise<ArrayBuffer> {
+  const read = (part: Response) => transfer ? readGraphBytes(part, signal, transfer) : part.arrayBuffer();
   const options = { signal, redirect: 'error', credentials: 'omit' } as const;
   signal.throwIfAborted();
   let response: Response | undefined;
   try {
     response = await fetch(url, options);
-    if (response.ok) return await response.arrayBuffer();
+    if (response.ok) return await read(response);
   } catch (error) {
     signal.throwIfAborted();
     if (!(error instanceof TypeError)) throw error;
@@ -48,12 +52,12 @@ async function fetchPart(url: string, signal: AbortSignal): Promise<ArrayBuffer>
     await retry.body?.cancel().catch(() => {});
     throw new Error('Missing knowledge asset');
   }
-  return retry.arrayBuffer();
+  return read(retry);
 }
 
-async function verifiedBytes(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
+async function verifiedBytes(sha: string, signal: AbortSignal, prefix = 'knowledge-view-', transfer?: (bytes: GraphTransfer) => void) {
   if (!/^[a-f0-9]{64}$/.test(sha)) throw new Error('Invalid knowledge asset name');
-  const bytes = await fetchPart(assetUrl(prefix + sha + '.bin'), signal);
+  const bytes = await fetchPart(assetUrl(prefix + sha + '.bin'), signal, transfer);
   const hash = await crypto.subtle.digest('SHA-256', bytes);
   signal.throwIfAborted();
   if (Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, '0')).join('') !== sha) {
@@ -66,8 +70,8 @@ async function openAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-v
   return inflateView(await verifiedBytes(sha, signal, prefix), signal);
 }
 
-// Give the large, one-off JSON parse and ID validation set a short lifetime.
-// Live revisions still diff against existing columns on the main thread.
+// Catalog validation returns a small receipt to the graph. Only a reader
+// of the directory needs a clone of the validated catalog itself.
 async function unpack(job: DecodeJob, signal: AbortSignal) {
   signal.throwIfAborted();
   if (typeof document === 'undefined' || typeof Worker === 'undefined') return decodeView(job, signal);
@@ -106,10 +110,11 @@ async function unpack(job: DecodeJob, signal: AbortSignal) {
   }
 }
 
-async function unpackAsset(kind: 'catalog', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PublishedCatalog>;
-async function unpackAsset(kind: 'points', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PointIndex>;
-async function unpackAsset(kind: 'catalog' | 'points', view: KnowledgeViewManifest, signal: AbortSignal) {
-  return unpack({ kind, view, bytes: await verifiedBytes(view[kind], signal) }, signal);
+async function unpackCatalog(view: KnowledgeViewManifest, signal: AbortSignal) {
+  const bytes = await verifiedBytes(view.catalog, signal);
+  const result = await unpack({ kind: 'catalog', view, bytes }, signal);
+  if (result === true) throw new Error('Missing knowledge catalog');
+  return result;
 }
 
 export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
@@ -128,7 +133,7 @@ function readCatalog(view: KnowledgeViewManifest) {
   if (cached) return Promise.resolve(cached);
   let load = catalogLoads.get(view);
   if (!load) {
-    load = unpackAsset('catalog', view, AbortSignal.timeout(40_000)).then(data => {
+    load = unpackCatalog(view, AbortSignal.timeout(40_000)).then(data => {
       if (typeof WeakRef === 'function') catalogRefs.set(view, new WeakRef(data));
       // The directory and its filtered pages share the brands array.
       visibleCatalogs.set(data.catalog.brands, data);
@@ -152,8 +157,35 @@ async function readIds(data: PublishedCatalog, signal: AbortSignal) {
   return ids;
 }
 
+// The rendered point set owns this window. A new graph or catalog starts
+// cold. Direct opens outside the graph and diagnosis use their usual reads.
+const graphDetails = new WeakMap<PointIndex, { catalog: string; read: ReadAsset }>();
+function displaysView(graph: PointIndex, view: KnowledgeViewManifest) {
+  let archivedEntries = 0;
+  let learningEntries = 0;
+  for (const group of graph.groups) {
+    if (group.collection === 'archive') archivedEntries += group.ids.length;
+    else learningEntries += group.ids.length;
+  }
+  return sameRevision({ kbVersion: graph.kbVersion, snapshotSha256: graph.snapshotSha256, archivedEntries, learningEntries }, view);
+}
+
+function detailReader(graph: PointIndex, view: KnowledgeViewManifest): ReadAsset {
+  const window = graphDetails.get(graph);
+  if (window?.catalog === view.catalog) return window.read;
+  const read = recentDetailParts(openAsset);
+  graphDetails.set(graph, { catalog: view.catalog, read });
+  return read;
+}
+
+async function positionOf(data: PublishedCatalog, id: string, signal: AbortSignal, read: ReadAsset) {
+  const ids = indexes.get(data);
+  if (ids || !data.entryRanges) return (ids ?? await readIds(data, signal)).indexOf(id);
+  return locateLibraryEntry(data.entryRanges, data.catalog.totals.entries, id, sha => read(sha, signal));
+}
+
 // Keep direct opens and unfiltered pagination independent of the search index.
-export async function publishedCatalog(query: string | CatalogFilters, signal: AbortSignal, view = current): Promise<KnowledgeCatalog | undefined> {
+export async function publishedCatalog(query: string | CatalogFilters, signal: AbortSignal, view = current, graph?: PointIndex): Promise<KnowledgeCatalog | undefined> {
   if (!view) return;
   const filters = typeof query === 'string' ? readCatalogFilters(new URLSearchParams(query)) : query;
   const fields = Object.keys(filters);
@@ -168,13 +200,16 @@ export async function publishedCatalog(query: string | CatalogFilters, signal: A
     collection === 'learning' ? view.learningEntries : data.catalog.totals.entries;
   const page = filters.entry ? 1 : Math.min(Number(filters.page ?? 1), Math.max(1, Math.ceil(total / pageSize)));
   const start = (page - 1) * pageSize;
-  const ids = filters.entry ? await readIds(data, signal) : undefined;
-  const positions = filters.entry && ids ? [ids.indexOf(filters.entry)].filter(index => index >= 0)
+  const reuse = filters.entry && graph && displaysView(graph, view);
+  const read = reuse ? detailReader(graph, view) : loadAsset;
+  const positions = filters.entry ? [await positionOf(data, filters.entry, signal, read)].filter(index => index >= 0)
     : Array.from({ length: Math.min(pageSize, total - start) }, (_, i) => libraryPosition(start + i, collection, view));
-  const entries = await materialize(data, positions.map(position => ({ position, edition: 0 })), loadAsset, signal, ids);
+  const entries = await materialize(data, positions.map(position => ({ position, edition: 0 })), read, signal);
   if (filters.entry) {
     if (entries.length && entries[0].entryId !== filters.entry) throw new Error('Knowledge point and evidence differ');
     if (collection !== 'all' && entries[0]?.collection !== collection) entries.length = 0;
+    // Hand out only an independent copy of the selected record.
+    if (reuse && entries.length) entries[0] = structuredClone(entries[0]);
     total = entries.length;
   }
   if (collection !== 'all' && entries.some(entry => entry.collection !== collection)) {
@@ -216,30 +251,16 @@ async function checkGraphCatalog(view: KnowledgeViewManifest, signal: AbortSigna
 
 /** The graph reads straight into its display columns. The JSON API above
  * continues to expose ordinary [id, title] pairs for other callers. */
-export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex) {
+export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void, transfer?: (bytes: GraphTransfer) => void) {
   const decoding = new AbortController();
   const input = AbortSignal.any([signal, decoding.signal]);
   try {
     const [data] = await Promise.all([
-      previous
-        ? openAsset(view.points, input).then(response => readPointStream(response, view, input, previous))
-        : unpackAsset('points', view, input),
+      verifiedBytes(view.points, input, 'knowledge-view-', transfer)
+        .then(bytes => readPointStream(inflateView(bytes, input), view, input, previous, progress)),
       checkGraphCatalog(view, input),
     ]);
     signal.throwIfAborted();
-    // Structured cloning may copy identical titles. Share exact matches in
-    // the new columns only. One slot per hash bounds temporary allocations.
-    const titles: string[] = [];
-    for (const [index, group] of data.groups.entries()) {
-      if (group === previous?.groups[index]) continue;
-      for (let i = 0; i < group.titles.length; i++) {
-        const title = group.titles[i];
-        let slot = title.length;
-        for (let j = 0; j < title.length; j++) slot = (31 * slot + title.charCodeAt(j)) & 65535;
-        if (titles[slot] === title) group.titles[i] = titles[slot];
-        else titles[slot] = title;
-      }
-    }
     return data;
   } finally {
     // A catalog failure must also stop an in-flight download or decode.
@@ -252,11 +273,11 @@ export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal:
 // a hidden graph must not keep a large index alive. A probe with a previous
 // generation always decodes and checks the replacement, even on retry.
 const displayedPoints = new WeakMap<KnowledgeViewManifest, WeakRef<PointIndex>>();
-export async function readDisplayPoints(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex) {
+export async function readDisplayPoints(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void, transfer?: (bytes: GraphTransfer) => void) {
   signal.throwIfAborted();
   const cached = !previous && displayedPoints.get(view)?.deref();
   if (cached) return cached;
-  const points = await readPreviewPointIndex(view, signal, previous);
+  const points = await readPreviewPointIndex(view, signal, previous, progress, transfer);
   signal.throwIfAborted();
   if (typeof WeakRef === 'function') displayedPoints.set(view, new WeakRef(points));
   return points;

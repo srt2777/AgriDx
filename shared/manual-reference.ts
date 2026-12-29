@@ -45,8 +45,30 @@ export function handoffReferenceType(type: string | undefined, id: string | unde
     /^- 整理边界：\S.+$/m.test(text) && /^- 依据：SRC-[A-Z0-9-]+，PDF物理第\d+页，印刷第.+页/m.test(text);
 }
 
+// Two documented discrepancies in the Chinese L4 edition. IDs select the
+// records, never an amount. Keep the two readings and their caveat together.
+export const oilComparison = {
+  source: 'SRC-JD-904105412041354-OMSJ16422-L4-CN',
+  housing: 'KB-JD-OMSJ16422-L4-P159-B01',
+  hub: 'KB-JD-OMSJ16422-L4-P159-B02',
+} as const;
+
+function reviewedOilComparison(id: string | undefined, status: string | undefined, content: string) {
+  if (status !== '自动复核通过。原件图像目视核验两处读数，仅用于比对原印。' ||
+      (id !== oilComparison.housing && id !== oilComparison.hub)) return false;
+  const lines = content.split(/\r?\n/);
+  const facts = lines.filter(line => line.startsWith('- 手册要点：'));
+  const boundaries = lines.filter(line => line.startsWith('- 图表边界：'));
+  if (facts.length !== 1 || boundaries.length !== 1 || lines.some(line => line.startsWith('- 图表查值：'))) return false;
+  const point = facts[0].slice('- 手册要点：'.length);
+  const printed = /^L4 原件对约翰迪尔 1054 的(前桥壳体|同一侧前轮轮毂)给出两处读数。技术规格页（PDF 159）为 (\d+\.\d+) 升，润滑章节（PDF 129）为 (\d+\.\d+) 升。请核对实车前桥铭牌及厂家对应技术资料后再确定加注量。$/.exec(point);
+  return !!printed && printed[1] === (id === oilComparison.housing ? '前桥壳体' : '同一侧前轮轮毂') &&
+    Number(printed[2]) !== Number(printed[3]) && boundaries[0].split('｜')[1] === point;
+}
+
 /** Only explicitly reviewed manual excerpts share the reference-only path. */
 export function manualReferenceType(type: string | undefined, id: string | undefined, status: string | undefined, content: string) {
+  if (type === '资料核验') return reviewedOilComparison(id, status, content);
   if (isPublicationEntry(id)) {
     return handoffReferenceType(type, id, status, content);
   }
@@ -66,6 +88,7 @@ type EntryLink = Pick<CatalogEntry, 'entryId' | 'sourceId' | 'entryType' | 'cont
 
 /** Carry identifiers, not a copied answer or the other models in a shared table title. */
 export function manualReferenceQuestion(entry: EntryLink, lang: string, selection: string) {
+  if (entry.entryType === '资料核验' && (entry.sourceId !== oilComparison.source || selection)) return;
   if (entry.riskLevel === 'high' || hasFailedVerification(entry.status) ||
       !manualReferenceType(entry.entryType, entry.entryId, entry.status, entry.content) || !/^- 手册要点：/m.test(entry.content)) return;
   const question = [`${lang === 'en' ? 'Read manual entry' : '查阅手册条目'} ${entry.entryId}`,

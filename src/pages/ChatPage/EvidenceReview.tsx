@@ -1,9 +1,21 @@
 import { isGuidanceCitation } from '../../../shared/guidance';
+import { Orbit, ArrowUpRight } from 'lucide-react';
 import { useState } from 'react';
 import type { ChatKnowledgeSource } from '../../../shared/chat';
 import { evidenceLocation, matchesEvidenceFilter, reviewEvidence, type EvidenceFilter } from '@/features/chat/evidence-review';
 
 type Props = { sources: ChatKnowledgeSource[]; t: (zh: string, en: string) => string };
+export function PointLink({ source, compact = false, t }: { source: ChatKnowledgeSource; compact?: boolean; t: Props['t'] }) {
+  if (!source.entryId || source.entryType === '待审知识卡' ||
+      !(source.evidenceKind === 'archive' && source.sourceIndexed || source.evidenceKind === 'general-knowledge')) return null;
+  const href = '#/knowledge?' + new URLSearchParams({ view: 'graph', point: source.entryId });
+  const label = t('在知识图谱中定位', 'Locate in knowledge graph') + ' · ' + source.entryId;
+  return <a className="chat-point-link" href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
+    <Orbit size={16} aria-hidden="true" />
+    {!compact && <>{t('定位到知识图谱', 'Find in graph')}<ArrowUpRight size={13} aria-hidden="true" /></>}
+  </a>;
+}
+
 export function EvidenceReview({ sources, t }: Props) {
   const [filter, setFilter] = useState<EvidenceFilter>('all');
   const entries = sources.map((source, index) => ({ source, index, review: reviewEvidence(source) }));
@@ -23,6 +35,7 @@ export function EvidenceReview({ sources, t }: Props) {
       : <ol className="space-y-3">{visible.map(({ source, index, review }) => <li key={`${source.entryId || source.source}-${index}`} className="evidence-review-item rounded-md border border-border p-3">
         <p className="font-medium text-foreground">{index + 1}. {source.heading}</p>
         <p>{source.sourceTitle || source.sourceId || source.source}</p>
+        <PointLink source={source} t={t} />
         {source.entryType === '待审知识卡' && source.source.startsWith('https://github.com/srt2777/AgriDx/blob/') &&
           <a className="underline" href={source.source} target="_blank" rel="noreferrer">{t('打开原卡', 'Open source card')} · {source.entryId}</a>}
         <dl className="my-3 grid grid-cols-1 gap-2 sm:grid-cols-2">

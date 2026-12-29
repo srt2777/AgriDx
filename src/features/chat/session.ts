@@ -11,6 +11,8 @@ export interface ChatMessage {
   id: string;
   role: 'user' | 'assistant' | 'error' | 'loading';
   content: string;
+  /** Only set on a rejected turn. Never persist tool actions as diagnosis history. */
+  needsDeviceSelection?: true;
   model?: string;
   provider?: ChatProvider;
   answerMode?: AnswerMode;
@@ -72,13 +74,19 @@ export function parseDiagnosticReply(value: unknown): DiagnosticReply | undefine
   if (!value.causes.every(cause => isRecord(cause) && text(cause.text) && texts(cause.evidenceIds) && oneOf(cause.basis, ['source_candidate', 'general_hypothesis']))
     || !value.suggestions.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds) && finite(item.priority) && oneOf(item.kind, ['observe', 'record', 'professional']))
     || !value.questions.every(item => isRecord(item) && text(item.text) && (item.options === undefined || texts(item.options, 8, 300)))) return undefined;
+  const background = value.background;
+  const table = value.supportLevel === 'reference_only' && Array.isArray(background) && background.length > 2;
   return {
     ...(typeof value.feedbackKey === 'string' && /^turn_[a-f0-9]{32}$/.test(value.feedbackKey)
       ? { feedbackKey: value.feedbackKey } : {}),
     ...(isAnswerStyle(value.answerStyle) ? { answerStyle: value.answerStyle } : {}),
     understanding: value.understanding, ...(text(value.topic, 220) ? { topic: value.topic } : {}), supportLevel: value.supportLevel, sourceNote: value.sourceNote,
-    ...(Array.isArray(value.background) && value.background.length <= 2 && value.background.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds))
-      ? { background: value.background.map(item => ({ text: item.text, evidenceIds: [...item.evidenceIds] })) } : {}),
+    // A cited table can have more than two rows. Preserve the same bounded
+    // list on first display, stream completion and history restoration.
+    ...(Array.isArray(background) && background.length <= (table ? 18 : 2) &&
+      background.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds) &&
+        (!table || item.evidenceIds.length > 0 && item.evidenceIds.every(id => id.trim())))
+      ? { background: background.map(item => ({ text: item.text, evidenceIds: [...item.evidenceIds] })) } : {}),
     causes: value.causes.map(item => ({ text: item.text, evidenceIds: [...item.evidenceIds], basis: item.basis })),
     suggestions: value.suggestions.map(item => ({ text: item.text, kind: item.kind, evidenceIds: [...item.evidenceIds], priority: item.priority })),
     questions: value.questions.map(item => ({ text: item.text, ...(item.options ? { options: [...item.options] } : {}) })),
@@ -201,8 +209,13 @@ export async function readDiagnosticTextAttachment(file: Pick<File, 'name' | 'si
 
 export function parseHistory(value: unknown): ChatMessage[] {
   if (!Array.isArray(value)) return [];
-  return value.filter((message) => isRecord(message) && typeof message.id === 'string' &&
-    typeof message.content === 'string' && (message.role === 'user' || message.role === 'assistant'))
+  return value.filter((message, i) => {
+    if (!isRecord(message) || typeof message.id !== 'string' || typeof message.content !== 'string') return false;
+    if (message.role === 'assistant') return true;
+    // The question is a draft about another machine, not a fact about this one.
+    const next = value[i + 1];
+    return message.role === 'user' && !(isRecord(next) && next.role === 'error' && next.needsDeviceSelection === true);
+  })
     .slice(-100).map((message) => ({
       ...parseChatMetadata(message),
       id: message.id as string,

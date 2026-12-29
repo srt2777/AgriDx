@@ -163,6 +163,15 @@ export function modelParts(data: CompiledRetrieval, model: string, ids?: number[
   return candidates.length ? candidates : undefined;
 }
 
+/** Each exported entry and all of its edition views occupy one shard.
+ * This selector is only for explicit document reads. Diagnostic retrieval
+ * still needs model-wide and global evidence even if it mentions an ID. */
+export function directEntryParts(data: CompiledRetrieval, id: string) {
+  const position = data.vocabulary.referenceIds.indexOf(id);
+  const part = data.locationsById[position];
+  return position >= 0 && Number.isSafeInteger(part) && part >= 0 && part < data.parts.length ? [part] : [];
+}
+
 /** A superset of all eligible evidence, before the regular retriever applies
  * full model, edition, component, region and serial-number checks. */
 export function relevantParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, 'models' | 'brand'>, requested: Set<string>,
@@ -205,9 +214,14 @@ function unpackPart(data: CompiledRetrieval, part: number, value: unknown) {
   return facts;
 }
 
+export interface PositionComponents {
+  components: (readonly string[])[];
+  byPosition: number[];
+}
+
 /** The caller verifies each compressed resource. Commit a new selection only
  * after every part succeeds, retaining at most the current turn's selection. */
-export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewManifest) {
+export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewManifest, positions?: PositionComponents) {
   if (data?.schema !== 1 || !sameRevision(data, expected) || data.count !== expected.chunks ||
       data.causal?.kbVersion !== expected.kbVersion || data.causal?.snapshotSha256 !== expected.snapshotSha256 ||
       !Number.isSafeInteger(data.perPart) || data.perPart < 1 || data.perPart > 8192 ||
@@ -248,17 +262,43 @@ export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewM
     };
     await Promise.all([load(), load()]);
     const prepared: PreparedFact[] = [], lengths: number[] = [];
-    const ordered: PreparedFact[] = new Array(data.count);
-    for (const part of selection) {
-      const offset = part * data.perPart;
-      next.get(part)!.forEach((fact, i) => { ordered[data.ordinals[offset + i]] = fact; });
-    }
-    // forEach skips the empty positions of unloaded parts. Ranking, vector
-    // lengths and fault-code disambiguation now see the canonical order.
-    ordered.forEach((fact, position) => {
+    const selected: Record<string, readonly string[]> = {};
+    const append = (fact: PreparedFact, position: number) => {
+      if (positions && positions.byPosition[position] !== -1) {
+        const { entryId } = (Array.isArray(fact) ? fact[0] : fact).chunk;
+        const list = positions.components[positions.byPosition[position]];
+        if (!entryId || entryId === '__proto__' || !list || Object.hasOwn(selected, entryId)) {
+          throw new Error('Invalid selected component reference');
+        }
+        selected[entryId] = list;
+      }
       prepared.push(fact);
       lengths.push(norms[position]);
-    });
+    };
+    // A controller row or table lookup may load just 600 out of 680k
+    // facts. Sort only their physical offsets, with no full sparse array
+    // per turn. For broad searches a single linear scatter is cheaper.
+    const upperBound = selection.length * data.perPart;
+    if (upperBound * 32 < data.count) {
+      const offsets: number[] = [];
+      for (const part of selection) {
+        const start = part * data.perPart;
+        const end = start + next.get(part)!.length;
+        for (let slot = start; slot < end; slot++) offsets.push(slot);
+      }
+      offsets.sort((a, b) => data.ordinals[a] - data.ordinals[b]);
+      for (const slot of offsets) {
+        const part = Math.floor(slot / data.perPart);
+        append(next.get(part)![slot % data.perPart], data.ordinals[slot]);
+      }
+    } else {
+      const ordered: PreparedFact[] = new Array(data.count);
+      for (const part of selection) {
+        const offset = part * data.perPart;
+        next.get(part)!.forEach((fact, i) => { ordered[data.ordinals[offset + i]] = fact; });
+      }
+      ordered.forEach(append);
+    }
     const chunks = prepared.map(view => Array.isArray(view) ? view[0].chunk : view.chunk);
     const textAt = (position: number) => {
       const view = prepared[position];
@@ -266,7 +306,8 @@ export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewM
     };
     const { kbVersion, snapshotSha256, fileCount, retrievalOrganization, manualSourceIds, archivedEntries, learningEntries, causal } = data;
     cached = next;
-    previous = { kbVersion, snapshotSha256, fileCount, retrievalOrganization, manualSourceIds, archivedEntries, learningEntries,
+    previous = { kbVersion, snapshotSha256, fileCount, manualSourceIds, archivedEntries, learningEntries,
+      retrievalOrganization: positions ? { ...retrievalOrganization, entryComponents: selected } : retrievalOrganization,
       causal, chunks, prepared, vectorScan: { documents: data.count, documentFrequency, norms: lengths, textAt } };
     return previous;
   };

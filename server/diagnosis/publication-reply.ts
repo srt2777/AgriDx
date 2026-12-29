@@ -1,3 +1,6 @@
+import { editionPoint } from './printed-editions';
+import { assessSuggestedAction } from './answerGuard';
+import { spokenTableTopic } from '../knowledge/operator-language';
 import type { ChatKnowledgeSource, ChatResponse } from '../../shared/chat';
 import { handoffKind, publicationRequest, verifiedPoint, type PublicationRequest } from '../knowledge/publication-lookup';
 import type { KnowledgeChunk } from '../knowledge/types';
@@ -11,6 +14,9 @@ const explicitCode = /^(?:套件号?|件号|零件号|物料号|是|就|查|用)
 export function publicationTurn(history: { role: string; content: string }[], selected: RetrievalContext) {
   const latest = history.at(-1)!.content.trim();
   const direct = publicationRequest(latest, selected);
+  // “帮我看看手册怎么说” alone is not a page request when the
+  // entire utterance describes a recognized operating symptom.
+  if (direct?.kind === 'passage' && spokenTableTopic(latest)) return;
   if (history.length === 1) return direct;
   const previous = history.at(-2);
   const priorUser = history.at(-3);
@@ -30,6 +36,26 @@ export function publicationTurn(history: { role: string; content: string }[], se
   // An explicit new publication can be read without inferring a machine
   // from a stale discussion. Ongoing diagnostic checkpoints are excluded.
   return direct && (direct.id || direct.keys.length > 1 || direct.issue) ? direct : undefined;
+}
+
+/** A printed path is a description of the drawing, never a repair plan.
+ * Require a complete, neutral question, an unambiguous passage and an exact
+ * component-number binding. Mixed reports stay on the ordinary safety route. */
+export function pneumaticDiagram(request: PublicationRequest, rows: KnowledgeChunk[]) {
+  if (request.kind !== 'passage' || rows.length !== 1) return;
+  const words = request.subject?.normalize('NFKC').replace(/[\s,，]/g, '');
+  const asked = words && /^(?:请问)?(?:型)?的?(?:随车)?(?:使用|操作)?(?:手册|说明书)(?:里|中|上|里面|上面)?压缩空气(?:是)?(?:(?:通过|经过|经由|沿着)(?:什么|哪条管路)|怎么|如何)(?:到达?|进入|送到|流到)(?:制动阀|刹车阀)(?:\((\d{1,3})\)|(\d{1,3}))(?:的)?[?。]?$/.exec(words);
+  const row = rows[0];
+  if (!asked || !verifiedPoint(row) || assessSuggestedAction(request.question).restricted) return;
+  const fact = detail(row, '手册要点');
+  const path = /^Compressed air (?:passes|flows) from the (?:tank|air reservoir) to the brake valve \((\d{1,3})\) via the (?:piping|pipes)\.$/i.exec(fact);
+  if (!path || path[1] !== (asked[1] ?? asked[2]) || !row.locator || !row.version) return;
+  const section = detail(row, '小节');
+  const single = /\bSingle-line pneumatic drive\b/i.test(section);
+  const text = (single ? '单管路挂车气制动系统中，' : '按这张图，') +
+    '压缩空气从储气筒经管路到达制动阀（' + path[1] + '）。仅说明原图中的流向。';
+  const source = [row.version, row.locator, section].filter(Boolean).join(' · ') + ' ' + row.entryId;
+  return { text, source, entry: { ...row, diagnosticEvidence: false as const, applicability: 'pending' as const } };
 }
 
 function answer(content: string, knowledgeSources: ChatKnowledgeSource[] = []): ChatResponse {
@@ -99,7 +125,12 @@ export function publicationReply(request: PublicationRequest, matches: Knowledge
           (editions.length <= 3 ? '可选版本有 ' + editions.join('、') + '。' : ''));
     }
   }
-  const statements = matches.map(item => pointText(item, english)).join('\n\n');
+  const points = matches.map(item => editionPoint(item, detail(item, '手册要点'), detail(item, '适用条件'), english));
+  if (points.includes('') || (matches.length > 1 && points.some(Boolean))) {
+    return answer(english ? 'Check the original publication, edition and page before use.'
+      : '请先核对随车手册的编号、印次和原页，暂不套用其他版本。');
+  }
+  const statements = points[0] ?? matches.map(item => pointText(item, english)).join('\n\n');
   const limits = [detail(row, '适用条件'), detail(row, '整理边界')].join('\n');
   const location = [row.version, row.locator].join(' · ');
   return answer([statements, limits, location].join('\n\n'), matches.map(item => citation(item, english)));

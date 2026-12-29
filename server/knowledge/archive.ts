@@ -152,6 +152,8 @@ export interface ArchiveSource {
   path: string;
   url: string;
   version: string;
+  publication_number?: string;
+  printed_issue?: string;
   scope_boundary: string;
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
@@ -671,16 +673,24 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
   // Validation decodes a shard at a time. No second read of a mutable file.
   const inputs = archiveInputs(archiveRoot, directory => Array.from(snapshotPartStream(directory, true)));
   let decoded: string[] | undefined;
+  // Handoff readers may need a second pass, but a concatenated index can
+  // exceed V8's string limit. Iterate the validated bytes even if another
+  // caller materializes the legacy entryParts getter between two yields.
+  function* iterateEntryParts() {
+    for (let i = 0; i < (decoded ?? inputs.parts).length; i++) {
+      yield (decoded ?? inputs.parts)[i].toString();
+    }
+  }
   function entryParts() {
     if (!decoded) {
-      decoded = inputs.parts.map(part => part.toString());
+      decoded = Array.from(iterateEntryParts());
       inputs.parts.length = 0;
     }
     return decoded;
   }
   const result = validateArchive(inputs, documentReader(archiveRoot));
   if (options.configureModels !== false) configureIndexedModels(archiveRecords(result.chunks), result.sources);
-  return { ...result, indexTexts: {
+  return { ...result, iterateEntryParts, indexTexts: {
     'sources.json': inputs.sourcesText,
     get 'entries.jsonl'() { return entryParts().join(''); },
   }, get entryParts() { return entryParts(); } };

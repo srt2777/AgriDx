@@ -1,3 +1,4 @@
+import type { PointIndex } from './point-index';
 import type { KnowledgeCatalog } from '../../../shared/knowledge-catalog';
 import { requestJson } from '../../lib/api-client';
 import { knowledgeGeneration, previewManifest, publishedCatalog, subscribeKnowledgeGeneration } from './view-assets';
@@ -37,12 +38,13 @@ export function clearCachedKnowledgeCatalog(query: string): void {
   catalogCache.delete(cacheKey(query));
 }
 
-export async function requestKnowledgeCatalog(query: string, signal: AbortSignal): Promise<KnowledgeCatalog> {
+export async function requestKnowledgeCatalog(query: string, signal: AbortSignal, graph?: PointIndex): Promise<KnowledgeCatalog> {
   signal.throwIfAborted();
   const cached = getCachedKnowledgeCatalog(query);
   if (cached) return cached;
   const generation = knowledgeGeneration();
-  const compact = previewManifest() && await publishedCatalog(query, signal);
+  const view = previewManifest();
+  const compact = view && await publishedCatalog(query, signal, view, graph);
   const catalog = parseKnowledgeCatalog(compact ?? await requestJson(`/api/knowledge/catalog${query ? `?${query}` : ''}`, { signal }));
   if (knowledgeGeneration() !== generation) return requestKnowledgeCatalog(query, signal);
   signal.throwIfAborted();

@@ -7,7 +7,7 @@ const channel = diagnosisChannel(
   () => new Worker(new URL('./diagnosis-worker.ts', import.meta.url), { type: 'module' }),
   async (input, signal) => {
     // Compatibility for browsers which cannot start a module worker.
-    await prepareCompiledRetrieval(signal);
+    await prepareCompiledRetrieval(signal, input.request);
     signal?.throwIfAborted();
     return local(input, signal);
   },

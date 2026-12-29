@@ -1,23 +1,24 @@
 import { EXHIBITS } from './hall-machines';
-import { HALL_EXAMPLE_DEVICES } from './hall-example-data';
 
-/** Reuse the eight existing schematics on the campus perimeter, away from pavilions and the central road. */
+/** One stand per record on the perimeter, clear of the road and pavilions. */
 const POSITIONS: Record<string, [number, number, number]> = {
   a1: [-11, .12, -8.5], a2: [-4.5, .12, -9.2], b2: [4.5, .12, -9.2], b3: [11, .12, -8.5],
+  a3: [-7.8, .12, -10.26], b1: [7.8, .12, -10.26],
+  c2: [-7.8, .12, 10.26], d2: [7.8, .12, 10.26],
   c3: [-11, .12, 8.5], c1: [-4.5, .12, 9.2], d1: [4.5, .12, 9.2], d3: [11, .12, 8.5],
 };
 export const CAMPUS_EXHIBITS = EXHIBITS.map(item => ({ ...item, position: POSITIONS[item.id], scale: item.scale * .8 }));
 
 export function exhibitForDevice(id: string | null) {
-  const device = HALL_EXAMPLE_DEVICES.find(item => item.id === id);
-  if (!device) return null;
-  return CAMPUS_EXHIBITS.find(item => item.id === id)
-    ?? CAMPUS_EXHIBITS.find(item => HALL_EXAMPLE_DEVICES.find(row => row.id === item.id)?.zone === device.zone) ?? null;
+  return CAMPUS_EXHIBITS.find(item => item.id === id) ?? null;
 }
 
 export function equipmentCamera(id: string, narrow: boolean) {
   const exhibit = exhibitForDevice(id);
   if (!exhibit) return null;
   const [x, , z] = exhibit.position;
-  return { look: [x, 1, z] as [number, number, number], position: [x + (narrow ? 8 : 6), narrow ? 9 : 6, z + (narrow ? 11 : 8)] as [number, number, number] };
+  const direction = Math.sign(z);
+  return { look: [x, .85, z] as [number, number, number],
+    position: [x - Math.sign(x) * (narrow ? 3.4 : 2.6), narrow ? 4.15 : 3.1,
+      z + direction * (narrow ? 6.8 : 4.9)] as [number, number, number] };
 }

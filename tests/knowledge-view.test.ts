@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
+import { ENTRY_RANGE_SIZE, indexLibraryEntries, locateLibraryEntry } from '../shared/library-entry-index';
+import { recentDetailParts } from '../src/features/knowledge/detail-cache';
 import { filteredCatalog } from '../src/features/knowledge/published-filters';
 import { decodeSearchIndex, indexSearchBlock, mayContain, searchProbes } from '../shared/library-search-index';
 import { libraryTerms, librarySearchText } from '../shared/catalog-selection';
@@ -10,6 +12,7 @@ import { test } from 'node:test';
 import { assertCatalogGeneration, checkedPoints, isGraphRevision, isNewerView, isViewManifest, libraryPosition,
   type KnowledgeViewManifest, type PublishedCatalog } from '../shared/knowledge-view';
 import { encodeKnowledgePoints, type KnowledgePoints } from '../shared/knowledge-points';
+import { graphReadDeadline, readGraphBytes, type GraphTransfer } from '../src/features/knowledge/graph-transfer';
 import { decodeView } from '../src/features/knowledge/decode-view';
 import { indexPoints } from '../src/features/knowledge/point-index';
 import { loadAsset, fetchPreviewRevision, publishedCatalog, readDisplayPoints, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
@@ -45,6 +48,11 @@ test('归档和学习分页均可还原到交错目录，覆盖空库和数量�
     assert.equal(libraryPosition(position, 'all', mix), position);
   }
 });
+
+const roleCoverage = { symptom: 0, cause: 0, check: 0, action: 0, retest: 0, tagged: 0, untagged: 0 };
+const model = (name: string) => ({ roleCoverage, name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
+  entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ roleCoverage, id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
+    sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
 
 function fixture() {
   const files = new Map<string, Uint8Array>();
@@ -83,6 +91,55 @@ test('跳过重复版本和滞后缓存，条目数不变时仍能切换修改�
   assert.ok(isNewerView(view, { ...next, snapshotSha256: '5'.repeat(64) }));
   assert.throws(() => assertCatalogGeneration({ ...published, shards: [] }, view));
   assert.throws(() => assertCatalogGeneration(published, { ...view, learningEntries: 2 }));
+});
+
+test('单条直达只查命中范围，按原交错位置还原，兼容边界并拒绝破损目录', async () => {
+  const ids = Array.from({ length: ENTRY_RANGE_SIZE * 2 + 1 }, (_, i) => 'KB-' + String(i).padStart(5, '0')).reverse();
+  const blocks: [string, number][][] = [];
+  const ranges = indexLibraryEntries(ids, rows => String(blocks.push(rows) - 1));
+  assert.deepEqual(ranges.map(r => r.first), ['KB-00000', 'KB-08192', 'KB-16384']);
+  for (const [index, id, expected] of [[0, 'KB-08191', 8193], [1, 'KB-08192', 8192],
+    [2, 'KB-16384', 0], [1, 'KB-08192-x', -1], [2, 'KB-99999', -1]] as const) {
+    const reads: string[] = [];
+    const pos = await locateLibraryEntry(ranges, ids.length, id, async key => {
+      reads.push(key); return blocks[Number(key)];
+    });
+    assert.equal(pos, expected);
+    assert.deepEqual(reads, [String(index)]);
+  }
+  assert.equal(await locateLibraryEntry(ranges, ids.length, 'A', async () => assert.fail()), -1);
+  assert.throws(() => indexLibraryEntries(['甲', '乙', '甲'], () => ''), /Duplicate/);
+  const tiny = [{ first: 'A', digest: '0' }];
+  for (const bad of [null, [], [['Z', 1], ['A', 0]], [['A', 1], ['A', 0]], [['A', 0], ['B', 0]], [['A', 1], ['B', 2]]]) {
+    await assert.rejects(locateLibraryEntry(tiny, 2, 'A', async () => bad), /library ID range/);
+  }
+});
+
+test('图谱只复用近期读完的小块，按解压字节和分片数淘汰，取消或损坏后可重读', async () => {
+  const attempts: string[] = [];
+  const stopped = new AbortController();
+  const reader = recentDetailParts(async key => {
+    attempts.push(key);
+    if (key === 'stop' && !stopped.signal.aborted) stopped.abort();
+    if (key === 'bad' && attempts.filter(k => k === key).length === 1) return new Response('[');
+    return Response.json([key]);
+  }, 12, 2);
+  const signal = new AbortController().signal;
+  for (const id of ['a', 'b', 'a', 'c', 'b']) assert.deepEqual(await reader(id, signal), [id]);
+  assert.deepEqual(attempts, ['a', 'b', 'c', 'b']);
+  // 10 UTF-8 bytes. Cannot keep it together with a five-byte array.
+  await reader('前桥', signal);
+  await reader('b', signal);
+  assert.deepEqual(attempts.slice(-2), ['前桥', 'b']);
+  for (let i = 0; i < 2; i++) await reader('超出容量', signal);
+  await reader('b', signal);
+  assert.deepEqual(attempts.slice(-2), ['超出容量', '超出容量']);
+  await assert.rejects(reader('stop', stopped.signal), { name: 'AbortError' });
+  await assert.rejects(reader('b', stopped.signal), { name: 'AbortError' });
+  assert.deepEqual(await reader('stop', signal), ['stop']);
+  assert.deepEqual(attempts.slice(-2), ['stop', 'stop']);
+  await assert.rejects(reader('bad', signal), SyntaxError);
+  assert.deepEqual(await reader('bad', signal), ['bad']);
 });
 
 test('压缩点云及目录同版校验，定位单条按需加载，损坏后可恢复', async t => {
@@ -125,6 +182,38 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   const one = parseKnowledgeCatalog(await publishedCatalog('entry=B', signal, view));
   assert.equal(one.library?.entries[0].title, '后桥');
   assert.deepEqual(reads, [published.directory, published.shards[0]]);
+  const entryRanges = indexLibraryEntries(['A', 'C', 'B'], save);
+  const fast = { ...view, catalog: save({ ...published, entryRanges }) };
+  assert.throws(() => assertCatalogGeneration({ ...published, entryRanges: [] }, view));
+  assert.throws(() => assertCatalogGeneration({ ...published, entryRanges: [{ first: 'A', digest: '../invalid' }] }, view));
+  reads.length = 0;
+  const hit = await publishedCatalog('collection=archive&entry=B', signal, fast);
+  assert.deepEqual(hit?.library?.entries, one.library?.entries);
+  assert.deepEqual(reads, [fast.catalog, entryRanges[0].digest, published.shards[0]]);
+  assert.equal((await publishedCatalog('collection=archive&entry=C', signal, fast))?.library?.total, 0);
+  assert.equal((await publishedCatalog('collection=learning&entry=C', signal, fast))?.library?.entries[0].entryId, 'C');
+  assert.equal((await publishedCatalog('entry=missing', signal, fast))?.library?.total, 0);
+  const wrong = { ...view, catalog: save({ ...published, entryRanges: indexLibraryEntries(['B', 'C', 'A'], save) }) };
+  await assert.rejects(publishedCatalog('entry=A', signal, wrong), /point and evidence differ/);
+  corrupt = entryRanges[0].digest;
+  await assert.rejects(publishedCatalog('entry=B', signal, fast), /digest mismatch/);
+  corrupt = '';
+  const graph = indexPoints(points);
+  reads.length = 0;
+  const graphItem = (await publishedCatalog('entry=B', signal, fast, graph))!.library!.entries[0];
+  assert.equal(graphItem.title, '后桥');
+  graphItem.title = '本次展示的局部修改';
+  assert.equal((await publishedCatalog('entry=A', signal, fast, graph))?.library?.entries[0].title, '前桥');
+  assert.equal((await publishedCatalog('entry=B', signal, fast, graph))?.library?.entries[0].title, '后桥');
+  assert.equal((await publishedCatalog('entry=C', signal, fast, graph))?.library?.entries[0].collection, 'learning');
+  assert.deepEqual(reads, [entryRanges[0].digest, published.shards[0]]);
+  // A replacement graph cannot keep using a former window, even if counts agree.
+  const nextGraph = indexPoints(points);
+  corrupt = published.shards[0];
+  await assert.rejects(publishedCatalog('entry=A', signal, fast, nextGraph), /digest mismatch/);
+  corrupt = '';
+  assert.equal((await publishedCatalog('entry=A', signal, fast, nextGraph))?.library?.entries[0].entryId, 'A');
+  await assert.rejects(publishedCatalog('entry=A', signal, wrong, graph), /point and evidence differ/);
   const all = parseKnowledgeCatalog(await publishedCatalog('collection=all', signal, view));
   assert.deepEqual(all.library?.entries.map(x => x.entryId), ['A', 'C', 'B']);
   const subset = parseKnowledgeCatalog(await publishedCatalog('collection=archive&page=4', signal, view));
@@ -139,7 +228,9 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   corrupt = '';
   assert.deepEqual(await readPreviewPoints(retry, signal), points);
   const streamed = { ...view, points: save(encodeKnowledgePoints(points)) };
-  const before = await readPreviewPointIndex(streamed, signal);
+  const transfers: GraphTransfer[] = [];
+  const before = await readPreviewPointIndex(streamed, signal, undefined, undefined, t => transfers.push(t));
+  assert.equal(transfers.at(-1)?.received, files.get(streamed.points)!.byteLength);
   assert.deepEqual(before, indexPoints(points));
   assert.deepEqual(await readPreviewPoints(streamed, signal), points);
   assert.deepEqual(await readPreviewPointIndex(view, signal, before), before);
@@ -151,6 +242,9 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   assert.deepEqual(before, indexPoints(points));
   await assert.rejects(readPreviewPointIndex(streamed, AbortSignal.abort(), before), { name: 'AbortError' });
   corrupt = revised.points;
+  await assert.rejects(readPreviewPointIndex(revised, signal, before, () => assert.fail('unverified data'), x => {
+    assert.equal(x.received, 'truncated'.length);
+  }), /digest mismatch/);
   await assert.rejects(readPreviewPointIndex(revised, signal, before), /digest mismatch/);
   corrupt = revised.catalog;
   await assert.rejects(readPreviewPointIndex({ ...revised }, signal, before), /digest mismatch/);
@@ -189,10 +283,7 @@ test('紧凑筛选按分册选择型号和出处，搜索正文仍按编号去�
   const read = async (key: string) => JSON.parse(gunzipSync(files.get(key)!).toString());
   const [primary, learning, other] = await read(published.shards[0]);
   const second = { ...primary, sourceId: 'second', models: ['X'], locator: '第 71 页', content: '分册专用证据，另见 KB-TEST-001', configuration: 'CAB' };
-  const model = (name: string) => ({ name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
-    entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
-      sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
-  published.catalog.brands = [{ name: '测试', id: 'test', entryCount: 2, sourceCount: 2, faultCount: 0,
+  published.catalog.brands = [{ roleCoverage, name: '测试', id: 'test', entryCount: 2, sourceCount: 2, faultCount: 0,
     models: [model('M'), model('X')] }];
   published.shards = [save([[primary, second], learning, other])];
   published.search = [save([[librarySearchText(primary), librarySearchText(second)], librarySearchText(learning), librarySearchText(other)])];
@@ -315,10 +406,7 @@ test('正文搜索跳过无关分片，翻页复用命中位置，跨分册不�
         componentIds: ['front'], configurationNotes: '限手册列明的型号' }],
       symptoms: [{ id: 'noise', name: '异响', aliases: [], systemIds: ['system'], performanceIds: ['run'], questions: ['何时发生'] }],
     } });
-  const model = (name: string) => ({ name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
-    entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
-      sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
-  published.catalog.brands = [{ name: '测试', id: 'test', entryCount: 6, sourceCount: 2, faultCount: 0,
+  published.catalog.brands = [{ roleCoverage, name: '测试', id: 'test', entryCount: 6, sourceCount: 2, faultCount: 0,
     models: [model('M'), model('X')] }];
   published.pageSize = 1;
   published.catalog.totals.entries = published.catalog.totals.archivedEntries = ids.length;
@@ -339,11 +427,14 @@ test('正文搜索跳过无关分片，翻页复用命中位置，跨分册不�
   assert.equal(first.total, 3);
   assert.equal(first.entries[0].entryId, 'A');
   assert.equal(texts().length, 3);
-  const next = await lookup({ q: '前轮', page: 2 });
+  const next = await lookup({ q: '前轮', page: '2' });
+  assert.ok(next.entries[0].collection === 'archive');
   assert.equal(next.entries[0].locator, '第 71 页');
   assert.equal(texts().length, 0);
   assert.equal((await lookup({ q: '前轮 液压泵' })).total, 0);
-  assert.equal((await lookup({ q: '前轮', model: 'X', brand: '测试' })).entries[0].locator, '第 71 页');
+  const matched = (await lookup({ q: '前轮', model: 'X', brand: '测试' })).entries[0];
+  assert.ok(matched.collection === 'archive');
+  assert.equal(matched.locator, '第 71 页');
   assert.deepEqual(texts(), [published.search[1]]);
   assert.equal((await lookup({ q: '前轮', model: 'M', brand: '测试' })).total, 2);
   for (const searchIndex of [undefined, save({ version: 1, blocks: [...published.search].reverse(), bytes }), 'missing']) {
@@ -405,4 +496,51 @@ test('a temporary retrieval shard failure retries just that GET once, within the
     await assert.rejects(load(), fault === 'truncated' ? /digest mismatch/ : fault === 'abort' ? /abort/i : /Missing knowledge asset/);
     assert.equal(requests, fault === '503' ? 2 : 1);
   }
+});
+
+test('图谱限时按实际进展续期，仍能拦截停滞、极慢连接和退出后残留任务', t => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  const active = new AbortController();
+  const idle = graphReadDeadline(active);
+  for (let i = 0; i < 3; i++) {
+    t.mock.timers.tick(30_000);
+    idle.advance();
+    assert.equal(active.signal.aborted, false);
+  }
+  t.mock.timers.tick(44_999);
+  assert.equal(active.signal.aborted, false);
+  t.mock.timers.tick(1);
+  assert.equal(active.signal.aborted, true);
+  const done = new AbortController();
+  graphReadDeadline(done).stop();
+  const slow = new AbortController();
+  const bound = graphReadDeadline(slow);
+  for (let i = 0; i < 15; i++) {
+    bound.advance();
+    t.mock.timers.tick(20_000);
+  }
+  assert.equal(slow.signal.aborted, true);
+  assert.equal(done.signal.aborted, false);
+});
+
+test('图谱下载收到真实字节才报告进度，兼容无长度或转码，离开即取消', async () => {
+  for (const [encoding, size] of [['identity', '3'], ['gzip', '27'], ['', ''], ['', '1']] as const) {
+    const signal = new AbortController().signal;
+    const meter: GraphTransfer[] = [];
+    const response = new Response(new ReadableStream<Uint8Array<ArrayBuffer>>({
+      start(out) {
+        out.enqueue(new Uint8Array());
+        out.enqueue(Uint8Array.of(9));
+        out.enqueue(Uint8Array.of(8, 7));
+        out.close();
+      },
+    }), { headers: { 'content-length': size, 'content-encoding': encoding } });
+    const data = await readGraphBytes(response, signal, x => meter.push(x));
+    assert.deepEqual([...new Uint8Array(data)], [9, 8, 7]);
+    assert.deepEqual(meter.map(x => x.received), [1, 3]);
+    assert.equal(meter.at(-1)?.total, encoding === 'identity' ? 3 : undefined);
+  }
+  const aborted = new AbortController();
+  const pending = new Response(new ReadableStream({ start(out) { out.enqueue(Uint8Array.of(4)); } }));
+  await assert.rejects(readGraphBytes(pending, aborted.signal, () => aborted.abort()), { name: 'AbortError' });
 });

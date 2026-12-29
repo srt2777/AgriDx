@@ -5,7 +5,8 @@ import { startHandCamera } from '../src/pages/KnowledgePage/hand-camera';
 import { createHandFocus, graphPosition, trackingArea, type HandSample, type Aim } from '../src/pages/KnowledgePage/hand-focus';
 import { createHandOrbit, normalizedFocus, projectFocus, focusRadius, observeCloudSize } from '../src/pages/KnowledgePage/cloud-lens';
 import { createPinchZoom } from '../src/pages/KnowledgePage/pinch-zoom';
-import { createCloudGlide } from '../src/pages/KnowledgePage/cloud-motion';
+import { Euler, Vector3 } from 'three';
+import { createCloudGlide, selectedView, viewProgress } from '../src/pages/KnowledgePage/cloud-motion';
 import { cloudHits, cloudSpace } from '../src/pages/KnowledgePage/cloud-space';
 
 // Generated silhouettes, independent of camera permissions and real users.
@@ -545,4 +546,23 @@ test('停留在上下限后第一段反向位移立即按实际比例缩放', ()
     for (let i = 0; i <= 800; i += 100) zoom.step(gap, i);
     near(zoom.step(gap, 972, ratio).zoom, initial * ratio);
   }
+});
+
+test('定位时走最短转角并把真实知识点移到光轴，画面减速后准确停住', () => {
+  const points = [new Vector3(-4, .1, .2), new Vector3(0, -2, 0),
+    new Vector3(0, 0, -1), new Vector3(.19, .45, .1), new Vector3(0, 0, 0)];
+  for (const y of [-49, -.1, 0, 9.2, 53.8]) for (const z of [0, -.042, .024]) {
+    for (const point of points) {
+      const view = selectedView(point, { y, z });
+      assert.ok(Math.abs(view.y - y) <= Math.PI + 1e-12);
+      const front = point.clone().applyEuler(new Euler(view.x, view.y, z));
+      assert.ok(front.distanceTo(new Vector3(0, 0, point.length())) < 1e-12);
+      assert.ok(Math.abs(view.radius - point.length()) < 1e-12);
+    }
+  }
+  assert.equal(viewProgress(-1), 0);
+  assert.equal(viewProgress(340), .5);
+  assert.equal(viewProgress(980), 1);
+  assert.ok(viewProgress(20) < .01 && viewProgress(660) > .99);
+  for (let t = 1; t <= 680; t++) assert.ok(viewProgress(t) >= viewProgress(t - 1));
 });

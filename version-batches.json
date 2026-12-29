@@ -4921,6 +4921,13 @@
       "base": "4.1.556",
       "version": "4.1.557",
       "date": "2026-12-28"
+    },
+    {
+      "id": "agent-operator-experience-20261228",
+      "kind": "feature",
+      "base": "4.1.557",
+      "version": "4.1.558",
+      "date": "2026-12-29"
     }
   ]
 }

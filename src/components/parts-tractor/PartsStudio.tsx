@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useId, useRef, useState, type ChangeEvent, type KeyboardEvent } from 'react';
+import { lazy, Suspense, useCallback, useId, useMemo, useRef, useState, type ChangeEvent, type KeyboardEvent } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 import { Camera, Download, Route, Upload, X } from 'lucide-react';
 import { useReducedMotion } from 'framer-motion';
@@ -14,7 +14,7 @@ import { publicAsset } from '@/lib/public-asset';
 import { probeWebGL } from '@/lib/webgl';
 import { useLang } from '@/hooks/useLang';
 import { useIsMobile } from '@/hooks/use-mobile';
-import { partListIndex, partOutlines, restorePartFocus } from './parts-interaction';
+import { modelLog, partListIndex, partOutlines, recordStudioEvent, restorePartFocus } from './parts-interaction';
 import { drawStructureWatermark, focusSimulationDetails, type SimulationTarget } from './parts-simulation';
 import { STUDIO_LIGHTS, STUDIO_PRESENTATIONS, type StudioLight, type StudioPresentation } from '@/components/studio-schematic';
 import PartsTractorScene from './PartsTractorScene';
@@ -24,7 +24,6 @@ import { DEFAULT_PARTS_MODEL, orderedParts, PARTS_MODEL_ORDER, PARTS_SHOWCASE, T
 import '../tractor-viewer.css';
 import './parts-studio.css';
 
-type StudioLog = { id: number; zh: string; en: string };
 const PartTelemetry = lazy(() => import('./PartTelemetry'));
 
 function TelemetryLoadState({ lang, failed = false }: { lang: 'zh' | 'en'; failed?: boolean }) {
@@ -43,7 +42,6 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   const [sceneAttempt, setSceneAttempt] = useState(0);
   const [lost, setLost] = useState(false);
   const [error, setError] = useState('');
-  const [ready, setReady] = useState(false);
   const [selection, setSelection] = useState<string | null>(null);
   const [focusRequest, setFocusRequest] = useState(0);
   const mobile = useIsMobile();
@@ -66,10 +64,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   const [shareNote, setShareNote] = useState('');
   const [modelId, setModelId] = useState<PartsModelId>(DEFAULT_PARTS_MODEL);
   const [detailStep, setDetailStep] = useState<'overview' | 'faults' | 'log'>('overview');
-  const [log, setLog] = useState<StudioLog[]>([
-    { id: 2, zh: '工坊就绪 · 鸿鹄 T70', en: 'Studio ready · Honghu T70' },
-    { id: 1, zh: '结构示意 · 未接实车', en: 'Schematic · no live machine' },
-  ]);
+  const [log, setLog] = useState(() => modelLog('工坊就绪 · 鸿鹄 T70', 'Studio ready · Honghu T70'));
   const spec = PARTS_SHOWCASE[modelId];
   const modelUrl = publicAsset(spec.file);
   const parts = orderedParts(modelId);
@@ -80,14 +75,25 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   const faultLabel = faultNode ? partTitle(faultNode, language, modelId) : t('未点亮', 'Off');
   const activeSimulation = simulation?.modelId === modelId && simulation.selection === selection ? simulation : null;
 
+  // A button can update before a demand-rendered canvas. Enable capture only
+  // after this exact selection, lighting and camera request has been painted.
+  const view = useMemo(() => ({
+    selection, focusRequest, outline, explode, engineRunning: engineRunning && modelId === 'diesel',
+    engineSpeed, presentation, light, faultPartId, simulationPartId: activeSimulation?.partId ?? null,
+    reduced, modelId,
+  }), [selection, focusRequest, outline, explode, engineRunning, engineSpeed, presentation, light,
+    faultPartId, activeSimulation?.partId, reduced, modelId]);
+  const [rendered, setRendered] = useState<typeof view | null>(null);
+  const ready = rendered !== null;
+
   const pushLog = useCallback((zh: string, en: string) => {
-    setLog(previous => (previous[0]?.zh === zh ? previous : [{ id: (previous[0]?.id ?? 0) + 1, zh, en }, ...previous].slice(0, 4)));
+    setLog(previous => recordStudioEvent(previous, zh, en));
   }, []);
 
   const onReady = useCallback(() => {
-    setReady(true);
+    setRendered(view);
     setError('');
-  }, []);
+  }, [view]);
   const onError = useCallback((message: string) => setError(message), []);
   const onLost = useCallback(() => setLost(true), []);
 
@@ -102,7 +108,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
     if (!name) return;
     const next = resolveSelection(name, modelId);
     if (!next) return;
-    const title = partTitle(next.node, language, modelId);
+    const title = partTitle(next.node, 'zh', modelId);
     pushLog(`点选 · ${title}`, `Selected · ${partTitle(next.node, 'en', modelId)}`);
   }
   function selectedListButton(name = selection ?? '') {
@@ -136,18 +142,28 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
     setExplode(0);
     setFaultPartId(null);
     setSimulation(null);
-    setReady(false);
+    setRendered(null);
     setError('');
     setShareNote('');
     setEngineRunning(false);
-    pushLog(`切换机型 · ${item.titleZh}`, `Model · ${item.titleEn}`);
+    setLog(modelLog(`切换机型 · ${item.titleZh}`, `Model · ${item.titleEn}`));
+  }
+  function pauseEngine() {
+    setEngineRunning(false);
+    pushLog('发动机动画已暂停', 'Engine animation paused');
+  }
+  function toggleList() {
+    setListOnly(value => !value);
+    if (engineRunning) pauseEngine();
+    setRendered(null);
   }
   function toggleEngineMotion() {
-    if (modelId === 'diesel' && engineRunning) { setEngineRunning(false); return; }
+    if (modelId === 'diesel' && engineRunning) { pauseEngine(); return; }
     if (modelId !== 'diesel') switchModel('diesel');
     setSelection(null);
     setPresentation('xray');
     setEngineRunning(true);
+    pushLog('发动机联动演示', 'Engine animation started');
   }
   function toggleFault(partId: string) {
     setSimulation(null);
@@ -161,7 +177,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
     returnFocus.current = panelRef.current?.contains(document.activeElement) ? document.activeElement as HTMLElement : null;
     setFocusRequest(value => value + 1);
     const node = parts.find(part => part.partId === next);
-    const title = node ? partTitle(node, language, modelId) : next;
+    const title = node ? partTitle(node, 'zh', modelId) : next;
     const titleEn = node ? partTitle(node, 'en', modelId) : next;
     pushLog(`故障示意 · ${title}`, `Fault example · ${titleEn}`);
   }
@@ -207,7 +223,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   const staticView = graphics || listOnly;
   function retryGraphics() {
     setListOnly(false);
-    setReady(false);
+    setRendered(null);
     setError('');
     setLost(false);
     setSupported(probeWebGL());
@@ -215,7 +231,6 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   }
 
   const selectedLabel = resolved ? partTitle(resolved.node, language, modelId) : t('整机', 'Whole machine');
-  const timeline = [...log].reverse();
 
   return (
     <div className={`parts-studio${resolved ? ' is-part-open' : ''}${reduced ? ' is-reduced' : ''}${staticView ? ' is-list-view' : ''}`} onKeyDown={event => {
@@ -259,10 +274,10 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
           </div>
           <button type="button" className="studio-chip" disabled={staticView} aria-pressed={outline} onClick={() => setOutlineChoice(!outline)}>{t('选中描边', 'Selection outline')}</button>
           <button type="button" className="studio-chip" disabled={staticView || !ready || !resolved} onClick={() => setFocusRequest(value => value + 1)}>{t('聚焦选中', 'Focus selection')}</button>
-          <button type="button" className="studio-chip" aria-pressed={staticView} disabled={graphics} onClick={() => { setListOnly(value => !value); setEngineRunning(false); setReady(false); }}>{t('二维部件列表', '2D parts list')}</button>
+          <button type="button" className="studio-chip" aria-pressed={staticView} disabled={graphics} onClick={toggleList}>{t('二维部件列表', '2D parts list')}</button>
           <button type="button" className="studio-chip" disabled={reduced || staticView} aria-pressed={modelId === 'diesel' && engineRunning} onClick={toggleEngineMotion}>{modelId === 'diesel' && engineRunning ? t('暂停发动机', 'Pause engine') : t('发动机联动', 'Engine motion')}</button>
           {modelId === 'diesel' && <label className="studio-bar-group text-xs">{t('发动机转速', 'Engine speed')}<select aria-label={t('发动机转速', 'Engine speed')} value={engineSpeed} onChange={event => setEngineSpeed(Number(event.target.value))} className="studio-chip"><option value={1}>0.5×</option><option value={2}>1×</option><option value={4}>2×</option></select></label>}
-          <button type="button" className={PREMIUM_MOTION_ENABLED ? 'studio-save glass-press' : 'studio-save'} data-motion={PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined} disabled={!ready || staticView} onClick={() => { void saveIllustration(); }}>
+          <button type="button" className={PREMIUM_MOTION_ENABLED ? 'studio-save glass-press' : 'studio-save'} data-motion={PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined} disabled={rendered !== view || staticView} onClick={() => { void saveIllustration(); }}>
             <Camera size={16} />{t('保存结构示意', 'Save structure illustration')}
           </button>
           <p className="studio-share-note" aria-live="polite">{shareNote}</p>
@@ -291,7 +306,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
           </ol>
         </details>}
         {activeSimulation && <p className="parts-simulation-note" data-source="simulated" role="status"><strong>{t('仿真数据 · 告警结构定位', 'Simulated data · Alert structure selection')}</strong><span>{selectedLabel} · <time dateTime={new Date(activeSimulation.at).toISOString()}>{new Date(activeSimulation.at).toLocaleTimeString(language === 'zh' ? 'zh-CN' : 'en-GB', { hour12: false })}</time> · {t('所选样本的定位；当前告警以面板为准。', 'Selection from that sample; current alerts are in the panel.')}</span><button type="button" onClick={() => setSimulation(null)}>{t('清除定位高亮', 'Clear selection highlight')}</button></p>}
-        <div className="model-stage parts-stage" data-model={modelId} data-outline={outline ? 'on' : 'off'} data-engine={modelId === 'diesel' && engineRunning && !reduced && !staticView ? 'running' : 'paused'} data-component={selection ?? 'all'} data-fault={faultPartId ?? ''} data-simulation={activeSimulation?.partId ?? ''} data-explode={explode >= 1 ? 'open' : 'closed'}>
+        <div className="model-stage parts-stage" aria-busy={!staticView && rendered !== view} data-model={modelId} data-outline={outline ? 'on' : 'off'} data-engine={modelId === 'diesel' && engineRunning && !reduced && !staticView ? 'running' : 'paused'} data-component={selection ?? 'all'} data-fault={faultPartId ?? ''} data-simulation={activeSimulation?.partId ?? ''} data-explode={explode >= 1 ? 'open' : 'closed'}>
           <div className="parts-viewport" tabIndex={staticView ? -1 : 0} role="group" aria-label={t('结构示意视图；可用二维列表选择部件', 'Structure view; use the 2D list to select parts')} onPointerDownCapture={event => {
             if ((event.target as HTMLElement).tagName === 'CANVAS') event.currentTarget.focus({ preventScroll: true });
           }}>
@@ -310,19 +325,8 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
                 <PartsTractorScene
                   key={sceneAttempt}
                   url={modelUrl}
-                  selection={selection}
-                  focusRequest={focusRequest}
-                  outline={outline}
-                  explode={explode}
-                  engineRunning={engineRunning && modelId === 'diesel'}
-                  engineSpeed={engineSpeed}
-                  presentation={presentation}
-                  light={light}
-                  faultPartId={faultPartId}
-                  simulationPartId={activeSimulation?.partId ?? null}
-                  reduced={reduced}
-                  lang={lang === 'zh' ? 'zh' : 'en'}
-                  modelId={modelId}
+                  {...view}
+                  lang={language}
                   onSelect={name => choose(name, true)}
                   onClear={() => choose(null)}
                   onReady={onReady}
@@ -334,7 +338,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
             )}
             {!staticView && !ready && !error && <div className="parts-loading"><ModelLoading /></div>}
             <ol className="parts-event-log" aria-label={t('示例记录', 'Example log')}>
-              {timeline.map(item => <li key={item.id}>{language === 'zh' ? item.zh : item.en}</li>)}
+              {log.map(item => <li key={item.id}>{language === 'zh' ? item.zh : item.en}</li>)}
             </ol>
           </div>
           <aside className="parts-panel" ref={panelRef}>

@@ -1,3 +1,4 @@
+import { hasFailedVerification } from '../../../shared/evidence-review';
 import type { KnowledgeCatalog, LibraryEntry } from '../../../shared/knowledge-catalog';
 
 export type Scenario = 'quiet' | 'temperature' | 'outage';
@@ -6,7 +7,7 @@ export const ALARM_AT = 45;
 export const OUTAGE_AT = 60;
 export const DEMO_RECORD_KEY = 'agridx-fault-demo-records-v1';
 export const EVIDENCE_ID = 'KB-LX2620-005';
-export const EVIDENCE_QUERY = `collection=archive&q=${EVIDENCE_ID}`;
+export const EVIDENCE_QUERY = `collection=archive&entry=${EVIDENCE_ID}`;
 export const SCENARIOS: { id: Scenario; zh: string; en: string }[] = [
   { id: 'quiet', zh: '无告警示例', en: 'No-alert example' },
   { id: 'temperature', zh: '温度告警示例', en: 'Temperature alert' },
@@ -30,10 +31,11 @@ export function frame(scenario: Scenario, value: number) {
     rpm: Math.round(1450 + Math.sin(sampleAt / 9) * 120),
     pressure: Math.round((310 + Math.sin(sampleAt / 13) * 18) * 10) / 10 };
 }
-/** A reviewed archive entry is required; never substitute TK learning or another model. */
+/** Display only the archived example and its original review status. A demo is not a diagnosis. */
 export function demoEvidence(catalog: KnowledgeCatalog | null): Extract<LibraryEntry, { collection: 'archive' }> | null {
   const entry = catalog?.library?.entries.find(item => item.entryId === EVIDENCE_ID);
-  return entry?.collection === 'archive' && entry.brand === '久保田' && entry.models.some(model => model.includes('LX2620'))
+  return entry?.collection === 'archive' && entry.brand === '久保田' && !hasFailedVerification(entry.status)
+    && entry.models.some(model => /^(?:LX2620|LX2620SU|LX2620-LX2620SU)$/.test(model))
     && entry.sourceId === 'SRC-KB-LX2620-6C82063118' ? entry : null;
 }
 export function parseRecords(raw: string | null): DemoRecord[] {

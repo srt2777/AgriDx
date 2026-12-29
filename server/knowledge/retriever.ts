@@ -1,3 +1,4 @@
+import { separateBrakeWords, weakBrake, differentExhaustColour, exhaustColour, exhaustTableQuestion, mentionsExhaustColour } from './operator-language';
 import { headingOverlap } from './heading-overlap';
 import { indexedBody, snapshotModelKeys } from './index-inputs';
 import { handoffKind, publicationKey, publicationMatches, publicationPositions, publicationRequest,
@@ -140,6 +141,14 @@ let seriesPendingPositions = new ScopePosting();
 let learningPositions: number[] = [];
 let generation = 0;
 let preparedSnapshot: RetrievalData | undefined;
+
+// Check the set of published IDs before a compact fault-table readout.
+// In particular, a top-k result cannot tell us whether another row was
+// excluded by applicability, review or ranking. Do not start a new read.
+export function printedCauseRows() {
+  if (!preparedSnapshot || preparedSnapshot !== peekRetrievalData()) return [];
+  return chunks.filter(row => row.entryId?.startsWith('TF1000-'));
+}
 let manualScopesByModel = new Map<string, KnowledgeChunk[]>();
 let manualSeriesScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
@@ -1061,7 +1070,7 @@ const SYMPTOM_ALIASES = [
   ['异响', '响声', '噪声', '噪音', '异常声音'],
   ['震动', '振动', '抖动', '颤动'],
   ['方向重', '方向盘很重', '转向沉重', '转向费力'],
-  ['刹不住', '刹车不灵', '制动失灵', '制动不灵'],
+  ['刹不住', '刹车不灵', '制动失灵', '制动不灵', '制动力不足', '制动无力', '刹车无力', '刹车没劲', '制动没劲'],
   ['刹车跑偏', '制动跑偏'],
   ['冒黑烟', '黑烟'],
   ['漏油', '渗油', '油液泄漏'],
@@ -1077,7 +1086,7 @@ const SERVICE_ALIASES = [
 function symptomTokens(text: string): { tokens: Map<string, number>; groups: readonly (readonly string[])[] } {
   const tokens = new Map(tokenize(text).map((token) => [token, 1]));
   // “启动前” describes when to do a procedure, not a starting fault.
-  const symptomText = text.replace(/(?:启动|起动)(?:之)?前/g, ' ');
+  const symptomText = separateBrakeWords(text).replace(/(?:启动|起动)(?:之)?前/g, ' ');
   const groups: (readonly string[])[] = [];
   const coolantService = /防冻液|抗冻液|冷却液/.test(text) &&
     /更换|换一次|必须换|有效期|容量|冰点|(?:多久|多长时间|什么时候|几年).{0,3}换|换液/.test(text);
@@ -1241,6 +1250,14 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   }
   const namedScope = Boolean(scope.brand || scope.models.some(model => !['国三', '国四'].includes(model)));
   const organization = snapshot.retrievalOrganization;
+  const smoke = requestedIds.size ? undefined : exhaustColour(symptomText);
+  const smokeLookup = smoke && exhaustTableQuestion(symptomText);
+  // An incidentally shared 动力不足 trigram used to admit the LF brake
+  // chart for a report of engine bogging. Block its symptom row before
+  // building eligiblePositions, so a vector match cannot reintroduce it.
+  const powerOnly = !requestedIds.size && !context.faultCodes?.length &&
+    !/刹|制动|驻车|手制|脚制|brak(?:e|ing)/i.test(symptomText) &&
+    groups.some(group => group.includes('动力不足'));
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
   const subjectText = subjectQuery.replace(/\s/g, '');
   // An explicit ID cannot score a chart or win with a nearby reading.
@@ -1423,6 +1440,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
       : c.entryId ? !applicability : !scope.genericKnowledge) continue;
     if (isIndexedCell(c) && !requestedIds.size) continue;
+    if (powerOnly && weakBrake.test(indexed.tableSymptom || c.heading)) continue;
+    if (smoke && (differentExhaustColour(smoke, c.heading) ||
+        smokeLookup && !mentionsExhaustColour(smoke, c.heading) && !mentionsExhaustColour(smoke, c.text))) continue;
     if (mountingFigures.length && !requestedIds.size &&
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // Standalone lookups must not pick up another table or a repair

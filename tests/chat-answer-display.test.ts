@@ -65,3 +65,51 @@ test('只拆出已知的尾部服务状态，保留原结论、风险和完整�
     assert.deepEqual(separateServiceNotice(text), { finding: text });
   }
 });
+
+test('仅在同版手册增列具体机型且连续条件逐字一致时合并范围', async () => {
+  const { compactAnswerBoundaries } = await import('../src/features/chat/presentation');
+  const common = 'OMSU47928 I8 亚洲、出口目录中文本';
+  const restrictions = '不含同马力其他车、3B 系列或自行改装结构。仅适用手册所述配置。';
+  const verify = '需结合检查结果区分，不能据此调节或换件。';
+  const a = common + '。' + restrictions + verify;
+  const b = '限' + common + '，3045B、3050B。' + restrictions;
+  assert.deepEqual(compactAnswerBoundaries(a + '\n' + b, ''), [b + verify]);
+  assert.deepEqual(compactAnswerBoundaries(b + '\n' + a, ''), [b + verify]);
+  for (const other of [b.replace('I8', 'I5'), b + '限双胎。', b.replace('3B', '5B')]) {
+    assert.deepEqual(compactAnswerBoundaries(a + '\n' + other, ''), [a, other]);
+  }
+});
+
+test('原表来源只折叠可逐字核对的重复范围，不吞掉另一配置或补充条件', async () => {
+  const { compactAnswerBoundaries } = await import('../src/features/chat/presentation');
+  const base = '原始配置；国四改款另核';
+  const models = '型号：LF804S、LF904S。';
+  const extra = '限机械换挡。';
+  const text = [base, '- ' + models, '- 仅适用：' + base + '。', base + '；' + extra].join('\n');
+  assert.deepEqual(compactAnswerBoundaries(text, '适用条件为' + extra), [models, base]);
+  assert.deepEqual(compactAnswerBoundaries(text, '限其他机型。'), [models, base, extra]);
+  assert.ok(compactAnswerBoundaries(text.replace('仅适用：', '仅适用：限双胎。'), '').join('').includes('限双胎。'));
+});
+
+test('机型参数保留国四、未涵盖型号和审核状态，下载校验只在原始来源中阅读', async () => {
+  const { compactAnswerBoundaries } = await import('../src/features/chat/presentation');
+  const scope = '限本文件封面型号及原始配置；当前国四机型和改款适用性待厂家核实；完整下载指HTTP长度与MD5一致、可解析至末页；未进行逐页内容审核；前言落款2017年1月；PDF创建2017-06，2021-08上传路径不等于新版本；来源网页介绍LF804S/LF904S/LF954S/LF1004S/LF1104S，原件封面仅前三个机型；不扩展到LF1004S/LF1104S';
+  const row = '东方红 LF804S、LF904S、LF954S，2017 年 1 月版原厂配置。改装车及后续改款另核。';
+  const exception = '序列号 001100 起另核。';
+  const full = [scope, row, exception].join('\n');
+  const answer = '按 2017 年 1 月版原厂配置，LF804S、LF904S、LF954S 的轴距为 2185 mm。\n限原厂配置，改款和改装车另核。';
+  assert.deepEqual(compactAnswerBoundaries(full, answer),
+    ['国四机型和改款需厂家核实。本册未涵盖 LF1004S、LF1104S，未做全书逐页审核。', exception]);
+  for (const different of [answer.replace('2017', '2018'), answer.split('\n')[0], '']) {
+    assert.deepEqual(compactAnswerBoundaries(full, different), [scope.replace('；完整下载指HTTP长度与MD5一致、可解析至末页；', '；'), row, exception]);
+  }
+  const length = full.replace('改装车及后续', '有前配重，计入悬挂。改装车及后续');
+  const actual = answer.replace('轴距为 2185 mm。', '整机长度为 4350 mm。有前配重，计入悬挂。');
+  assert.equal(compactAnswerBoundaries(length, actual)[0], compactAnswerBoundaries(full, answer)[0]);
+  assert.match(compactAnswerBoundaries(length, answer)[0], /^有前配重，计入悬挂。/);
+  assert.match(compactAnswerBoundaries(length, actual.replace('、LF954S', '')).join(''), /前言落款/);
+  assert.match(compactAnswerBoundaries(length, actual.replace('。有前配重', '。没有前配重'))[0], /^有前配重/);
+  const changed = full.replace('未进行逐页内容审核', '未进行逐页内容审核，液压缸需另核');
+  assert.match(compactAnswerBoundaries(changed, answer).join(''), /液压缸需另核/);
+  assert.match(compactAnswerBoundaries(full.replace('原厂配置。', '原厂配置。严禁改装。'), answer).join(''), /严禁改装/);
+});

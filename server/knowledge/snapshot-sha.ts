@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ARCHIVE_ENTRY_INDEX, readArchiveHierarchy } from './archive-index.mjs';
+import { ARCHIVE_ENTRY_INDEX, iterateArchiveHierarchy } from './archive-index.mjs';
 import { snapshotPartStream } from './archive-bytes';
 import { sha256Hex, sha256TextParts } from '../../shared/sha256';
 
@@ -94,7 +94,7 @@ export function computeSnapshotSha256(indexRoot: string): string | null {
     for (const name of SNAPSHOT_INDEX_FILES) {
       digests[name] = name === ARCHIVE_ENTRY_INDEX
         ? hashArchiveParts(snapshotPartStream(indexRoot))
-        : name === 'hierarchy.json' ? hashKnowledgeSnapshotInput(readArchiveHierarchy(indexRoot))
+        : name === 'hierarchy.json' ? hashArchiveParts(iterateArchiveHierarchy(indexRoot))
         : hashKnowledgeSnapshotInput(fs.readFileSync(path.join(indexRoot, name)));
     }
     return snapshotSha256FromDigests(digests);

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { shareComponentData } from '../src/features/knowledge/decode-view';
-import { cloudSpace, rankedGroups } from '../src/pages/KnowledgePage/cloud-space';
+import { cloudSpace, prepareCloudSpace, rankedGroups } from '../src/pages/KnowledgePage/cloud-space';
 import { pointIdAt, type PointColumns } from '../src/features/knowledge/point-index';
 import type { CatalogBrand, CatalogComponent } from '../shared/knowledge-catalog';
 
@@ -9,6 +9,28 @@ const group = (label: string, n: number, collection: PointColumns['collection'] 
   collection, label, uppercaseIds: false,
   ids: Array.from({ length: n }, (_, i) => label + i),
   titles: Array.from({ length: n }, () => '同名但不同证据'),
+});
+
+test('后台分段排列与同步布局逐坐标一致，切换筛选后不会复用另一组的结果', async () => {
+  const a = group('轮胎', 21_511);
+  const b = group('液压', 7_001, 'learning');
+  const groups = [a, b];
+  const signal = new AbortController().signal;
+  const ready = await prepareCloudSpace(groups, signal);
+  assert.deepEqual(ready, cloudSpace(groups));
+  assert.equal(ready.phases.length, ready.count * 2);
+  for (let i = 0; i < ready.count; i++) {
+    const [x, y, z] = ready.position.subarray(i * 3, i * 3 + 3);
+    const wave = 2 * Math.atan2(y, x) - 7.1 * Math.sqrt(Math.hypot(x, y, z)) + z * 2;
+    const spark = x * 87 + y * 151 + z * 59;
+    assert.equal(ready.phases[i * 2], Math.round(wave * (128 / Math.PI)) & 255);
+    assert.equal(ready.phases[i * 2 + 1], Math.round(spark * (128 / Math.PI)) & 255);
+  }
+  assert.equal(await prepareCloudSpace(groups, signal), ready);
+  assert.deepEqual(await prepareCloudSpace([b], signal), cloudSpace([b], true));
+  const stopped = AbortSignal.abort();
+  await assert.rejects(prepareCloudSpace(groups, stopped), { name: 'AbortError' });
+  await assert.rejects(prepareCloudSpace([a], stopped), { name: 'AbortError' });
 });
 
 test('按组聚焦保留同名条目的全部编号，分组顺序与点选编号一致', () => {

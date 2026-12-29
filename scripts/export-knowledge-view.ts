@@ -1,4 +1,5 @@
-import { readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
+import { hashArchiveParts } from '../server/knowledge/snapshot-sha';
+import { decodeArchiveHierarchy, iterateArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 import { indexSearchBlock } from '../shared/library-search-index';
 import { exportCompiledRetrieval } from './lib/export-compiled-retrieval';
 import { createHash } from 'node:crypto';
@@ -13,6 +14,7 @@ import { knowledgeIdTokens, librarySearchText } from '../shared/catalog-selectio
 import type { CatalogProfile, LibraryRecord, LibraryText, PublishedFilters } from '../shared/knowledge-view';
 import { knowledgePointsJson } from '../server/knowledge/points';
 import type { LibraryEntry } from '../shared/knowledge-catalog';
+import { indexLibraryEntries } from '../shared/library-entry-index';
 import { assertCatalogGeneration, checkedPoints, isViewManifest, libraryPosition, type KnowledgeViewManifest } from '../shared/knowledge-view';
 
 // Run in a separate process so Vite never retains the offline index alongside its own bundle.
@@ -20,9 +22,10 @@ const directory = process.argv[2];
 const builtAt = process.argv[3] ?? new Date().toISOString();
 const root = '知识库/整理后的知识库/农用拖拉机知识库';
 const sourceText = readFileSync(join(root, 'sources.json'), 'utf8');
-const hierarchy = readArchiveHierarchy(root);
+const hierarchy = decodeArchiveHierarchy(root, file => readFileSync(join(root, file), 'utf8'), hashArchiveParts);
 const definition = readFileSync(join(root, '通用框架.json'), 'utf8');
-const byId = new Map((JSON.parse(hierarchy).entries as HierarchyRecord[]).map(row => [row.entry_id, row]));
+const byId = new Map<string, HierarchyRecord>();
+for (const row of (hierarchy.value as { entries: HierarchyRecord[] }).entries) byId.set(row.entry_id, row);
 const common: unknown = JSON.parse(definition);
 if (!isCommonDefinition(common)) throw new Error('Cannot export an invalid catalog framework');
 const snapshot = loadKnowledgeSnapshot();
@@ -112,18 +115,20 @@ for (let page = 1; (page - 1) * pageSize < entries; page++) {
 if (records.length) shards.push(emit(records));
 if (terms.length) finishBlock();
 if (sourceText !== readFileSync(join(root, 'sources.json'), 'utf8') ||
-    hierarchy !== readArchiveHierarchy(root) ||
+    hierarchy.sha !== hashArchiveParts(iterateArchiveHierarchy(root)) ||
     definition !== readFileSync(join(root, '通用框架.json'), 'utf8')) throw new Error('Catalog inputs changed during export');
 if (titles.size || ids.length !== entries) throw new Error('Incomplete graph index');
 const searchIndex = emit({ version: 1, blocks: search, bytes: bitsets });
 const published = { catalog, pageSize, rowsPerShard, directory: emit(ids), shards,
+  entryRanges: indexLibraryEntries(ids, emit),
   filters: emit(filters), search, searchIndex, rowsPerSearchBlock };
 const manifest: KnowledgeViewManifest = { schema: 1, builtAt, ...revision, chunks: snapshot.chunks.length,
   catalog: emit(published), points: emitJson(graphText) };
 if (!isViewManifest(manifest)) throw new Error('Cannot publish an unidentified knowledge generation');
 assertCatalogGeneration(published, manifest);
 if (directory && process.argv[4] === '--diagnosis') {
-  const digest = exportCompiledRetrieval(snapshot, JSON.parse(sourceText), directory);
+  const digest = exportCompiledRetrieval(snapshot, JSON.parse(sourceText), directory,
+    sha => { manifest.intake = sha; }, { catalog: manifest.catalog, ids, entryRanges: published.entryRanges });
   writeFileSync(join(directory, 'retrieval-digest'), digest);
 }
 if (directory) writeFileSync(join(directory, 'knowledge-view.json'), JSON.stringify(manifest) + '\n');

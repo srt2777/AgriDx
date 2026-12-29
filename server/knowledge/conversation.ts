@@ -1,5 +1,6 @@
+import { spokenNameplate, starterFreeSpin } from './operator-language';
 import { cellRequest } from './table-selection';
-import { symptomIssue } from '../diagnosis/symptom-inquiry';
+import { isSymptomDetailAnswer } from '../diagnosis/symptom-inquiry';
 import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
 import { controllerDetailAnswer } from './controller-details';
@@ -72,7 +73,8 @@ function withoutSelection(text: string): string {
 }
 
 function identityOnly(text: string, model?: string): boolean {
-  const remainder = withoutSelection(text).replace(
+  const selection = withoutSelection(text);
+  const remainder = (model ? selection.replace(/^(?:我(?:的|这台)?)?车(?:子)?是/, '') : selection).replace(
     /尚未核对|尚未确认|待核对|待确认|未核对|未确认|暂时不知道|不清楚|未知|铭牌|发动机(?:型号)?|排放(?:标准|阶段)?|完整|信息|我的|我这台|这台|那台|这辆|那辆|品牌|牌子|型号|机型|系列|平台|欧豹|具体|就是|是|为|用的|换成|换一台|另外一台|另一台|不是|而是|不对|的|[\s，,。.!！?？:：;；/]/g,
     '',
   );
@@ -148,7 +150,7 @@ export function isBareControllerQuestion(text: string) {
     .replace(/^(?:另一个问题|再问一个|请问)?(?:我这个|我这|那个|这个|的)?/, '')
     .replace(/^(?:仪表(?:盘)?|显示屏|屏幕)?(?:上面|上头|上边|上)?(?:显示|说是|报警码|写着|写的|是|跳出|报出|报)(?:了)?(?:一?个)?/, '')
     .replace(/^(?:故障码|报码|报警码|码)(?:是|为)?/, '');
-  return /^[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗|呀)?$/i.test(reading);
+  return /^[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个|串数字|组数字)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗|呀)?$/i.test(reading);
 }
 
 // A user can read the cover in several short turns. A standalone "F5"
@@ -274,7 +276,14 @@ export function resolveDiagnosticContext(
     unavailableLookupTurns = 0;
     const switchVehicle = changesMachine(message.content);
     if (switchVehicle) switchedMachine = true;
-    const corrected = correctionText(message.content.trim());
+    const statement = message.content.trim();
+    // Keep the starter in an explicit correction. Removing the first
+    // clause alone leaves "转了不着" with no subject.
+    const correction = /^(?:我(?:这个|这台)?|这车)?(?:不是|并非)(?:马达|起动机|启动机)(?:没转|不转)[，,\s]*(?:而是|是)(?:能转|转了)(?:但|却|就是)?(?:没着|不着|打不着)(?:火)?[。.!！]?$/.test(statement);
+    // An explicit “不是马达不转，是空转带不动发动机” must retain its
+    // subject. Removing it turns the correction into apparent wheelspin.
+    const corrected = starterFreeSpin(statement) ? statement :
+      correction ? '起动机能转但发动机没着火' : correctionText(spokenNameplate(statement));
     const declaration = removeDeniedIdentities(corrected, switchedMachine ? scope : { ...explicitScope, ...scope });
     const text = declaration.text;
     const lastDeclaration = currentDeclaration;
@@ -383,8 +392,24 @@ export function resolveDiagnosticContext(
       currentDeclaration = '';
       continue;
     }
-    const issue = !switchVehicle && !pendingIdentity.size && symptomIssue(history.slice(0, index + 1), machine);
-    const model = chartValue || pumpValue || issue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
+    const tableDetail = !switchVehicle && !pendingIdentity.size && isSymptomDetailAnswer(history.slice(0, index + 1), machine);
+    if (tableDetail) {
+      // The intake consumes this literal response from history and labels it
+      // before retrieval. Leaving a second, unlabelled “610000” in the
+      // symptom text can otherwise create a spurious identity conflict.
+      currentDeclaration = '';
+      continue;
+    }
+    // An edition answer to the 6M dimension question isn't a new model.
+    const printAnswer = !switchVehicle && /^6M-?2104(?:\(?G4\)?)?$/i.test(machine ?? '') &&
+      last?.role === 'assistant' && last.content.includes('随车手册封面是哪一版') &&
+      /^(?:G4|H1)[。！!?？]*$/i.test(text.normalize('NFKC').trim());
+    if (printAnswer) {
+      // Don't concatenate the bare cover fragment to the selected model.
+      currentDeclaration = '手册版次 ' + text;
+      continue;
+    }
+    const model = chartValue || pumpValue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
     const machineType = declaredMachineType(text);
     const replacedMachine = switchVehicle || /换成/.test(message.content) ||
       Boolean(machineType && scope.machineType && machineType !== scope.machineType);

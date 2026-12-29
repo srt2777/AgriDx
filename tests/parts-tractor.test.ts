@@ -5,9 +5,18 @@ import * as THREE from 'three';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { catalogByName, catalogParts, hoverLabel, partTitle, selectionForPart, type CatalogPart } from '../src/components/parts-tractor/parts-catalog';
 import { faultList, partExample } from '../src/components/parts-tractor/part-faults';
+import { studioGround } from '../src/components/parts-tractor/studio-rendering';
 import { preparePartsRoot } from '../src/components/parts-tractor/load-parts-tractor';
 import { DEFAULT_PARTS_MODEL, orderedParts } from '../src/components/parts-tractor/parts-models';
-import { explodedPosition, partVisual, smoothstep, visualSets } from '../src/components/parts-tractor/parts-motion';
+import { explodedPosition, partVisual, smoothstep, studioTransition, visualSets } from '../src/components/parts-tractor/parts-motion';
+
+test('focus and explosion finish on time after slow, paused or sparse frames', () => {
+  assert.equal(studioTransition(5000, 4999, 740), 0);
+  assert.equal(studioTransition(5000, 5000, 625), 0);
+  assert.equal(studioTransition(5000, 5370, 740), .5);
+  assert.equal(studioTransition(5000, 5625, 625), 1);
+  assert.equal(studioTransition(5000, 11000, 740), 1);
+});
 
 test('部件表里的组和子件使用各自的爆炸方向', () => {
   assert.equal(catalogParts().length, 23);
@@ -173,6 +182,36 @@ test('部件材质克隆关闭顶点色，贴图不会被 COLOR_0 盖住', () =>
   prepared.dispose();
 });
 
+test('only a highlighted part allocates outlines, retains their geometry on hover and disposes them on exit', () => {
+  const root = new THREE.Group();
+  const parts = ['battery_box', 'body_shell'].map(name => {
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(), new THREE.MeshStandardMaterial());
+    mesh.name = name;
+    mesh.userData = { part_id: name };
+    return mesh;
+  });
+  root.add(...parts);
+  const prepared = preparePartsRoot(root, () => null);
+  const [record] = prepared.records;
+  record.setOutline(false);
+  assert.deepEqual(parts.map(part => part.children.length), [0, 0]);
+  record.setOutline(true);
+  const [line] = parts[0].children;
+  assert.ok(line instanceof THREE.LineSegments);
+  assert.equal(line.visible, true);
+  assert.equal(parts[0].material.onBeforeCompile, prepared.lighting.bind);
+  assert.equal(parts[0].geometry.getAttribute('position').count, 24);
+  record.setOutline(false);
+  assert.equal(line.visible, false);
+  record.setOutline(true);
+  assert.equal(parts[0].children[0], line);
+  assert.deepEqual(parts.map(part => part.children.length), [1, 0]);
+  let freed = 0;
+  line.geometry.addEventListener('dispose', () => freed++);
+  prepared.dispose();
+  assert.equal(freed, 1);
+});
+
 test('爆炸位移加在节点平移上，量化缩放保持不动', () => {
   const root = new THREE.Group();
   const mesh = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshStandardMaterial());
@@ -195,6 +234,29 @@ test('爆炸位移加在节点平移上，量化缩放保持不动', () => {
   assert.equal(record.object.scale.y, 0.2548);
   assert.equal(record.object.scale.z, 0.2548);
   prepared.dispose();
+});
+
+test('展示地面随真实 GLB 的电池舱和变速箱下沉，装配和拆解都不截断部件', () => {
+  for (const [path, name] of [['../public/models/t70-parts/t70_parts_meshopt.glb', 'battery_box'],
+    ['../public/models/tractor-parts/tractor_parts.glb', 'gearbox']]) {
+    const node = glbDocument(path).nodes.find(row => row.name === name);
+    assert.ok(node?.translation && node.extras?.explode_dir);
+    const base = new THREE.Vector3().fromArray(node.translation);
+    const dir = new THREE.Vector3().fromArray(node.extras.explode_dir);
+    assert.ok(base.y + dir.y < 0);
+    const object = new THREE.Mesh(new THREE.BoxGeometry(.2, .1, .2), new THREE.MeshBasicMaterial());
+    object.position.copy(base);
+    const ground = studioGround([{ object, base, dir }]);
+    for (const amount of [0, .25, .5, .75, 1, .5, 0]) {
+      const eased = smoothstep(amount);
+      object.position.copy(base).addScaledVector(dir, eased);
+      const bottom = new THREE.Box3().setFromObject(object).min.y;
+      assert.ok(ground(eased) < bottom && ground(eased) <= 0);
+    }
+    assert.ok(ground(0) > -.001 && ground(1) < -.1);
+    object.geometry.dispose();
+    object.material.dispose();
+  }
 });
 
 type GltfNode = {

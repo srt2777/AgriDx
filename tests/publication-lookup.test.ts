@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { parsePages } from '../server/knowledge/pages';
 import test from 'node:test';
-import { publicationReply, publicationTurn } from '../server/diagnosis/publication-reply';
+import { pneumaticDiagram, publicationReply, publicationTurn } from '../server/diagnosis/publication-reply';
 import { manualReferenceQuestion } from '../shared/manual-reference';
 import { publicationRequest, publicationMatches, publicationTerms, publicationPositions, verifiedPoint } from '../server/knowledge/publication-lookup';
 import { rankPassages } from '../server/knowledge/passage-rank';
@@ -121,5 +121,35 @@ test('印刷页与物理页分开，保留空格、分节数字和原印字母',
     const row = { ...a, locator, pages, text: a.text.replace(a.locator!, locator) };
     const query = publicationRequest('BL16039 套件第' + typed + '页 14M7274 有几个？', selected)!;
     assert.deepEqual(publicationMatches(query, [row], selected), [row]);
+  }
+});
+
+test('数字机型只从书名前移除，部件标号必须指向制动阀，图示不能代替现场处置', () => {
+  const machine = { brand: 'Belarus', model: '821', machineType: '拖拉机' };
+  const text = '821 的说明书里，压缩空气通过什么到达制动阀（12）？';
+  const request = publicationRequest(text, machine)!;
+  assert.ok(request && !request.subject!.includes('821') && request.subject!.includes('12'));
+  const make = (fact: string): KnowledgeChunk => {
+    const entryId = 'KB-OG50-' + 'E'.repeat(22);
+    return { ...a, entryId, ...machine, models: ['821'], heading: entryId + '｜气制动系统',
+      entryType: '操作/维护知识', indexedReference: { entryId, sourceId: a.sourceId! },
+      text: a.text.replace(/手册要点：.+/, '手册要点：' + fact) };
+  };
+  const line = make('Compressed air passes from the tank to the brake valve (12) via the piping.');
+  const other = make('From the brake valve the air passes via control line (12) to the coupling head (10).');
+  assert.deepEqual(rankPassages(request.subject!, [other, line]), [line]);
+  const diagram = pneumaticDiagram(request, [line]);
+  assert.equal(diagram?.entry.diagnosticEvidence, false);
+  assert.match(diagram!.text, /储气筒经管路到达制动阀（12）/);
+  assert.match(diagram!.source, /PDF物理第58页/);
+  assert.equal(pneumaticDiagram(request, [line, other]), undefined);
+  for (const bad of [other, { ...line, riskLevel: 'high' as const }, { ...line, status: '待核实' },
+    make('Compressed air passes from the tank to the brake valve (12) via the piping. Adjust the pressure.')]) {
+    assert.equal(pneumaticDiagram(request, [bad]), undefined);
+  }
+  for (const changed of [text.replace('821', '921'), text.replace('12', '11'), text + '刹不住', text + '能拆吗',
+    text + '压力怎么调', text + '现在没有刹车']) {
+    const next = publicationRequest(changed, machine);
+    assert.equal(next && pneumaticDiagram(next, [line]), undefined, changed);
   }
 });

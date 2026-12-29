@@ -50,7 +50,7 @@ function packProfiles(profiles: RetrievalProfile[]): Profiles {
   return { templates: templates.values, metadata: metadata.values, boundaries: boundaries.values, rows };
 }
 
-function unpackProfiles({ templates, metadata, boundaries, rows }: Profiles): RetrievalProfile[] {
+export function unpackProfiles({ templates, metadata, boundaries, rows }: Profiles): RetrievalProfile[] {
   if (!Array.isArray(templates) || !Array.isArray(metadata) || !Array.isArray(boundaries) ||
       !Array.isArray(rows) || metadata.some(fields => !fields || typeof fields !== 'object' || Array.isArray(fields) ||
         Object.keys(fields).some(field => !['diagnosticMetadata', 'entryType', 'roles', 'status'].includes(field)))) {
@@ -116,11 +116,13 @@ function unpackComponents({ vocabulary, components, byReference }: Directory): F
 
 /** Hash each compressed resource separately. A causal lookup reads just
  * the manifest, never the vector, identity or applicability dictionaries. */
-export function exportRetrievalManifest(data: CompiledRetrieval, emit: (value: unknown) => string): string {
+export function exportRetrievalManifest(data: CompiledRetrieval, emit: (value: unknown) => string,
+  reportProfiles?: (digest: string) => void): string {
   const { vocabulary: _vocabulary, locationsById: _locations, ordinals: _ordinals, profiles, vectors, retrievalOrganization, ...base } = data;
   const { symptoms, editionComponents } = retrievalOrganization;
   const manifest: Manifest = { ...base, layout: 1, facets: { symptoms, editionComponents },
     directory: emit(packDirectory(data)), profiles: emit(packProfiles(profiles)), vectors: emit(vectors) };
+  reportProfiles?.(manifest.profiles);
   return emit(manifest);
 }
 

@@ -1,8 +1,31 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import * as THREE from 'three';
-import { bindPartFocusInterrupt, createPartGesture, isPartTap, partFocusDistance, partListIndex, partOutlines, restorePartFocus } from '../src/components/parts-tractor/parts-interaction';
+import { bindPartFocusInterrupt, createPartGesture, isPartTap, lightStudio, modelLog, partFocusDistance, partListIndex, partOutlines, recordStudioEvent, restorePartFocus } from '../src/components/parts-tractor/parts-interaction';
+import { visiblePartHit } from '../src/components/parts-tractor/load-parts-tractor';
 import { partVisual } from '../src/components/parts-tractor/parts-motion';
+
+test('the two visible studio events follow the latest action and the active machine in either language', () => {
+  const t70 = modelLog('鸿鹄 T70', 'Honghu T70');
+  const battery = recordStudioEvent(t70, '点选 · 电池舱', 'Selected · Battery');
+  assert.equal(recordStudioEvent(battery, '点选 · 电池舱', 'Selected · Battery'), battery);
+  const open = recordStudioEvent(battery, '爆炸展开', 'Exploded');
+  const closed = recordStudioEvent(open, '爆炸收回', 'Closed');
+  assert.deepEqual(closed.map(row => row.zh), ['爆炸收回', '爆炸展开', '点选 · 电池舱', '鸿鹄 T70']);
+  assert.equal(t70.length, 2);
+  const diesel = modelLog('切换机型 · 柴油机', 'Model · Diesel');
+  const running = recordStudioEvent(diesel, '发动机联动演示', 'Engine animation started');
+  assert.deepEqual(running.slice(0, 2).map(row => row.en), ['Engine animation started', 'Model · Diesel']);
+  assert.equal(running[2].zh, '结构示意 · 未接实车');
+  assert.equal(running.some(row => /T70|电池舱/.test(row.zh)), false);
+});
+
+test('the optional demo poster and workshop quality use the same lightweight defaults', () => {
+  assert.equal(lightStudio(false, 6, 8), true);
+  assert.equal(lightStudio(false, 12, 4), true);
+  assert.equal(lightStudio(true, 12, 8), true);
+  assert.equal(lightStudio(false, 12, 8), false);
+});
 
 test('mobile/coarse input defaults to no outline while an explicit local choice wins', () => {
   assert.equal(partOutlines(true, false, null), false);
@@ -13,10 +36,25 @@ test('mobile/coarse input defaults to no outline while an explicit local choice 
   for (const presentation of ['solid', 'isolate', 'xray'] as const) {
     const visual = partVisual({ partId: 'battery_box', selected: true, hovered: true, hasSelection: true, presentation, faultPartId: null, outlineEnabled: false });
     assert.equal(visual.outline, false, presentation);
+    assert.equal(visual.accent, true, 'selection must stay visible on touch screens');
     assert.equal(visual.opacity, 1, 'disabling outlines must retain the selected part');
   }
   const fault = partVisual({ partId: 'battery_box', selected: true, hovered: false, hasSelection: true, presentation: 'solid', faultPartId: 'battery_box', outlineEnabled: false });
   assert.equal(fault.outline, false); assert.equal(fault.pulse, true);
+});
+
+test('a hidden shell has no outline or hit target in isolate mode', () => {
+  const body = new THREE.Group(), shell = new THREE.Group(), cover = new THREE.Mesh();
+  const pack = new THREE.Mesh();
+  body.add(shell, pack);
+  shell.add(cover);
+  const visual = partVisual({ partId: 'body_shell', selected: false, hovered: true, hasSelection: true, presentation: 'isolate', faultPartId: null });
+  assert.equal(visual.outline, false);
+  assert.equal(visual.accent, false);
+  shell.visible = visual.opacity > 0;
+  assert.deepEqual([cover, pack].filter(visiblePartHit), [pack]);
+  shell.visible = true;
+  assert.equal(visiblePartHit(cover), true);
 });
 
 test('tap filtering rejects drag, pan and secondary pointers without blocking small touch movement', () => {

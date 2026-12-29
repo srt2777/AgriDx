@@ -2,15 +2,16 @@ import {
   BufferAttribute, BufferGeometry, Matrix4, PerspectiveCamera,
   Points, Scene, ShaderMaterial, Vector2, Vector3, WebGLRenderer,
 } from 'three';
-import { pointIndexOf, type PointColumns } from '../../features/knowledge/point-index';
+import type { PointColumns } from '../../features/knowledge/point-index';
 import { createCanvasPointPainter } from './knowledge-point-cloud-canvas';
 import { cloudHits, cloudSpace } from './cloud-space';
 import { focusRadius, observeCloudSize, projectFocus } from './cloud-lens';
-import { createCloudGlide } from './cloud-motion';
+import { createCloudGlide, selectedView, viewProgress } from './cloud-motion';
 import type { Focus } from './hand-focus';
 
 const vertexShader = /* glsl */ `
   attribute vec3 tint;
+  attribute vec2 phaseSteps;
   uniform float time;
   uniform float size;
   uniform float intensity;
@@ -36,12 +37,9 @@ const vertexShader = /* glsl */ `
     clip.xy += 2. * delta * (scale - 1.) / screenSize * clip.w;
     gl_Position = clip;
 
-    float radius = length(position);
-    // A current of light sweeps the spiral. Positions remain identical
-    // to the points projected for picking, including during playback.
-    float phase = 2. * atan(position.y, position.x) - 7.1 * sqrt(radius) + position.z * 2.;
-    float wave = pow(.5 + .5 * cos(phase - time * 1.48), 7.);
-    float glint = pow(.5 + .5 * sin(dot(position, vec3(87., 151., 59.)) + time * 1.3), 14.);
+    vec2 phase = phaseSteps * (3.141592653589793 / 128.);
+    float wave = pow(.5 + .5 * cos(phase.x - time * 1.48), 7.);
+    float glint = pow(.5 + .5 * sin(phase.y + time * 1.3), 14.);
     float selected = step(distance(position, selectedPosition), .000001);
     float depth = clamp(3.1 / max(.1, -view.z), .54, 1.56);
     float sweep = rim * rim * (.45 + .55 * wave);
@@ -72,7 +70,8 @@ const fragmentShader = /* glsl */ `
 
 export interface CloudPose { x: number; y: number; zoom: number; time: number; drift: number }
 
-export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas', preferCanvas?: () => void, labels?: HTMLElement | null) {
+export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas',
+  preferCanvas?: () => void, labels?: HTMLElement | null, layout = cloudSpace(groups, groups.every(g => g.collection === 'learning'))) {
   // A transparent particle field has no occluding surfaces. Allocate only
   // the colour buffer and only on this canvas. A failed context switches
   // directly to the 2D path, without constructing a partially bound renderer.
@@ -87,31 +86,43 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   const gl = renderer?.getContext() as WebGL2RenderingContext | undefined;
   let fence: WebGLSync | null = null;
   let fenceAt = 0, slowFrames = 0;
+  let presented = false;
+  function markPresented() {
+    if (presented) return;
+    presented = true;
+    canvas.setAttribute('data-painted', '');
+  }
   function ready(now: number) {
     if (!gl || !fence) return true;
     const state = gl.clientWaitSync(fence, 0, 0);
     const latency = now - fenceAt;
     if (state === gl.TIMEOUT_EXPIRED && latency < (controlled ? 170 : 650)) return false;
+    if (state === gl.ALREADY_SIGNALED || state === gl.CONDITION_SATISFIED) markPresented();
     gl.deleteSync(fence);
     fence = null;
     // A long pause or hidden tab is not evidence that the GPU is slow.
-    if (latency < 1200) {
-      if (controlled && latency >= 170 || state === gl.WAIT_FAILED) slowFrames = 3;
+    // A timed-out draw is still queued. Switch once without submitting
+    // another full point set to a GPU that has not finished the first one.
+    if (state === gl.TIMEOUT_EXPIRED || state === gl.WAIT_FAILED) slowFrames = 3;
+    else if (latency < 1200) {
+      if (controlled && latency >= 170) slowFrames = 3;
       else slowFrames = latency > 100 ? slowFrames + 1 : 0;
     }
     return true;
   }
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
-  const { position, tints, count, anchors } = cloudSpace(groups, groups.every(g => g.collection === 'learning'));
+  const { position, tints, phases, count, anchors } = layout;
   const markers = Array.from(labels?.querySelectorAll('button') ?? [], button => {
     const slot = anchors.get(groups[Number(button.dataset.group)]);
     return { button, slot, x: 0, y: 0 };
   });
-  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 80_000 ? 0 : 1);
+  const pin = labels?.querySelector<HTMLElement>('.cloud-pin');
+  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 80_000 ? 0 : 1, phases);
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(position, 3));
   geometry.setAttribute('tint', new BufferAttribute(tints, 3, true));
+  geometry.setAttribute('phaseSteps', new BufferAttribute(phases, 2));
   const material = new ShaderMaterial({
     vertexShader, fragmentShader, transparent: true, depthWrite: false, depthTest: false,
     uniforms: {
@@ -127,6 +138,9 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   let lastPaint = -Infinity;
   let dirty = true, inView = true, disposed = false;
   let selectedIndex = -1, zoom = 1;
+  type Flight = { start: number; x: number; y: number; zoom: number; dx: number; dy: number; dz: number };
+  let flight: Flight | undefined;
+  let resumeAt = 0;
   let width = 1, height = 1;
   let focus: Focus | undefined;
   let controlled = false;
@@ -147,7 +161,25 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     const span = groups.length === 1 ? 4.3 : 6.75;
     camera.position.z = Math.max(1.9, Math.min(12, zoom * Math.max(4.18, span / camera.aspect)));
   }
+  function locate() {
+    if (selectedIndex < 0 || controlled || focus) return;
+    glide.clear();
+    const { x, y, radius } = selectedView(new Vector3().fromArray(position, selectedIndex * 3), points.rotation);
+    const span = groups.length === 1 ? 4.3 : 6.75;
+    const distance = Math.max(4.18, span / camera.aspect);
+    // Do not put the selected point behind the near plane, including
+    // when focusing a small satellite group at the edge of the map.
+    const target = Math.max(.53, Math.min(1, Math.max(3.1, radius * points.scale.x + 1.4) / distance));
+    const start = performance.now();
+    flight = { start, x: points.rotation.x, y: points.rotation.y, zoom,
+      dx: x - points.rotation.x, dy: y - points.rotation.y, dz: target - zoom };
+    lastInput = start;
+    resumeAt = start + 4200;
+    wake();
+  }
   function reset() {
+    flight = undefined;
+    resumeAt = 0;
     glide.clear();
     drift = 0;
     depthPose();
@@ -163,6 +195,23 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   function labelGroups() {
     // A drag suspends automatic rotation only. The button, leader and dot
     // all belong to this paint, including while the pointer is captured.
+    let pinX = -Infinity, pinY = -Infinity;
+    if (pin) {
+      let visible = selectedIndex >= 0;
+      if (visible) {
+        projected.fromArray(position, selectedIndex * 3).applyMatrix4(points.matrixWorld).project(camera);
+        const screen = projectFocus({ x: (1 + projected.x) * width / 2, y: (1 - projected.y) * height / 2 },
+          width, height, focus);
+        visible = projected.z > -1 && projected.z < 1 && screen.x >= 0 && screen.y >= 0 &&
+          screen.x <= width && screen.y <= height;
+        if (visible) {
+          pinX = screen.x;
+          pinY = screen.y;
+          pin.style.transform = 'translate(' + pinX.toFixed(2) + 'px,' + pinY.toFixed(2) + 'px) translate(-50%, -50%)';
+        }
+      }
+      if (pin.hidden === visible) pin.hidden = !visible;
+    }
     if (!markers.length) return;
     for (let i = 0; i < markers.length; i++) {
       const marker = markers[i];
@@ -175,7 +224,8 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       const compact = width < 620;
       const half = compact ? 43 : 75;
       let hide = x < half || x > width - half || y < 58 || y > height - 55 ||
-        projected.z > 1 || projected.z < -1 || (compact && i > 2);
+        projected.z > 1 || projected.z < -1 || (compact && i > 2) ||
+        (Math.abs(x - pinX) < half + 16 && Math.abs(y + 18 - pinY) < 48);
       for (let j = 0; j < i && !hide; j++) {
         const other = markers[j];
         if (!other.button.hidden && Math.abs(x - other.x) < 2 * half && Math.abs(y - other.y) < 60) hide = true;
@@ -206,6 +256,15 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     // of polling for glints. Lens/rotation changes still wake the renderer.
     const play = animate();
     if (!play) glide.clear();
+    if (flight) {
+      const t = play ? viewProgress(now - flight.start) : 1;
+      points.rotation.x = flight.x + t * flight.dx;
+      points.rotation.y = flight.y + t * flight.dy;
+      zoom = flight.zoom + t * flight.dz;
+      setDistance();
+      if (t === 1) flight = undefined;
+      dirty = true;
+    }
     const coast = glide.advance(now);
     if (coast) {
       turn(coast.x, coast.y);
@@ -216,7 +275,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       elapsed += dt;
       // GPU glints remain live while aiming. No particle can slide out from
       // under a stationary finger, even if the camera temporarily loses it.
-      if (!controlled && !focus && now - lastInput > 900) {
+      if (!controlled && !focus && !flight && now >= resumeAt && now - lastInput > 900) {
         const easeIn = Math.min(1, (now - lastInput - 900) / 800);
         // Bounded parallax gives a sense of depth without hiding whole groups.
         drift += dt * easeIn;
@@ -230,14 +289,18 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
         renderer.render(scene, camera);
         fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
         fenceAt = now;
-      } else painter?.paint(camera, points, elapsed, selectedIndex, focus);
+        if (!fence) markPresented();
+      } else {
+        painter?.paint(camera, points, elapsed, selectedIndex, focus);
+        markPresented();
+      }
       labelGroups();
       lastPaint = now;
       dirty = false;
     }
     // Finish timing an outstanding draw even when animation is paused.
     // An idle pause between user inputs must never count as a slow frame.
-    if (moving || fence || glide.pending()) frame = requestAnimationFrame(draw);
+    if (moving || fence || flight || glide.pending()) frame = requestAnimationFrame(draw);
   }
   function wake() {
     dirty = true;
@@ -284,7 +347,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     return cloudHits(groups, position, projection.elements, width, height, { x, y }, focus, limit, tolerance);
   }
   return {
-    wake, reset,
+    wake, reset, locate,
     pose(): CloudPose {
       return { x: points.rotation.x, y: points.rotation.y, zoom, time: elapsed, drift };
     },
@@ -300,12 +363,13 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     },
     control(active: boolean) {
       const resume = painter && controlled && !active;
-      if (active) glide.clear();
+      if (active) { flight = undefined; resumeAt = 0; glide.clear(); }
       controlled = active;
       lastInput = performance.now();
       if (resume && animate()) wake();
     },
     focus(value?: Focus) {
+      if (value) flight = undefined;
       if (!value || value.zoom > 1) glide.clear();
       if (value?.x === focus?.x && value?.y === focus?.y && value?.zoom === focus?.zoom) return;
       const rescale = (focus?.zoom ?? 1) !== 1 || (value?.zoom ?? 1) !== 1;
@@ -319,32 +383,38 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       const limit = focus.zoom >= 4 ? 3 : focus.zoom >= 2 ? 2 : 1;
       return hits(focus.x * width, focus.y * height, limit, Math.min(66, 28 + focus.zoom * 6));
     },
-    highlight(id: string) {
-      selectedIndex = id ? pointIndexOf(groups, id) : -1;
+    highlight(index: number) {
+      flight = undefined;
+      selectedIndex = Number.isInteger(index) && index >= 0 && index < count ? index : -1;
       const selected = material.uniforms.selectedPosition.value;
       if (selectedIndex >= 0) selected.fromArray(position, selectedIndex * 3);
       else selected.set(10, 10, 10);
       wake();
     },
     rotate(dx: number, dy: number) {
+      flight = undefined;
+      resumeAt = 0;
       turn(dx, dy);
       lastInput = performance.now();
       if (animate()) glide.push(dx, dy, lastInput);
       wake();
     },
     zoom(factor: number) {
+      flight = undefined;
       glide.clear();
       zoom = Math.max(.5, Math.min(2.6, zoom * factor));
       setDistance();
       wake();
     },
     pick(clientX: number, clientY: number) {
+      flight = undefined;
       glide.clear();
       const rect = canvas.getBoundingClientRect();
       if (!rect.width || !rect.height) return;
       return hits((clientX - rect.left) * width / rect.width, (clientY - rect.top) * height / rect.height, 1, 8)[0]?.id;
     },
     dispose() {
+      canvas.removeAttribute('data-painted');
       disposed = true;
       cancelAnimationFrame(frame);
       document.removeEventListener('visibilitychange', wake);
