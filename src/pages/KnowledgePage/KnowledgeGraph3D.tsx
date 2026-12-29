@@ -137,7 +137,7 @@ function usePoints() {
 function PointDetail({ id, lang, graph }: { id: string; lang: string; graph: PointIndex }) {
   const { t } = useUiCopy(lang);
   const query = new URLSearchParams({ entry: id });
-  const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
+  const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString(), true, graph);
   const sameSource = catalog?.kbVersion === graph.kbVersion && catalog?.snapshotSha256 === graph.snapshotSha256;
   const entry = sameSource ? catalog?.library?.entries.find(item => item.entryId === id) : undefined;
   return <section className="point-cloud-detail" aria-label={t('所选知识条目', 'Selected knowledge entry')}>

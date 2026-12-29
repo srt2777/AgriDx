@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
 import { ENTRY_RANGE_SIZE, indexLibraryEntries, locateLibraryEntry } from '../shared/library-entry-index';
+import { recentDetailParts } from '../src/features/knowledge/detail-cache';
 import { filteredCatalog } from '../src/features/knowledge/published-filters';
 import { decodeSearchIndex, indexSearchBlock, mayContain, searchProbes } from '../shared/library-search-index';
 import { libraryTerms, librarySearchText } from '../shared/catalog-selection';
@@ -114,6 +115,33 @@ test('单条直达只查命中范围，按原交错位置还原，兼容边界�
   }
 });
 
+test('图谱只复用近期读完的小块，按解压字节和分片数淘汰，取消或损坏后可重读', async () => {
+  const attempts: string[] = [];
+  const stopped = new AbortController();
+  const reader = recentDetailParts(async key => {
+    attempts.push(key);
+    if (key === 'stop' && !stopped.signal.aborted) stopped.abort();
+    if (key === 'bad' && attempts.filter(k => k === key).length === 1) return new Response('[');
+    return Response.json([key]);
+  }, 12, 2);
+  const signal = new AbortController().signal;
+  for (const id of ['a', 'b', 'a', 'c', 'b']) assert.deepEqual(await reader(id, signal), [id]);
+  assert.deepEqual(attempts, ['a', 'b', 'c', 'b']);
+  // 10 UTF-8 bytes. Cannot keep it together with a five-byte array.
+  await reader('前桥', signal);
+  await reader('b', signal);
+  assert.deepEqual(attempts.slice(-2), ['前桥', 'b']);
+  for (let i = 0; i < 2; i++) await reader('超出容量', signal);
+  await reader('b', signal);
+  assert.deepEqual(attempts.slice(-2), ['超出容量', '超出容量']);
+  await assert.rejects(reader('stop', stopped.signal), { name: 'AbortError' });
+  await assert.rejects(reader('b', stopped.signal), { name: 'AbortError' });
+  assert.deepEqual(await reader('stop', signal), ['stop']);
+  assert.deepEqual(attempts.slice(-2), ['stop', 'stop']);
+  await assert.rejects(reader('bad', signal), SyntaxError);
+  assert.deepEqual(await reader('bad', signal), ['bad']);
+});
+
 test('压缩点云及目录同版校验，定位单条按需加载，损坏后可恢复', async t => {
   const { files, view, save, published } = fixture();
   const original = Object.getOwnPropertyDescriptor(globalThis, 'document');
@@ -170,6 +198,22 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   corrupt = entryRanges[0].digest;
   await assert.rejects(publishedCatalog('entry=B', signal, fast), /digest mismatch/);
   corrupt = '';
+  const graph = indexPoints(points);
+  reads.length = 0;
+  const graphItem = (await publishedCatalog('entry=B', signal, fast, graph))!.library!.entries[0];
+  assert.equal(graphItem.title, '后桥');
+  graphItem.title = '本次展示的局部修改';
+  assert.equal((await publishedCatalog('entry=A', signal, fast, graph))?.library?.entries[0].title, '前桥');
+  assert.equal((await publishedCatalog('entry=B', signal, fast, graph))?.library?.entries[0].title, '后桥');
+  assert.equal((await publishedCatalog('entry=C', signal, fast, graph))?.library?.entries[0].collection, 'learning');
+  assert.deepEqual(reads, [entryRanges[0].digest, published.shards[0]]);
+  // A replacement graph cannot keep using a former window, even if counts agree.
+  const nextGraph = indexPoints(points);
+  corrupt = published.shards[0];
+  await assert.rejects(publishedCatalog('entry=A', signal, fast, nextGraph), /digest mismatch/);
+  corrupt = '';
+  assert.equal((await publishedCatalog('entry=A', signal, fast, nextGraph))?.library?.entries[0].entryId, 'A');
+  await assert.rejects(publishedCatalog('entry=A', signal, wrong, graph), /point and evidence differ/);
   const all = parseKnowledgeCatalog(await publishedCatalog('collection=all', signal, view));
   assert.deepEqual(all.library?.entries.map(x => x.entryId), ['A', 'C', 'B']);
   const subset = parseKnowledgeCatalog(await publishedCatalog('collection=archive&page=4', signal, view));

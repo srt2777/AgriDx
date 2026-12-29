@@ -18,6 +18,8 @@
 
 `server/diagnosis/observation-ranking.ts` 仅重排本地已核验、明确匹配机型、低风险的同版同范围近分候选。每组以首个原始分数为锚，下限为其 85%。相同相关度档、召回层级和字段覆盖才能比较，答复依据和辅助参考分开排序。重跑路由后核对证据集合、适用状态、风险、证据等级和处理路径，任一变化即沿用原序。完整故障表保持印刷顺序，按序号提问不能用重排后的位次代替。高风险处置、跨车、纯向量候选、故障码和待核资料不参加。
 
+用 507 轮口述回放观察时，只有 47 轮在这个步骤拿到多个候选，其中 1 轮交换了第二和第三条。复测方法和实例如[现场问答回放](research/2026-12-29-agent-gallery-validation.md#同一组候选怎样调序)所示。优化要分开统计召回与排序。若候选为空，先核对机型、工况和召回范围。危险分流与主动追问本就可能没有资料编号，不能把空列表一律算作检索失败。
+
 复测可执行 `node --import tsx --test tests/observation-windows.test.ts tests/operator-language.test.ts tests/deere-6e-fault-lookup.test.ts`。最后一组会加载本地档案，使用同一台 6E (G4) 的真实故障表做升降、起动方向对照，同时核对来源、等级及否定样本。后续比较训练模型时按手册、车型和场景隔离评测，单独报告检索位置、证据覆盖和越界引用。题目、反馈和参考链接均不计入正式归档。
 
 参考了 [Lucene 的 BM25Similarity](https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/search/similarities/BM25Similarity.java) 的词项区分度，以及 [Qdrant 的多路结果融合](https://github.com/qdrant/qdrant/blob/master/lib/segment/src/common/reciprocal_rank_fusion.rs) 对候选排序和来源的区分。当前保留项目原有检索器，未部署这些服务。对话工具的操作位置参考了 [Open WebUI 的单条答复组件](https://github.com/open-webui/open-webui/blob/main/src/lib/components/chat/Messages/ResponseMessage.svelte)，资料详情与反馈跟随对应答复。

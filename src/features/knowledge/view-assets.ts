@@ -1,5 +1,6 @@
 import { locateLibraryEntry } from '../../../shared/library-entry-index';
-import { filteredCatalog, materialize } from './published-filters';
+import { filteredCatalog, materialize, type ReadAsset } from './published-filters';
+import { recentDetailParts } from './detail-cache';
 import { decodeView, inflateView, type DecodeJob } from './decode-view';
 import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
 import { readCatalogFilters } from '../../../shared/knowledge-catalog';
@@ -156,14 +157,35 @@ async function readIds(data: PublishedCatalog, signal: AbortSignal) {
   return ids;
 }
 
-async function positionOf(data: PublishedCatalog, id: string, signal: AbortSignal) {
+// The rendered point set owns this window. A new graph or catalog starts
+// cold. Direct opens outside the graph and diagnosis use their usual reads.
+const graphDetails = new WeakMap<PointIndex, { catalog: string; read: ReadAsset }>();
+function displaysView(graph: PointIndex, view: KnowledgeViewManifest) {
+  let archivedEntries = 0;
+  let learningEntries = 0;
+  for (const group of graph.groups) {
+    if (group.collection === 'archive') archivedEntries += group.ids.length;
+    else learningEntries += group.ids.length;
+  }
+  return sameRevision({ kbVersion: graph.kbVersion, snapshotSha256: graph.snapshotSha256, archivedEntries, learningEntries }, view);
+}
+
+function detailReader(graph: PointIndex, view: KnowledgeViewManifest): ReadAsset {
+  const window = graphDetails.get(graph);
+  if (window?.catalog === view.catalog) return window.read;
+  const read = recentDetailParts(openAsset);
+  graphDetails.set(graph, { catalog: view.catalog, read });
+  return read;
+}
+
+async function positionOf(data: PublishedCatalog, id: string, signal: AbortSignal, read: ReadAsset) {
   const ids = indexes.get(data);
   if (ids || !data.entryRanges) return (ids ?? await readIds(data, signal)).indexOf(id);
-  return locateLibraryEntry(data.entryRanges, data.catalog.totals.entries, id, sha => loadAsset(sha, signal));
+  return locateLibraryEntry(data.entryRanges, data.catalog.totals.entries, id, sha => read(sha, signal));
 }
 
 // Keep direct opens and unfiltered pagination independent of the search index.
-export async function publishedCatalog(query: string | CatalogFilters, signal: AbortSignal, view = current): Promise<KnowledgeCatalog | undefined> {
+export async function publishedCatalog(query: string | CatalogFilters, signal: AbortSignal, view = current, graph?: PointIndex): Promise<KnowledgeCatalog | undefined> {
   if (!view) return;
   const filters = typeof query === 'string' ? readCatalogFilters(new URLSearchParams(query)) : query;
   const fields = Object.keys(filters);
@@ -178,12 +200,16 @@ export async function publishedCatalog(query: string | CatalogFilters, signal: A
     collection === 'learning' ? view.learningEntries : data.catalog.totals.entries;
   const page = filters.entry ? 1 : Math.min(Number(filters.page ?? 1), Math.max(1, Math.ceil(total / pageSize)));
   const start = (page - 1) * pageSize;
-  const positions = filters.entry ? [await positionOf(data, filters.entry, signal)].filter(index => index >= 0)
+  const reuse = filters.entry && graph && displaysView(graph, view);
+  const read = reuse ? detailReader(graph, view) : loadAsset;
+  const positions = filters.entry ? [await positionOf(data, filters.entry, signal, read)].filter(index => index >= 0)
     : Array.from({ length: Math.min(pageSize, total - start) }, (_, i) => libraryPosition(start + i, collection, view));
-  const entries = await materialize(data, positions.map(position => ({ position, edition: 0 })), loadAsset, signal);
+  const entries = await materialize(data, positions.map(position => ({ position, edition: 0 })), read, signal);
   if (filters.entry) {
     if (entries.length && entries[0].entryId !== filters.entry) throw new Error('Knowledge point and evidence differ');
     if (collection !== 'all' && entries[0]?.collection !== collection) entries.length = 0;
+    // Hand out only an independent copy of the selected record.
+    if (reuse && entries.length) entries[0] = structuredClone(entries[0]);
     total = entries.length;
   }
   if (collection !== 'all' && entries.some(entry => entry.collection !== collection)) {

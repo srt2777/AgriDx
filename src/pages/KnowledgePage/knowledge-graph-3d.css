@@ -247,7 +247,14 @@ body:has(.auto-update-status) .cloud-operation { scroll-margin-block-end: 8rem; 
 .point-cloud-search ul { display: grid; gap: .4rem; padding: 0; margin: 0; list-style: none; }
 .point-cloud-search li button { display: grid; gap: .2rem; width: 100%; padding: .7rem 1rem; text-align: start; overflow-wrap: anywhere; }
 .point-cloud-search small { color: var(--muted-foreground); overflow-wrap: anywhere; }
-.point-cloud-detail { display: grid; gap: .55rem; }
+/* The unformatted fallback can contain a full URL or publication ID.
+   Size the column to the page even before the Markdown chunk arrives. */
+.point-cloud-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .55rem;
+  overflow-wrap: anywhere;
+}
 .point-cloud-detail > a { justify-self: start; }
 .point-cloud > div:empty { display: none; }
 .knowledge-graph-views .taxonomy-accessible-directory > summary { padding: .9rem .1rem; font-size: .91rem; }

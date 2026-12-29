@@ -1,3 +1,4 @@
+import type { PointIndex } from '../features/knowledge/point-index';
 import { knowledgeGeneration, subscribeKnowledgeGeneration } from '../features/knowledge/view-assets';
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import type { KnowledgeCatalog } from '@shared/knowledge-catalog';
@@ -16,7 +17,7 @@ function initialResult(query: string, revision: number): CatalogResult {
   return { query, revision, catalog, loading: !catalog, failed: false };
 }
 
-export function useKnowledgeCatalog(query = '', enabled = true) {
+export function useKnowledgeCatalog(query = '', enabled = true, graph?: PointIndex) {
   const generation = useSyncExternalStore(subscribeKnowledgeGeneration, knowledgeGeneration, knowledgeGeneration);
   const [attempt, setRevision] = useState(0);
   const revision = generation + attempt;
@@ -35,7 +36,7 @@ export function useKnowledgeCatalog(query = '', enabled = true) {
     const timeout = window.setTimeout(() => controller.abort(), preview ? 45_000 : 12_000);
     const load = async () => {
       try {
-        const data = await requestKnowledgeCatalog(query, controller.signal);
+        const data = await requestKnowledgeCatalog(query, controller.signal, graph);
         if (active) setResult({ query, revision, catalog: data, loading: false, failed: false });
       } catch {
         if (active) setResult({ query, revision, catalog: null, loading: false, failed: true });
@@ -45,7 +46,7 @@ export function useKnowledgeCatalog(query = '', enabled = true) {
     };
     void load();
     return () => { active = false; controller.abort(); window.clearTimeout(timeout); };
-  }, [query, revision, enabled]);
+  }, [query, revision, enabled, graph]);
   // A changed URL must never display the preceding model's evidence, even for one render.
   const current = !enabled ? { catalog: null, loading: false, failed: false }
     : result?.query === query && result.revision === revision ? result : initialResult(query, revision);
