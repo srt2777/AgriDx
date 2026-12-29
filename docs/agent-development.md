@@ -18,6 +18,10 @@
 
 参考了 [Lucene 的 BM25Similarity](https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/search/similarities/BM25Similarity.java) 的词项区分度，以及 [Qdrant 的多路结果融合](https://github.com/qdrant/qdrant/blob/master/lib/segment/src/common/reciprocal_rank_fusion.rs) 对候选排序和来源的区分。当前保留项目原有检索器，未部署这些服务。对话工具的操作位置参考了 [Open WebUI 的单条答复组件](https://github.com/open-webui/open-webui/blob/main/src/lib/components/chat/Messages/ResponseMessage.svelte)，资料详情与反馈跟随对应答复。
 
+### 大库中的小范围查询
+
+参考 Lucene 的 [DocIdSetBuilder](https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/util/DocIdSetBuilder.java) 依据结果密度切换表示的做法。浏览器按品牌、机型、手册版本选分片。若所选分片可容纳的行数少于全集的 1/32，只排序这些行的位置，按原有全局序号还原。范围大时仍用线性排布。阈值是本项目的取舍。两种路径都必须保留并列分数的顺序、词频统计、部件与证据编号。可运行 `node --import tsx --test tests/compiled-retrieval.test.ts` 对照。
+
 ## 从哪里开始
 
 | 参与工作 | 先读 | 交付重点 |

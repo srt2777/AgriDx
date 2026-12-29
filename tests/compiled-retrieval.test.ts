@@ -162,6 +162,37 @@ test('切换查询保留全库词频、文档归一化长度和原件次序，�
   await assert.rejects(activate(trace, [0, 4]));
 });
 
+test('单独查两个小分片时按原件位置恢复分册、组件和向量，末片可以不满', async () => {
+  const { data, files } = fixture();
+  const count = 201;
+  const first = files.get('first')!, last = files.get('last')!;
+  // Fill unused partitions with non-archival hints. The fetched rows
+  // occupy physical slots 0, 1 and 200, in a different original order.
+  data.count = count;
+  data.ordinals = Array.from({ length: count }, (_, i) => count - i - 1);
+  data.vectors.norms = Array.from({ length: count }, (_, i) => i + 1);
+  data.ranges = Array.from({ length: 101 }, (_, i) => data.ranges[i ? 1 : 0]);
+  data.parts = data.ranges.map((_, i) => 'part' + i);
+  const byPosition = new Array<number>(count).fill(-1);
+  byPosition[200] = 0;
+  const load = compiledReader(data, { ...view, chunks: count }, { components: [['front']], byPosition });
+  const calls: string[] = [];
+  const selected = await load(async key => {
+    calls.push(key);
+    if (key === 'part0') return first;
+    if (key === 'part100') return last;
+    assert.fail(key);
+  }, [0, 100]);
+  assert.deepEqual(calls.sort(), ['part0', 'part100']);
+  assert.deepEqual(selected.chunks.map(c => c.entryId), [undefined, 'TK-1234', 'KB-A']);
+  assert.deepEqual(selected.vectorScan?.norms, [1, 200, 201]);
+  assert.equal(selected.vectorScan?.textAt(2), first[0][0][2].heading);
+  assert.deepEqual(selected.retrievalOrganization.entryComponents, { 'KB-A': ['front'] });
+  const next = await load(async () => assert.fail('retained part requested twice'), [100]);
+  assert.deepEqual(next.vectorScan?.norms, [1]);
+  assert.deepEqual(next.retrievalOrganization.entryComponents, {});
+});
+
 test('传输分组还原原件顺序和向量归一化长度，拒绝重复、越界和遗漏位置', async () => {
   const { data, read } = fixture();
   data.ordinals = [2, 0, 1];
