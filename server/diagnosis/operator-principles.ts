@@ -57,12 +57,14 @@ export function startPageReply(row: KnowledgeChunk, model: string): DiagnosticRe
   const limit = clauses.at(-1)?.trim();
   if (!limit || limit.length > 130 || (clauses.length > 1 &&
       (!limit.toUpperCase().includes(model.toUpperCase()) || !/仅|限|匹配|配置/.test(limit)))) return;
+  const label = '- 证据：' + row.sourceId + '；';
+  const locator = row.sourceId && row.locator.startsWith(label) ? row.locator.slice(label.length) : row.locator;
   return {
     topic: '柴油机起动章节', supportLevel: 'manual',
     understanding: '可先看 ' + model.toUpperCase() + ' 随车手册的“' + row.heading.replace(/^[\w-]+｜/, '') +
       '”。本节讲起动注意事项，不能据此判定打不着火的原因。请勿反复起动。\n' + limit,
     questions: [], causes: [], suggestions: [],
-    sourceNote: [row.version, row.locator, row.entryId].filter(Boolean).join(' · '),
+    sourceNote: [row.version, locator.replace(/。$/, ''), row.entryId].filter(Boolean).join(' · '),
   };
 }
 

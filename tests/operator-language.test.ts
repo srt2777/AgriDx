@@ -490,9 +490,17 @@ test('手册原因需要已停稳的原话和独立的追问。驾驶、假设�
   for (const answer of ['车没停稳，手册里怎么说', '停稳了怎么开回去', '已经停好了，能试刹吗', '停稳了，有哪些原因，能不能继续开']) {
     assert.equal(parkedSubject(request, '东方红', [symptom, '已经停稳了', answer]), undefined);
   }
-  const rotating = observeTurn(observeTurn(undefined, '拖拉机后头那个输出转的轴，转一会就自己停了'), '现在停稳了，农具也放地上了');
+  const firstTurn = observeTurn(undefined, '拖拉机后头那个输出转的轴，转一会就自己停了');
+  const shaft = observeTurn(firstTurn, '是后面那个传动轴已经停了')!;
+  assert.equal(shaft.family, 'rotation');
+  assert.notEqual(shaft.observed.parked, '已停稳');
+  const rotating = observeTurn(firstTurn, '现在停稳了，农具也放地上了');
   for (const follow of ['是，想知道可能哪里出问题了', '是LF804S，想知道可能哪里出问题了']) {
-    assert.equal(observeTurn(rotating, follow)?.family, 'rotation');
+    const stopped = observeTurn(rotating, follow)!;
+    assert.equal(stopped.family, 'rotation');
+    assert.match(fieldReply(stopped).understanding, /车已停稳.*卷入风险.*不要重新接合试转.*转了一会儿又停了/);
+    const moving = observeTurn(stopped, '我还没有停稳')!;
+    assert.doesNotMatch(fieldReply(moving).understanding, /车已停稳/);
   }
 });
 
@@ -560,6 +568,10 @@ test('问起动章节只能定位已核验且匹配的页码，单列该页的�
   assert.doesNotMatch(page.understanding + page.sourceNote, /来源审校过程/);
   assert.equal(page.causes.length, 0);
   assert.match(page.sourceNote, /PDF 第 25 页.*印刷第 19 页.*KB-TEST-START-004/);
+  const labelled = '- 证据：' + sourceId + '；' + row.locator + '。';
+  assert.equal(startPageReply({ ...row, locator: labelled }, 'LF804S')?.sourceNote, page.sourceNote);
+  const other = labelled.replace(sourceId, 'SRC-OTHER');
+  assert.match(startPageReply({ ...row, locator: other }, 'LF804S')!.sourceNote, /SRC-OTHER/);
   for (const change of [{ status: '未核验' }, { locator: '第 5 章' }, { indexedReference: undefined },
     { applicability: 'pending' as const }, { heading: entryId + '｜离合器注意事项' }]) {
     assert.equal(startPageReply({ ...row, ...change }, 'LF804S'), undefined);

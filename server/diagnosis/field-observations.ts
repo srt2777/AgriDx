@@ -565,14 +565,19 @@ function capture(s: FieldReport, t: string) {
   }
   if (s.family === 'rotation') {
     if (/还在转|还没停下来|没停转/.test(t)) delete o.motion;
-    if (/^(?:没(?:有)?转|不动了)(?:了|啊|呀)?$/.test(t) || rotationStopped(t)) o.motion = '转动部位未转';
+    if (/转了?(?:一小会儿?|一会儿?|一阵子?|几下)(?:就|后|又|自己|自动){0,3}停(?:了|下|住|转)/.test(t) &&
+        !/不是|没有|并非|要是|如果|假如|没说|还在转/.test(t)) o.motion = '转了一会儿又停了';
+    else if (/^(?:没(?:有)?转|不动了)(?:了|啊|呀)?$/.test(t) || rotationStopped(t)) o.motion = '转动部位未转';
     else if (/转得?很?慢|慢得很|转得慢/.test(t)) o.motion = '转动缓慢';
     else if (/怪声|异响|声音.{0,5}不对|不正常的响声/.test(t)) o.motion = '转动部位有异响';
   }
+  // A shaft coasting to a stop doesn't confirm the tractor is parked.
+  const shaftAlone = s.family === 'rotation' && /(?:轴|刀|转的|转动|旋转|输出|农具|PTO).{0,12}停(?:了|住|稳|下|转)/i.test(t) &&
+      !/(?:人和车|拖拉机|车子?|我).{0,6}停(?:车|稳|好)|停(?:好|稳)车/.test(t);
   const uncertainStop = /(?:如果|假如|假设|等到|要是|是不是|并非|没说|不是|没有说|还要等|似乎|可能|不确定|没法确认|不知道).{0,8}停(?:车|稳|好|住)|还在(?:开|走|行驶)|车(?:还|又)在动/.test(t);
   if (uncertainStop && fieldDanger(s)) o.parked = '尚未确认停稳';
   else if (/(?:没(?:有)?|未|不能|还没|没法|还未)(?:能|完全|安全)?停|没停稳|没停车|还在(?:走|开)|还没(?:有)?停/.test(t) && fieldDanger(s)) o.parked = '尚未确认停稳';
-  else if (/(?:都|已经|现在)停车了|(?:我|车|人和车).{0,3}停在安全(?:的)?(?:位置|地方|地方了)|已(?:经)?(?:安全)?停(?:车|稳|好|了)|停(?:好|稳)车了|停稳(?:后|并)?(?:熄火|停机)了|停稳了|人和?车都停好了|人车都安全/.test(t)) o.parked = '已停稳';
+  else if (!shaftAlone && /(?:都|已经|现在)停车了|(?:我|车|人和车).{0,3}停在安全(?:的)?(?:位置|地方|地方了)|已(?:经)?(?:安全)?停(?:车|稳|好|了)|停(?:好|稳)车了|停稳(?:后|并)?(?:熄火|停机)了|停稳了|人和?车都停好了|人车都安全/.test(t)) o.parked = '已停稳';
 
   if (s.family === 'wheelIssue') {
     const said = t.replace(/^.*(?:说错了|说反了|更正一下)/, '')
@@ -1295,6 +1300,11 @@ function focusAdvice(s: FieldReport) {
   if (s.family === 'shift' && o.motion) return '你说的是' + o.motion + '。' + reminders.shift;
   if ((s.family === 'steeringCode' || s.family === 'unreadCode') && s.skipped.includes('gauge')) {
     return s.family === 'steeringCode' ? '不用重启找报码。若转向异常，请安全停车并联系救援。' : '记不住代码也可以，先从你见到的变化说起。';
+  }
+  if (s.family === 'rotation' && o.parked === '已停稳') {
+    const report = o.motion ? '你提到' + o.motion + '。' : '';
+    return '车已停稳，转动部件仍有卷入风险。按本机规程安全停机，防止意外启动。不要靠近传动轴或刀具，也不要重新接合试转。' +
+      report + '请专业人员核对转动部位。若当时挂着农具，报修时说明农具类型和转停情况。';
   }
   if (s.family === 'rotation' && o.motion) return '你提到' + o.motion + '。' + reminders.rotation;
   if (s.family === 'unidentified' && o.assembly === '组装情况待核实') return '先停用，核实整机来历和安全状态。价格或厂家规模不能判断车辆是否合法。只说已经知道的情况。';
