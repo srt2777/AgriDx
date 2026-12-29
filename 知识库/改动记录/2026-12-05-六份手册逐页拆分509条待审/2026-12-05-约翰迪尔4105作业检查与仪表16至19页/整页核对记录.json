@@ -1,0 +1,93 @@
+[
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 16,
+    "printed_page": "12",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-OP-P016-01",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-02",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-03",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-04",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-05",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-06",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-07",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-08",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-09",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-10",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-11",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-12",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-13",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-14",
+      "KB-JD-4105-OM-OMLV19126-OP-P016-15"
+    ],
+    "original_render_sha256": "84e10e13575ef1332f1ec01c9fa8188681627f6e7b5326ce65fb60152742ddff",
+    "review_note": "核对六项日常检查、塑料和涂漆防护、左侧踏步、座椅与安全带相关图文。"
+  },
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 17,
+    "printed_page": "13",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-OP-P017-01",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-02",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-03",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-04",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-05",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-06",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-07",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-08",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-09",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-10",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-11",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-12",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-13",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-14",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-15",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-16",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-17",
+      "KB-JD-4105-OM-OMLV19126-OP-P017-18"
+    ],
+    "original_render_sha256": "408ce9cfcd67abbb488d721cd732363e2793a0948d806160fa445760467d6007",
+    "review_note": "核对 A 至 D 灯光开关、A 至 D 钥匙位置及仪表说明 A 至 D。仪表 E 至 I 的文字说明在物理第 18 页。"
+  },
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 18,
+    "printed_page": "14",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-OP-P018-01",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-02",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-03",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-04",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-05",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-06",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-07",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-08",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-09",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-10",
+      "KB-JD-4105-OM-OMLV19126-OP-P018-11"
+    ],
+    "original_render_sha256": "731bf518f522011b48ff29a222a1bfcdb7025312fa94c354b8dc7b51fa2bb866",
+    "review_note": "核对仪表 E 至 I、转向、尾气安全及场地要求和后 PTO 起动联锁。座椅联锁试验步骤接续第 19 页。"
+  },
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 19,
+    "printed_page": "15",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-OP-P019-01",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-02",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-03",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-04",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-05",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-06",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-07",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-08",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-09",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-10",
+      "KB-JD-4105-OM-OMLV19126-OP-P019-11"
+    ],
+    "original_render_sha256": "42cd7088f0c80cab2d9009d78700bddcbeb3abbf9ed554cc6f58e6ef9346ed74",
+    "review_note": "核对座椅联锁的工况、全部截止阀位置、行车制动、驻车锁止和手油门方向。"
+  }
+]

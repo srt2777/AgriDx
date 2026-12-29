@@ -1,0 +1,41 @@
+[
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 14,
+    "printed_page": "10",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-A",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-B",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-C",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-D",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-E",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-F",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-G",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-H",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-I",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-J",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-K",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-L",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-M",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-N",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-O",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-P",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-Q",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-R",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P014-S"
+    ],
+    "original_render_sha256": "50d4907503e3b27f7c0c014fe9b9f1c57a524567aa474a4899c2a47a9bfcc83a",
+    "review_note": "核对操作台控制装置图的 19 处引线和同页英文图例。"
+  },
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 15,
+    "printed_page": "11",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-DIAG-P015-A",
+      "KB-JD-4105-OM-OMLV19126-DIAG-P015-B"
+    ],
+    "original_render_sha256": "333cdb24d3a36f16e426fe92f3fbdd205e959378e0ccfe42c6fb63891e5803bf",
+    "review_note": "核对地板控制装置图的 2 处引线和同页英文图例。"
+  }
+]

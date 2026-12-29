@@ -1,0 +1,1313 @@
+[
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 109,
+    "printed_page": "3-19",
+    "original_render_sha256": "b0e495bc831e48aab290f1ff5f3bbadda1abbec9782c117fea290bda192b4407",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-DTC-P060B",
+      "KB-NH-BOOMER-91800912-DTC-P0100",
+      "KB-NH-BOOMER-91800912-DTC-P0101",
+      "KB-NH-BOOMER-91800912-DTC-P0103",
+      "KB-NH-BOOMER-91800912-DTC-P0102",
+      "KB-NH-BOOMER-91800912-DTC-P0341",
+      "KB-NH-BOOMER-91800912-DTC-P0340",
+      "KB-NH-BOOMER-91800912-DTC-P0371",
+      "KB-NH-BOOMER-91800912-DTC-P0374",
+      "KB-NH-BOOMER-91800912-DTC-P0372",
+      "KB-NH-BOOMER-91800912-DTC-P0335",
+      "KB-NH-BOOMER-91800912-DTC-P2229",
+      "KB-NH-BOOMER-91800912-DTC-P2228",
+      "KB-NH-BOOMER-91800912-DTC-P0563",
+      "KB-NH-BOOMER-91800912-DTC-P0562",
+      "KB-NH-BOOMER-91800912-DTC-P0262",
+      "KB-NH-BOOMER-91800912-DTC-P0268",
+      "KB-NH-BOOMER-91800912-DTC-P0271",
+      "KB-NH-BOOMER-91800912-DTC-P0265",
+      "KB-NH-BOOMER-91800912-DTC-P0261",
+      "KB-NH-BOOMER-91800912-DTC-READ-1",
+      "KB-NH-BOOMER-91800912-DTC-READ-2",
+      "KB-NH-BOOMER-91800912-DTC-READ-3"
+    ],
+    "validated_rows": [
+      {
+        "page": 109,
+        "row": 1,
+        "ref": "P060B",
+        "display": [
+          "s629 F12"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Analog Digital Converter (ADC) Circuit Fault inside of ECU"
+      },
+      {
+        "page": 109,
+        "row": 2,
+        "ref": "P0100",
+        "display": [
+          "s132 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Air Mass Flow (AMF) Sensor Failure"
+      },
+      {
+        "page": 109,
+        "row": 3,
+        "ref": "P0101",
+        "display": [
+          "s132 F00",
+          "s132 F01"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Air Mass Flow (AMF) plausibility fault"
+      },
+      {
+        "page": 109,
+        "row": 4,
+        "ref": "P0103",
+        "display": [
+          "s132 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Air Mass Flow (AMF) Sensor high fault"
+      },
+      {
+        "page": 109,
+        "row": 5,
+        "ref": "P0102",
+        "display": [
+          "s132 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Air Mass Flow (AMF) Sensor low fault"
+      },
+      {
+        "page": 109,
+        "row": 6,
+        "ref": "P0341",
+        "display": [
+          "s637 F02"
+        ],
+        "amber": "常亮",
+        "red": "常亮",
+        "english": "Cam signal drift fault"
+      },
+      {
+        "page": 109,
+        "row": 7,
+        "ref": "P0340",
+        "display": [
+          "s637 F10"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Cam signal learn fault"
+      },
+      {
+        "page": 109,
+        "row": 8,
+        "ref": "P0371",
+        "display": [
+          "s636 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Crank signal early fault"
+      },
+      {
+        "page": 109,
+        "row": 9,
+        "ref": "P0374",
+        "display": [
+          "s636 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Crank signal lost fault"
+      },
+      {
+        "page": 109,
+        "row": 10,
+        "ref": "P0372",
+        "display": [
+          "s636 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Crank signal missing fault"
+      },
+      {
+        "page": 109,
+        "row": 11,
+        "ref": "P0335",
+        "display": [
+          "s636 F02",
+          "s636 F11"
+        ],
+        "amber": "常亮",
+        "red": "常亮",
+        "english": "Crank over speed / gap lost fault"
+      },
+      {
+        "page": 109,
+        "row": 12,
+        "ref": "P2229",
+        "display": [
+          "s108 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Atmospheric pressure sensor high fault"
+      },
+      {
+        "page": 109,
+        "row": 13,
+        "ref": "P2228",
+        "display": [
+          "s108 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Atmospheric pressure sensor low fault"
+      },
+      {
+        "page": 109,
+        "row": 14,
+        "ref": "P0563",
+        "display": [
+          "s168 F03"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Battery voltage high fault"
+      },
+      {
+        "page": 109,
+        "row": 15,
+        "ref": "P0562",
+        "display": [
+          "s168 F04"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Battery voltage low fault"
+      },
+      {
+        "page": 109,
+        "row": 16,
+        "ref": "P0262",
+        "display": [
+          "s651 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 1 resistance high fault"
+      },
+      {
+        "page": 109,
+        "row": 17,
+        "ref": "P0268",
+        "display": [
+          "s653 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 2 resistance high fault"
+      },
+      {
+        "page": 109,
+        "row": 18,
+        "ref": "P0271",
+        "display": [
+          "s654 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 3 resistance high fault"
+      },
+      {
+        "page": 109,
+        "row": 19,
+        "ref": "P0265",
+        "display": [
+          "s652 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 4 resistance high fault"
+      },
+      {
+        "page": 109,
+        "row": 20,
+        "ref": "P0261",
+        "display": [
+          "s651 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 1 resistance low fault"
+      }
+    ],
+    "review_note": "核对单一参考码、全部仪表码、琥珀色与红色灯格和原文名称。"
+  },
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 110,
+    "printed_page": "3-20",
+    "original_render_sha256": "a9aa64e05cf39aeeb4f6398b42edca117d350b3284a7341e7a92f3439ab4fcbd",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-DTC-P0267",
+      "KB-NH-BOOMER-91800912-DTC-P0270",
+      "KB-NH-BOOMER-91800912-DTC-P0264",
+      "KB-NH-BOOMER-91800912-DTC-P0602",
+      "KB-NH-BOOMER-91800912-DTC-P0116",
+      "KB-NH-BOOMER-91800912-DTC-P0119",
+      "KB-NH-BOOMER-91800912-DTC-P0118",
+      "KB-NH-BOOMER-91800912-DTC-P0117",
+      "KB-NH-BOOMER-91800912-DTC-P0115",
+      "KB-NH-BOOMER-91800912-DTC-P224A",
+      "KB-NH-BOOMER-91800912-DTC-P1453",
+      "KB-NH-BOOMER-91800912-DTC-P1452",
+      "KB-NH-BOOMER-91800912-DTC-P2453",
+      "KB-NH-BOOMER-91800912-DTC-P2455",
+      "KB-NH-BOOMER-91800912-DTC-P2454",
+      "KB-NH-BOOMER-91800912-DTC-P242A",
+      "KB-NH-BOOMER-91800912-DTC-P242D",
+      "KB-NH-BOOMER-91800912-DTC-P242C",
+      "KB-NH-BOOMER-91800912-DTC-P242E",
+      "KB-NH-BOOMER-91800912-DTC-P242B",
+      "KB-NH-BOOMER-91800912-DTC-P2458",
+      "KB-NH-BOOMER-91800912-DTC-P2463",
+      "KB-NH-BOOMER-91800912-DTC-P242F",
+      "KB-NH-BOOMER-91800912-DTC-P0685",
+      "KB-NH-BOOMER-91800912-DTC-P0C18",
+      "KB-NH-BOOMER-91800912-DTC-P0404",
+      "KB-NH-BOOMER-91800912-DTC-P0402",
+      "KB-NH-BOOMER-91800912-DTC-P0401",
+      "KB-NH-BOOMER-91800912-DTC-P0406",
+      "KB-NH-BOOMER-91800912-DTC-P0405",
+      "KB-NH-BOOMER-91800912-DTC-P046D"
+    ],
+    "validated_rows": [
+      {
+        "page": 110,
+        "row": 21,
+        "ref": "P0267",
+        "display": [
+          "s653 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 2 resistance low fault"
+      },
+      {
+        "page": 110,
+        "row": 22,
+        "ref": "P0270",
+        "display": [
+          "s654 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 3 resistance low fault"
+      },
+      {
+        "page": 110,
+        "row": 23,
+        "ref": "P0264",
+        "display": [
+          "s652 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 4 resistance low fault"
+      },
+      {
+        "page": 110,
+        "row": 24,
+        "ref": "P0602",
+        "display": [
+          "s630 F11"
+        ],
+        "amber": "原表留空",
+        "red": "2 Hz 闪烁",
+        "english": "Injector code fault"
+      },
+      {
+        "page": 110,
+        "row": 25,
+        "ref": "P0116",
+        "display": [
+          "s110 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Coolant sensor plausibility fault"
+      },
+      {
+        "page": 110,
+        "row": 26,
+        "ref": "P0119",
+        "display": [
+          "s110 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Coolant sensor gradient fault"
+      },
+      {
+        "page": 110,
+        "row": 27,
+        "ref": "P0118",
+        "display": [
+          "s110 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Coolant sensor high fault"
+      },
+      {
+        "page": 110,
+        "row": 28,
+        "ref": "P0117",
+        "display": [
+          "s110 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Coolant sensor low fault"
+      },
+      {
+        "page": 110,
+        "row": 29,
+        "ref": "P0115",
+        "display": [
+          "s110 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Coolant sensor fault (global)"
+      },
+      {
+        "page": 110,
+        "row": 30,
+        "ref": "P224A",
+        "display": [
+          "s3253 F07"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Differential Pressure (DP) sensor leak detected"
+      },
+      {
+        "page": 110,
+        "row": 31,
+        "ref": "P1453",
+        "display": [
+          "s3253 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Differential Pressure (DP) sensor tube Clamped"
+      },
+      {
+        "page": 110,
+        "row": 32,
+        "ref": "P1452",
+        "display": [
+          "s3253 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Differential Pressure (DP) sensor tube inverted"
+      },
+      {
+        "page": 110,
+        "row": 33,
+        "ref": "P2453",
+        "display": [
+          "s3253 F02"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Differential Pressure (DP) sensor plausibility fault"
+      },
+      {
+        "page": 110,
+        "row": 34,
+        "ref": "P2455",
+        "display": [
+          "s3253 F03"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Differential Pressure (DP) sensor high fault"
+      },
+      {
+        "page": 110,
+        "row": 35,
+        "ref": "P2454",
+        "display": [
+          "s3253 F04"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Differential Pressure (DP) sensor low fault"
+      },
+      {
+        "page": 110,
+        "row": 36,
+        "ref": "P242A",
+        "display": [
+          "s173 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Diesel Particulate Filter (DPF) In temp sensor fault"
+      },
+      {
+        "page": 110,
+        "row": 37,
+        "ref": "P242D",
+        "display": [
+          "s173 F03"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Diesel Particulate Filter (DPF) In temp sensor high fault"
+      },
+      {
+        "page": 110,
+        "row": 38,
+        "ref": "P242C",
+        "display": [
+          "s173 F04"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Diesel Particulate Filter (DPF) In temp sensor low fault"
+      },
+      {
+        "page": 110,
+        "row": 39,
+        "ref": "P242E",
+        "display": [
+          "s173 F02"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Diesel Particulate Filter (DPF) In temp sensor noise fault"
+      },
+      {
+        "page": 110,
+        "row": 40,
+        "ref": "P242B",
+        "display": [
+          "s173 F02"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Diesel Particulate Filter (DPF) In temp sensor plausibility fault"
+      },
+      {
+        "page": 110,
+        "row": 41,
+        "ref": "P2458",
+        "display": [
+          "s81 F00"
+        ],
+        "amber": "常亮或以 2 Hz 闪烁",
+        "red": "原表留空",
+        "english": "Diesel Particulate Filter (DPF) overload fault"
+      },
+      {
+        "page": 110,
+        "row": 42,
+        "ref": "P2463",
+        "display": [
+          "s81 F07"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Diesel Particulate Filter (DPF) plugged fault"
+      },
+      {
+        "page": 110,
+        "row": 43,
+        "ref": "P242F",
+        "display": [
+          "s81 F11"
+        ],
+        "amber": "1 Hz 闪烁",
+        "red": "原表留空",
+        "english": "Diesel Particulate Filter (DPF) regeneration error"
+      },
+      {
+        "page": 110,
+        "row": 44,
+        "ref": "P0685",
+        "display": [
+          "s1485 F07",
+          "s1485 F11"
+        ],
+        "amber": "常亮或以 2 Hz 闪烁",
+        "red": "原表留空",
+        "english": "Main relay fault"
+      },
+      {
+        "page": 110,
+        "row": 45,
+        "ref": "P0C18",
+        "display": [
+          "s27 F10",
+          "s27 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Exhaust Gas Recirculation (EGR) position learning fault"
+      },
+      {
+        "page": 110,
+        "row": 46,
+        "ref": "P0404",
+        "display": [
+          "s27 F08"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Exhaust Gas Recirculation (EGR) position control fault"
+      },
+      {
+        "page": 110,
+        "row": 47,
+        "ref": "P0402",
+        "display": [
+          "s27 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Gas Recirculation (EGR) airflow error too high"
+      },
+      {
+        "page": 110,
+        "row": 48,
+        "ref": "P0401",
+        "display": [
+          "s27 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Gas Recirculation (EGR) airflow error too low"
+      },
+      {
+        "page": 110,
+        "row": 49,
+        "ref": "P0406",
+        "display": [
+          "s27 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Gas Recirculation (EGR) position sensor high fault"
+      },
+      {
+        "page": 110,
+        "row": 50,
+        "ref": "P0405",
+        "display": [
+          "s27 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Gas Recirculation (EGR) position sensor low fault"
+      },
+      {
+        "page": 110,
+        "row": 51,
+        "ref": "P046D",
+        "display": [
+          "s27 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Gas Recirculation (EGR) position sensor noise fault"
+      }
+    ],
+    "review_note": "核对单一参考码、全部仪表码、琥珀色与红色灯格和原文名称。"
+  },
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 111,
+    "printed_page": "3-21",
+    "original_render_sha256": "1bb9db95244b9fc934bd2c3ea4b85aef9436287148f8391d083585a3c22fbb71",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-DTC-P0403",
+      "KB-NH-BOOMER-91800912-DTC-P061B",
+      "KB-NH-BOOMER-91800912-DTC-P1606",
+      "KB-NH-BOOMER-91800912-DTC-P1607",
+      "KB-NH-BOOMER-91800912-DTC-P1611",
+      "KB-NH-BOOMER-91800912-DTC-P16D6",
+      "KB-NH-BOOMER-91800912-DTC-P160C",
+      "KB-NH-BOOMER-91800912-DTC-P1978",
+      "KB-NH-BOOMER-91800912-DTC-P1612",
+      "KB-NH-BOOMER-91800912-DTC-P16D8",
+      "KB-NH-BOOMER-91800912-DTC-P1602",
+      "KB-NH-BOOMER-91800912-DTC-P1601",
+      "KB-NH-BOOMER-91800912-DTC-P1604",
+      "KB-NH-BOOMER-91800912-DTC-P162B",
+      "KB-NH-BOOMER-91800912-DTC-P1620",
+      "KB-NH-BOOMER-91800912-DTC-P1621",
+      "KB-NH-BOOMER-91800912-DTC-P1622",
+      "KB-NH-BOOMER-91800912-DTC-P1623",
+      "KB-NH-BOOMER-91800912-DTC-P1624",
+      "KB-NH-BOOMER-91800912-DTC-P160E",
+      "KB-NH-BOOMER-91800912-DTC-P160D",
+      "KB-NH-BOOMER-91800912-DTC-P1625",
+      "KB-NH-BOOMER-91800912-DTC-P1626",
+      "KB-NH-BOOMER-91800912-DTC-P1627",
+      "KB-NH-BOOMER-91800912-DTC-P1628",
+      "KB-NH-BOOMER-91800912-DTC-P1630",
+      "KB-NH-BOOMER-91800912-DTC-P1631"
+    ],
+    "validated_rows": [
+      {
+        "page": 111,
+        "row": 52,
+        "ref": "P0403",
+        "display": [
+          "s27 F03",
+          "s27 F04",
+          "s27 F05",
+          "s27 F11",
+          "s27 F16"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Gas Recirculation (EGR) H-Bridge driver fault"
+      },
+      {
+        "page": 111,
+        "row": 53,
+        "ref": "P061B",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Engine Control Unit (ECU)-Zero Torque Monitoring fault"
+      },
+      {
+        "page": 111,
+        "row": 54,
+        "ref": "P1606",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)- Supplementary fault 1"
+      },
+      {
+        "page": 111,
+        "row": 55,
+        "ref": "P1607",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)- Supplementary fault 2"
+      },
+      {
+        "page": 111,
+        "row": 56,
+        "ref": "P1611",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-injector drive disable fail fault"
+      },
+      {
+        "page": 111,
+        "row": 57,
+        "ref": "P16D6",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-engine speed fault"
+      },
+      {
+        "page": 111,
+        "row": 58,
+        "ref": "P160C",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Engine Control Unit (ECU)-engine off fault"
+      },
+      {
+        "page": 111,
+        "row": 59,
+        "ref": "P1978",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)- Electronic Speed Control (ESC) Time out fault"
+      },
+      {
+        "page": 111,
+        "row": 60,
+        "ref": "P1612",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-injector drive disable fault"
+      },
+      {
+        "page": 111,
+        "row": 61,
+        "ref": "P16D8",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pedal monitoring fault"
+      },
+      {
+        "page": 111,
+        "row": 62,
+        "ref": "P1602",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Processor Code Fault"
+      },
+      {
+        "page": 111,
+        "row": 63,
+        "ref": "P1601",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Processor Data Fault"
+      },
+      {
+        "page": 111,
+        "row": 64,
+        "ref": "P1604",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Processor Random Access Memory (RAM) Fault"
+      },
+      {
+        "page": 111,
+        "row": 65,
+        "ref": "P162B",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-injector drive lock fail fault"
+      },
+      {
+        "page": 111,
+        "row": 66,
+        "ref": "P1620",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-L2 trip fault"
+      },
+      {
+        "page": 111,
+        "row": 67,
+        "ref": "P1621",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-L3 trip fault"
+      },
+      {
+        "page": 111,
+        "row": 68,
+        "ref": "P1622",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Engine Control Unit (ECU) reset fail fault"
+      },
+      {
+        "page": 111,
+        "row": 69,
+        "ref": "P1623",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-injection locking fault"
+      },
+      {
+        "page": 111,
+        "row": 70,
+        "ref": "P1624",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Engine Control Unit (ECU)-Nominal mode fault"
+      },
+      {
+        "page": 111,
+        "row": 71,
+        "ref": "P160E",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Engine Control Unit (ECU)-Hand pedal fault"
+      },
+      {
+        "page": 111,
+        "row": 72,
+        "ref": "P160D",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Engine Control Unit (ECU)-Foot pedal fault"
+      },
+      {
+        "page": 111,
+        "row": 73,
+        "ref": "P1625",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)- Background Flow Check failure"
+      },
+      {
+        "page": 111,
+        "row": 74,
+        "ref": "P1626",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)- Background Cycle Check failure"
+      },
+      {
+        "page": 111,
+        "row": 75,
+        "ref": "P1627",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Program Flow check failure"
+      },
+      {
+        "page": 111,
+        "row": 76,
+        "ref": "P1628",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "ECU-Program Flow cycle check"
+      },
+      {
+        "page": 111,
+        "row": 77,
+        "ref": "P1630",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check bank error"
+      },
+      {
+        "page": 111,
+        "row": 78,
+        "ref": "P1631",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check injector code correction error"
+      }
+    ],
+    "review_note": "核对单一参考码、全部仪表码、琥珀色与红色灯格和原文名称。"
+  },
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 112,
+    "printed_page": "3-22",
+    "original_render_sha256": "34d0670d75c3893454f7fbe91c1ebfcfc25725b2ecec8a32129af04acd4f5988",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-DTC-P1632",
+      "KB-NH-BOOMER-91800912-DTC-P1633",
+      "KB-NH-BOOMER-91800912-DTC-P1634",
+      "KB-NH-BOOMER-91800912-DTC-P1635",
+      "KB-NH-BOOMER-91800912-DTC-P1636",
+      "KB-NH-BOOMER-91800912-DTC-P1637",
+      "KB-NH-BOOMER-91800912-DTC-P1638",
+      "KB-NH-BOOMER-91800912-DTC-P1660",
+      "KB-NH-BOOMER-91800912-DTC-P1661",
+      "KB-NH-BOOMER-91800912-DTC-P1662",
+      "KB-NH-BOOMER-91800912-DTC-P1663",
+      "KB-NH-BOOMER-91800912-DTC-P160B",
+      "KB-NH-BOOMER-91800912-DTC-P1690",
+      "KB-NH-BOOMER-91800912-DTC-P1691",
+      "KB-NH-BOOMER-91800912-DTC-P1692",
+      "KB-NH-BOOMER-91800912-DTC-P16D2",
+      "KB-NH-BOOMER-91800912-DTC-P1219",
+      "KB-NH-BOOMER-91800912-DTC-P2428",
+      "KB-NH-BOOMER-91800912-DTC-P0325",
+      "KB-NH-BOOMER-91800912-DTC-P0330",
+      "KB-NH-BOOMER-91800912-DTC-P062D",
+      "KB-NH-BOOMER-91800912-DTC-P062E",
+      "KB-NH-BOOMER-91800912-DTC-P0201",
+      "KB-NH-BOOMER-91800912-DTC-P0203",
+      "KB-NH-BOOMER-91800912-DTC-P0204",
+      "KB-NH-BOOMER-91800912-DTC-P0202"
+    ],
+    "validated_rows": [
+      {
+        "page": 112,
+        "row": 79,
+        "ref": "P1632",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check injector number error"
+      },
+      {
+        "page": 112,
+        "row": 80,
+        "ref": "P1633",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check fuel quantity error"
+      },
+      {
+        "page": 112,
+        "row": 81,
+        "ref": "P1634",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check injection number error"
+      },
+      {
+        "page": 112,
+        "row": 82,
+        "ref": "P1635",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check OFF error"
+      },
+      {
+        "page": 112,
+        "row": 83,
+        "ref": "P1636",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check ON error"
+      },
+      {
+        "page": 112,
+        "row": 84,
+        "ref": "P1637",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check tooth error"
+      },
+      {
+        "page": 112,
+        "row": 85,
+        "ref": "P1638",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Pulse check injection type error"
+      },
+      {
+        "page": 112,
+        "row": 86,
+        "ref": "P1660",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-L1/L2 pulses comparison fault 1"
+      },
+      {
+        "page": 112,
+        "row": 87,
+        "ref": "P1661",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-L1/L2 pulses comparison fault 2"
+      },
+      {
+        "page": 112,
+        "row": 88,
+        "ref": "P1662",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-injection lock fail after a power latch"
+      },
+      {
+        "page": 112,
+        "row": 89,
+        "ref": "P1663",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Reset fail after a power latch"
+      },
+      {
+        "page": 112,
+        "row": 90,
+        "ref": "P160B",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Queue Analogue To Digital Converter(QADC) multiplexor fault"
+      },
+      {
+        "page": 112,
+        "row": 91,
+        "ref": "P1690",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Queue Analogue To Digital Converter(QADC) solpe high fault"
+      },
+      {
+        "page": 112,
+        "row": 92,
+        "ref": "P1691",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Queue Analogue To Digital Converter(QADC) slope low fault"
+      },
+      {
+        "page": 112,
+        "row": 93,
+        "ref": "P1692",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Engine Control Unit (ECU)-Question (QST) timeout fault"
+      },
+      {
+        "page": 112,
+        "row": 94,
+        "ref": "P16D2",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Engine Control Unit (ECU)-Reduced torque mode fault"
+      },
+      {
+        "page": 112,
+        "row": 95,
+        "ref": "P1219",
+        "display": [
+          "s1221 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 2 Hz 闪烁",
+        "english": "Engine Control Unit (ECU)-Engine Control Unit (ECU) Software Monitoring fault"
+      },
+      {
+        "page": 112,
+        "row": 96,
+        "ref": "P2428",
+        "display": [
+          "s173 F00"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust over temperature fault"
+      },
+      {
+        "page": 112,
+        "row": 97,
+        "ref": "P0325",
+        "display": [
+          "s731 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Accelerometer 1 fault"
+      },
+      {
+        "page": 112,
+        "row": 98,
+        "ref": "P0330",
+        "display": [
+          "s731 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Accelerometer 2 fault"
+      },
+      {
+        "page": 112,
+        "row": 99,
+        "ref": "P062D",
+        "display": [
+          "s1612 F03",
+          "s1612 F06",
+          "s1612 F11"
+        ],
+        "amber": "常亮或以 1 Hz 闪烁",
+        "red": "常亮",
+        "english": "Injector Bank 1 fault"
+      },
+      {
+        "page": 112,
+        "row": 100,
+        "ref": "P062E",
+        "display": [
+          "s1613 F03",
+          "s1613 F06",
+          "s1613 F11"
+        ],
+        "amber": "常亮或以 1 Hz 闪烁",
+        "red": "常亮",
+        "english": "Injector Bank 2 fault"
+      },
+      {
+        "page": 112,
+        "row": 101,
+        "ref": "P0201",
+        "display": [
+          "s651 F05",
+          "s651 F06"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 1 Circuit fault"
+      },
+      {
+        "page": 112,
+        "row": 102,
+        "ref": "P0203",
+        "display": [
+          "s653 F05",
+          "s653 F06"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 2 Circuit fault"
+      },
+      {
+        "page": 112,
+        "row": 103,
+        "ref": "P0204",
+        "display": [
+          "s654 F05",
+          "s654 F06"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 3 Circuit fault"
+      },
+      {
+        "page": 112,
+        "row": 104,
+        "ref": "P0202",
+        "display": [
+          "s652 F05",
+          "s652 F06"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Injector 4 Circuit fault"
+      }
+    ],
+    "review_note": "核对单一参考码、全部仪表码、琥珀色与红色灯格和原文名称。"
+  }
+]

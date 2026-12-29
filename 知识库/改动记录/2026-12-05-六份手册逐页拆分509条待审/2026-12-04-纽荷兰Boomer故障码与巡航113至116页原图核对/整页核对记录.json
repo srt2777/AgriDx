@@ -1,0 +1,980 @@
+[
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 113,
+    "printed_page": "3-23",
+    "original_render_sha256": "601a7a64198f09c18870dc16131343caa7bb1a3df5e94577fc883f9a55d4a488",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-DTC-P2687",
+      "KB-NH-BOOMER-91800912-DTC-P0181",
+      "KB-NH-BOOMER-91800912-DTC-P0183",
+      "KB-NH-BOOMER-91800912-DTC-P0182",
+      "KB-NH-BOOMER-91800912-DTC-P0380",
+      "KB-NH-BOOMER-91800912-DTC-P0383",
+      "KB-NH-BOOMER-91800912-DTC-P0384",
+      "KB-NH-BOOMER-91800912-DTC-P0254",
+      "KB-NH-BOOMER-91800912-DTC-P0002",
+      "KB-NH-BOOMER-91800912-DTC-P0004",
+      "KB-NH-BOOMER-91800912-DTC-P0003",
+      "KB-NH-BOOMER-91800912-DTC-P0001",
+      "KB-NH-BOOMER-91800912-DTC-P0074",
+      "KB-NH-BOOMER-91800912-DTC-P0073",
+      "KB-NH-BOOMER-91800912-DTC-P0072",
+      "KB-NH-BOOMER-91800912-DTC-U0140",
+      "KB-NH-BOOMER-91800912-DTC-P0106",
+      "KB-NH-BOOMER-91800912-DTC-P0108",
+      "KB-NH-BOOMER-91800912-DTC-P0107",
+      "KB-NH-BOOMER-91800912-DTC-P029B",
+      "KB-NH-BOOMER-91800912-DTC-P02A3",
+      "KB-NH-BOOMER-91800912-DTC-P02A7",
+      "KB-NH-BOOMER-91800912-DTC-P029F",
+      "KB-NH-BOOMER-91800912-DTC-P1311",
+      "KB-NH-BOOMER-91800912-DTC-P1303",
+      "KB-NH-BOOMER-91800912-DTC-P029A",
+      "KB-NH-BOOMER-91800912-DTC-P02A2",
+      "KB-NH-BOOMER-91800912-DTC-P02A6",
+      "KB-NH-BOOMER-91800912-DTC-P029E"
+    ],
+    "validated_rows": [
+      {
+        "page": 113,
+        "row": 105,
+        "ref": "P2687",
+        "display": [
+          "s675 F03",
+          "s675 F05",
+          "s675 F06",
+          "s675 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Fuel heater driver fault"
+      },
+      {
+        "page": 113,
+        "row": 106,
+        "ref": "P0181",
+        "display": [
+          "s174 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Fuel temp sensor gradient fault"
+      },
+      {
+        "page": 113,
+        "row": 107,
+        "ref": "P0183",
+        "display": [
+          "s174 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Fuel temp sensor high fault"
+      },
+      {
+        "page": 113,
+        "row": 108,
+        "ref": "P0182",
+        "display": [
+          "s174 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Fuel temp sensor low fault"
+      },
+      {
+        "page": 113,
+        "row": 109,
+        "ref": "P0380",
+        "display": [
+          "s676 F05"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Glow Plug (GP) relay open circuit fault"
+      },
+      {
+        "page": 113,
+        "row": 110,
+        "ref": "P0383",
+        "display": [
+          "s676 F04"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Glow Plug (GP) relay short circuit to ground fault"
+      },
+      {
+        "page": 113,
+        "row": 111,
+        "ref": "P0384",
+        "display": [
+          "s676 F03"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "GP relay short circuit to source fault"
+      },
+      {
+        "page": 113,
+        "row": 112,
+        "ref": "P0254",
+        "display": [
+          "s1076 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Inlet Metering Valve (IMV) current trim drift fault"
+      },
+      {
+        "page": 113,
+        "row": 113,
+        "ref": "P0002",
+        "display": [
+          "s157 F11",
+          "s1076 F03",
+          "s1076 F04",
+          "s1076 F16",
+          "s1076 F18"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Inlet Metering Valve (IMV) control fault"
+      },
+      {
+        "page": 113,
+        "row": 114,
+        "ref": "P0004",
+        "display": [
+          "s1076 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Inlet Metering Valve (IMV) control feedback high fault"
+      },
+      {
+        "page": 113,
+        "row": 115,
+        "ref": "P0003",
+        "display": [
+          "s1076 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Inlet Metering Valve (IMV) control feedback low fault"
+      },
+      {
+        "page": 113,
+        "row": 116,
+        "ref": "P0001",
+        "display": [
+          "s1076 F05"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Inlet Metering Valve (IMV) driver signal open circuit fault"
+      },
+      {
+        "page": 113,
+        "row": 117,
+        "ref": "P0074",
+        "display": [
+          "s172 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Inlet Air Temp sensor signal gradient fault"
+      },
+      {
+        "page": 113,
+        "row": 118,
+        "ref": "P0073",
+        "display": [
+          "s172 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Inlet Air Temp sensor signal high fault"
+      },
+      {
+        "page": 113,
+        "row": 119,
+        "ref": "P0072",
+        "display": [
+          "s172 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Inlet Air Temp sensor signal low fault"
+      },
+      {
+        "page": 113,
+        "row": 120,
+        "ref": "U0140",
+        "display": [
+          "s5202 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Controller Area Network (CAN) message Time-out fault"
+      },
+      {
+        "page": 113,
+        "row": 121,
+        "ref": "P0106",
+        "display": [
+          "s106 F03",
+          "s106 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Intake Manifold Absolute Pressure sensor signal drift fault"
+      },
+      {
+        "page": 113,
+        "row": 122,
+        "ref": "P0108",
+        "display": [
+          "s106 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Intake Manifold Absolute Pressure sensor signal high fault"
+      },
+      {
+        "page": 113,
+        "row": 123,
+        "ref": "P0107",
+        "display": [
+          "s106 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Intake Manifold Absolute Pressure sensor signal low fault"
+      },
+      {
+        "page": 113,
+        "row": 124,
+        "ref": "P029B",
+        "display": [
+          "s0651 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector 1 Minimum Drive Pulse (MDP) value low fault"
+      },
+      {
+        "page": 113,
+        "row": 125,
+        "ref": "P02A3",
+        "display": [
+          "s653 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector 2 Minimum Drive Pulse (MDP) value low fault"
+      },
+      {
+        "page": 113,
+        "row": 126,
+        "ref": "P02A7",
+        "display": [
+          "s654 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector 3 Minimum Drive Pulse (MDP)value low fault"
+      },
+      {
+        "page": 113,
+        "row": 127,
+        "ref": "P029F",
+        "display": [
+          "s652 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector 4 Minimum Drive Pulse (MDP) value low fault"
+      },
+      {
+        "page": 113,
+        "row": 128,
+        "ref": "P1311",
+        "display": [
+          "s654 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "no Minimum Drive Pulse (MDP) updates occur fault 1"
+      },
+      {
+        "page": 113,
+        "row": 129,
+        "ref": "P1303",
+        "display": [
+          "s654 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "no Minimum Drive Pulse (MDP) updates occur fault 2"
+      },
+      {
+        "page": 113,
+        "row": 130,
+        "ref": "P029A",
+        "display": [
+          "s651 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector drift fault detection on Injector 1"
+      },
+      {
+        "page": 113,
+        "row": 131,
+        "ref": "P02A2",
+        "display": [
+          "s653 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector drift fault detection on Injector 2"
+      },
+      {
+        "page": 113,
+        "row": 132,
+        "ref": "P02A6",
+        "display": [
+          "s654 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector drift fault detection on Injector 3"
+      },
+      {
+        "page": 113,
+        "row": 133,
+        "ref": "P029E",
+        "display": [
+          "s652 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Injector drift fault detection on Injector 4"
+      }
+    ],
+    "review_note": "核对单一参考码、全部仪表码、琥珀色与红色灯格和原文名称。"
+  },
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 114,
+    "printed_page": "3-24",
+    "original_render_sha256": "3e1a2602099bce933d914f6d4ac95b638cce6834354970ca0232a922da669f28",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-DTC-P0605",
+      "KB-NH-BOOMER-91800912-DTC-P0603",
+      "KB-NH-BOOMER-91800912-DTC-P0604",
+      "KB-NH-BOOMER-91800912-DTC-P0088",
+      "KB-NH-BOOMER-91800912-DTC-P062F",
+      "KB-NH-BOOMER-91800912-DTC-P2135",
+      "KB-NH-BOOMER-91800912-DTC-P060D",
+      "KB-NH-BOOMER-91800912-DTC-P0120",
+      "KB-NH-BOOMER-91800912-DTC-P0220",
+      "KB-NH-BOOMER-91800912-DTC-P2138",
+      "KB-NH-BOOMER-91800912-DTC-P060E",
+      "KB-NH-BOOMER-91800912-DTC-P2120",
+      "KB-NH-BOOMER-91800912-DTC-P2125",
+      "KB-NH-BOOMER-91800912-DTC-P0191",
+      "KB-NH-BOOMER-91800912-DTC-P0093",
+      "KB-NH-BOOMER-91800912-DTC-P0190",
+      "KB-NH-BOOMER-91800912-DTC-P0193",
+      "KB-NH-BOOMER-91800912-DTC-P0192",
+      "KB-NH-BOOMER-91800912-DTC-P0087",
+      "KB-NH-BOOMER-91800912-DTC-P0089",
+      "KB-NH-BOOMER-91800912-DTC-P0615",
+      "KB-NH-BOOMER-91800912-DTC-P0617",
+      "KB-NH-BOOMER-91800912-DTC-P0616",
+      "KB-NH-BOOMER-91800912-DTC-P0113",
+      "KB-NH-BOOMER-91800912-DTC-P0112",
+      "KB-NH-BOOMER-91800912-DTC-P0114",
+      "KB-NH-BOOMER-91800912-DTC-P0111",
+      "KB-NH-BOOMER-91800912-DTC-P02E1",
+      "KB-NH-BOOMER-91800912-DTC-P02E9",
+      "KB-NH-BOOMER-91800912-DTC-P02E8"
+    ],
+    "validated_rows": [
+      {
+        "page": 114,
+        "row": 134,
+        "ref": "P0605",
+        "display": [
+          "s630 F02"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "ECU memory integrity fault - code"
+      },
+      {
+        "page": 114,
+        "row": 135,
+        "ref": "P0603",
+        "display": [
+          "s630 F02"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "ECU memory integrity fault - data / calibration"
+      },
+      {
+        "page": 114,
+        "row": 136,
+        "ref": "P0604",
+        "display": [
+          "s630 F02"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "ECU memory integrity fault - RAM"
+      },
+      {
+        "page": 114,
+        "row": 137,
+        "ref": "P0088",
+        "display": [
+          "s94 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Rail pressure control fault"
+      },
+      {
+        "page": 114,
+        "row": 138,
+        "ref": "P062F",
+        "display": [
+          "s630 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "ECU non volatile memory fault"
+      },
+      {
+        "page": 114,
+        "row": 139,
+        "ref": "P2135",
+        "display": [
+          "s91 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Foot Pedal Correlation track 1 over track 2 fault"
+      },
+      {
+        "page": 114,
+        "row": 140,
+        "ref": "P060D",
+        "display": [
+          "s91 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Foot pedal signal fault"
+      },
+      {
+        "page": 114,
+        "row": 141,
+        "ref": "P0120",
+        "display": [
+          "s91 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Foot pedal signal track 1 fault"
+      },
+      {
+        "page": 114,
+        "row": 142,
+        "ref": "P0220",
+        "display": [
+          "s91 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Foot pedal signal track 2 fault"
+      },
+      {
+        "page": 114,
+        "row": 143,
+        "ref": "P2138",
+        "display": [
+          "s29 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Hand pedal correlation track 1 over track 2 fault"
+      },
+      {
+        "page": 114,
+        "row": 144,
+        "ref": "P060E",
+        "display": [
+          "s29 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Hand pedal signal fault"
+      },
+      {
+        "page": 114,
+        "row": 145,
+        "ref": "P2120",
+        "display": [
+          "s29 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Hand pedal signal track 1 fault"
+      },
+      {
+        "page": 114,
+        "row": 146,
+        "ref": "P2125",
+        "display": [
+          "s29 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Hand pedal signal track 2 fault"
+      },
+      {
+        "page": 114,
+        "row": 147,
+        "ref": "P0191",
+        "display": [
+          "s157 F03",
+          "s157 F04",
+          "s157 F11",
+          "s157 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Rail pressure sensor fault (global)"
+      },
+      {
+        "page": 114,
+        "row": 148,
+        "ref": "P0093",
+        "display": [
+          "s157 F01"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Rail pressure sensor signal drop fault"
+      },
+      {
+        "page": 114,
+        "row": 149,
+        "ref": "P0190",
+        "display": [
+          "s157 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Rail pressure sensor signal grad fault"
+      },
+      {
+        "page": 114,
+        "row": 150,
+        "ref": "P0193",
+        "display": [
+          "s157 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Rail pressure sensor signal high fault"
+      },
+      {
+        "page": 114,
+        "row": 151,
+        "ref": "P0192",
+        "display": [
+          "s157 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Rail pressure sensor signal low fault"
+      },
+      {
+        "page": 114,
+        "row": 152,
+        "ref": "P0087",
+        "display": [
+          "s157 F10"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Rail Pressure build normal fault"
+      },
+      {
+        "page": 114,
+        "row": 153,
+        "ref": "P0089",
+        "display": [
+          "s157 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Rail pressure control error during ‘RVD-Only’ control"
+      },
+      {
+        "page": 114,
+        "row": 154,
+        "ref": "P0615",
+        "display": [
+          "s677 F31"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Starter motor relay global driver fault"
+      },
+      {
+        "page": 114,
+        "row": 155,
+        "ref": "P0617",
+        "display": [
+          "s677 F03",
+          "s677 F05"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Starter motor control relay - short circuit to ground detected"
+      },
+      {
+        "page": 114,
+        "row": 156,
+        "ref": "P0616",
+        "display": [
+          "s677 F04"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Starter motor control relay - short open circuit/short circuit to battery detected"
+      },
+      {
+        "page": 114,
+        "row": 157,
+        "ref": "P0113",
+        "display": [
+          "s105 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Intake manifold temp sensor high fault"
+      },
+      {
+        "page": 114,
+        "row": 158,
+        "ref": "P0112",
+        "display": [
+          "s105 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Intake manifold temp sensor low fault"
+      },
+      {
+        "page": 114,
+        "row": 159,
+        "ref": "P0114",
+        "display": [
+          "s105 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Intake manifold temp sensor noise fault"
+      },
+      {
+        "page": 114,
+        "row": 160,
+        "ref": "P0111",
+        "display": [
+          "s105 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Intake manifold temp sensor plausibility fault"
+      },
+      {
+        "page": 114,
+        "row": 161,
+        "ref": "P02E1",
+        "display": [
+          "s51 F07"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) control fault"
+      },
+      {
+        "page": 114,
+        "row": 162,
+        "ref": "P02E9",
+        "display": [
+          "s51 F03"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) position signal high fault"
+      },
+      {
+        "page": 114,
+        "row": 163,
+        "ref": "P02E8",
+        "display": [
+          "s51 F04"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) position signal low fault"
+      }
+    ],
+    "review_note": "核对单一参考码、全部仪表码、琥珀色与红色灯格和原文名称。"
+  },
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 115,
+    "printed_page": "3-25",
+    "original_render_sha256": "304719259ac2fafd336cedd651c291d36cc4549e337b60537ba38f35d286e55c",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-DTC-P02EB",
+      "KB-NH-BOOMER-91800912-DTC-P02E0",
+      "KB-NH-BOOMER-91800912-DTC-P02FA",
+      "KB-NH-BOOMER-91800912-DTC-P02E2",
+      "KB-NH-BOOMER-91800912-DTC-P02E3",
+      "KB-NH-BOOMER-91800912-DTC-P02E7",
+      "KB-NH-BOOMER-91800912-DTC-P0544",
+      "KB-NH-BOOMER-91800912-DTC-P0546",
+      "KB-NH-BOOMER-91800912-DTC-P0545",
+      "KB-NH-BOOMER-91800912-DTC-P2081",
+      "KB-NH-BOOMER-91800912-DTC-P2080",
+      "KB-NH-BOOMER-91800912-DTC-P0641",
+      "KB-NH-BOOMER-91800912-DTC-P0651",
+      "KB-NH-BOOMER-91800912-DTC-P0697",
+      "KB-NH-BOOMER-91800912-DTC-P2264",
+      "KB-NH-BOOMER-91800912-DTC-P2269",
+      "KB-NH-BOOMER-91800912-DTC-P0522"
+    ],
+    "validated_rows": [
+      {
+        "page": 115,
+        "row": 164,
+        "ref": "P02EB",
+        "display": [
+          "s51 F11"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) driver fault (current)"
+      },
+      {
+        "page": 115,
+        "row": 165,
+        "ref": "P02E0",
+        "display": [
+          "s51 F05"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) driver open circuit"
+      },
+      {
+        "page": 115,
+        "row": 166,
+        "ref": "P02FA",
+        "display": [
+          "s51 F16",
+          "s51 F18"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) driver fault(current)"
+      },
+      {
+        "page": 115,
+        "row": 167,
+        "ref": "P02E2",
+        "display": [
+          "s51 F04"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) driver short circuit to Ground"
+      },
+      {
+        "page": 115,
+        "row": 168,
+        "ref": "P02E3",
+        "display": [
+          "s51 F03"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) driver short circuit to Battery"
+      },
+      {
+        "page": 115,
+        "row": 169,
+        "ref": "P02E7",
+        "display": [
+          "s51 F10"
+        ],
+        "amber": "常亮",
+        "red": "原表留空",
+        "english": "Air Control Valve (ACV) learning position fault"
+      },
+      {
+        "page": 115,
+        "row": 170,
+        "ref": "P0544",
+        "display": [
+          "s1180 F31"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Manifold temp fault"
+      },
+      {
+        "page": 115,
+        "row": 171,
+        "ref": "P0546",
+        "display": [
+          "s1180 F03"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Manifold temp sensor high fault"
+      },
+      {
+        "page": 115,
+        "row": 172,
+        "ref": "P0545",
+        "display": [
+          "s1180 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Manifold temp sensor low fault"
+      },
+      {
+        "page": 115,
+        "row": 173,
+        "ref": "P2081",
+        "display": [
+          "s1180 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Manifold temp sensor noise fault"
+      },
+      {
+        "page": 115,
+        "row": 174,
+        "ref": "P2080",
+        "display": [
+          "s1180 F02"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Exhaust Manifold temp sensor plausibility fault"
+      },
+      {
+        "page": 115,
+        "row": 175,
+        "ref": "P0641",
+        "display": [
+          "s1079 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Engine Control Unit (ECU) Internal 5V Supply 1 fault"
+      },
+      {
+        "page": 115,
+        "row": 176,
+        "ref": "P0651",
+        "display": [
+          "s1080 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮或以 1 Hz 闪烁",
+        "english": "Engine Control Unit (ECU) Internal 5V Supply 2 fault"
+      },
+      {
+        "page": 115,
+        "row": 177,
+        "ref": "P0697",
+        "display": [
+          "s1080 F11"
+        ],
+        "amber": "原表留空",
+        "red": "1 Hz 闪烁",
+        "english": "Engine Control Unit (ECU) Internal 5V Supply 2 auxiliary fault"
+      },
+      {
+        "page": 115,
+        "row": 178,
+        "ref": "P2264",
+        "display": [
+          "s97 F03",
+          "s97 F04"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Water in fuel sensor fault"
+      },
+      {
+        "page": 115,
+        "row": 179,
+        "ref": "P2269",
+        "display": [
+          "s97 F02",
+          "s97 F11"
+        ],
+        "amber": "原表留空",
+        "red": "常亮",
+        "english": "Water in fuel detect"
+      },
+      {
+        "page": 115,
+        "row": 180,
+        "ref": "P0522",
+        "display": [
+          "s100 F02"
+        ],
+        "amber": "原表留空",
+        "red": "2 Hz 闪烁",
+        "english": "Engine oil pressure fault"
+      }
+    ],
+    "review_note": "核对单一参考码、全部仪表码、琥珀色与红色灯格和原文名称。"
+  },
+  {
+    "sha256": "79866d5cba7eb9879fb5b100ec6c780da34d46a89386bc18c0666b10e45f7c6c",
+    "physical_page": 116,
+    "printed_page": "3-26",
+    "original_render_sha256": "161c63403362a74c5611ce350d8912bdd343e13cb5679f0c2f426cb2e7f5be6a",
+    "draft_entry_ids": [
+      "KB-NH-BOOMER-91800912-CRUISE-001",
+      "KB-NH-BOOMER-91800912-CRUISE-002",
+      "KB-NH-BOOMER-91800912-CRUISE-003",
+      "KB-NH-BOOMER-91800912-CRUISE-004",
+      "KB-NH-BOOMER-91800912-CRUISE-005",
+      "KB-NH-BOOMER-91800912-CRUISE-006",
+      "KB-NH-BOOMER-91800912-CRUISE-007",
+      "KB-NH-BOOMER-91800912-CRUISE-008"
+    ],
+    "validated_rows": [],
+    "review_note": "核对开关、巡航指示灯和道路高速禁用条件。"
+  }
+]
