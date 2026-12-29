@@ -1,0 +1,641 @@
+[
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-002",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-003",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-004",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-005",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-006",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-007",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-008",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-009",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-010",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-011",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-012",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-013",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-014",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-015",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-016",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P134-017",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P135-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-001",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-002",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-003",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-004",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-005",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-006",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-007",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-008",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-009",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-010",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-011",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-012",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P136-013",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-001",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-002",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-003",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-004",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-005",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-006",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-007",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-008",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-009",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-010",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-011",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-012",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P137-013",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P138-001",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P138-002",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P138-003",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P138-004",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P139-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P139-002",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P139-003",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P140-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P141-001",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P141-002",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P142-001",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P142-002",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P143-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P143-002",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P143-003",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P144-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P144-002",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P144-003",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P144-004",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P144-005",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P144-006",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P145-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P145-002",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P145-003",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P145-004",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P145-005",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-P145-006",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  }
+]

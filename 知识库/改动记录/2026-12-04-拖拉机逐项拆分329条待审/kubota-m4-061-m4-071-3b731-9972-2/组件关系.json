@@ -1,0 +1,1856 @@
+[
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-001",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-002",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-003",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-004",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-005",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-006",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-007",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-008",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-009",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-010",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-011",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-012",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-013",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-014",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-015",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-016",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-017",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-018",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-019",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-020",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-021",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-022",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-023",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-024",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-025",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-026",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-027",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-028",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-029",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-030",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-031",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-032",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-033",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-034",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-FLUID-035",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-001",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-002",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-003",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-004",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-005",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-006",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-007",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-008",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-009",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-010",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-011",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-012",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-013",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-014",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-015",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-016",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-017",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-018",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-019",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-020",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-021",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-022",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-023",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-024",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-025",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-026",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-027",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-028",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT10-029",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-001",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-002",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-003",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-004",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-005",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-006",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-007",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-008",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-009",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-010",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-011",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-012",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-013",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-014",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-015",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-016",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-017",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-018",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-019",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-020",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-021",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-022",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-023",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-024",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-025",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-026",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-027",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-028",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-029",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-030",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-031",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-032",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-033",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-034",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-035",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-036",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-037",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-038",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-039",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-040",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-041",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-042",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-043",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-044",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-045",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-046",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-047",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-048",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-049",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-050",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-051",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-052",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-053",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT8-054",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-001",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-002",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-003",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-004",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-005",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-006",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-007",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-008",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-009",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-010",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-011",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-012",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-013",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-014",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-015",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-016",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-017",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-018",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-019",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-020",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-021",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-022",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-023",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-024",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-025",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-026",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-027",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-028",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-029",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-030",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-031",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-032",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-033",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-034",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-035",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-036",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-037",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-038",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-039",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-040",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-041",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-042",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-043",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-044",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-045",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-046",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-047",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-048",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-049",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-050",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-051",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-052",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-053",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-054",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-055",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-056",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-057",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-058",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-059",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-060",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-061",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-062",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-063",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-064",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-MAINT9-065",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-001",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-002",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-003",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-004",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-005",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-006",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-007",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-008",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-009",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-010",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-011",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-012",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-013",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-014",
+    "components": [
+      {
+        "component_id": "pto",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-015",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-016",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-017",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-018",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-019",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-020",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-021",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-022",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-KB-M4-3B731-TERM-023",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  }
+]

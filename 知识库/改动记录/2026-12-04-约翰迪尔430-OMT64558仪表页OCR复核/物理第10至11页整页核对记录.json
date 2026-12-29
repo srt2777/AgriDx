@@ -1,0 +1,46 @@
+[
+  {
+    "sha256": "0f4bd85a12060805024ec2f893bd0f36bd927ab964592e8404d831e95bb5c61d",
+    "physical_page": 10,
+    "printed_page": "8",
+    "draft_entry_ids": [
+      "KB-JD-430-OMT64558-P10-001",
+      "KB-JD-430-OMT64558-P10-002",
+      "KB-JD-430-OMT64558-P10-003",
+      "KB-JD-430-OMT64558-P10-004",
+      "KB-JD-430-OMT64558-P10-005",
+      "KB-JD-430-OMT64558-P10-006",
+      "KB-JD-430-OMT64558-P10-007",
+      "KB-JD-430-OMT64558-P10-008",
+      "KB-JD-430-OMT64558-P10-009",
+      "KB-JD-430-OMT64558-P10-010",
+      "KB-JD-430-OMT64558-P10-011",
+      "KB-JD-430-OMT64558-P10-012"
+    ],
+    "status": "全页正文已拆分，条目待人审",
+    "original_render_sha256": "e586b53479f2ddfbdae6242d87c93b50cd795dbbd6df6f98633f58e65c1b13b0"
+  },
+  {
+    "sha256": "0f4bd85a12060805024ec2f893bd0f36bd927ab964592e8404d831e95bb5c61d",
+    "physical_page": 11,
+    "printed_page": "9",
+    "draft_entry_ids": [
+      "KB-JD-430-OMT64558-P11-001",
+      "KB-JD-430-OMT64558-P11-002",
+      "KB-JD-430-OMT64558-P11-003",
+      "KB-JD-430-OMT64558-P11-004",
+      "KB-JD-430-OMT64558-P11-005",
+      "KB-JD-430-OMT64558-P11-006",
+      "KB-JD-430-OMT64558-P11-007",
+      "KB-JD-430-OMT64558-P11-008",
+      "KB-JD-430-OMT64558-P11-009",
+      "KB-JD-430-OMT64558-P11-010",
+      "KB-JD-430-OMT64558-P11-011",
+      "KB-JD-430-OMT64558-P11-012",
+      "KB-JD-430-OMT64558-P11-013",
+      "KB-JD-430-OMT64558-P11-014"
+    ],
+    "status": "全页正文已拆分，条目待人审",
+    "original_render_sha256": "4e70f952fe52543eca26ceab3a4936ca2c6bf12c8375748d3c548c6ab93fc92c"
+  }
+]

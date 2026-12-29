@@ -1,0 +1,42 @@
+[
+  {
+    "source_id": "SRC-KB-M4-061-M4-071-3B731-9972-2-US",
+    "brand": "久保田",
+    "model": "M4-061、M4-071",
+    "models": [
+      "M4-061",
+      "M4-071"
+    ],
+    "title": "Kubota Tractor Operator's Manual M4-061 M4-071",
+    "title_status": "已核对",
+    "title_evidence": "物理第1页封面",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "version": "美国版英语 3B731-9972-2",
+    "language": "英语",
+    "required_market": "US",
+    "emission_stage_unknown": true,
+    "path": "知识库/原始农机说明书/久保田/M4-061-M4-071/3B731-9972-2/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-m4-061-m4-071-operator-manual",
+    "status": "引用选页图文已核对。入库批次待人审。",
+    "scope_boundary": "美国版 3B731-9972-2 英语操作手册所列 M4-061、M4-071。按原件表格条件及实车配置核对。",
+    "source_level": "久保田厂商美国英语手册，经销商原件",
+    "storage_type": "link_and_source_record",
+    "collected_at": "2026-12-04",
+    "sha256": "8fbf3084d397f648bf60b289669ae52a1d8e9d0c3ee480d251afd04a2e63739a",
+    "bytes": 853,
+    "manual_sha256": "e732701049571c3dc6cb4dd257723af30785fc5eb3af77d24f434c94cdcd8d93",
+    "manual_bytes": 14797074,
+    "manual_pdf_pages": 164,
+    "hash_scope": "sha256/bytes 是来源记录，manual_* 对应原件 PDF",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261204-维修手册拆分/久保田-M4-061-M4-071-3B731术语.md",
+    "verified_pdf_pages": {
+      "1": "封面题名、美国英语、手册编号和两机型。",
+      "2": "前置页未标印刷页码，缩写表 20 行、加州警告及加拿大电磁兼容声明。",
+      "114": "印刷第 108 页，保养周期 A 到 P 组及行级引用。",
+      "115": "印刷第 109 页，保养周期 P、Q、R 组续表、脚注及工时 50–1900 小时速查。",
+      "116": "印刷第 110 页，工时 1950–3000 小时速查及带年限的保养组表。",
+      "117": "印刷第 111 页，润滑油、燃油、冷却液、加注、各部件注脂点和表下注释。"
+    }
+  }
+]

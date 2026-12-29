@@ -1,0 +1,46 @@
+[
+  {
+    "source_id": "SRC-JD-3025E-3038E-OMTR111966-I0-AU",
+    "brand": "约翰迪尔",
+    "model": "3025E、3038E",
+    "models": [
+      "3025E",
+      "3038E"
+    ],
+    "title": "3025E and 3038E Compact Utility Tractors Operator's Manual (Australia)",
+    "title_status": "已核对",
+    "title_evidence": "PDF 物理第1页封面",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "version": "OMTR111966 I0 英语澳大利亚版",
+    "language": "英语",
+    "required_market": "AU",
+    "emission_stage_unknown": true,
+    "path": "知识库/原始农机说明书/约翰迪尔/3025E-3038E/OMTR111966-I0-AU/来源记录.md",
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E",
+    "status": "引用选页图文已核对。入库批次待人审。",
+    "scope_boundary": "适用于澳大利亚版 3025E、3038E。依据 OMTR111966 I0，须核对随车说明书及本机对应配置。",
+    "source_level": "约翰迪尔澳大利亚版厂商手册原件",
+    "storage_type": "link_and_source_record",
+    "collected_at": "2026-12-04",
+    "sha256": "5b588e8b2f7e9bde471a67a0c7fda04f5eff1113e7759764493084a2087e721f",
+    "bytes": 1001,
+    "manual_sha256": "006d2d888e43f4b9f2cd057ad72b901451cf5fcdeae13121778f79adf68e4d1e",
+    "manual_bytes": 5337632,
+    "manual_pdf_pages": 148,
+    "hash_scope": "sha256/bytes 是来源记录，manual_* 对应原件 PDF",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261204-维修手册拆分/约翰迪尔-3025E-3038E-OMTR111966-I0-AU.md",
+    "verified_pdf_pages": {
+      "1": "澳大利亚版，3025E 与 3038E，OMTR111966 ISSUE I0，英语。",
+      "7": "实际印刷页 00-1，产品外观、商标与术语表。",
+      "8": "实际印刷页 00-2，术语表续页与地区代码图例。",
+      "54": "实际印刷页 50B-1，机械前驱的操作图、制动、行驶条件与轮胎。",
+      "55": "实际印刷页 50C-1，差速锁操作、后桥作用与踏板图。",
+      "58": "实际印刷页 70-1，液压油暖机、冷车表现与章节导航。",
+      "63": "实际印刷页 70B-1，软管接拆、选择控制阀、动臂浮动、锁止杆，两幅标号图。",
+      "127": "实际印刷页 400-1，发动机、传动及液压规格。",
+      "128": "实际印刷页 400-2，电气、液体容量、行驶速度和尺寸。",
+      "129": "实际印刷页 400-3，防护架高度、前桥离地间隙、整机质量、三点悬挂及牵引。"
+    }
+  }
+]
