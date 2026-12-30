@@ -1548,7 +1548,7 @@ export function fieldReply(s: FieldReport): DiagnosticReply {
     s.precaution === 'beneath' ?
     '提醒下方人员立即撤离车辆下方和农具夹挤区，旁人保持安全距离。不要启动或移动车辆、操作升降、用手托扶或松油管。按本机应急规程安全停机并防止误动作。若有人被困、受伤或无法安全撤离，立即呼叫专业救援。' :
     s.precaution === 'touch' ?
-      '不要伸手摸、堵或擦漏点，手套也挡不住高压液流。先远离泄漏处并提醒旁人避开，按本机规程安全停机，交给专业人员处理。若油液可能已射入皮肤，即使伤口很小也应立即急诊，说明可能是高压液体注射伤。' :
+      '不要伸手靠近漏点。高压油能穿透皮肤，即使戴着手套也不能用手探漏、堵漏或擦拭。先远离泄漏处并提醒旁人避开，按本机规程安全停机，交给专业人员处理。若油液可能已射入皮肤，即使伤口很小也应立即急诊，说明可能是高压液体注射伤。' :
       contrastAdvice(s) ?? focusAdvice(s);
   let understanding = report && !fieldDanger(s) ? '你提到' + report + '。' + branch : branch;
   if (s.noiseTableRequest) {
