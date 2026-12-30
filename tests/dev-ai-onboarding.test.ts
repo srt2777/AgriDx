@@ -6,7 +6,7 @@ import path from 'node:path';
 import { tmpdir } from 'node:os';
 import { prepareSite, validateSite } from '../scripts/dev-preview-gateway/prepare-site.mjs';
 import { gatewaySourceHash } from '../scripts/dev-preview-gateway/hash.mjs';
-import { gatewayHashStatus, gatewayMeetsRequirements } from '../src/dev-preview/gateway-compat';
+import { gatewayCompatibility, gatewayHashStatus, gatewayMeetsRequirements } from '../src/dev-preview/gateway-compat';
 
 test('V4 site identity is checked against its own registration', () => {
   const root=mkdtempSync(path.join(tmpdir(),'agridx-site-check-'));const target=path.join(root,'site');
@@ -40,6 +40,16 @@ test('prepares a registered V4 checkout and preserves existing migrations', () =
     assert.ok(readFileSync(path.join(target,'dist/drizzle/0002_worried_iron_patriot.sql'),'utf8').includes('last_test_ok'));
   } finally { rmSync(temp,{recursive:true,force:true}); }
 });
+test('release history distinguishes unavailable features from schema and connectivity issues', () => {
+  const requirements = { minimumSchema: 2, capabilities: ['onboarding', 'customEndpoint'] };
+  const gateway = { schemaVersion: 2, capabilities: { onboarding: true } };
+  assert.deepEqual(gatewayCompatibility(gateway, requirements), { status: 'missing', missing: ['customEndpoint'] });
+  assert.equal(gatewayCompatibility({ ...gateway, schemaVersion: 1 }, requirements).status, 'schema');
+  assert.equal(gatewayCompatibility({ schemaVersion: 2 }, requirements).status, 'unknown');
+  assert.equal(gatewayCompatibility(null, requirements).status, 'unknown');
+  assert.equal(gatewayCompatibility({ ...gateway, capabilities: { ...gateway.capabilities, customEndpoint: true } }, requirements).status, 'ready');
+});
+
 test('gateway compatibility uses schema and capabilities and does not infer source identity', () => {
   const requirement={minimumSchema:2,capabilities:['onboarding','readiness']}, hash=gatewaySourceHash();
   const gateway={gatewayVersion:'1.1.0',schemaVersion:2,capabilities:{onboarding:true,readiness:true},gatewaySourceHash:hash};

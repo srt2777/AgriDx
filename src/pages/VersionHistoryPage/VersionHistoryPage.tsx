@@ -10,7 +10,7 @@ import { version } from '../../../package.json';
 import { useLang } from '@/hooks/useLang';
 import { groupReleases, topics, type Release, type ReleaseGroup } from '@/features/updates/release-groups';
 import { UI_RELEASE } from '@/lib/ui-versions';
-import { gatewayHashStatus, gatewayMeetsRequirements, type GatewayIdentity } from '../../dev-preview/gateway-compat';
+import { gatewayHashStatus, gatewayCompatibility, type GatewayIdentity } from '../../dev-preview/gateway-compat';
 import './version-history.css';
 
 const labels: Record<string, [string, string]> = {
@@ -72,6 +72,26 @@ function RecordGroup({ group }: { group: ReleaseGroup }) {
   </article>;
 }
 
+function GatewayDetails({ gateway }: { gateway: GatewayIdentity | null }) {
+  const { t } = useUiCopy();
+  const requirements = typeof __AGRIDX_GATEWAY_REQUIRED__ === 'undefined' ? null : __AGRIDX_GATEWAY_REQUIRED__;
+  if (!requirements || !gateway) return t('开发网关状态未验证。', 'Development gateway status is unverified.');
+  const version = gateway.gatewayVersion || t('版本未知', 'version unknown');
+  const result = gatewayCompatibility(gateway, requirements);
+  if (result.status === 'unknown') return t('开发网关未返回完整的兼容信息。', 'Gateway compatibility details are incomplete.');
+  if (result.status === 'schema') return t(
+    `开发网关 ${version} 的接口版本为 ${gateway.schemaVersion}，此构建需要 ${requirements.minimumSchema} 或更高版本。`,
+    `Development gateway ${version} uses schema ${gateway.schemaVersion}. This build requires ${requirements.minimumSchema} or later.`);
+  if (result.status === 'missing') {
+    const features = result.missing.map(name => name === 'customEndpoint' ? t('自定义模型接口', 'custom model endpoints') : name);
+    return t(`开发网关 ${version} 暂不支持${features.join('、')}。`, `Development gateway ${version} does not support ${features.join(', ')}.`);
+  }
+  const hash = gatewayHashStatus(gateway, requirements.sourceHash);
+  const source = hash === 'match' ? t('源码一致', 'source matches')
+    : hash === 'mismatch' ? t('源码与此构建不同', 'source differs from this build') : t('源码未验证', 'source unverified');
+  return t(`开发网关 ${version}，${source}。`, `Development gateway ${version}, ${source}.`);
+}
+
 export default function VersionHistoryPage() {
   const lang = useLang();
   const [includeLegacy, setIncludeLegacy] = useState(false);
@@ -88,8 +108,6 @@ export default function VersionHistoryPage() {
   const { t, format, separator } = useUiCopy(lang);
   const missing = t('未记录', 'Not recorded');
   const commit = typeof __AGRIDX_BUILD_COMMIT__ !== 'undefined' ? __AGRIDX_BUILD_COMMIT__ : '';
-  const requirements = typeof __AGRIDX_GATEWAY_REQUIRED__ === 'undefined' ? { minimumSchema: 2, capabilities: ['onboarding', 'modelList', 'validationState', 'readiness', 'customEndpoint'], sourceHash: '' } : __AGRIDX_GATEWAY_REQUIRED__;
-  const gatewayHash = gatewayHashStatus(gateway, requirements.sourceHash);
   const groups = useMemo(() => groupReleases(history.releases, { grouped, search, includeLegacy }), [grouped, search, includeLegacy]);
   const count = groups.reduce((sum, group) => sum + group.records.length, 0);
   const active = Math.min(page, Math.max(1, Math.ceil(groups.length / HISTORY_PAGE_SIZE)));
@@ -111,11 +129,7 @@ export default function VersionHistoryPage() {
         ? <a href={'https://github.com/' + history.repository + '/commit/' + commit} target="_blank" rel="noopener noreferrer"><code>{commit}</code><ExternalLink size={14} /></a>
         : <strong>{missing}</strong>}</div>
       <p>{t('日期采用上海时区。日志保留当时的部署记录，正式站状态需单独核对。', 'Log dates use Shanghai time. Historical deployment notes do not establish the current production version.')}</p>
-      {typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__ && <p>{!gateway
-        ? t('开发网关状态未验证，请检查连接。', 'Development gateway status is unverified; check the connection.')
-        : gatewayMeetsRequirements(gateway, requirements)
-        ? t(`开发网关 ${gateway?.gatewayVersion || '版本未知'}，源码${gatewayHash === 'match' ? '一致' : gatewayHash === 'mismatch' ? '不一致，需重新部署网关' : '未验证'}。`, `Development gateway ${gateway?.gatewayVersion || 'unknown'}. Source ${gatewayHash === 'match' ? 'matches' : gatewayHash === 'mismatch' ? 'differs, redeploy gateway' : 'unverified'}.`)
-        : t(`开发网关 ${gateway?.gatewayVersion || '版本未知'} 未满足前端要求（schema ≥ ${requirements.minimumSchema}），需重新部署网关。`, `Development gateway ${gateway?.gatewayVersion || 'unknown'} does not meet frontend requirements (schema ≥ ${requirements.minimumSchema}); redeploy the gateway.`)}</p>}
+      {typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__ && <p><GatewayDetails gateway={gateway} /></p>}
     </details>
     <div className="history-toolbar">
       <div className="history-switch" role="group" aria-label={t('查看方式', 'View')}>
@@ -130,7 +144,10 @@ export default function VersionHistoryPage() {
       <label><input type="checkbox" checked={includeLegacy} onChange={event => { setIncludeLegacy(event.target.checked); setPage(1); }} />{t('包含 v2', 'Include v2')}</label>
     </div>
     <div className="history-page-control">
-      <span role="status">{t(count + ' 个版本', count + ' releases')}{groups.length < count && separator + t(groups.length + ' 组', groups.length + ' groups')}</span>
+      <span role="status">
+        {t(count + ' 个版本', count === 1 ? '1 release' : count + ' releases')}
+        {groups.length < count && separator + t(groups.length + ' 组', groups.length === 1 ? '1 group' : groups.length + ' groups')}
+      </span>
       <ListPager label={t('版本记录分页', 'Version pages')} page={active} size={HISTORY_PAGE_SIZE} count={groups.length} onChange={setPage} />
     </div>
     {!groups.length && <p>{t('没有找到匹配的版本记录。', 'No matching version found.')}</p>}
