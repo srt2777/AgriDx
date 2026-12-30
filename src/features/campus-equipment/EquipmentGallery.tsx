@@ -1,8 +1,11 @@
+import SectionLink from '../sections/SectionLink';
+import { sectionFrom } from '../sections/route';
+import SectionPage from '../sections/SectionPage';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, BookOpen, Box, Boxes, Camera, ChevronLeft, ChevronRight, CircleHelp,
-  Crosshair, Focus, Layers3, MapPin, Maximize2, MessageSquareText, Minimize2, Minus, Move3d,
+  Crosshair, Download, Focus, Layers3, MapPin, Maximize2, MessageSquareText, Minimize2, Minus, Move3d,
   Pause, Play, Plus, RotateCcw, Search } from 'lucide-react';
 import { useSceneDeadline } from '@/hooks/useSceneDeadline';
 import { useLang } from '@/hooks/useLang';
@@ -13,6 +16,8 @@ import { assemblyFocus, assemblyLabel, deviceTitle, exhibit, exhibitPath, hallAs
 import type { Viewer, ViewState } from './inspect-model';
 import { exhibitQuestion } from '../../../shared/equipment-reference';
 import { drawDimension, exhibitDimensions, type Dimension } from './exhibit-dimensions';
+import { DetailNotice, DetailSwitch } from '../inspection/DetailSwitch';
+import { insideBonnet, inspectionAssemblies, inspectionPath, useInspectionDetail, type Level } from '../inspection/detail';
 import ProductRender from './ProductRender';
 import { canDrive, fieldLink } from './field-route';
 
@@ -69,7 +74,7 @@ function EquipmentIndex({ zone, find, zh }: { zone: string; find: string; zh: bo
 }
 
 function assetState(id: Machine['id'], selected: string | null = null): ViewState {
-  return { ...assemblyFocus(id, selected), separated: false, spinning: false, reduced: false, revision: 0 };
+  return { ...assemblyFocus(id, selected), openHood: insideBonnet(selected), separated: false, spinning: false, reduced: false, revision: 0 };
 }
 const angles: [CameraView, string, string][] = [
   ['angle', '斜视', '3/4'], ['front', '正面', 'Front'], ['side', '侧面', 'Side'], ['rear', '后方', 'Rear'], ['top', '俯视', 'Top'],
@@ -79,7 +84,9 @@ function Inspection({ item, zh, zone, find, part }: {
   item: Machine; zh: boolean; zone: string; find: string; part: string | null;
 }) {
   const id = item.id;
-  const { assemblies: names } = hallAssets[id];
+  const { fine: requested, level, recovered, choose, recover } = useInspectionDetail('6m', insideBonnet(part));
+  const fine = id === 'a2' && requested;
+  const names = fine ? inspectionAssemblies : hallAssets[id].assemblies;
   const heading = deviceTitle(item, zh);
   const group = HALL_ZONES.find(z => z.id === item.zone)!;
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -98,7 +105,22 @@ function Inspection({ item, zh, zone, find, part }: {
   const ready = status === 'ready';
   const prepared = status === 'preparing' || ready;
   const problem = status === 'error';
-  useSceneDeadline(!ready && !problem, id + attempt, () => setStatus('error'));
+  const reload = useCallback(() => {
+    setStatus('loading');
+    setAttempt(n => n + 1);
+    setManual(false);
+    setView(old => insideBonnet(old.selected) ? assetState(id) :
+      { ...old, openHood: false, spinning: false, revision: old.revision + 1 });
+  }, [id]);
+  function changeLevel(next: Level) {
+    choose(next);
+    reload();
+  }
+  const unavailable = useCallback(() => {
+    if (fine && recover()) reload();
+    else setStatus('error');
+  }, [fine, recover, reload]);
+  useSceneDeadline(!ready && !problem, id + attempt, unavailable);
   const selected = view.selected;
   const active = selected && assemblyLabel(selected, zh, id);
   const all = matchingEquipment(zone, find);
@@ -112,6 +134,7 @@ function Inspection({ item, zh, zone, find, part }: {
   const select = useCallback((key: string | null) => {
     setManual(false);
     setView(old => ({ ...old, ...assemblyFocus(id, key, old), spinning: false, dimension: undefined,
+      openHood: !old.separated && (insideBonnet(key) || (old.openHood && key === null)),
       revision: old.revision + 1 }));
   }, [id]);
   const pose = (angle: CameraView) => {
@@ -152,7 +175,7 @@ function Inspection({ item, zh, zone, find, part }: {
       if (signal.aborted) return;
       controller.abort();
       viewer.current = null;
-      setStatus('error');
+      unavailable();
     };
     async function start() {
       const { createViewer } = await import('./inspect-model');
@@ -170,7 +193,7 @@ function Inspection({ item, zh, zone, find, part }: {
         bearing: angle => {
           if (compass.current) compass.current.style.transform = 'rotate(' + angle + 'rad)';
         },
-      });
+      }, fine);
       if (signal.aborted) return;
       viewer.current = next;
       setStatus('preparing');
@@ -180,7 +203,7 @@ function Inspection({ item, zh, zone, find, part }: {
       controller.abort();
       viewer.current = null;
     };
-  }, [id, attempt, select, problem]);
+  }, [id, attempt, select, problem, fine, unavailable]);
   useLayoutEffect(() => {
     if (prepared) viewer.current?.show({ ...view, spinning: view.spinning && !reduce, reduced: reduce });
   }, [view, prepared, reduce]);
@@ -211,13 +234,14 @@ function Inspection({ item, zh, zone, find, part }: {
     <header className="machine-title">
       <Link to={target('all', zone, find)}><ArrowLeft size={16} />{t('农机展厅', 'Gallery')}</Link>
       <div className="machine-title-actions">
-        <button className="machine-open-photo" type="button" aria-haspopup="dialog"
+        {id === 'a2' ? <DetailSwitch zh={zh} level={level} change={changeLevel} /> :
+          <button className="machine-open-photo" type="button" aria-haspopup="dialog"
           aria-label={t('查看产品渲染图', 'View product render')} title={t('查看产品渲染图', 'View product render')}
           onClick={() => {
             setTips(false);
             if (view.spinning) setView({ ...view, spinning: false });
             setPicture(true);
-          }}><Camera size={17} /><span>{t('产品图', 'Render')}</span></button>
+          }}><Camera size={17} /><span>{t('产品图', 'Render')}</span></button>}
         <nav aria-label={t('切换展机', 'Switch machine')}>
           <Link to={jump(-1)} aria-label={t('上一台', 'Previous machine')}><ChevronLeft size={18} /></Link>
           <span>{index + 1} / {cycle.length}</span>
@@ -225,13 +249,15 @@ function Inspection({ item, zh, zone, find, part }: {
         </nav>
       </div>
     </header>
+    {id === 'a2' && recovered && !problem && <DetailNotice zh={zh} />}
     <div className="machine-banner">
       <h1>{heading}</h1>
       <span>{group.id} · {zh ? group.zh : group.en}{(layout?.referenceModel || layout?.illustrative) && ' · ' + t(...layout.variant)}</span>
     </div>
     <div className={'machine-bay' + (enlarged ? ' is-large' : '')} onClickCapture={revealModel}>
       <div className="machine-display">
-        <div className="machine-stage" data-machine={id} data-state={status}>
+        <div className="machine-stage" data-machine={id} data-state={status} data-detail={fine ? 'fine' : 'light'}
+          data-hood={view.openHood ? 'open' : 'closed'}>
           <img className="machine-loading" src={publicAsset(exhibitPath(id, 'webp'))} alt={ready ? '' : heading} />
           <canvas key={attempt} ref={canvas} tabIndex={ready ? 0 : -1} role="img" onKeyDown={keyDown}
             aria-label={heading + t('，三维结构示意。方向键旋转，加减键缩放，Home 复位。', '. 3D illustration. Rotate with arrows, zoom with + and −, reset with Home.')} />
@@ -243,7 +269,7 @@ function Inspection({ item, zh, zone, find, part }: {
           <div className="machine-stage-caption">
             <span aria-live="polite"><Box size={15} />{ready ? view.dimension ? t(view.dimension.zh, view.dimension.en) :
               active ? active[0] : t('整机视图', 'Whole machine') :
-              problem ? t('静态预览', 'Still preview') : t('载入三维模型…', 'Loading model…')}</span>
+              problem ? t('静态预览', 'Still preview') : fine ? t('载入精细模型…', 'Loading detail…') : t('载入三维模型…', 'Loading model…')}</span>
             <div>
               <button type="button" disabled={!ready} onClick={() => setTips(!tips)} aria-expanded={tips} aria-controls="machine-tips"
                 aria-label={t('操作说明', 'Controls')}><CircleHelp size={18} /></button>
@@ -281,8 +307,14 @@ function Inspection({ item, zh, zone, find, part }: {
               aria-pressed={ready && !manual && !view.spinning && view.view === value}>{t(cn, en)}</button>)}
           </div>
           <div role="group" aria-label={t('展机动态', 'Model motion')}>
+            {fine && <button type="button" className="machine-hood" aria-pressed={!!view.openHood} disabled={!ready}
+              onClick={() => {
+                setManual(false);
+                setView({ ...assetState(id), openHood: !view.openHood, revision: view.revision + 1 });
+              }}>{view.openHood ? t('合上机罩', 'Close hood') : t('打开机罩', 'Lift hood')}</button>}
             <button type="button" disabled={!ready} aria-pressed={view.separated}
               onClick={() => { setManual(false); setView({ ...view, dimension: undefined, separated: !view.separated,
+                openHood: view.separated && insideBonnet(selected),
                 isolated: view.separated && assemblyFocus(id, selected).isolated, spinning: false }); }}>
               <Boxes size={16} />{view.separated ? t('合拢', 'Assemble') : t('分解', 'Explode')}</button>
             {!reduce && <button type="button" disabled={!ready} aria-pressed={view.spinning}
@@ -308,6 +340,7 @@ function Inspection({ item, zh, zone, find, part }: {
             setManual(false); setView({ ...view, dimension: undefined, isolated: !view.isolated, spinning: false });
           }}><Focus size={16} />{view.isolated ? t('显示周边部件', 'Show context') : t('单独查看', 'Isolate')}</button>}
         </div>
+        {id === 'a2' && <SectionLink machine="6m" part={selected} zh={zh} />}
         {layout && <details className="machine-specs">
           <summary>{t(...layout.variant)}<span>{t('尺寸依据', 'Sources')}</span></summary>
           <p>{t(...layout.scope)}</p>
@@ -316,6 +349,9 @@ function Inspection({ item, zh, zone, find, part }: {
             {link.title}<ArrowUpRight size={14} /></a>)}
         </details>}
         <div className="machine-citations">
+          {id === 'a2' && <a href={publicAsset(fine ? inspectionPath('6m') : exhibitPath(id, 'glb'))}
+            download={fine ? 'AgriDx-6M-2104.glb' : 'AgriDx-6M-2104-light.glb'}>
+            <Download size={16} />{t('下载模型', 'Download model')}</a>}
           <Link to="/chat" state={{ question: ask }}><MessageSquareText size={17} />{t('问智能助手', 'Ask agent')}</Link>
           <Link to={'/knowledge?' + new URLSearchParams({ collection: 'archive', q: keyword })}>
             <BookOpen size={16} />{t('查资料', 'Search')}</Link>
@@ -339,7 +375,10 @@ export default function EquipmentGallery() {
   const zone = HALL_ZONES.find(z => z.id === params.get('zone'))?.id ?? 'all';
   const find = (params.get('find') ?? '').slice(0, 64);
   const item = exhibit(params.get('equipment') ?? '');
-  const part = item ? hallAssets[item.id].assemblies.find(key => key === params.get('part')) ?? null : null;
+  const names = item?.id === 'a2' ? inspectionAssemblies : item ? hallAssets[item.id].assemblies : [];
+  const part = names.find(key => key === params.get('part')) ?? null;
+  const section = sectionFrom('6m', params);
+  if (section) return <SectionPage machine="6m" section={section} zh={zh} />;
   return <div className="equipment-gallery" data-ui-version="new">
     {item ? <Inspection key={item.id + ':' + part} item={item} part={part} zone={zone} find={find} zh={zh} /> :
       <EquipmentIndex zone={zone} find={find} zh={zh} />}

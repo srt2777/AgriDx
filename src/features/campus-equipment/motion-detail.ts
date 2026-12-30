@@ -58,10 +58,11 @@ export function motionBudget() {
 /** Let the browser downsample thin grilles, decals and highlights once the
  * camera stops. Extra samples are confined to small buffers. Keep the
  * existing limits during a gesture, on large displays and on slow GPUs. */
-export function inspectionRatios(width: number, height: number, density: number) {
+export function inspectionRatios(width: number, height: number, density: number, fine = false) {
   const area = Math.max(1, width * height);
   const moving = Math.min(density || 1, 1.65, Math.sqrt(2_200_000 / area));
-  const extra = Math.min(Math.max(1.5, density), 2, Math.sqrt(840_000 / area));
+  const extra = fine ? Math.min(2, Math.sqrt(3_200_000 / area)) :
+    Math.min(Math.max(1.5, density), 2, Math.sqrt(840_000 / area));
   return {
     still: Math.max(moving, extra),
     moving,

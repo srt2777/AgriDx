@@ -1,3 +1,5 @@
+import inspection from '../../shared/inspection-models.json' with { type: 'json' };
+import { cutawayInquiry } from './cutaway-inquiry';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import { assemblyLabel, chinese, english, exhibitDimensions, exhibitQuestion, hallAssets,
   type DeviceId, type Dimension } from '../../shared/equipment-reference';
@@ -13,7 +15,7 @@ function drafts() {
   for (const id of Object.keys(hallAssets) as DeviceId[]) {
     for (const zh of [true, false]) {
       choices.set(exhibitQuestion(id, zh), { id, zh });
-      for (const part of hallAssets[id].assemblies) {
+      for (const part of id === 'a2' ? inspection['6m'].assemblies : hallAssets[id].assemblies) {
         choices.set(exhibitQuestion(id, zh, part), { id, zh, part });
         if (zh) choices.set(chinese[id] + '的' + assemblyLabel(part, true, id)[0] + '，有哪些需要核对的资料？',
           { id, zh, part });
@@ -34,6 +36,10 @@ function drafts() {
 }
 
 function checkFor(part: string, zh: boolean) {
+  if (part === 'engine' || part === 'radiator') {
+    return zh ? '核对发动机铭牌、整机序列号和手册版次。实机检查前要停机、隔离动力，等风扇停稳和冷却系统降温。勿打开热的压力盖。' :
+      'Check the engine plate, tractor serial number and manual edition. Before inspection shut down, isolate power, wait for the fan to stop and allow the system to cool. Never remove a hot pressure cap.';
+  }
   if (['front', 'rear', 'wheel', 'tracks'].includes(part)) {
     return zh ? '核对铭牌和行走装置规格。轮胎看胎侧完整标记及单双轮，履带看型号。' :
       'Check the model plate and running gear. Record full sidewall markings and single or dual fitment, or the track model.';
@@ -58,6 +64,8 @@ function checkFor(part: string, zh: boolean) {
  * displayed specification. They never create simulated diagnostic facts. */
 export function exhibitInquiry(question: string): DiagnosticReply | undefined {
   if (question.length > 180 || !/农机大厅|gallery|有哪些需要核对的资料/.test(question)) return;
+  const cutaway = cutawayInquiry(question);
+  if (cutaway) return cutaway;
   const selection = (gallery ??= drafts()).get(normalized(question));
   if (!selection) return;
   const { id, zh, part, dimension } = selection;
@@ -82,12 +90,18 @@ export function exhibitInquiry(question: string): DiagnosticReply | undefined {
       reply.sourceNote = layout.source[lang] + ' · ' + layout.links.map(link => link.title).join(' / ');
     }
   } else if (part) {
+    if (id === 'a2' && (part === 'engine' || part === 'radiator')) {
+      reply.illustration = part === 'engine' ? { machine: '6m', section: 'engine', piece: 'block' } :
+        { machine: '6m', section: 'cooling', piece: 'radiator' };
+    }
     const [label, description] = assemblyLabel(part, zh, id);
     reply.understanding = title + ' · ' + label + '\n' + description + '\n' + checkFor(part, zh);
   } else {
     const parts = hallAssets[id].assemblies.map(key => assemblyLabel(key, zh, id)[0]).join(zh ? '、' : ', ');
     reply.understanding = zh ? title + ' 可分区查看' + parts + '。\n点选一个部件可聚焦，单独显示可看清轮廓。分解视图只说明相对位置。' :
       title + ' includes ' + parts + '.\nSelect a part to focus, or isolate it to see its shape. Exploding the model illustrates relative placement.';
+    if (id === 'a2') reply.understanding += zh ? '\n切到精细模型，可打开机罩，分别查看发动机和散热器。' :
+      '\nSelect Fine to lift the hood and inspect the engine and radiator.';
     if (layout) reply.understanding += '\n' + layout.scope[lang];
   }
   return reply;

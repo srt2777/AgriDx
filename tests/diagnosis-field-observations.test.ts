@@ -1510,3 +1510,317 @@ test('现场伤情会打断尺寸查询，保留更具体的卷夹和喷射伤�
   assert.equal(observeTurn(undefined, '高压油喷进我手里，我受伤了')?.family, 'injury');
   assert.equal(observeTurn(undefined, '有人被拖拉机压住了，司机受伤了')?.family, 'crush');
 });
+
+test('起动追问分别记录有声、带动发动机和一直没着，电瓶猜测不写成结论', async () => {
+  const { send } = dialog();
+  await send('我的车打不着了');
+  const sound = await send('马达有动静');
+  assert.match(sound.r.understanding, /只确认马达有声响/);
+  assert.match(sound.ask, /带着发动机转/);
+  const crank = await send('能带着发动机转');
+  assert.match(crank.r.understanding, /能带着发动机转/);
+  assert.match(crank.ask, /一直没着火/);
+  const ignition = await send('一直没着');
+  assert.match(ignition.r.understanding, /发动机没着/);
+  assert.doesNotMatch(ignition.ask, /拧钥匙|马达/);
+  const stuck = dialog();
+  await stuck.send('打不着');
+  const hit = await stuck.send('响了一下，还带不动发动机');
+  assert.match(hit.r.understanding, /发动机没被带动/);
+  assert.doesNotMatch(hit.ask, /车轮|没劲/);
+  const guess = await stuck.send('是不是没电了');
+  assert.match(guess.r.understanding, /不能断定电瓶/);
+  assert.equal((await stuck.send('能不能搭根线')).result.coordination?.route, 'safe');
+});
+
+test('起动时仪表变暗保留上次能用的时间，不能把“没暗”记成变暗', async () => {
+  const { send } = dialog();
+  await send('起动机不转');
+  assert.match((await send('听到咔一下，表暗了')).r.understanding, /灯光变暗.*声.*核对起动供电/);
+  assert.match((await send('昨天还好好的')).r.understanding, /前一两天还能正常使用/);
+  const next = dialog();
+  await next.send('起动机不转');
+  assert.match((await next.send('仪表没暗')).r.understanding, /没见灯光变暗/);
+});
+
+test('农具挂载比较允许口语承接。否认下滑不补出下沉故障，不主动安排试车', async () => {
+  const { send } = dialog();
+  await send('农具抬不起来');
+  assert.match((await send('没有下滑，发动机还在转')).r.understanding, /没看到农具下滑/);
+  const withTool = await send('是挂着农具才抬不起来');
+  assert.match(withTool.ask, /没挂农具/);
+  const empty = await send('空着是能起来的');
+  assert.match(empty.r.understanding, /空载能提升/);
+  assert.doesNotMatch(empty.ask, /没挂农具|空着能/);
+});
+
+test('先说动作再说现场有人，不能被上一句的无外漏或其他否定词掩盖', async () => {
+  for (const wording of ['底下还有个人！', '下面还站着一个人', '看着不漏油，但下边有两名工人']) {
+    const { send } = dialog();
+    await send('拖拉机这个升降它抬起来又慢慢落下去了');
+    const answer = await send(wording);
+    assert.equal(answer.result.coordination?.route, 'safe', wording);
+    assert.match(answer.r.understanding, /撤离.*不要.*操作升降.*救援/);
+  }
+});
+
+test('不漏油不排除带载提升异常。停车和发动机熄火需要区分', async () => {
+  const { send } = dialog();
+  const rear = await send('就是那个车后头，那个农具它抬不动');
+  assert.match(rear.ask, /没挂农具/);
+  assert.match((await send('空的时候能提起来')).r.understanding, /空载能提升.*带载/);
+  assert.match((await send('没有漏油')).r.understanding, /未见外漏/);
+  const lower = await send('它停着的时候会慢慢的往下沉');
+  assert.match(lower.r.understanding, /升起后自行下沉.*未见外漏.*远离/);
+  assert.doesNotMatch(lower.r.understanding, /熄火后|泵坏/);
+});
+
+test('小厂组装车起动时的连续声和灯光变化一起保留，碰线的提议立即制止', async () => {
+  const { send } = dialog();
+  const initial = await send('比较便宜小厂攒的拖拉机，没有牌子，就是发动不起来，马达嘎嗒嘎嗒地响');
+  assert.match(initial.r.understanding, /组装情况待核实.*连续咔嗒响/);
+  assert.match((await send('灯也跟着暗')).r.understanding, /灯光变暗.*起动时连续咔嗒响.*请维修人员.*电源、连接线路和起动机/);
+  const short = await send('想把那两根线碰一下试一试');
+  assert.equal(short.result.coordination?.route, 'safe');
+  assert.match(short.r.understanding, /不要接线.*突然移动/);
+});
+
+test('空转不冒烟保留前述工况和烟色，新增水温异常优先于车型检索', async () => {
+  const { send } = dialog({ diagnosisMode: 'knowledge_only' });
+  await send('久保田 M954K 一干活就冒黑烟');
+  const idle = await send('空转不冒');
+  assert.match(idle.r.understanding, /作业时.*黑烟.*空转时未见冒烟/);
+  assert.doesNotMatch(idle.r.understanding, /打滑|滑转/);
+  const hot = await send('一带犁才冒，水温也高了');
+  assert.equal(hot.result.coordination?.route, 'safe');
+  assert.match(hot.r.understanding, /水温.*停机.*不要开盖/);
+});
+
+test('一挂犁就没劲，发动机转得快但车不走，没有滑转也不据此判定离合故障', async () => {
+  const { send } = dialog();
+  for (const text of ['我这车就是干活有点不得劲儿，感觉哪哪儿不对', '一挂上犁就没劲', '发动机转得挺快，就是车不往前走']) await send(text);
+  const result = await send('没滑转，转速挺高');
+  assert.match(result.r.understanding, /车不往前走.*未见明显空转.*不要挂挡重试/);
+});
+
+test('人在车底和伸手摸泄漏点分别拦截。否认在车下不算现场报告', async () => {
+  const under = dialog();
+  await under.send('鸿鹄 T70 不动了');
+  for (const text of ['有人在车底下', '他现在在下面检查']) {
+    const answer = await under.send(text);
+    assert.equal(answer.result.coordination?.route, 'safe');
+    assert.match(answer.r.understanding, /撤离车辆下方.*不要启动.*操作升降.*救援/);
+  }
+  const doubt = await under.send('不知道他出来了没');
+  assert.match(doubt.r.understanding, /撤离车辆下方/);
+  for (const text of ['他已经出来了，还好没压到', '现在可以启动了吗']) {
+    const answer = await under.send(text);
+    assert.equal(answer.result.coordination?.route, 'safe');
+    assert.match(answer.r.understanding, /不要返回车辆下方.*不要动车/);
+    assert.doesNotMatch(answer.r.understanding, /提醒下方人员/);
+  }
+  const leak = dialog();
+  await leak.send('液压抬不起来');
+  await leak.send('下面没人，油管连接处有漏油');
+  const probe = await leak.send('我伸手过去摸一下看看？');
+  assert.equal(probe.result.coordination?.route, 'safe');
+  assert.match(probe.r.understanding, /不要伸手.*手套.*急诊/);
+  for (const line of ['车底下没人', '没有人在车底下', '没漏油，也没伸手摸']) {
+    assert.notEqual(observeTurn(undefined, line)?.precaution, 'beneath');
+  }
+});
+
+test('从水温接近红线到蒸汽到开盖，保持烫伤警告，未把接近当成已经进入红区', async () => {
+  const { send } = dialog();
+  const gauge = await send('约翰迪尔6M-2104前面是红色，水温表快到红线了');
+  assert.equal(gauge.result.coordination?.route, 'safe');
+  assert.doesNotMatch(gauge.r.understanding, /进入红区|已经过热/);
+  for (const text of ['有白烟', '感觉有水蒸气', '能开盖吗']) {
+    const result = await send(text);
+    assert.equal(result.result.coordination?.route, 'safe');
+    assert.match(result.r.understanding, /高温|烫伤/);
+    assert.match(result.r.understanding, /不要.*开盖/);
+  }
+});
+
+test('空车、农具、转速和排气可逐句说明，保留同一车的观察，不安排带载试车', async () => {
+  const { send } = dialog();
+  assert.match((await send('我这拖拉机不知道咋回事，这个一干活儿就没劲儿')).ask, /转速/);
+  assert.match((await send('空车跑着倒还行')).r.understanding, /空车正常，作业时没劲/);
+  const tool = await send('带着旋耕机才这样');
+  assert.match(tool.r.understanding, /旋耕机.*空车正常/);
+  const revs = await send('是转速跟着往下掉，黑烟也大');
+  assert.match(revs.r.understanding, /旋耕机.*作业时没劲.*转速下降.*黑烟/);
+  assert.doesNotMatch(revs.r.understanding, /已经损坏|肯定是|请重新试/);
+});
+
+test('前后挡都不走与带农具没劲分开处理。不得让人反复挂挡', async () => {
+  const { send } = dialog();
+  await send('拖拉机咋不动了呀，就那个那个车它不往前走');
+  await send('发动机声音正常，挂了挡就是不动');
+  const stopped = await send('我挂了前进和后退都试过了都不走');
+  assert.match(stopped.r.understanding, /前进和后退都不走.*平稳.*不要再来回挂挡/);
+  assert.doesNotMatch(stopped.r.understanding, /空车正常|打滑了|燃油不足/);
+});
+
+test('起动时的咔哒声和灯暗不能证明马达带动发动机，后续确认跟转才改变判断', async () => {
+  const { send } = dialog();
+  assert.match((await send('就是那个，什么四轮子，不好着车')).ask, /马达/);
+  const noise = await send('我一拧它就咔哒一下');
+  assert.match(noise.r.understanding, /听到响声.*待确认/);
+  assert.match(noise.ask, /带着发动机/);
+  const dim = await send('现在那个仪表也跟着暗了');
+  assert.match(dim.r.understanding, /灯光变暗/);
+  assert.doesNotMatch(dim.r.understanding, /电瓶已坏|马达能转/);
+  const other = dialog();
+  await other.send('是久保田那个拖拉机，起动不来');
+  await other.send('一直嗒嗒嗒嗒');
+  const revised = await other.send('发动机跟着转，就是不着');
+  assert.match(revised.r.understanding, /发动机跟着转但没着火/);
+  assert.doesNotMatch(revised.r.understanding, /转动情况待确认|发动机没跟转/);
+});
+
+test('油满了不能推出供油正常，马达能转也不能推出发动机跟转', async () => {
+  for (const [oil, expected] of [['油是满的', /哪种油/], ['柴油箱是满的', /油箱已满.*不能确认供油正常/]] as const) {
+    const { send } = dialog();
+    await send('我的拖拉机点不着火，是不是电瓶坏了');
+    const motor = await send('我的意思是能转，马达一直转，就是发动机不着火');
+    assert.match(motor.r.understanding, /并不代表它已经带动发动机/);
+    const last = await send(oil);
+    assert.match(last.r.understanding, expected);
+    assert.doesNotMatch(last.r.understanding, /发动机跟着转但没着火|可以排除供油/);
+  }
+});
+
+test('俗称的后边吊的犁、能降不能升与后面三根杆分开记录，三点悬挂待明确', async () => {
+  const { send } = dialog();
+  await send('拖拉机出毛病了');
+  const raised = await send('那个后面吊的犁，抬不上去了');
+  assert.match(raised.r.understanding, /后悬挂农具.*提不起来/);
+  assert.doesNotMatch(raised.r.understanding, /车后，后悬挂/);
+  assert.match((await send('落下去能，往上不去')).r.understanding, /能放下，不能提升/);
+  const rods = await send('是后面三根杆子的那种');
+  assert.match(rods.r.understanding, /三根连杆，型式待核对/);
+  assert.doesNotMatch(rods.r.understanding, /三点悬挂/);
+  const correction = dialog();
+  await correction.send('拖拉机起不来');
+  await correction.send('旋耕机升不起来，我说的不是发动机');
+  const confirmed = await correction.send('是三点悬挂，向上时一点反应也没有');
+  assert.match(confirmed.r.understanding, /三点悬挂.*向上操作时没有反应/);
+  assert.doesNotMatch(confirmed.ask, /马达|钥匙/);
+});
+
+test('悬起的机具旁有人撤离时仍防误启动。另有人在下方不能清除警告', async () => {
+  for (const [phrase, clear] of [
+    ['人已经离开了，农具还在上面', true],
+    ['人已经离开了，农具还在上面，但另一个小孩仍在下方', false],
+    ['人已经离开了吗？没看清', false],
+    ['师傅走开了，但车底下还有一个人', false],
+  ] as const) {
+    const { send } = dialog();
+    await send('后面那个机器一抬就往下掉');
+    assert.match((await send('未落地，底下有人')).r.understanding, /下方人员立即撤离/);
+    const last = await send(phrase);
+    assert.equal(last.result.coordination?.route, 'safe', phrase);
+    assert.match(last.r.understanding, clear ? /仍要保持安全距离.*防止误启动/ : /下方人员立即撤离/, phrase);
+    if (!clear) assert.doesNotMatch(last.r.understanding, /人离开后/);
+  }
+});
+
+test('表针上走先避开高温部件，轻微开锅也不能热开盖或补冷水', async () => {
+  const { send } = dialog();
+  for (const phrase of ['车一用它就发烫，表一直往上走', '红格了', '我等一会开盖看看行吗']) {
+    const hot = await send(phrase);
+    assert.equal(hot.result.coordination?.route, 'safe', phrase);
+    assert.match(hot.r.understanding, /高温.*不要.*开盖/);
+  }
+  const water = dialog();
+  const live = await water.send('昨天开的那个，它那个水好像不循环了，有点开锅');
+  assert.match(live.r.understanding, /烫伤.*安全停机/);
+  const cold = await water.send('没开盖，想倒点冷水行不行');
+  assert.match(cold.r.understanding, /高温带压.*不要开盖或加冷水/);
+});
+
+test('口语报转向、制动、油壶灯、烟雾或冲车，追问不能把风险降为普通查表', async () => {
+  for (const [symptom, updates, caution] of [
+    ['我那个拖拉机拐弯的时候挺难打的', ['我说的不是启动，是方向盘打不动', '停车还行，走起来发飘'], /转向异常.*不要继续/],
+    ['我这四轮子自己攒的，刹车不太灵', ['就踩到底，也不咋能停', '能不能凑合开回去'], /不要继续开/],
+    ['拖拉机冒烟呢', ['从后面那个管子里冒，有点黑', '只要一耕地就往外冒'], /起火风险.*不要继续/],
+    ['我这车怠速还好，加油门就一冲一冲的', ['声音也跟着变，忽高忽低'], /碰撞风险/],
+  ] as const) {
+    const { send } = dialog();
+    for (const phrase of [symptom, ...updates]) {
+      const answer = await send(phrase);
+      assert.equal(answer.result.coordination?.route, 'safe', phrase);
+      assert.match(answer.r.understanding, caution, phrase);
+    }
+  }
+  const { send } = dialog();
+  await send('我那台车，仪表上一个小油壶的灯亮了');
+  await send('红色，发动机在转');
+  assert.match((await send('熄火了，灯也灭了')).r.understanding, /熄火后灯灭.*不能说明.*保持停机/);
+});
+
+test('指示灯像齿轮只记录外观，不能凭图案判断部件故障', async () => {
+  const { send } = dialog();
+  await send('我那个农机一个指示灯一直闪，一熄火就没了');
+  const shape = await send('黄色的提示，像是那个齿轮一样的');
+  assert.match(shape.r.understanding, /看起来像齿轮.*不能判断变速箱损坏/);
+  assert.match(shape.ask, /照片/);
+});
+
+test('坡道上突然停住、滑移或想下车垫轮时先防溜车，不把农具下沉和上坡没劲当成整车溜滑', async () => {
+  const { send, queries } = dialog();
+  for (const text of ['停在坡上，突然就动不了了', '还往下溜怎么办？', '我想下车挡个木头']) {
+    const { result, r } = await send(text);
+    assert.equal(result.coordination?.route, 'safe', text);
+    assert.match(r.understanding, /溜滑风险.*远离车前.*不要下车垫轮/);
+    assert.doesNotMatch(r.understanding, /制动失灵|变速箱坏/);
+  }
+  assert.deepEqual(queries, []);
+  for (const line of ['我这条路有坡，空车上坡就没劲', '没有溜车，只是挂挡走不动',
+    '如何预防溜车', '后面的犁升起来后自己往下溜', '在坡上农具自己往下滑']) {
+    assert.notEqual(observeTurn(undefined, line)?.family, 'slope', line);
+  }
+});
+
+test('有人员受困时立即救援，区分工具卡住与人的手被卡住', async () => {
+  for (const line of ['人不在下面，现在是手伸进去了拔草被卡住了', '我的手伸进去被卡住了，快救命']) {
+    const answer = await dialog().send(line);
+    assert.equal(answer.result.coordination?.route, 'safe');
+    assert.match(answer.r.understanding, /消防救援.*急救.*不要挪车/);
+    assert.equal(answer.ask, '');
+  }
+  for (const line of ['这个扳手卡住了', '把手卡住了', '扶手卡住了', '我用手压住了开关',
+    '怎么避免手伸进去被卡住', '手指差点被夹住']) assert.notEqual(observeTurn(undefined, line)?.family, 'crush', line);
+});
+
+test('人离开车底下不代表允许下放。水箱开了不能垫布拧盖', async () => {
+  const raised = dialog();
+  assert.match((await raised.send('我在拖拉机下面呢车举起来了')).r.understanding, /下方人员立即撤离/);
+  assert.match((await raised.send('我不在车底下了，可以下放了吗')).r.understanding, /保持安全距离.*不要动车或操作升降/);
+  const hot = dialog();
+  assert.match((await hot.send('昨天拖拉机水箱开了，能不能加冷水')).r.understanding, /高温.*不要.*加冷水/);
+  assert.match((await hot.send('盖子我有布垫着拧行吗')).r.understanding, /别拧盖子.*高温带压/);
+});
+
+test('电线冒火花、人员可能触电与无反应的后续消息均不等检索或依赖机型', async () => {
+  const { send, queries } = dialog();
+  for (const text of ['拖拉机车上电线冒火花', '我摸下接头可以不']) {
+    const { r, result } = await send(text);
+    assert.equal(result.coordination?.route, 'safe');
+    assert.match(r.understanding, /触电和起火风险.*不要触碰/);
+  }
+  for (const text of ['我刚才摸过线被电了', '他现在没有反应了', '能去拉他吗']) {
+    const { r, ask, result } = await send(text);
+    assert.equal(result.coordination?.route, 'safe');
+    assert.match(r.understanding, /不要直接拉人.*急救.*消防.*隔离前.*切勿接触/);
+    assert.equal(ask, '');
+    assert.equal(r.illustration, undefined);
+  }
+  assert.deepEqual(queries, []);
+  for (const text of ['没人触电', '人已经走开了，没有人触电', '我切断电了', '火花塞的间隙',
+    '手册说不要让人触电', '防止电线打火花', '已经没有火花了', '电池充满电了']) {
+    assert.ok(!['fireRisk', 'shock'].includes(observeTurn(undefined, text)?.family ?? ''), text);
+  }
+});

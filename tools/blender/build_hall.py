@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.dont_write_bytecode = True
 
+import hall_geometry as geometry
 from hall_geometry import ARTICULATED, INDEX, Y, Z, part
 from hall_grain import grain_combine
 from hall_field import drone, terminal, rover
@@ -133,7 +134,10 @@ MODELS = {
 }
 
 
-def build(key, out):
+def build(key, out, args):
+    geometry.FINE = args.precision
+    if geometry.FINE and key != 'a2':
+        raise ValueError('The close inspection geometry applies to 6M-2104 only.')
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
     INDEX.clear()
@@ -188,6 +192,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--out', type=Path, default=ROOT / 'tmp' / 'hall')
     parser.add_argument('--models', nargs='+', choices=list(MODELS), default=list(MODELS))
+    parser.add_argument('--precision', action='store_true', help='6M-2104 high-detail interactive model')
     parser.add_argument('--rays', type=int, default=48, help='ambient visibility rays per vertex, 0 for geometry checks')
     parser.add_argument('--render', action='store_true')
     parser.add_argument('--poster-only', action='store_true')
@@ -196,4 +201,4 @@ if __name__ == '__main__':
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
     args.out.mkdir(parents=True, exist_ok=True)
     for name in args.models:
-        build(name, args.out.resolve())
+        build(name, args.out.resolve(), args)

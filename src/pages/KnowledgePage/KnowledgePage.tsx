@@ -6,7 +6,8 @@ import ModelDirectory from './ModelDirectory';
 import KnowledgeGraph from './KnowledgeGraph';
 import MachineEvidenceList from './MachineEvidenceList';
 import CommonFrameworkBrowser from './CommonFrameworkBrowser';
-import KnowledgeLibraryBrowser from './KnowledgeLibraryBrowser';
+import KnowledgeLibraryBrowser, { CitationCard } from './KnowledgeLibraryBrowser';
+import { directCitation } from '@shared/catalog-selection';
 import { useLang } from '@/hooks/useLang';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
 import { liveManualIndexUrl, useLiveManualProgress } from '@/hooks/useLiveManualProgress';
@@ -54,7 +55,9 @@ export default function KnowledgePage() {
   if (literatureView) { for (const key of [...query.keys()]) query.delete(key); }
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString(), !graphView && !literatureView && (!manualView || detailsOpen || !BUNDLED_COUNTS));
   const bundledCollection = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
-  const liveProgress = useLiveManualProgress(Boolean(BUNDLED_COUNTS) && (libraryView || manualView), bundledCollection);
+  const citation = libraryView && directCitation(Object.fromEntries(query));
+  const liveProgress = useLiveManualProgress(Boolean(BUNDLED_COUNTS) && !citation && (libraryView || manualView), bundledCollection);
+  if (citation) return <CitationCard {...{ citation, lang, loading, failed, retry }} library={catalog?.library} />;
   const collectionStats = liveProgress?.stats ?? bundledCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
   const archivedEntries = catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries;

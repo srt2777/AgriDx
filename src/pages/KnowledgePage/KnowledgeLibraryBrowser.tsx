@@ -1,8 +1,8 @@
 import { hasFailedVerification } from '@shared/evidence-review';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { BookOpen, ChevronRight, SlidersHorizontal } from 'lucide-react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { ArrowLeft, BookOpen, ChevronRight, Loader2, Orbit, SlidersHorizontal } from 'lucide-react';
 import type { KnowledgeLibrary, KnowledgeOrganization, LibraryEntry, LibraryKind } from '@shared/knowledge-catalog';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { KnowledgePeek } from '@/components/CardPeek';
@@ -47,6 +47,43 @@ export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: Lib
       </Link></div>}
     </div>}
   </details>;
+}
+
+/** A citation opens the cited card first. Search and the full progress
+ * dashboard remain available in the library. No live count fetch is needed. */
+export function CitationCard({ citation, library, lang, loading, failed, retry }: {
+  citation: { entry: string; source: string }; library?: KnowledgeLibrary; lang: string;
+  loading: boolean; failed: boolean; retry: () => void;
+}) {
+  const { t } = useUiCopy(lang);
+  const fromCutaway = useLocation().state?.fromCutaway === true;
+  const navigate = useNavigate();
+  const row = library?.total === 1 && library.entries.length === 1 ? library.entries[0] : undefined;
+  const exact = row?.collection === 'archive' && row.entryId === citation.entry && row.sourceId === citation.source;
+  return <div className="knowledge-page">
+    <div className="page-container citation-page">
+      <header className="knowledge-title-row">
+        <h1>{t('引用依据', 'Cited evidence')}</h1>
+        <Link className="knowledge-graph-link" to="/knowledge"><BookOpen size={16} />{t('知识库', 'Library')}</Link>
+      </header>
+      <div className="citation-tools">
+        {fromCutaway && <button type="button" onClick={() => navigate(-1)}><ArrowLeft size={16} />
+          {t('返回剖面', 'Back to cutaway')}</button>}
+        {exact && <Link to={'/knowledge?' + new URLSearchParams({ view: 'graph', point: row.entryId })}>
+          <Orbit size={16} />{t('在图谱中定位', 'Find in graph')}</Link>}
+      </div>
+      {loading ? <div className="catalog-state" role="status"><Loader2 className="animate-spin" size={22} />
+        <p>{t('正在读取引用的版次…', 'Opening the cited edition…')}</p></div> : failed ?
+        <div className="catalog-state" role="alert"><p>{t('暂时无法读取这份资料。', 'The document is unavailable.')}</p>
+          <button type="button" className="catalog-action" onClick={retry}>{t('重新加载', 'Retry')}</button></div> :
+        exact ? <section className="unified-library" aria-label={t('对应条目', 'Matching entry')}>
+          <LibraryCard entry={row} key={citation.source + '/' + citation.entry} lang={lang} initiallyOpen />
+        </section> :
+          <div className="catalog-state" role="status"><p>{t('当前知识库未找到所引版次。请核对条目和来源编号。',
+            'This edition is missing from the current library. Check the entry and source IDs.')}</p>
+            <code>{citation.entry} · {citation.source}</code></div>}
+    </div>
+  </div>;
 }
 
 export default function KnowledgeLibraryBrowser({ library, organization, filters, lang, onChange }: {

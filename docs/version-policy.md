@@ -31,6 +31,17 @@ npm.cmd run check:version
 
 并行分支合入前同步最新 main，协调批次 ID 和版本记录。发生版本冲突时不能简单保留某一方；按共同发布范围重整批次及日志。脚本不猜测文件改动是否破坏兼容，由执行者在 PR 写明所选类型和理由。
 
+## 同批发布
+
+2026-12-30 用户指定 4.2。以 4.1.559 为基础，将部件剖视、诊断对话和版本记录的调整合并为 4.2.0，批次为 `service-cutaway-20261230`，界面 NV1.40。2026-10-26 的旧 4.2.0 仍按原批次保存在历史记录中。核对批次时同时检查最后一个 ID 和版本号。
+
+连续改进同一个功能时，用一个摘要和多个 `--change` 写一个版本。部署记录仍为默认占位时，可对最新批次执行 `version:log`，用多次 `--add-change` 补充改动。已写入的相同条目自动去重，重复执行不会升版。新一轮发布另开批次。
+
+```sh
+npm run version:update -- --kind feature --batch service-view-example --summary "部件定位" --change "从整机选取部件" --change "查看剖面"
+npm run version:log -- --batch service-view-example --add-change "保留返回时的部件选择"
+```
+
 ## 自动化边界
 
 这是执行者调用的自动计算与同步命令，不是每次 commit 自动升版。AGENTS.md 要求后续任务使用本规则；现有 check:version 与 verify 持续检查版本一致性和上限。脚本不自动提交、推送、合并、建标签、建 Release 或部署。GitHub 保存和现有 main 开发站发布分别沿用原约定。

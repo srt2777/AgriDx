@@ -1,4 +1,6 @@
 import * as T from 'three';
+import { bonnetHinge } from '../inspection/bonnet';
+import { inspectionAssemblies, inspectionPath } from '../inspection/detail';
 import { attachInspectionOrbit } from './inspection-resources';
 import { readStudioLight, reflectionCards } from '../../lib/studio-environment';
 import { frameEase, orbitDamping } from '../../lib/motion-tokens';
@@ -23,6 +25,7 @@ export interface ViewState {
   reduced: boolean;
   revision: number;
   dimension?: Dimension;
+  openHood?: boolean;
 }
 interface Callbacks {
   pick: (name: string | null) => void;
@@ -63,13 +66,13 @@ function disposeTree(scene: T.Object3D) {
 
 /** Keep shared paint within each assembly, but not between assemblies.
  * The source models are untextured. Vertices are converted only once. */
-function machineGroups(model: T.Group, id: DeviceId) {
+function machineGroups(model: T.Group, id: DeviceId, fine: boolean) {
   model.updateMatrixWorld(true);
   const meshes: T.Mesh[] = [];
   const keys = new Map<T.Object3D, string>();
   const groups: Group[] = [];
   const original = new Set<T.Material>();
-  for (const key of hallAssets[id].assemblies) {
+  for (const key of fine ? inspectionAssemblies : hallAssets[id].assemblies) {
     const node = model.children.find(child => child.userData.assembly === key);
     if (!node || !assemblies[key]) throw new Error('Assembly unavailable');
     const colors = new Map<T.Material, T.MeshStandardMaterial>();
@@ -91,7 +94,22 @@ function machineGroups(model: T.Group, id: DeviceId) {
           coat.metalness = .23;
           coat.color.multiplyScalar(.88);
         }
-        if (coat.name === 'glass') coat.opacity = .204;
+        if (fine) {
+          if (coat.name === 'paint') {
+            coat.roughness = .274;
+            coat.color.multiply(new T.Color(.82, .85, .91));
+            if (coat instanceof T.MeshPhysicalMaterial) {
+              coat.clearcoat = .52;
+              coat.clearcoatRoughness = .174;
+            }
+          } else if (coat.name === 'rim') {
+            coat.metalness = .36;
+            coat.roughness = .315;
+          } else if (['steel', 'satin', 'alloy'].includes(coat.name)) {
+            coat.roughness *= .88;
+          }
+        }
+        if (coat.name === 'glass') coat.opacity = fine ? .269 : .204;
         colors.set(source, coat);
       }
       child.material = colors.get(source)!;
@@ -118,16 +136,17 @@ function machineGroups(model: T.Group, id: DeviceId) {
   return { meshes, keys, groups };
 }
 
-function studio(scene: T.Scene, renderer: T.WebGLRenderer, groups: Group[], lookup: Uint16Array | null) {
+function studio(scene: T.Scene, renderer: T.WebGLRenderer, groups: Group[], lookup: Uint16Array | null, fine: boolean) {
   const { floor, map } = studioShadow(groups);
   const main = new T.DirectionalLight(0xfff5ea, 1.28);
   main.position.set(-2.42, 7.1, 4.2);
   main.castShadow = true;
-  main.shadow.mapSize.set(1024, 1024);
+  const resolution = fine ? 2048 : 1024;
+  main.shadow.mapSize.set(resolution, resolution);
   Object.assign(main.shadow.camera, { left: -3.5, right: 3.5, top: 3.5, bottom: -3.5, near: 3, far: 16 });
   main.shadow.camera.updateProjectionMatrix();
-  main.shadow.normalBias = .0031;
-  main.shadow.bias = -.00023;
+  main.shadow.normalBias = fine ? .00165 : .0031;
+  main.shadow.bias = fine ? -.000129 : -.00023;
   main.shadow.radius = 2.5;
   const rim = new T.DirectionalLight(0xd8edff, 1.53);
   rim.position.set(-2.1, 3.8, -5);
@@ -135,7 +154,12 @@ function studio(scene: T.Scene, renderer: T.WebGLRenderer, groups: Group[], look
   const cards = reflectionCards(renderer, lookup);
   if (cards) {
     scene.environment = cards.texture;
-    scene.environmentIntensity = .675;
+    scene.environmentIntensity = fine ? .54 : .675;
+    if (fine) {
+      scene.environmentRotation.y = -.31;
+      main.intensity = 1.51;
+      rim.intensity = 2.23;
+    }
   } else scene.add(new T.HemisphereLight(0xfffffc, 0xe0e1e3, 2.63));
   return {
     floor,
@@ -148,10 +172,11 @@ function studio(scene: T.Scene, renderer: T.WebGLRenderer, groups: Group[], look
   };
 }
 
-export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, signal: AbortSignal, events: Callbacks): Promise<Viewer> {
+export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, signal: AbortSignal, events: Callbacks, precision = false): Promise<Viewer> {
+  const fine = precision && id === 'a2';
   signal.throwIfAborted();
   const [data, lookup] = await Promise.all([
-    readPackagedModel(publicAsset(exhibitPath(id, 'glb')), signal),
+    readPackagedModel(publicAsset(fine ? inspectionPath('6m') : exhibitPath(id, 'glb')), signal),
     readStudioLight(signal),
   ]);
   signal.throwIfAborted();
@@ -170,7 +195,7 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
     const detail = await motionDetail(gltf);
     signal.throwIfAborted();
     const adapt = motionBudget();
-    const { meshes, keys, groups } = machineGroups(model, id);
+    const { meshes, keys, groups } = machineGroups(model, id, fine);
     const envelope = new T.Box3();
     for (const group of groups) envelope.union(new T.Box3().setFromArray(group.xyz));
     const size = envelope.getSize(new T.Vector3());
@@ -180,7 +205,9 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       group.delta.multiplyScalar(3);
       for (let i = 0; i < group.xyz.length; i++) group.xyz[i] *= scale;
     }
-    const renderer = new T.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'low-power' });
+    const hood = fine && groups.find(g => g.key === 'hood');
+    const hinge = hood && bonnetHinge(hood.xyz, scale, hood.node);
+    const renderer = new T.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: fine ? 'default' : 'low-power' });
     // Release scene materials, shadows and textures before their WebGL owner.
     cleanup.unshift(() => {
       renderer.dispose();
@@ -193,13 +220,13 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
     }
     renderer.setClearColor(0x000000, 0);
     renderer.toneMapping = T.AgXToneMapping;
-    renderer.toneMappingExposure = 1.23;
+    renderer.toneMappingExposure = fine ? 1.16 : 1.23;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = T.PCFShadowMap;
     renderer.shadowMap.autoUpdate = false;
     const frames = motionFrames(renderer.getContext() as WebGL2RenderingContext);
     cleanup.push(frames.release);
-    const { floor, dispose: releaseStudio } = studio(scene, renderer, groups, lookup);
+    const { floor, dispose: releaseStudio } = studio(scene, renderer, groups, lookup, fine);
     cleanup.push(releaseStudio);
     const camera = new T.PerspectiveCamera(24, 1, .01, 80);
     camera.position.set(4, 2, 4);
@@ -216,7 +243,7 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
     controls.maxPolarAngle = Math.PI * .87;
     controls.autoRotateSpeed = .97;
     let state: ViewState | undefined;
-    let spread = 0;
+    let spread = 0, bonnet = 0;
     let flight: { from: CameraPose; to: CameraPose; start: number; duration: number } | null = null;
     let stopped = false, visible = true, frame = 0, lastTime = 0;
     let dirtyShadow = true, coarseShadow = false, userOrbit = false;
@@ -234,7 +261,8 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       const target = selected && (!next.spinning || next.isolated) ? groups.filter(g => g.key === selected) : groups;
       const close = selected && !next.isolated && !next.separated && !next.spinning && !next.dimension;
       const geometry = target.map(g => ({
-        xyz: close ? detailVertices(id, g.key, next.view, g.xyz, scale) : g.xyz,
+        xyz: next.openHood && g === hood && hinge ? hinge.raised :
+          close ? detailVertices(id, g.key, next.view, g.xyz, scale) : g.xyz,
         shift: next.separated ? g.delta : origin,
       }));
       if (next.dimension) {
@@ -296,7 +324,7 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
         from.orbit.radius *= 1.028;
         fly(to, 820, from);
       } else if (next.revision !== previous.revision || next.spinning && !previous.spinning ||
-          next.separated !== previous.separated || next.isolated !== previous.isolated || next.selected !== previous.selected) {
+          next.openHood !== previous.openHood || next.separated !== previous.separated || next.isolated !== previous.isolated || next.selected !== previous.selected) {
         userOrbit = false;
         fly(fit(next));
       } else if (!next.spinning) {
@@ -321,8 +349,12 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       };
       changing = false;
       const nextSpread = ease(spread, state.separated ? 1 : 0);
+      const lift = ease(bonnet, state.openHood ? 1 : 0);
       for (const group of groups) {
-        if (nextSpread !== spread) {
+        if (group === hood && hinge && (nextSpread !== spread || lift !== bonnet)) {
+          hinge.move(lift, nextSpread, group.delta);
+          dirtyShadow = true;
+        } else if (nextSpread !== spread) {
           group.node.position.copy(group.origin).addScaledVector(group.delta, nextSpread / scale);
           dirtyShadow = true;
         }
@@ -330,7 +362,8 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
         group.focus.value = ease(group.focus.value, highlight);
       }
       spread = nextSpread;
-      lighting.exposed.value = state.isolated && state.selected ? 1 : spread;
+      bonnet = lift;
+      lighting.exposed.value = state.isolated && state.selected ? 1 : Math.max(spread, bonnet * .49);
       controls.autoRotate = state.spinning && !state.reduced && !flight;
       // Manual orbit eases out. A paused motor tour must not keep applying
       // the control's accumulated angular delta for several more frames.
@@ -433,7 +466,7 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       if (!width || !height || signal.aborted || width === lastWidth && height === lastHeight) return;
       lastWidth = width;
       lastHeight = height;
-      ratios = inspectionRatios(width, height, devicePixelRatio);
+      ratios = inspectionRatios(width, height, devicePixelRatio, fine);
       renderer.setDrawingBufferSize(width, height, ratios.moving);
       const previousAspect = camera.aspect;
       camera.aspect = width / height;

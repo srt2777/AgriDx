@@ -417,6 +417,7 @@
   display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; margin-inline-start: auto;
 }
 .parts-actions .parts-engine { color: var(--surface-blue); border-color: var(--surface-rule); }
+.parts-actions a.parts-motor { display: inline-flex; align-items: center; gap: .36rem; text-decoration: none; }
 .parts-actions .parts-engine svg { flex: none; }
 .parts-studio .parts-stage-foot { padding: .5rem 1rem; border-top: 1px solid var(--surface-rule); }
 .parts-stage-foot .parts-history summary {
@@ -444,4 +445,22 @@
 }
 @media (max-width: 370px) {
   .parts-studio .parts-topbar :is(.parts-lights button, .studio-save) { width: 35px; min-width: 35px; }
+}
+
+/* Keep the live canvas mounted and the part browser reachable below it. */
+.parts-viewport .parts-enlarge {
+  position: absolute; z-index: 4; right: .65rem; top: .65rem; cursor: pointer;
+  display: grid; place-items: center; width: 44px; height: 44px;
+  color: var(--surface-ink); background: var(--surface-sheet);
+  border-radius: var(--field-radius); border: 1px solid var(--surface-rule);
+}
+.parts-viewport .parts-enlarge:hover { color: var(--surface-blue); background: var(--surface-tint); }
+.parts-viewport .parts-enlarge + .parts-kpi { max-width: calc(100% - 78px); }
+.parts-stage.is-large .parts-viewport { height: min(78svh, 980px); min-height: 280px; scroll-margin-top: max(62px, 9svh); }
+@media (min-width: 1024px) {
+  .parts-studio .parts-stage.is-large { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .parts-studio:not(.is-list-view) .parts-stage.is-large :is(.parts-viewport,.parts-view-controls) { grid-column: 1 / -1; margin-inline: 0; }
+  .parts-studio:not(.is-list-view) .parts-stage.is-large :is(.parts-panel,.parts-drawer) { position: static; width: auto; max-height: 52vh; }
+  .parts-studio:not(.is-part-open) .parts-stage.is-large .parts-panel { grid-column: 1 / -1; }
+  .parts-studio:not(.is-part-open) .parts-stage.is-large .parts-drawer { display: none; }
 }

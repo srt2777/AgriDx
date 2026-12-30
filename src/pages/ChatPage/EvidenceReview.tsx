@@ -1,5 +1,6 @@
 import { isGuidanceCitation } from '../../../shared/guidance';
-import { Orbit, ArrowUpRight } from 'lucide-react';
+import { archiveLink } from '../../../shared/library-citation';
+import { BookOpen, Orbit, ArrowUpRight } from 'lucide-react';
 import { useState } from 'react';
 import type { ChatKnowledgeSource } from '../../../shared/chat';
 import { evidenceLocation, matchesEvidenceFilter, reviewEvidence, type EvidenceFilter } from '@/features/chat/evidence-review';
@@ -14,6 +15,14 @@ export function PointLink({ source, compact = false, t }: { source: ChatKnowledg
     <Orbit size={16} aria-hidden="true" />
     {!compact && <>{t('定位到知识图谱', 'Find in graph')}<ArrowUpRight size={13} aria-hidden="true" /></>}
   </a>;
+}
+
+function ArchiveLink({ source, t }: { source: ChatKnowledgeSource; t: Props['t'] }) {
+  if (source.evidenceKind !== 'archive' || !source.sourceIndexed || source.referenceVerification !== 'verified') return null;
+  const location = archiveLink(source.entryId, source.sourceId);
+  return location ? <a className="chat-point-link chat-archive-link" href={'#' + location} target="_blank" rel="noopener noreferrer">
+    <BookOpen size={16} aria-hidden="true" />{t('查阅引用的版次', 'Open cited edition')}<ArrowUpRight size={13} />
+  </a> : null;
 }
 
 export function EvidenceReview({ sources, t }: Props) {
@@ -35,7 +44,10 @@ export function EvidenceReview({ sources, t }: Props) {
       : <ol className="space-y-3">{visible.map(({ source, index, review }) => <li key={`${source.entryId || source.source}-${index}`} className="evidence-review-item rounded-md border border-border p-3">
         <p className="font-medium text-foreground">{index + 1}. {source.heading}</p>
         <p>{source.sourceTitle || source.sourceId || source.source}</p>
-        <PointLink source={source} t={t} />
+        <div className="flex flex-wrap gap-x-4">
+          <ArchiveLink source={source} t={t} />
+          <PointLink source={source} t={t} />
+        </div>
         {source.entryType === '待审知识卡' && source.source.startsWith('https://github.com/srt2777/AgriDx/blob/') &&
           <a className="underline" href={source.source} target="_blank" rel="noreferrer">{t('打开原卡', 'Open source card')} · {source.entryId}</a>}
         <dl className="my-3 grid grid-cols-1 gap-2 sm:grid-cols-2">

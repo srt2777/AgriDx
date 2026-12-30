@@ -156,3 +156,25 @@
   .knowledge-page .archive-summary-actions { margin-top: .18rem; gap: .5rem; }
   .knowledge-page .archive-summary-actions button { font-size: .78rem; }
 }
+
+.knowledge-page .citation-page {
+  max-width: 55rem;
+  overflow-wrap: anywhere;
+}
+.citation-page .citation-tools {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  font-size: var(--ui-label);
+  color: var(--surface-accent, var(--primary));
+}
+.citation-page .citation-tools :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+}
+.citation-page .citation-tools :is(button, a):hover { text-decoration: underline; }
+.citation-page .evidence-entry { scroll-margin-block-start: 6rem; }
+.citation-page .unified-library { margin-block-start: .35rem; }

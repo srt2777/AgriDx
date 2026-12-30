@@ -113,3 +113,27 @@ test('机型参数保留国四、未涵盖型号和审核状态，下载校验�
   assert.match(compactAnswerBoundaries(changed, answer).join(''), /液压缸需另核/);
   assert.match(compactAnswerBoundaries(full.replace('原厂配置。', '原厂配置。严禁改装。'), answer).join(''), /严禁改装/);
 });
+
+import { articleCaution } from '../src/features/chat/service-presentation';
+import { electricArticle, electricEntries } from '../shared/service-topics';
+
+test('T70 仅合并原版报道两条重复的资料限制，新增限制、待核状态和其他来源完整保留', () => {
+  for (const key of ['profile', 'limits'] as const) {
+    const source = {
+      source: '报道', heading: 'T70', sourceId: electricArticle.id, entryId: electricEntries[key], locator: electricArticle[key],
+      version: electricArticle.date, applicability: 'matched', referenceVerification: 'verified', sourceIndexed: true,
+      status: '已对照网页正文；未厂家复核/实车验证',
+      scopeBoundary: '仅用于机型识别及应用背景，不用于操作/维修参数。尚未取得正式说明书。\n' + (key === 'profile' ?
+        '正式用户手册、配置/软件版本、性能参数待核实；报道不作为维修依据。' :
+        '不得用普通柴油机启动/充电流程替代；不能据报道认定能在所有地形或无人监护下作业。'),
+    } as const;
+    const citation = '湖北省农业农村厅 · 2025-04-14 · ' + source.locator + ' ' + source.entryId;
+    assert.match(articleCaution(source, citation) ?? '', key === 'profile' ? /正式手册.*配置、软件版本.*待核实.*维修/ :
+      /正式手册.*柴油机.*充电流程.*全地形.*无人监护/);
+    assert.equal(articleCaution({ ...source, sourceId: 'different' }, citation), undefined);
+    assert.equal(articleCaution({ ...source, referenceVerification: 'pending' }, citation), undefined);
+    assert.equal(articleCaution({ ...source, scopeBoundary: source.scopeBoundary + '限某配置。' }, citation), undefined);
+    assert.equal(articleCaution({ ...source, status: source.status + '待复核。' }, citation), undefined);
+    assert.equal(articleCaution(source, '另一篇报道'), undefined);
+  }
+});

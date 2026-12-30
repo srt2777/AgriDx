@@ -16,20 +16,23 @@ export const digest = data => createHash('sha256').update(data).digest('hex').sl
 // Sorting the three indices themselves would miss reversed (culled) faces.
 export function topology(indices, vertices, remap) {
   assert.equal(indices.length % 3, 0);
-  assert.ok(Number.isSafeInteger(vertices ** 3));
-  const faces = new Float64Array(indices.length / 3);
+  // A UV-split body panel can exceed the exact integer range of a double.
+  const wide = !Number.isSafeInteger(vertices ** 3);
+  assert.ok(vertices < 2 ** 21);
+  const faces = wide ? new BigUint64Array(indices.length / 3) : new Float64Array(indices.length / 3);
   for (let i = 0; i < indices.length; i += 3) {
     let a = indices[i], b = indices[i + 1], c = indices[i + 2];
     assert.ok(a < vertices && b < vertices && c < vertices);
     if (remap) { a = remap[a]; b = remap[b]; c = remap[c]; }
     if (b < a && b <= c) [a, b, c] = [b, c, a];
     else if (c < a && c < b) [a, b, c] = [c, a, b];
-    faces[i / 3] = (a * vertices + b) * vertices + c;
+    const pair = a * vertices + b;
+    faces[i / 3] = wide ? BigInt(pair) * BigInt(vertices) + BigInt(c) : pair * vertices + c;
   }
   return faces.sort();
 }
 
-export function compress(raw, workshop = false) {
+export function compress(raw, workshop = false, atlas) {
   assert.equal(raw.readUInt32LE(0), 0x46546c67);
   assert.equal(raw.readUInt32LE(4), 2);
   assert.equal(raw.readUInt32LE(8), raw.length);
@@ -116,11 +119,41 @@ export function compress(raw, workshop = false) {
               assert.ok(Math.abs(result[j] / 32767 - four[j]) < .0003, 'normal outside tolerance');
             }
           } });
+      } else if (atlas && name === 'TEXCOORD_0') {
+        assert.ok(a.type === 'VEC2' && a.componentType === 5126);
+        const uv = new Float32Array(values.buffer, values.byteOffset, vertices * 2);
+        const packed = new Uint16Array(vertices * 2);
+        for (let j = 0; j < uv.length; j++) {
+          const k = 2 * remap[j >> 1] + (j & 1);
+          packed[k] = Math.round(uv[j] * 65535);
+          // Less than a sixtieth of a texel in the original 2048 atlas.
+          assert.ok(Math.abs(packed[k] / 65535 - uv[j]) < .000008);
+        }
+        a.componentType = 5123;
+        a.normalized = true;
+        streams.set(i, { ...common, stride: 4, packedInput: new Uint8Array(packed.buffer) });
       } else {
         assert.ok(name === 'POSITION' && a.type === 'VEC3' && a.componentType === 5126);
         const positions = Buffer.alloc(vertices * 12);
         for (let j = 0; j < vertices; j++) values.copy(positions, remap[j] * 12, j * 12, j * 12 + 12);
-        streams.set(i, { ...common, stride: 12, packedInput: positions });
+        if (atlas) {
+          const vectors = new Float32Array(positions.buffer, positions.byteOffset, vertices * 3);
+          // Retain the shared scanner coordinates and the original node
+          // pivots. Only the T70 has non-dimensional source coordinates.
+          const input = MeshoptEncoder.encodeFilterExp(vectors, vertices, 12, 19, 'SharedVector');
+          streams.set(i, { ...common, stride: 12, filter: 'EXPONENTIAL', packedInput: input,
+            check(result) {
+              const decoded = new Float32Array(result.buffer, result.byteOffset, vertices * 3);
+              a.min = [Infinity, Infinity, Infinity];
+              a.max = [-Infinity, -Infinity, -Infinity];
+              for (let j = 0; j < vectors.length; j++) {
+                assert.ok(Math.abs(decoded[j] - vectors[j]) < .000003);
+                const k = j % 3;
+                a.min[k] = Math.min(a.min[k], decoded[j]);
+                a.max[k] = Math.max(a.max[k], decoded[j]);
+              }
+            } });
+        } else streams.set(i, { ...common, stride: 12, packedInput: positions });
       }
     }
   }
@@ -134,10 +167,11 @@ export function compress(raw, workshop = false) {
     Math.max(...positions.map(p => p.max[axis])) - Math.min(...positions.map(p => p.min[axis]))));
   const triangles = metadata.meshes.flatMap(mesh => mesh.primitives)
     .reduce((n, p) => n + metadata.accessors[p.indices].count / 3, 0);
-  if (!workshop && triangles > 60000) for (const mesh of metadata.meshes) for (const primitive of mesh.primitives) {
+  if ((!workshop || atlas) && triangles > 60000) for (const mesh of metadata.meshes) for (const primitive of mesh.primitives) {
     const { indices, attributes } = primitive;
     const { componentType, count } = metadata.accessors[indices];
     const finish = metadata.materials[primitive.material].name;
+    const textured = atlas && finish.startsWith('scan_');
     // Never collapse a decal into its carrier, narrow grille slats into
     // the radiator, or the instrument graphics into the screen glass.
     if (count < 480 || ['decal', 'mesh', 'trim', 'glass'].includes(finish) ||
@@ -151,12 +185,27 @@ export function compress(raw, workshop = false) {
     const { vertices, remap } = ordered.get(indices);
     // Read the original normal buffer before quantisation. Remap only the
     // final indices to the cache-friendly vertex order used above.
+    const normals = new Float32Array(n.buffer, n.byteOffset, vertices * 3);
+    const weights = [weight, weight, weight];
+    let surface = normals;
+    if (textured) {
+      // Respect seams. Include the original UVs in the error metric and
+      // disallow permissive seam collapses on any textured surface.
+      const t = data(attributes.TEXCOORD_0);
+      const uv = new Float32Array(t.buffer, t.byteOffset, vertices * 2);
+      surface = new Float32Array(vertices * 5);
+      for (let j = 0; j < vertices; j++) {
+        surface.set(normals.subarray(3*j, 3*j+3), 5*j);
+        surface.set(uv.subarray(2*j, 2*j+2), 5*j+3);
+      }
+      weights.push(extent * .18, extent * .18);
+    }
     const [motion] = MeshoptSimplifier.simplifyWithAttributes(
       Uint32Array.from(new IndexType(input.buffer, input.byteOffset, count)),
       new Float32Array(p.buffer, p.byteOffset, vertices * 3), 3,
-      new Float32Array(n.buffer, n.byteOffset, vertices * 3), 3,
-      [weight, weight, weight], null,
-      Math.floor(count * .16 / 3) * 3, tolerance, ['Prune', 'Permissive', 'ErrorAbsolute']);
+      surface, weights.length, weights, null,
+      Math.floor(count * .16 / 3) * 3, tolerance,
+      textured ? ['ErrorAbsolute'] : ['Prune', 'Permissive', 'ErrorAbsolute']);
     if (!motion.length || motion.length >= count * .82) continue;
     const accessor = metadata.accessors.length;
     primitive.extras = { ...primitive.extras, motionIndices: accessor };
@@ -179,7 +228,7 @@ export function compress(raw, workshop = false) {
       if (node.mesh !== undefined) node.scale ??= [1, 1, 1];
     }
   }
-  const result = encodeStreams(metadata, streams);
+  const result = encodeStreams(metadata, streams, atlas?.(metadata));
   const assemblies = workshop ? metadata.nodes.map(node => node.name) :
     metadata.scenes[metadata.scene ?? 0].nodes.map(i => metadata.nodes[i].extras?.assembly);
   assert.ok(assemblies.every(key => typeof key === 'string' && key.length));
@@ -188,7 +237,7 @@ export function compress(raw, workshop = false) {
 }
 
 // Reuse the same interleaved alignment, decoder check and GLB container for the tour.
-export function encodeStreams(metadata, streams) {
+export function encodeStreams(metadata, streams, images = []) {
   const parts = [];
   let size = 0, expanded = 0;
   metadata.accessors.forEach(({ count, bufferView }, index) => {
@@ -209,10 +258,22 @@ export function encodeStreams(metadata, streams) {
     parts.push(packed, Buffer.alloc(align(packed.length) - packed.length));
     size += align(packed.length);
   });
+  for (const [i, data] of images.entries()) {
+    metadata.images[i].bufferView = metadata.bufferViews.length;
+    metadata.bufferViews.push({ buffer: 0, byteOffset: size, byteLength: data.length });
+    parts.push(data, Buffer.alloc(align(data.length) - data.length));
+    size += align(data.length);
+  }
   metadata.buffers = [{ byteLength: size }, { byteLength: expanded, extensions: { [named]: { fallback: true } } }];
   for (const key of ['extensionsRequired', 'extensionsUsed']) {
     metadata[key] = [...(metadata[key] || []), 'KHR_mesh_quantization', named];
   }
+  return encodeGlb(metadata, parts);
+}
+
+export function encodeGlb(metadata, parts) {
+  const size = metadata.buffers[0].byteLength;
+  assert.equal(parts.reduce((sum, part) => sum + part.length, 0), size);
   const text = Buffer.from(JSON.stringify(metadata));
   const length = align(text.length);
   const header = Buffer.concat([u32(0x46546c67), u32(2), u32(28 + length + size), u32(length), u32(0x4e4f534a)]);
