@@ -1,0 +1,1 @@
+function l(n){let e=null;function r(){e&&n.deleteSync(e),e=null}return{draw(i){if(e){if(n.clientWaitSync(e,0,0)===n.TIMEOUT_EXPIRED)return!1;r()}return i(),e=n.fenceSync(n.SYNC_GPU_COMMANDS_COMPLETE,0),!0},release:r}}export{l as m};

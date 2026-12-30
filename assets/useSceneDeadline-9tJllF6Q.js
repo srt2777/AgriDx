@@ -1,0 +1,1 @@
+import{r as n}from"./client-Bzhhp2f_.js";function u(e,r,o){const c=n.useEffectEvent(()=>{e&&o()});n.useEffect(()=>{if(!e)return;let t;const i=()=>{window.clearTimeout(t),document.hidden||(t=window.setTimeout(()=>c(),6e4))};return i(),document.addEventListener("visibilitychange",i),()=>{document.removeEventListener("visibilitychange",i),window.clearTimeout(t)}},[e,r])}export{u};

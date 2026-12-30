@@ -1,0 +1,1 @@
+import{r as o}from"./client-Bzhhp2f_.js";import{a as n}from"./studio-environment-DVWq1axb.js";function f(r=!0){const[e,i]=o.useState();return o.useEffect(()=>{if(!r)return;const t=new AbortController;return n(t.signal).then(s=>{t.signal.aborted||i(s)}),()=>t.abort()},[r]),e}export{f as u};
