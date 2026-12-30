@@ -1,5 +1,6 @@
 import { locateLibraryEntry } from '../../../shared/library-entry-index';
-import { filteredCatalog, materialize, type ReadAsset } from './published-filters';
+import { directCitation } from '../../../shared/catalog-selection';
+import { citedEdition, filteredCatalog, materialize, type ReadAsset } from './published-filters';
 import { recentDetailParts } from './detail-cache';
 import { decodeView, inflateView, type DecodeJob } from './decode-view';
 import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
@@ -193,6 +194,14 @@ export async function publishedCatalog(query: string | CatalogFilters, signal: A
   const data = await readCatalog(view);
   signal.throwIfAborted();
   if (!fields.length) return data.catalog;
+  const citation = directCitation(filters);
+  if (citation) {
+    const position = await positionOf(data, citation.entry, signal, loadAsset);
+    const entries = await citedEdition(data, position, citation, loadAsset, signal);
+    signal.throwIfAborted();
+    return { ...data.catalog, library: { collection: 'archive', query: filters.q!.trim(), page: 1, pageSize: data.pageSize,
+      total: entries.length, entries } };
+  }
   if (advanced) return filteredCatalog(data, await readIds(data, signal), filters, loadAsset, signal);
   const collection = filters.collection ?? 'all';
   const { pageSize } = data;

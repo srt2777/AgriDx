@@ -1,12 +1,17 @@
 import { lazy, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState, type ChangeEvent, type KeyboardEvent } from 'react';
+import { Link } from 'react-router-dom';
 import { ErrorBoundary } from 'react-error-boundary';
-import { Camera, Download, Focus, Image as Picture, LampCeiling, Layers3, Moon, Pause, Play, Route, Sun, Upload, X } from 'lucide-react';
+import { Camera, Download, Focus, Image as Picture, LampCeiling, Layers3, Maximize2, Minimize2, Moon, Pause, Play, Route, Sun, Upload, X } from 'lucide-react';
 import { useReducedMotion } from 'framer-motion';
 import { useSceneDeadline } from '@/hooks/useSceneDeadline';
 import DeferredScene from '@/components/DeferredScene';
 import { PREMIUM_MOTION_ENABLED } from '@/components/motion/flag';
 import { TiltCard } from '@/components/motion/TiltCard';
 import { MorphingPanel } from '@/components/motion/MorphingPanel';
+import { sectionLink } from '@/features/sections/route';
+import SectionLink from '@/features/sections/SectionLink';
+import { DetailNotice, DetailSwitch } from '@/features/inspection/DetailSwitch';
+import { inspectionPath, useInspectionDetail } from '@/features/inspection/detail';
 import ProductRender from '@/features/campus-equipment/ProductRender';
 import PartsPreviewFallback, { PartsPoster } from './PartsPreviewFallback';
 import PartKnowledge from './PartKnowledge';
@@ -61,8 +66,11 @@ export default function PartsStudio({ onImport, entry }: {
   const listId = useId();
   const drawerId = useId();
   const [explode, setExplode] = useState(0);
-  const [picture, setPicture] = useState(false);
   const [modelId, setModelId] = useState<PartsModelId>(entry.model);
+  const [enlarged, setEnlarged] = useState(false);
+  const [picture, setPicture] = useState(false);
+  const { level, fine: requested, recovered, choose: setLevel, recover } = useInspectionDetail('t70');
+  const fine = modelId === 't70' && requested;
   const [engine, setEngine] = useState<'closed' | 'running' | 'paused'>('closed');
   const cutaway = engine !== 'closed' && modelId === 'diesel';
   const engineRunning = cutaway && engine === 'running' && !reduced;
@@ -79,7 +87,7 @@ export default function PartsStudio({ onImport, entry }: {
   const [detailStep, setDetailStep] = useState<'overview' | 'faults' | 'log'>('overview');
   const spec = PARTS_SHOWCASE[modelId];
   const [log, setLog] = useState(() => modelLog('工坊就绪 · ' + spec.titleZh, 'Studio ready · ' + spec.titleEn));
-  const modelUrl = publicAsset(spec.file);
+  const modelUrl = publicAsset(fine ? inspectionPath('t70') : spec.file);
   const parts = orderedParts(modelId);
   const resolved = resolveSelection(selection, modelId);
   // A first visit to a concealed part should reveal the component itself.
@@ -111,8 +119,14 @@ export default function PartsStudio({ onImport, entry }: {
     setRendered(view);
     setError('');
   }, [view]);
-  const onError = useCallback((message: string) => setError(message), []);
-  const onLost = useCallback(() => setLost(true), []);
+  const lighter = useCallback(() => {
+    if (!fine || !recover()) return false;
+    setRendered(null);
+    setSceneAttempt(n => n + 1);
+    return true;
+  }, [fine, recover]);
+  const onError = useCallback((message: string) => { if (!lighter()) setError(message); }, [lighter]);
+  const onLost = useCallback(() => { if (!lighter()) setLost(true); }, [lighter]);
 
   function choose(name: string | null, fromCanvas = false) {
     if (cutaway && name !== selectionForPart('engine', 'diesel')) closeCutaway();
@@ -207,7 +221,6 @@ export default function PartsStudio({ onImport, entry }: {
       return;
     }
     if (!cutaway) {
-      if (modelId !== 'diesel') switchModel('diesel');
       setSimulation(null);
       setFaultPartId(null);
       setSelection(null);
@@ -276,8 +289,17 @@ export default function PartsStudio({ onImport, entry }: {
 
   const graphics = !supported || lost || !!error;
   const staticView = graphics || listOnly;
+  const large = enlarged && !staticView;
+  const expandLabel = large ? t('还原画布', 'Collapse view') : t('放大画布', 'Expand view');
+  useEffect(() => {
+    if (!large) return;
+    const frame = requestAnimationFrame(() => viewportRef.current?.scrollIntoView({
+      block: 'start', behavior: reduced ? 'instant' : 'smooth',
+    }));
+    return () => cancelAnimationFrame(frame);
+  }, [large, reduced]);
   const opening = !staticView && !rendered;
-  useSceneDeadline(opening, modelId + sceneAttempt, () => setError('Scene unavailable'));
+  useSceneDeadline(opening, modelId + sceneAttempt, () => onError('Scene unavailable'));
   function retryGraphics() {
     setListOnly(false);
     setRendered(null);
@@ -292,6 +314,11 @@ export default function PartsStudio({ onImport, entry }: {
   return (
     <div className={`parts-studio${resolved ? ' is-part-open' : ''}${reduced ? ' is-reduced' : ''}${staticView ? ' is-list-view' : ''}`} onKeyDown={event => {
       if (picture) return;
+      if (event.key === 'Escape' && large) {
+        event.stopPropagation();
+        setEnlarged(false);
+        return;
+      }
       if (event.key === 'Escape' && (resolved || cutaway) && !['INPUT', 'SELECT', 'TEXTAREA'].includes((event.target as HTMLElement).tagName)) {
         event.stopPropagation();
         if (cutaway) closeCutaway();
@@ -329,10 +356,15 @@ export default function PartsStudio({ onImport, entry }: {
           <p className="studio-share-note" aria-live="polite">{shareNote}</p>
         </div>
         {activeSimulation && <p className="parts-simulation-note" data-source="simulated" role="status"><strong>{t('仿真数据 · 告警结构定位', 'Simulated data · Alert structure selection')}</strong><span>{selectedLabel} · <time dateTime={new Date(activeSimulation.at).toISOString()}>{new Date(activeSimulation.at).toLocaleTimeString(language === 'zh' ? 'zh-CN' : 'en-GB', { hour12: false })}</time> · {t('所选样本的定位；当前告警以面板为准。', 'Selection from that sample; current alerts are in the panel.')}</span><button type="button" onClick={() => setSimulation(null)}>{t('清除定位高亮', 'Clear selection highlight')}</button></p>}
-        <div className="model-stage parts-stage" aria-busy={!staticView && rendered !== view} data-model={modelId} data-outline={outline ? 'on' : 'off'} data-cutaway={cutaway && !staticView} data-presentation={presentation} data-engine={modelId === 'diesel' && engineRunning && !reduced && !staticView ? 'running' : 'paused'} data-component={view.selection ?? 'all'} data-fault={faultPartId ?? ''} data-simulation={activeSimulation?.partId ?? ''} data-explode={explode >= 1 ? 'open' : 'closed'}>
+        {modelId === 't70' && recovered && !graphics && <DetailNotice zh={language === 'zh'} />}
+        <div className={'model-stage parts-stage' + (large ? ' is-large' : '')} data-detail={fine ? 'fine' : 'light'} aria-busy={!staticView && rendered !== view} data-model={modelId} data-outline={outline ? 'on' : 'off'} data-cutaway={cutaway && !staticView} data-presentation={presentation} data-engine={modelId === 'diesel' && engineRunning && !reduced && !staticView ? 'running' : 'paused'} data-component={view.selection ?? 'all'} data-fault={faultPartId ?? ''} data-simulation={activeSimulation?.partId ?? ''} data-explode={explode >= 1 ? 'open' : 'closed'}>
           <div className="parts-viewport" ref={viewportRef} tabIndex={staticView ? -1 : 0} role="group" aria-label={t('结构示意视图；可用二维列表选择部件', 'Structure view; use the 2D list to select parts')} onPointerDownCapture={event => {
             if ((event.target as HTMLElement).tagName === 'CANVAS') event.currentTarget.focus({ preventScroll: true });
           }}>
+            {!staticView && <button className="parts-enlarge" type="button" aria-label={expandLabel} title={expandLabel}
+              aria-pressed={large} onClick={() => setEnlarged(value => !value)}>
+              {large ? <Minimize2 size={18} /> : <Maximize2 size={18} />}
+            </button>}
             <div className="parts-kpi" aria-live="polite" aria-label={t('结构示意', 'Structure illustration')}>
               {cutaway && !staticView ? <b>{t('直列六缸 · 联动示意', 'Inline six · Cutaway')}</b> :
                 <span>{t('结构示意', 'Illustration')} · {parts.length} {t('个部件', 'parts')}</span>}
@@ -348,6 +380,7 @@ export default function PartsStudio({ onImport, entry }: {
                 <PartsTractorScene
                   key={sceneAttempt}
                   url={modelUrl}
+                  fine={fine}
                   {...view}
                   lang={language}
                   onSelect={name => choose(name, true)}
@@ -369,7 +402,10 @@ export default function PartsStudio({ onImport, entry }: {
               <label className="sr-only" htmlFor="parts-explode-range">{t('展开程度', 'Explode amount')}</label>
               <input id="parts-explode-range" type="range" min={0} max={1} step={0.01} value={explode} onChange={event => setExplode(Number(event.target.value))} />
               <button type="button" aria-pressed={explode >= 1} onClick={toggleExplode}>{explode >= 1 ? t('收起', 'Assemble') : t('展开', 'Explode')}</button>
-              {!cutaway && <button type="button" className="parts-product" aria-haspopup="dialog" onClick={() => setPicture(true)}>
+              {modelId === 't70' ? <DetailSwitch zh={language === 'zh'} level={level} change={next => {
+                setLevel(next);
+                retryGraphics();
+              }} /> : !cutaway && <button type="button" className="parts-product" aria-haspopup="dialog" onClick={() => setPicture(true)}>
                 <Picture size={16} aria-hidden="true" />
                 {explode >= 1 ? t('分解图', 'Diagram') : t('产品图', 'Render')}
               </button>}
@@ -387,7 +423,11 @@ export default function PartsStudio({ onImport, entry }: {
               {resolved && <button type="button" className="studio-chip parts-detail-link" aria-controls={drawerId}
                 onClick={() => focusSimulationDetails(drawerRef.current, reduced)}>{t('部件详情', 'Details')}</button>}
               {!graphics && <button type="button" className="studio-chip" aria-pressed={listOnly} onClick={toggleList}>{staticView ? t('返回三维', 'Return to 3D') : t('二维列表', 'Parts list')}</button>}
-              {!staticView && <div className="parts-motion-tools">
+              {!staticView && modelId === 't70' && !selection &&
+                <Link className="studio-chip parts-engine parts-motor" to={sectionLink('t70', 'motor')}>
+                  <Layers3 size={15} aria-hidden="true" />{t('驱动电机剖面', 'Motor cutaway')}
+                </Link>}
+              {!staticView && modelId === 'diesel' && <div className="parts-motion-tools">
                 {(!cutaway || !reduced) && <button type="button" className="studio-chip parts-engine" aria-pressed={engineRunning} onClick={event => {
                   if (!cutaway) bringAssemblyIntoView(event.detail);
                   toggleEngineMotion();
@@ -433,6 +473,7 @@ export default function PartsStudio({ onImport, entry }: {
             const button = (event.target as HTMLElement).closest('button');
             if (button && !button.hasAttribute('aria-expanded')) bringAssemblyIntoView(event.detail);
           }}>
+            {modelId === 't70' && <SectionLink machine="t70" part={selection} zh={lang === 'zh'} />}
             <details className="parts-fault">
               <summary>{t('故障示意', 'Example faults')}<span className="parts-chip">{t('示例数据', 'Demo')}</span></summary>
               <p className="parts-panel-note">{t('点选部件模拟故障，未接入实车。', 'Select a simulated fault. No live vehicle data.')}</p>
@@ -517,7 +558,7 @@ export default function PartsStudio({ onImport, entry }: {
               {log.map(item => <li key={item.id}>{language === 'zh' ? item.zh : item.en}</li>)}
             </ol>
           </details>
-          <a href={modelUrl} download className="inline-flex items-center gap-1.5 font-medium text-primary"><Download className="size-3.5" />{t(modelId === 't70' ? '下载鸿鹄 T70' : '下载部件模型', modelId === 't70' ? 'Download Honghu T70' : 'Download parts model')}</a>
+          <a href={modelUrl} download={fine ? 'AgriDx-T70.glb' : true} className="inline-flex items-center gap-1.5 font-medium text-primary"><Download className="size-3.5" />{t(modelId === 't70' ? '下载鸿鹄 T70' : '下载部件模型', modelId === 't70' ? 'Download Honghu T70' : 'Download parts model')}</a>
           <label className="inline-flex cursor-pointer items-center gap-1.5 text-muted-foreground hover:text-primary">
             <Upload className="size-3.5" />{t('导入 GLB 预览', 'Import GLB')}
             <input type="file" accept=".glb" className="sr-only" aria-label={t('导入 GLB 模型', 'Import GLB model')} onChange={onImport} />

@@ -164,6 +164,7 @@ export function exteriorDirection({ partId, base }: Pick<PartRecord, 'partId' | 
     if (Math.abs(base.z) < .01) return new THREE.Vector3(.56, .13, -1);
     return new THREE.Vector3(1, .12, .23 * Math.sign(base.z));
   }
+  if (partId === 'battery_box') return new THREE.Vector3(.29, .27, 1);
   if (partId === 'fuel_tank') return new THREE.Vector3(.06, .15, -1);
   if (partId === 'seat') return new THREE.Vector3(.56, .51, -1);
   if (partId === 'steering_wheel') return new THREE.Vector3(.02, .21, -1);

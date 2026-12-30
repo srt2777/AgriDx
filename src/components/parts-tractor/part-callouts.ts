@@ -8,7 +8,11 @@ export function buildLeaders(records: PartRecord[]) {
   const box = new Box3();
   return records.map(record => {
     record.object.updateWorldMatrix(true, false);
-    return { record, point: box.setFromObject(record.object).getCenter(new Vector3()) };
+    const point = box.setFromObject(record.object).getCenter(new Vector3());
+    // The two T70 enclosures share a catalogue entry. The empty gap
+    // between them is not a useful anchor for the parts label.
+    if (record.partId === 'battery_box') point.z = box.max.z - .01;
+    return { record, point };
   });
 }
 

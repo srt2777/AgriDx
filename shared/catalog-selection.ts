@@ -1,3 +1,5 @@
+import { libraryCitation } from './library-citation';
+export { isKnowledgeIdTerm, libraryCitation } from './library-citation';
 import { KNOWLEDGE_STAGES, type CommonFrameworkDefinition, type CommonKnowledgeFramework } from './common-knowledge';
 import { canonicalCatalogBrand, type CatalogEntry, type CatalogFilters, type KnowledgeCatalog, type LibraryEntry } from './knowledge-catalog';
 
@@ -30,6 +32,15 @@ function normalizeSearch(value: string): string { return value.normalize('NFKC')
 
 export function libraryTerms(query: string) { return normalizeSearch(query).split(/\s+/).filter(Boolean); }
 
+/** A direct archive URL is the only request that can omit the search
+ * directory. Additional filters always go through normal scope matching. */
+export function directCitation(filters: CatalogFilters) {
+  if (filters.collection !== 'archive' || !filters.entry || !filters.q ||
+    Object.keys(filters).some(key => !['collection', 'entry', 'q'].includes(key))) return;
+  const pair = libraryCitation(libraryTerms(filters.q));
+  return pair?.entry === filters.entry ? pair : undefined;
+}
+
 /** Keep the same searchable fields as the original model-specific list.
  * In particular, a manual version and a folio need not occur in the body. */
 export function matchesMachineEvidence(entry: CatalogEntry, terms: readonly string[]) {
@@ -44,17 +55,6 @@ export function evidenceWindow(filters: CatalogFilters, total: number) {
   const page = Math.min(Number(filters.evidencePage || '1'), Math.max(1, Math.ceil(total / pageSize)));
   const start = (page - 1) * pageSize;
   return { start, end: start + pageSize, evidence: { page, pageSize, total, query: filters.evidenceQuery?.trim() ?? '' } };
-}
-
-export const isKnowledgeIdTerm = (term: string) => /^kb-[a-z0-9-]{4,120}$/.test(term);
-
-// A knowledge/source pair is a citation. Never expand -1 to -10,
-// -11, etc. A lone token or ordinary mixed keyword search remains partial.
-export function libraryCitation(terms: readonly string[]) {
-  if (terms.length !== 2) return;
-  const entry = terms.find(isKnowledgeIdTerm);
-  const source = terms.find(term => /^src-[a-z0-9][a-z0-9-]*$/.test(term));
-  if (entry && source) return { entry: entry.toUpperCase(), source: source.toUpperCase() };
 }
 
 /** Advance by one to keep embedded references inside hyphenated IDs. */

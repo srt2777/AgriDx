@@ -1,4 +1,5 @@
 import { isGuidanceCitation } from '../../../shared/guidance';
+import { parseIllustration } from '../../../shared/section-links';
 import { isAnswerStyle } from '../../../shared/answer-preference';
 import type { AnswerMode, ChatProvider, ChatRequest, ChatResponse, FallbackReason, MachineContext } from '../../../shared/chat';
 import type { DiagnosticReply } from '../../../shared/diagnosis';
@@ -75,11 +76,13 @@ export function parseDiagnosticReply(value: unknown): DiagnosticReply | undefine
     || !value.suggestions.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds) && finite(item.priority) && oneOf(item.kind, ['observe', 'record', 'professional']))
     || !value.questions.every(item => isRecord(item) && text(item.text) && (item.options === undefined || texts(item.options, 8, 300)))) return undefined;
   const background = value.background;
+  const illustration = parseIllustration(value.illustration);
   const table = value.supportLevel === 'reference_only' && Array.isArray(background) && background.length > 2;
   return {
     ...(typeof value.feedbackKey === 'string' && /^turn_[a-f0-9]{32}$/.test(value.feedbackKey)
       ? { feedbackKey: value.feedbackKey } : {}),
     ...(isAnswerStyle(value.answerStyle) ? { answerStyle: value.answerStyle } : {}),
+    ...(illustration ? { illustration } : {}),
     understanding: value.understanding, ...(text(value.topic, 220) ? { topic: value.topic } : {}), supportLevel: value.supportLevel, sourceNote: value.sourceNote,
     // A cited table can have more than two rows. Preserve the same bounded
     // list on first display, stream completion and history restoration.

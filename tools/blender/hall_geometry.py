@@ -19,6 +19,8 @@ INDEX = {}
 ACTIVE = PARENT = "frame"
 ASSEMBLY_MAP = {}
 ARTICULATED = {}
+# Enabled only by the dedicated close inspection build, never by the tour.
+FINE = False
 
 
 def part(name):
@@ -68,11 +70,15 @@ def block(size, radius, segments):
 
 
 def box(c, dims, m, radius=0, r=XYZ, n=3):
+    if FINE and radius > .003:
+        n += 2 if radius > .016 else 1
     v, f = block(tuple(dims), radius, n)
     add(v, f, m, c, r, smooth=radius > 0 and n > 1)
 
 
 def cylinder(a, b, radius, m, n=20, end=None):
+    if FINE and n >= 9:
+        n += (n // 4) * 2
     d = Vector(b) - Vector(a)
     if d.length < 1e-6:
         raise ValueError("zero axis")
@@ -96,6 +102,8 @@ def disc(c, axis, depth, radius, m, n=32):
 
 def spin(c, profile, material, n=56, axis=X):
     """Continuous closed radial profile around the specified axle."""
+    if FINE and n >= 16:
+        n *= 2
     vertices = [(x, r*cos(TAU*i/n), r*sin(TAU*i/n)) for x, r in profile for i in range(n)]
     faces = []
     for j in range(len(profile)):
@@ -107,7 +115,8 @@ def spin(c, profile, material, n=56, axis=X):
 
 
 def ring(c, radius, wire, m, axis=X, n=48):
-    spin(c, [(wire * sin(TAU*i/8), radius + wire * cos(TAU*i/8)) for i in range(8)], m, n, axis)
+    steps = 12 if FINE and wire >= .006 else 8
+    spin(c, [(wire * sin(TAU*i/steps), radius + wire * cos(TAU*i/steps)) for i in range(steps)], m, n, axis)
 
 
 
@@ -163,6 +172,9 @@ def plate(boundary, offset, m, edge=0, segments=2):
 def tubing(path, radius, m, sides=10, rounds=3, bend=.24):
     """A continuous bent tube, including the transitions into each elbow."""
     v = list(map(Vector, path))
+    if FINE:
+        sides += sides // 2
+        rounds += 3
     if len(v) == 2:
         cylinder(*v, radius, m, sides)
         return
@@ -188,6 +200,10 @@ def bolt(center, axis, radius, m='steel', washer='satin'):
     """The hexagon must keep its six flats. Add a turned washer under it."""
     axis = axis.normalized()
     loc = Vector(center)
+    if FINE:
+        from hall_precision import hex_head
+        hex_head(loc, axis, radius, m, washer)
+        return
     if washer:
         disc(loc, axis, radius*.26, radius*1.19, washer, 12)
     disc(loc + axis * (radius*.46), axis, radius*.75, radius, m, 6)

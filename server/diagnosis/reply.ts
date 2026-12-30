@@ -879,6 +879,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /提升|升降|悬挂|提不起来|抬不动|举不动|能[升抬举]|自己往下掉|自行下沉|(?:农具|犁|挂上|带上|带载|空车).{0,9}(?:抬不|举不|升不|提不|抬得起来|举得起来)|空(?:载|车|着)(?:能|可以)(?:抬|升|举|提)/.test(query)
         ? '农具可能突然下落，请远离悬起的农具和夹挤区'
       : /起动机|启动机|马达|打火/.test(query) ? '防止车辆意外起动，切勿短接端子或安全开关'
+      : /短接|跨接|搭线|跳接/.test(current) ? '切勿短接端子或绕过保护，以免车辆意外起动或电路起火'
       : /热车/.test(query) ? '发动机和排气部件可能高温，注意防烫伤'
       : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。${SAFE_STOP}`;
@@ -1037,7 +1038,8 @@ export function renderDiagnosticReply(reply: DiagnosticReply): string {
   if (precaution) sections.push(precaution);
   else if (!opening && reply.suggestions.length) sections.push('建议按以下顺序处理\n' + reply.suggestions.map((suggestion, i) =>
     (i + 1) + '. ' + suggestion.text + cite(suggestion.evidenceIds)).join('\n'));
-  if (precaution && reply.questions.length === 1) sections.push(reply.questions[0].text);
+  if (reply.questions.length === 1 && (precaution ||
+      reply.supportLevel === 'none' && /^[A-Z][^\u3400-\u9fff]+\?$/.test(reply.questions[0].text))) sections.push(reply.questions[0].text);
   else if (reply.questions.length) sections.push('需要确认\n' + reply.questions.map((question, i) =>
     (i + 1) + '. ' + question.text).join('\n'));
   sections.push(reply.sourceNote);

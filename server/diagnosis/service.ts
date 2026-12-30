@@ -2,6 +2,13 @@ import { lostStop } from './operator-risk';
 import { SAFE_STOP } from '../../shared/diagnostic-presentation';
 import { observationDetail, observationEvidence, observationField, observationFollowUp, rankOperatorEvidence } from './observation-ranking';
 import { dimensionConflict, dimensionInquiry, measurementTurn } from './dimension-inquiry';
+import { sixMInquiry, sixMReadout } from './six-m-service';
+import { englishIntake, serviceLanguage } from './service-language';
+import { serviceReference } from './service-reference';
+import { freshObservation } from './field-conditions';
+import { plainStartReply } from './spoken-field';
+import { electricIntake, electricReference } from './electric-intake';
+import { drawingRequest } from './drawing-request';
 import { exhibitInquiry } from './exhibit-inquiry';
 import { asksForSameTable, hitchObservation, loadComparison, slowLinkage, slowerHitchDirection, spokenNameplate } from '../knowledge/operator-language';
 import { cellRequest, isIndexedCell } from '../knowledge/table-selection';
@@ -219,7 +226,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     evidence: '将手册事实与推断分开。同一出处集中标注一次，保留参数与限制。',
     steps: '先提示立即需要避免的风险，再按安全顺序列出允许的观察和记录。',
   };
-  return async ({ history, machineType, brand, model, engineModel, faultCodes, diagnosisMode, telemetrySummary, answerStyle }, memory, signal, onDelta) => {
+  return async ({ history: original, machineType, brand, model, engineModel, faultCodes, diagnosisMode, telemetrySummary, answerStyle }, memory, signal, onDelta) => {
+    const { history, english } = serviceLanguage(original);
     const style = isAnswerStyle(answerStyle) ? answerStyle : 'balanced';
     const question = history.at(-1)!.content;
     let safetyPublication: ReturnType<typeof publicationTurn>;
@@ -290,8 +298,19 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A model-specific temperature complaint already has a cooling-system
     // path with safety guidance and scoped evidence. A rising gauge alone still
     // needs a safety check even with a known model. Red-zone or steam reports always win.
-    const scopedCooling = context.fieldReport?.family === 'hot' && !context.fieldReport.risingGauge && !!context.scope.model;
-    const report = pendingReturn || scopedCooling ? undefined : context.fieldReport;
+    const scopedCooling = context.fieldReport?.family === 'hot' && !context.fieldReport.risingGauge &&
+      !!context.scope.model && !/(?:水温|冷却液温度)(?:也|还|同时|跟着)/.test(currentQuery);
+    // Do not start a combustion-engine checklist for an electric tractor.
+    // Existing emergency triage (including fire, crushing, injury and brakes)
+    // wins over symptom intake. A confirmed electrical or navigation hazard
+    // may only raise the router's risk level, including in assisted mode.
+    const proposal = electricIntake(history, context);
+    const electric = proposal && (!fieldDanger(context.fieldReport) || proposal.risk &&
+        (context.fieldReport?.family === 'drift' || context.fieldReport?.family === 'startUnsafe' ||
+          context.fieldReport?.family === 'steering' && proposal.motionAlert &&
+            !history.slice(context.vehicleStart ?? 0).some(turn => turn.role === 'user' && /方向盘|转向失|转向沉|打方向|拐不|转不动/.test(turn.content)))) &&
+      (proposal.risk || !prior && !telemetrySummary && !engineModel && !faultCodes?.length) ? proposal : undefined;
+    const report = pendingReturn || scopedCooling || electric ? undefined : context.fieldReport;
     const activeTopic = pendingReturn ? prior!.topicKey : identifyPlannerTopic(context.topicRoot) ?? (prior && !prior.topicPending && plannerConversationHints(prior).isFeedback(currentQuery) ? prior.topicKey : undefined);
     const sameTopic = prior && activeTopic === prior.topicKey && !/(?:换(?:个|一个)|另(?:一个|外一个|一)?|新的?)(?:故障|问题)/.test(currentQuery);
     const carry = sameMachine && sameTopic ? prior!.state.scope : undefined;
@@ -350,12 +369,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       !context.switchedMachine && !chart && !boltQuery ? symptomInquiry(history, scope) : undefined;
     const engine = !customPart && !faultBook && canIntake && !clutchRisk && !pumpRisk && !fieldDanger(report) &&
       !context.switchedMachine && !chart && !boltQuery ? engineInquiry(history, scope) : undefined;
-    const exhibit = canIntake && !fieldDanger(report) && !chart && !boltQuery && !clutchRisk && !pumpRisk
-      ? exhibitInquiry(currentQuery) : undefined;
+    const exhibit = canIntake && !fieldDanger(report) && !electric?.risk && !chart && !boltQuery && !clutchRisk && !pumpRisk
+      ? exhibitInquiry(currentQuery) ?? drawingRequest(history, scope, electric?.reply.illustration, context.vehicleStart) : undefined;
     const dimensions = canReadChart && !chart && !boltQuery && !customPart && !context.switchedMachine &&
       !clutchRisk && !pumpRisk ? dimensionInquiry(history, scope) : undefined;
     const referencePrompt = exhibit ?? dimensions ?? measure?.reply ?? customPart;
-    const edition = referencePrompt ? { reply: referencePrompt } : faultBook ?? engine ?? (canReadChart && !chart && !boltQuery && !context.switchedMachine ?
+    const sixM = canIntake && !referencePrompt && !fieldDanger(report) && !chart && !boltQuery &&
+      !context.completedLookup && !pumpRisk && !clutchRisk && !!scope.model && /^6m/i.test(scope.model) &&
+      !resolveScope(context.query, scope).identityConflict ? sixMInquiry(history, scope, context.vehicleStart) : undefined;
+    const edition = referencePrompt ? { reply: referencePrompt } : sixM ?? faultBook ?? engine ?? (canReadChart && !chart && !boltQuery && !context.switchedMachine ?
       smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined);
     // Diagnostic context may repeat the same page and slot as a topic.
     // Preserve the original standalone wording and its identity gates.
@@ -412,7 +434,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A named vehicle does not supply an unreported comparison. A manual
     // request is accepted here only for a closed, single-load report.
     const narrowObservation = canIntake && !controller && !context.completedLookup && !chart && !edition &&
-      (unknownLoad || report?.brakeCorrection || report?.noiseTableRequest ||
+      (unknownLoad || freshObservation(report, currentQuery) || report?.brakeCorrection || report?.noiseTableRequest ||
+        report?.family === 'start' && !scope.model && !/[a-z0-9]/i.test(currentQuery) &&
+          plainStartReply(queryWithoutIdentity(currentQuery), report.turns === 1) ||
         report?.family === 'start' && !report.observed.crank &&
           (report.observed.engineSound === '起动时听到一声响' || report.observed.engineSound === '打火时没有动静') &&
           !/参数|原理|查阅|手册|说明书|维修|原因|代码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery)) ||
@@ -476,13 +500,16 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         /带负荷.{0,6}熄火/.test(currentQuery))) &&
       report.observed.parked !== '已停稳' && !/手册|资料|[A-Za-z0-9]/.test(currentQuery);
     // An unsafe start request calls for a warning even if phrased as a manual lookup.
-    const immediateRisk = locatedLeak(report) || report?.family === 'parkingLever' || report?.family === 'startUnsafe' || report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
+    const immediateRisk = locatedLeak(report) || report?.family === 'slope' || report?.family === 'shock' || report?.family === 'parkingLever' || report?.family === 'startUnsafe' || report?.family === 'brakeNoise' || !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
       report?.family === 'heat' && !/查阅|手册|说明书|参数/.test(currentQuery) ||
       report?.family === 'oilLight' && /滴油|油滴|滴着油/.test(currentQuery);
     const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'casualty' || report?.family === 'acid' || brakeEmergency;
     // A bare vehicle switch contains no symptom or identity worth searching.
     // Restrict this to the current turn. A new hazard still enters the router.
-    const newVehicle = unidentified && context.switchedMachine &&
+    const newNameplate = canIntake && context.vehicleStart === history.length - 1 &&
+      !!scope.model && !context.symptomQuery && !report && !electric && !context.completedLookup &&
+      !resolveScope(context.query, scope).identityConflict;
+    const newVehicle = newNameplate || unidentified && context.switchedMachine &&
       /^(?:那|现在|再问|我问)?(?:另(?:外)?一?[台辆个]|换一?[台辆个]|换车|现在换成)(?:车|拖拉机|机器|设备)?(?:了|呢|啊|呀|呢怎么办)?$/.test(currentQuery.replace(/[\s，,。？?!！]/g, ''));
     // Never infer an ordinal from the most popular item for a machine.
     const position = listPosition(currentQuery);
@@ -502,7 +529,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       ? serviceIntervalPrompt(queryWithoutIdentity(currentQuery),
         history.slice(-5, -1).filter(turn => turn.role === 'user').map(turn => turn.content), scope.model) : undefined;
     const missingList = !!position && history.length === 1 && !memory?.session.progress;
-    const skipRetrieval = !!exhibit || !!dimensions || !!measure?.reply || newVehicle || missingList || missingSchedule || clutchRisk || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    const instantElectric = !!electric && (electric.risk || !electric.lookup &&
+      (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted');
+    const skipRetrieval = instantElectric || !!exhibit || !!dimensions || !!measure?.reply || newVehicle || missingList || missingSchedule || clutchRisk || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     // Expand only a complete request for an indexed symptom table. The
     // additional matching rows never enlarge the external prompt or a search
     // that cannot be resolved as one complete, verified symptom group.
@@ -550,7 +579,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const printed = canIntake && !skipRetrieval && !dependencies.retrieve && !request && !recordId &&
       !engine?.question && !edition && !chart && !controller && !askFirst && !boltQuery && (!fieldDanger(report) || comparisonQuestion)
       ? causeRequest(comparisonQuestion ?? currentQuery, scope) : undefined;
-    const searchQuery = comparisonQuestion && (request || printed) ? evidenceQuery + ' ' + comparisonQuestion :
+    const searchQuery = electric?.lookup ? evidenceQuery + (electric.lookup === 'profile' ? ' 机型及资料状态' : ' 无人作业与维修资料缺口') :
+      comparisonQuestion && (request || printed) ? evidenceQuery + ' ' + comparisonQuestion :
       request?.fold || request && follow && loadText ? evidenceQuery + ' 故障表 ' + request.subject :
       recordId ? evidenceQuery + ' 查阅 ' + recordId : evidenceQuery;
     const focusedField = report && scope.model && canIntake && !request && !edition && !chart &&
@@ -568,7 +598,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A closed colloquial request can contain many unrelated manual
     // keywords. Reserve space for all verified rows of the requested
     // subject before taking top-k. The whole set must still pass below.
-    const prefer = field ? (row: KnowledgeChunk) => !!field(row) :
+    const prefer = sixM?.question ? (row: KnowledgeChunk) => row.entryId === sixM.entryId :
+      field ? (row: KnowledgeChunk) => !!field(row) :
       request?.fold ? (row: KnowledgeChunk) => !!matchesSymptom(request, row) : locateStart ? isStartPage : focusedField;
     // Only a complete, independently verified set may answer without
     // semantic recall. A vector-only hit is never admissible in that set.
@@ -581,6 +612,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return search(searchQuery, limit, scope, exact ? { preferManualField: prefer, vectorRecall: false } :
         prefer ? { preferManualField: prefer } : undefined);
     };
+    // A verified single-field lookup is independent of the active search
+    // snapshot. Never let a previous browser search supply its code checks.
+    const serviceRow = canIntake && !skipRetrieval && !request && !printed && !recordId && !controller &&
+      !dependencies.retrieve && !dependencies.manualEntries && (sixM?.question || electric?.lookup) &&
+      !requestedFaultCodes(query, []).length && !requestedFaultCodes(currentQuery, []).length &&
+      (!dependencies.prepareRetrieval || dependencies.readManual)
+      ? await serviceReference(sixM?.question ? sixM : undefined, electric, query, scope,
+        dependencies.readManual ?? (async id => manualEntryViews(id)), signal) : undefined;
     let tableHits: KnowledgeChunk[] | undefined;
     let printedSection: ReturnType<typeof printedGroup>;
     if ((request || printed) && !engine?.question && !dependencies.retrieve &&
@@ -592,11 +631,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       if (printed) printedSection = printedGroup(printed, keywords, resolved, printedCauseRows());
       if (printedSection || request && symptomGroup(request, keywords, resolved)?.items.length) tableHits = keywords;
     }
-    if (dependencies.prepareRetrieval && !skipRetrieval && !tableHits) {
+    if (dependencies.prepareRetrieval && !skipRetrieval && !tableHits && !serviceRow) {
       await dependencies.prepareRetrieval(searchQuery, scope, signal);
       signal?.throwIfAborted();
     }
-    const found = skipRetrieval ? [] : (tableHits ?? lookup()).filter(row =>
+    const found = skipRetrieval ? [] : serviceRow ? [serviceRow] : (tableHits ?? lookup()).filter(row =>
       !row.guidance || (useGuidance && row.entryId === target) || /(?:^|[^\w-])TK-\d{4}(?![\w-])/i.test(currentQuery) &&
         !!row.entryId && currentQuery.toUpperCase().includes(row.entryId));
     const engineSet = engine?.question && !controller && !skipRetrieval
@@ -609,13 +648,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       !scope.faultCodes?.length && !/手册|说明书|查阅|故障表|电瓶|蓄电池|参数|原理|故障码|报码/.test(query);
     const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.filter(c =>
       (!isEngineRow(c) || /KB-JD-OM[A-Z]+\d+-/i.test(currentQuery)) && (!checkStart || compatibleStart(report, c))).slice(0, config.topK);
-    const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval || exactCellRequest
+    const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval || exactCellRequest || serviceRow
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
     const decisionStart = now();
-    const routerInput = { query, currentQuery: lookupQuestion, scope, retrieved, clarificationNeeded, faultCodeClarification, reportedDanger: fieldDanger(report),
+    const routerInput = { query, currentQuery: lookupQuestion, scope, retrieved, clarificationNeeded, faultCodeClarification, reportedDanger: fieldDanger(report) || !!electric?.risk,
       requestedMode: diagnosisMode, llmConfigured: llm.hasAnyConfigured(), llmConfigValid: llm.getStatus?.().configValid,
-      manualAvailable: dependencies.retrieve || skipRetrieval ? undefined : hasApplicableManual(query, scope) };
+      manualAvailable: dependencies.retrieve || skipRetrieval ? undefined : serviceRow ? !!sixM : hasApplicableManual(query, scope) };
     let coordination = decideCoordination(routerInput);
     if (report && canIntake && !request && !edition && !chart && !controller && !boltQuery && !context.switchedMachine) {
       coordination = rankOperatorEvidence(routerInput, coordination, report);
@@ -627,7 +666,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const lifting = report?.family === 'lift' && report.observed.motion === '提升过程中抖动';
     const intake = rescue ? report : report && (report.family !== 'tyreSize' || tyreDescription) && !tyreField && !scope.faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
       (fieldDanger(report) || askReading || !clarificationNeeded && coordination.route !== 'clarify' && coordination.route !== 'safe' && (lifting || !coordination.directEligibleIds?.length)) ? report : undefined;
-    const planner = memory?.plannerSessionSeed && !chart && !edition && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
+    const planner = memory?.plannerSessionSeed && !chart && !edition && (!(intake || electric) || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
       revision: memory.session.revision, topicRoot: context.topicRoot, currentQuery, scope: plannerScope,
       checkpoint: memory.plannerCheckpoint, engineSpecified: engineModel !== undefined, faultCodesSpecified: faultCodes !== undefined, routing: coordination,
       context: { routerInput: { ...routerInput, scope: plannerScope }, routerConfig: coordinationConfig() } }) : undefined;
@@ -645,12 +684,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     if (stopReason && coordination.route !== 'safe') coordination = { ...coordination, route: 'local', reason: stopReason, aiRequired: false };
     const guided = intake && (fieldDanger(intake) || !stopReason && !planner?.questions?.length &&
       (askReading || coordination.route === 'local' || coordination.route === 'ai')) ? fieldReply(intake) : undefined;
-    if ((rescue || askFirst) && skipRetrieval) delete coordination.retrievalOutcome;
+    if ((rescue || askFirst || instantElectric) && skipRetrieval) delete coordination.retrievalOutcome;
     const needsCodeDetail = !!controller && !stopReason && !faultCodeAmbiguity.length && !faultCodeClarification &&
       !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow);
     const codeDetail = needsCodeDetail && !skipRetrieval && !dependencies.retrieve
       ? nextControllerQuestion(controller, query, scope) : undefined;
-    const readingMiss = canIntake && !stopReason && !skipRetrieval && !dependencies.retrieve &&
+    const readingMiss = canIntake && !stopReason && !skipRetrieval && !serviceRow && !dependencies.retrieve &&
       !faultCodeAmbiguity.length && !faultCodeClarification && !retrieved.some(chunk => chunk.faultCodes?.length) &&
       !planner?.questions?.length ? unmatchedControllerReading(lookupQuestion, scope) : undefined;
     const missingCodeScope = !!readingMiss || needsCodeDetail &&
@@ -687,6 +726,21 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const excluded = new Set(coordination.excludedKnowledgeIds ?? []);
     const admissible = retrieved.filter(chunk => referenceVerification(chunk.status) !== 'failed' &&
       (!chunk.entryId || !excluded.has(chunk.entryId)));
+    const sixMPoint = sixM && !sixM.reply && !stopReason && !planner?.questions?.length && !section &&
+      !faultCodeClarification && !faultCodeAmbiguity.length &&
+      (canClarify || coordination.reason === 'high_risk_restricted' && sixM.key === 'slow') &&
+      !coordination.directEligibleIds?.some(id => id !== sixM.entryId) ? sixMReadout(sixM, admissible, scope, english) : undefined;
+    if (sixMPoint && coordination.route === 'ai') {
+      coordination = { ...coordination, route: 'local', reason: 'local_requested', aiRequired: false };
+    }
+    const useElectric = electric && (electric.risk || !stopReason && !planner?.questions?.length &&
+      !faultCodeClarification && !faultCodeAmbiguity.length && !section && !edition && !chart &&
+      !coordination.directEligibleIds?.length && canClarify) ? electric : undefined;
+    const electricSource = useElectric && electricReference(useElectric, admissible);
+    const electricReply = electricSource?.reply ?? useElectric?.reply;
+    if (electricReply && coordination.route === 'ai') {
+      coordination = { ...coordination, route: 'local', reason: electricSource ? 'public_guidance' : 'planner_clarify', aiRequired: false };
+    }
     const publicCard = useGuidance && !telemetrySummary && !stopReason &&
       (coordination.route !== 'safe' || coordination.reason === 'high_risk_insufficient_evidence') && !planner?.questions?.length && !faultCodeClarification &&
       !faultCodeAmbiguity.length && admissible.length === 1 && admissible[0].entryId === target && coordination.route !== 'clarify'
@@ -878,7 +932,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         return dimensionConflict(scope.model);
       }
       if (newVehicle && route.route === 'local' && !stopReason && !planner?.questions?.length) return {
-        topic: '另一台拖拉机', understanding: '这台车单独判断，上一台的型号、报码和配置不沿用。',
+        topic: '另一台拖拉机', understanding: newNameplate ? '按刚才更正的 ' + scope.model + ' 判断，上一台车的报码和配置不沿用。' :
+          '这台车单独判断，上一台的型号、报码和配置不沿用。',
         questions: [{ text: '这台车有什么表现？说看到或听到的现象就行。' }],
         supportLevel: 'none' as const, suggestions: [], causes: [], sourceNote: '',
       };
@@ -1112,6 +1167,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       if (boltClarification || missingMeasurement || edition?.reply) displayed = [];
       const safety = route.route === 'safe' ? replyPlan(route) : undefined;
+      // A keyword match on “slow” can also find an unrelated steering
+      // warning. Keep the safety route intact. Only append the checked
+      // non-invasive starter explanation if no separate evidence is lost.
+      const sixMReply = !safety ? sixMPoint?.reply :
+        sixMPoint && !safety.causes.length && !safety.background?.length && !safety.suggestions.some(s => s.evidenceIds.length)
+          ? { ...sixMPoint.reply, understanding: safety.understanding + '\n' + sixMPoint.reply.understanding, suggestions: safety.suggestions }
+          : undefined;
       const editionPrompt = edition?.reply && (route.route === 'local' || safety) ? edition.reply : undefined;
       const readBack = editionPrompt && safety ? { ...editionPrompt,
         understanding: editionPrompt.understanding + '\n' + safety.understanding,
@@ -1123,7 +1185,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       } : publicCard;
       const faultReference = row ? citeFaultRow(row) : undefined;
       tableReply = section ? symptomReadout(section, safety, edition === faultBook && faultBook?.answeredHitch) : undefined;
-      const diagnosticReply = tableReply ?? readBack ?? boltClarification ?? missingMeasurement ?? caution ?? faultReference ?? (selectedPoint
+      const diagnosticReply = electricReply ?? sixMReply ?? tableReply ?? readBack ?? boltClarification ?? missingMeasurement ?? caution ?? faultReference ?? (selectedPoint
         ? citedPoint(selectedPoint, scope.model ?? '', safety) : safety ?? replyPlan(route));
       if (safetyPublication && safety && diagnosticReply === safety && !skipRetrieval && !fieldDanger(intake) &&
           !stopReason && !planner?.questions?.length && !route.directEligibleIds?.length && !safety.causes.length &&
@@ -1139,7 +1201,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           safety.questions = [];
         }
       }
-      if (diagnosticReply === intervalPrompt || diagnosticReply === guided || labelMiss || wheelMiss || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
+      if (sixMPoint && diagnosticReply === sixMReply) displayed = [sixMPoint.row];
+      else if (diagnosticReply === electricReply) displayed = electricSource ? [electricSource.entry] : [];
+      else if (diagnosticReply === intervalPrompt || diagnosticReply === guided || labelMiss || wheelMiss || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'
@@ -1162,13 +1226,17 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         : route.reason === 'server_local_only' ? '当前环境只启用本地知识检索，本次没有调用外部模型。'
         : route.reason === 'llm_config_invalid' || route.reason === 'invalid_config' ? '当前 AI 配置无效，本次没有调用外部模型。' : '';
       // The route and provider metadata remain visible outside the answer.
-      const localGuide = (diagnosticReply === caution || lifting && !!guided &&
+      const localGuide = (diagnosticReply === caution || diagnosticReply === electricReply && route.effectiveMode !== 'ai_assisted' ||
+        diagnosticReply === sixMPoint?.reply || diagnosticReply === sixM?.reply || lifting && !!guided &&
         diagnosticReply.understanding === guided.understanding) && !failed && !rejected &&
         (route.reason === 'llm_not_configured' || route.reason === 'server_local_only');
       if (unavailable && !localGuide) diagnosticReply.understanding += unavailable;
-      const content = renderDiagnosticReply(diagnosticReply);
+      const localized = english && (diagnosticReply === electricReply || diagnosticReply === sixM?.reply ||
+        report?.family === 'fireRisk' && route.route === 'safe')
+        ? englishIntake(diagnosticReply) : diagnosticReply;
+      const content = renderDiagnosticReply(localized);
       return finish({
-        choices: [{ message: { role: 'assistant', content } }], diagnosticReply,
+        choices: [{ message: { role: 'assistant', content } }], diagnosticReply: localized,
         model: failed || rejected ? 'kb-rag-fallback (本地备用引擎)' : 'kb-rag-engine (本地知识引擎)', provider: 'knowledge-base',
         fellBack: Boolean(fallbackReason) || rejected, ...(fallbackReason ? { fallbackReason } : {}), ...metadata(), answerMode: 'local-evidence',
         localSummary: content,
@@ -1209,7 +1277,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return localResponse(true, [], 'timeout');
     }
     const externalStart = now();
-    const messages = [systemMessage, ...(memory ? recentMessages(history) : history)];
+    const messages = [systemMessage, ...(memory ? recentMessages(original) : original)];
     try {
       trace.aiAttempts = 1;
       // A later paragraph can invalidate an earlier one. The provider already
@@ -1242,7 +1310,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       // Shadow is opt-in, runs after the ordinary answer is final and is never awaited, so it cannot
       // delay, replace or bypass the coordinated answer and answerGuard.
       if (config.agentLoop === 'shadow' && coordination.route === 'ai') {
-        startShadow({ messages: [systemMessage, ...(memory ? recentMessages(history) : history)], query: currentQuery, context: scope, memory, signal, allowExternal: coordination.route === 'ai',
+        startShadow({ messages: [systemMessage, ...(memory ? recentMessages(original) : original)], query: currentQuery, context: scope, memory, signal, allowExternal: coordination.route === 'ai',
           guard: value => filterDiagnosticAnswer(value, promptChunks, { trustedEvidenceIds, model: scope.model }).content || null });
       }
       const response = finish({ choices: [{ message: { role: 'assistant', content } }], diagnosticReply,

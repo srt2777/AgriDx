@@ -36,6 +36,28 @@ async function getFilters(data: PublishedCatalog, read: ReadAsset, signal: Abort
   return scope;
 }
 
+async function readShard(data: PublishedCatalog, part: number, read: ReadAsset, signal: AbortSignal) {
+  const rows = await read(data.shards[part], signal) as LibraryRecord[];
+  signal.throwIfAborted();
+  const expected = Math.min(data.rowsPerShard, data.catalog.totals.entries - part * data.rowsPerShard);
+  if (!Array.isArray(rows) || rows.length !== expected) throw new Error('Incomplete library shard');
+  return rows;
+}
+
+/** A citation includes the manual. All editions are co-located in a single
+ * verified row. Never substitute the primary edition for a missing one. */
+export async function citedEdition(data: PublishedCatalog, position: number, pair: { entry: string; source: string },
+  read: ReadAsset, signal: AbortSignal) {
+  if (position < 0) return [];
+  const rows = await readShard(data, Math.floor(position / data.rowsPerShard), read, signal);
+  const row = rows[position % data.rowsPerShard];
+  const editions = Array.isArray(row) ? row : [row];
+  if (!editions.length || editions.some(item => item?.entryId !== pair.entry)) throw new Error('Knowledge point and evidence differ');
+  const matches = editions.filter(item => item.collection === 'archive' && item.sourceId === pair.source);
+  if (matches.length > 1) throw new Error('Ambiguous source edition');
+  return matches;
+}
+
 /** At most three decoded evidence shards are live at once. Keep only the requested rows. */
 export async function materialize(data: PublishedCatalog, refs: RowRef[], read: ReadAsset, signal: AbortSignal, ids?: string[]) {
   const requests = new Map<number, number[]>();
@@ -50,9 +72,7 @@ export async function materialize(data: PublishedCatalog, refs: RowRef[], read: 
   async function worker() {
     for (const [part, slots] of queue) {
       signal.throwIfAborted();
-      const rows = await read(data.shards[part], signal) as LibraryRecord[];
-      const expected = Math.min(data.rowsPerShard, data.catalog.totals.entries - part * data.rowsPerShard);
-      if (!Array.isArray(rows) || rows.length !== expected) throw new Error('Incomplete library shard');
+      const rows = await readShard(data, part, read, signal);
       for (const slot of slots) {
         const { position, edition } = refs[slot];
         const row = rows[position % data.rowsPerShard];

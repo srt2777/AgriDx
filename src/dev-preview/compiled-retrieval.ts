@@ -1,4 +1,6 @@
 import { readManualEntry } from '../../shared/retrieval-manual';
+import { serviceIds } from '../../shared/service-topics';
+import { readServiceEntries } from '../../shared/retrieval-service';
 import { parseManualReference } from '../../shared/manual-reference';
 import { readFaultTables } from '../../shared/retrieval-symptoms';
 import { selectionBand, cellRequest } from '../../server/knowledge/table-selection';
@@ -85,9 +87,27 @@ export async function prepareFaultTables(signal?: AbortSignal) {
 
 export async function readCompiledManual(entryId: string, signal?: AbortSignal) {
   const identity = recognition;
-  if (!identity?.manual) return;
+  if (!identity) return;
   const deadline = AbortSignal.timeout(45_000);
   const timeout = signal ? AbortSignal.any([deadline, signal]) : deadline;
+  if (identity.service && serviceIds.has(entryId)) {
+    try {
+      // Leave most of the turn for the regular directory if the small
+      // optional file stalls. An explicit cancellation still ends both.
+      const shortRead = identity.manual ? AbortSignal.any([timeout, AbortSignal.timeout(3500)]) : timeout;
+      const raw = await loadAsset(identity.service, shortRead, 'knowledge-retrieval-');
+      shortRead.throwIfAborted();
+      if (recognition !== identity) throw new Error('Manual directory released');
+      const rows = readServiceEntries(raw, identity, identity.retrieval).get(entryId);
+      if (rows) return rows;
+    } catch (error) {
+      timeout.throwIfAborted();
+      if (recognition !== identity) throw error;
+      // Missing or stale optional asset. Re-read the original record from
+      // the independently hash-checked directory for this generation only.
+    }
+  }
+  if (!identity.manual) return;
   const rows = await readManualEntry(entryId, __AGRIDX_KNOWLEDGE_VIEW__, identity.retrieval, identity.manual,
     sha => loadAsset(sha, timeout, 'knowledge-retrieval-'), sha => loadAsset(sha, timeout));
   timeout.throwIfAborted();

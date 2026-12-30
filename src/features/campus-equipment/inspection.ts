@@ -31,6 +31,7 @@ const viewpoints: Partial<Record<DeviceId, Record<string, CameraView>>> = {
 function concealed(id: DeviceId, part: string | null) {
   if (part === 'frame') return canDrive(id) || id.startsWith('c');
   if (part === 'interior') return canDrive(id);
+  if (id === 'a2' && (part === 'engine' || part === 'radiator')) return true;
   return part === 'threshing' || part === 'drive';
 }
 

@@ -1,6 +1,9 @@
 import { exhibitReferences } from '../../features/chat/exhibit-references';
 import { sha256Hex } from '../../../shared/sha256';
 import { compactAnswerBoundaries, offerOverheatWorkspace, separateServiceNotice } from '../../features/chat/presentation';
+import { IllustrationLink } from './IllustrationLink';
+import { augustSource } from '../../../shared/service-topics';
+import { articleCaution, serviceFinding } from '../../features/chat/service-presentation';
 import { AnswerFeedback } from './AnswerFeedback';
 import { EvidenceReview, PointLink } from './EvidenceReview';
 import { DiagnosticTractor } from './DiagnosticTractor';
@@ -9,7 +12,7 @@ import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
 import { safetyOpening, singlePrecaution } from '../../../shared/diagnostic-presentation';
 import { useRef, useLayoutEffect, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent, type ReactNode } from 'react';
-import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer, Activity, ChevronDown } from 'lucide-react';
+import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Info, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer, Activity, ChevronDown } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -474,7 +477,7 @@ export default function ChatPage() {
                     )}
                   </div>
                 ) : (
-                  <DiagnosticAnswer message={msg} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} onDetail={addDetail} disabled={isLoading || memory.busy || sendBlocked || voice.isRecording || voice.isTranscribing} />
+                  <DiagnosticAnswer message={msg} current={position === messages.length - 1} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} onDetail={addDetail} disabled={isLoading || memory.busy || sendBlocked || voice.isRecording || voice.isTranscribing} />
                 )}
                 {msg.role === 'assistant' && position === messages.length - 1 && messages[position - 1]?.role === 'user'
                   && offerOverheatWorkspace(messages[position - 1].content) && twinLink}
@@ -607,20 +610,20 @@ export default function ChatPage() {
 
 // Only the summary needs to exist for a collapsed turn. Keep the native
 // disclosure semantics and discard costly traces and Markdown on close.
-function AnswerDetail({ className, summaryClass, summary, children }: {
-  className: string; summaryClass?: string; summary: ReactNode; children: () => ReactNode;
+function AnswerDetail({ className, summaryClass, summary, label, children }: {
+  className: string; summaryClass?: string; label?: string; summary: ReactNode; children: () => ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   return <details className={className} onToggle={event => {
     if (event.target === event.currentTarget) setOpen(event.currentTarget.open);
   }}>
-    <summary className={summaryClass ?? 'cursor-pointer'}>{summary}</summary>
+    <summary className={summaryClass ?? 'cursor-pointer'} title={label}>{summary}</summary>
     {open && children()}
   </details>;
 }
 
-function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }: {
-  question: string;
+function DiagnosticAnswer({ message, current, question, t, onAnswer, onDetail, disabled }: {
+  question: string; current: boolean;
   message: ChatMessage; t: (zh: string, en: string) => string; onAnswer: (answer: string) => void; onDetail: (label: string) => void; disabled: boolean;
 }) {
   const reply = message.diagnosticReply;
@@ -642,6 +645,9 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
     (referenceList || !reply.suggestions.length);
   const exhibit = exhibitReferences(reply);
   const briefCitations = [...new Set(manuals.map(source => {
+    if (source.sourceId === 'SRC-HH-T70-20250414' && source.version === '2025-04-14') {
+      return t('湖北省农业农村厅 · ', 'Hubei Agriculture Department · ') + source.version;
+    }
     const publication = source.version?.match(/\bOM[A-Z]+\d+[A-Z]?(?: [A-Z]\d{1,2})?\b/)?.[0];
     const page = source.pages?.pdf;
     return [publication || source.sourceTitle || source.sourceId,
@@ -649,7 +655,15 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
   }))];
   for (const ref of exhibit?.links ?? []) briefCitations.push(ref.title);
   const chart = manuals.length === 1 && manuals[0].applicability === 'matched' ? manuals[0] : undefined;
-  const boundaries = chart?.answerScope && reply?.sourceNote.startsWith(chart.answerScope)
+  const { finding: originalFinding, notice } = separateServiceNotice(reply?.understanding ?? '');
+  const opening = message.coordination?.route === 'safe' && reply ? safetyOpening(reply, originalFinding) : undefined;
+  const finding = opening?.finding ?? originalFinding;
+  const localReference = chart && reply?.supportLevel === 'reference_only' && message.provider === 'knowledge-base' &&
+    reply.sourceNote.endsWith(' ' + chart.entryId);
+  const service = localReference && (chart.sourceId === 'SRC-JD-6M-OMAL249104-100001-CN' || chart.sourceId === augustSource)
+    ? serviceFinding(finding, chart.scopeBoundary, chart.sourceId === augustSource) : undefined;
+  const article = localReference && articleCaution(chart, reply.sourceNote);
+  const boundaries = article ? [article] : service ? [service.remaining].filter(Boolean) : chart?.answerScope && reply?.sourceNote.startsWith(chart.answerScope)
     ? [chart.answerScope]
     : [...new Set(manuals.flatMap(source =>
       compactAnswerBoundaries(source.scopeBoundary ?? '', reply?.understanding ?? '')))];
@@ -657,9 +671,6 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
   // answer. Keep the complete publication notes and evidence accessible.
   const printedConditions = referenceList && manuals.length > 0 && !!reply?.understanding.includes('\n适用条件为') &&
     manuals.every(source => source.entryId?.startsWith('TF1000-') && source.applicability === 'matched');
-  const { finding: originalFinding, notice } = separateServiceNotice(reply?.understanding ?? '');
-  const opening = message.coordination?.route === 'safe' && reply ? safetyOpening(reply, originalFinding) : undefined;
-  const finding = opening?.finding ?? originalFinding;
   const instructionsFirst = style === 'steps' || reply?.suggestions.some(step => step.priority === 0);
   const generalCauses = reply?.causes.every(cause => cause.basis === 'general_hypothesis');
   const precaution = reply && singlePrecaution(reply);
@@ -700,7 +711,16 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
       <p>{opening.advice}</p>
     </section> : safety && <p className="chat-safety" role="status">{badgeLabel}{badgeReason && ' · ' + badgeReason}</p>}
     {reply ? <>
-      <p className="chat-lead whitespace-pre-wrap">{finding}</p>
+      {service ? <>
+        {service.torques && <dl className="chat-torques" aria-label={reply.topic}>
+          {service.torques.map(part => <div key={part.name}>
+            <dt>{part.name}</dt>
+            <dd><strong>{part.value}</strong><span>{part.tool}</span></dd>
+          </div>)}
+        </dl>}
+        <p className="chat-lead whitespace-pre-wrap">{service.body}</p>
+        <p className="chat-service-scope">{service.applicability}</p>
+      </> : <p className="chat-lead whitespace-pre-wrap">{finding}</p>}
       {mainBackground && (referenceList
         ? <ul className="mt-2 list-disc space-y-1 pl-5">{reply.background?.map((item, index) =>
           <li key={index} className="whitespace-pre-wrap">{item.text}</li>)}</ul>
@@ -718,19 +738,31 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
       {reply.causes.length > 0 && <section className="mt-4"><h3 className="mb-2 font-semibold">{generalCauses ? t('可能原因（通用分析，需核实）', 'Possible causes to verify · general analysis') : t('可能原因，仍需核实', 'Possible causes to verify')}</h3><ul className="space-y-2 pl-4 list-disc">{reply.causes.map((cause, index) => <li key={index}>{cause.text}{!generalCauses && cause.basis === 'general_hypothesis' && <span className="ml-1 text-xs text-muted-foreground">{t('（通用分析，非本机结论）', ' (general analysis, not a vehicle diagnosis)')}</span>}</li>)}</ul></section>}
       {reply.aiSupplement && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('AI 补充分析（推断，需核对）', 'AI analysis (inference, verify before use)')}</h3><div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{reply.aiSupplement}</DeferredMarkdown></div></section>}
       {!instructionsFirst && steps}
-      {reply.questions.length > 0 && <section className="chat-follow-up mt-4"><h3 className="mb-2 font-semibold">{t('再确认一下', 'Follow-up')}</h3>{reply.questions.map((question, index) => <div key={index} className="mt-3"><p>{question.text}</p>{question.options?.length ? <div className="mt-2 flex flex-wrap gap-2">{question.options.map((option, optionIndex) => <button key={optionIndex} type="button" disabled={disabled} className="chat-follow-up-option rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div> : null}</div>)}</section>}
-      {(reply.questions.length > 0 || style === 'conditions' && !boundaries.length) && <details className="chat-answer-extra chat-follow-up mt-4"><summary>{t('补充适用条件', 'Add applicability')}</summary><div className="mt-2 flex flex-wrap gap-2">{contextFollowups.map(option => <button key={option} type="button" disabled={disabled} className="chat-follow-up-option min-h-11 rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onDetail(option)}>{option}</button>)}</div></details>}
+      {reply.questions.length > 0 && <section className="chat-follow-up">
+        <h3 className="sr-only">{t('再确认一下', 'Follow-up')}</h3>
+        {reply.questions.map((question, index) => <div key={index}>
+          <p>{question.text}</p>
+          {current && !!question.options?.length && <div className="chat-options">
+            {question.options.map((option, optionIndex) => <button key={optionIndex} type="button"
+              disabled={disabled} className="chat-follow-up-option"
+              onClick={() => onAnswer(/^[A-Z].+\?$/.test(question.text) ? option : `补充：${option}`)}>{option}</button>)}
+          </div>}
+        </div>)}
+      </section>}
     </> : <div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.localSummary || message.content}</DeferredMarkdown></div>}
     {!safety && (notice || badgeReason || badge === 'ai-assist') && <p className="chat-origin">
       {badge === 'ai-assist' && <span>{badgeLabel}</span>}{notice ? t('本次仅用本地资料', 'Local evidence only') : badgeReason}
     </p>}
-    {message.role === 'assistant' && <AnswerDetail className="chat-evidence mt-4" summaryClass="chat-citation" summary={<>
-        <BookOpen size={15} aria-hidden="true" />
+    {reply?.illustration && <IllustrationLink value={reply.illustration} t={t} source={chart?.sourceId} />}
+    <div className="chat-response-footer" data-has-citations={!!briefCitations.length}>
+    {message.role === 'assistant' && <AnswerDetail className="chat-evidence mt-4" summaryClass="chat-citation"
+      label={t('查看依据与核对项', 'View evidence and checks')} summary={<>
+        {briefCitations.length ? <BookOpen size={15} aria-hidden="true" /> : <Info size={16} aria-hidden="true" />}
         <span>{briefCitations.length ? <>
           {briefCitations[0]}{briefCitations.length > 1 ? ' +' + (briefCitations.length - 1) : ''}
           {style === 'evidence' && manuals[0]?.entryId ? ' · ' + manuals[0].entryId : ''}
           <span className="sr-only">{t('查看依据与核对项', 'View evidence and checks')}</span>
-        </> : t('查看依据与核对项', 'View evidence and checks')}</span>
+        </> : <span className="sr-only">{t('查看依据与核对项', 'View evidence and checks')}</span>}</span>
       </>}>
       {() => {
         const rows = evidenceRows(message.roleFlow, sources).filter(row => row.items.length);
@@ -753,6 +785,13 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
             <div className="chat-evidence-grid">{rows.map(row => <section key={row.id} className="rounded-md border border-border/60 p-2"><h4 className="font-medium text-foreground">{langLabel(row, t)}</h4><ul className="mt-2 space-y-2 text-xs">{row.items.map(item => <li key={item.entryId}><p className="text-foreground">{item.heading}</p><p>{item.source?.sourceTitle || item.source?.source || t('来源待核实', 'Source pending')}</p><p>{item.source?.pages?.pdf ? t(`PDF第${item.source.pages.pdf}页`, `PDF p. ${item.source.pages.pdf}`) : t('页码待核实', 'Page pending')}</p><p>{item.source?.scopeBoundary || t('适用范围待核实', 'Scope pending')}</p></li>)}</ul></section>)}</div>
           </section>}
           <EvidenceReview sources={sources} t={t} />
+          {current && reply && !safety && (reply.questions.length > 0 || style === 'conditions' && !boundaries.length) &&
+            <details className="chat-answer-extra">
+              <summary>{t('补充适用条件', 'Add applicability')}</summary>
+              <div className="chat-options">{contextFollowups.map(option => <button key={option}
+                type="button" disabled={disabled} className="chat-follow-up-option"
+                onClick={() => onDetail(option)}>{option}</button>)}</div>
+            </details>}
           {message.coordinationMessage && <p>{message.coordinationMessage}</p>}
           <p>{[message.provider, message.model, message.answerMode].filter(Boolean).join(' · ')}{message.knowledgeChunks !== undefined ? t(` · 检索${message.knowledgeChunks}条`, ` · ${message.knowledgeChunks} snippets`) : ''}</p>
           {!notice && message.fallbackReason && <p>{message.fallbackReason === 'not_configured' ? t('外部AI未配置，本次使用本地资料。', 'External AI is not configured; using local evidence.') : t('外部AI暂不可用，本次回退本地资料。', 'External AI was unavailable; using local evidence.')}</p>}
@@ -780,6 +819,7 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
         }}><Copy size={16} aria-hidden="true" /></button>
       {manuals.length > 0 && <PointLink source={manuals[0]} compact t={t} />}
       {reply && question && <AnswerFeedback id={reply.feedbackKey ?? ('turn_' + sha256Hex(message.id).slice(0, 32))} question={question} style={style} t={t} />}
+    </div>
     </div>
   </div>;
 }

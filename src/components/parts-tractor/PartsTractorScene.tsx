@@ -11,6 +11,7 @@ import * as THREE from 'three';
 import StudioLighting from './StudioLighting';
 import { exteriorDirection, finishT70, motionFrames, partsFootprint, studioGround, studioQuality } from './studio-rendering';
 import { bindPartFocusInterrupt, createPartGesture, lightStudio } from './parts-interaction';
+import { detailPass } from './adaptive-parts';
 import { assemblyFrame } from './assembly-frame';
 import IntegratedEngine from './IntegratedEngine';
 import { catalogByName, hoverLabel, partTitle, type PartsModelId } from './parts-catalog';
@@ -110,6 +111,14 @@ function TractorBody({
 }) {
   const { camera, invalidate, controls, gl, size } = useThree();
   const frames = useMemo(() => motionFrames(gl.getContext() as WebGL2RenderingContext), [gl]);
+  const pass = useMemo(() => prepared.motion && detailPass(prepared.motion), [prepared.motion]);
+  useLayoutEffect(() => {
+    if (!pass) return;
+    const previous = gl.shadowMap.autoUpdate;
+    gl.shadowMap.autoUpdate = false;
+    gl.shadowMap.needsUpdate = true;
+    return () => { gl.shadowMap.autoUpdate = previous; };
+  }, [gl, pass]);
   const floor = useRef<THREE.Mesh>(null);
   const footprint = useMemo(() => partsFootprint(prepared.root), [prepared.root]);
   useEffect(() => footprint.dispose, [footprint]);
@@ -214,12 +223,20 @@ function TractorBody({
   // Run after controls and animation. Keep the latest pose if the GPU is busy.
   // A demand loop must still draw the last pose before enabling the export.
   useFrame(({ scene }) => {
-    if (!frames.draw(() => gl.render(scene, camera))) {
+    const now = performance.now();
+    const moving = !!pass && (cam.current.active || current.current !== target.current ||
+      pass.moved(camera, current.current));
+    if (!frames.draw(() => {
+      pass?.paint(gl, camera, size.width, size.height, current.current, now, moving);
+      gl.render(scene, camera);
+    })) {
+      pass?.missed(now, moving);
       invalidate();
       return;
     }
     if (labels.current) drawCallouts(labels.current, leaders, camera, size.width, size.height);
-    if (!announced.current && current.current === explode && !cam.current.active) {
+    if (moving) invalidate(); // One more draw at full detail when motion settles.
+    else if (!announced.current && current.current === explode && !cam.current.active) {
       announced.current = true;
       onReady();
     }
@@ -242,6 +259,10 @@ function TractorBody({
     }
     invalidate();
   }, [faultPartId, simulationPartId, hovered, invalidate, prepared.records, presentation, reduced, selection, sets, engineRecord, outline]);
+
+  useLayoutEffect(() => {
+    if (pass) gl.shadowMap.needsUpdate = true;
+  }, [gl, pass, selection, presentation, faultPartId]);
 
   useLayoutEffect(() => {
     if (!orbit) return;
@@ -354,6 +375,7 @@ function writePositions(records: PartRecord[], t: number) {
 
 export default function PartsTractorScene({
   url,
+  fine = false,
   engineRunning = false,
   engineCutaway = engineRunning,
   engineSpeed = 2,
@@ -375,6 +397,7 @@ export default function PartsTractorScene({
   onError,
 }: {
   url: string;
+  fine?: boolean;
   engineRunning?: boolean;
   engineCutaway?: boolean;
   engineSpeed?: number;
@@ -406,7 +429,8 @@ export default function PartsTractorScene({
     fail.current = onError;
   }, [onError]);
 
-  useLayoutEffect(() => {
+  // Start IO only after the committed scene has survived a layout pass.
+  useEffect(() => {
     const controller = new AbortController();
     let current: PreparedTractor | null = null;
     setStage(null);
@@ -414,7 +438,8 @@ export default function PartsTractorScene({
     loadPartsTractor(url, name => catalogByName(name, modelId), controller.signal).then(async next => {
       if (controller.signal.aborted) { next.dispose(); return; }
       current = next;
-      if (modelId === 't70') finishT70(next.records);
+      // Fine meshes already contain distinct wheel, lamp, enamel and scan materials.
+      if (modelId === 't70' && !fine) finishT70(next.records);
       const pixels = await lightTable;
       if (!controller.signal.aborted) setStage({ prepared: next, pixels });
     }).catch((error: unknown) => {
@@ -424,7 +449,7 @@ export default function PartsTractorScene({
       controller.abort();
       current?.dispose();
     };
-  }, [modelId, url]);
+  }, [modelId, url, fine]);
 
   if (!stage) return null;
   const { prepared, pixels } = stage;
@@ -441,7 +466,7 @@ export default function PartsTractorScene({
       onPointerMissed={event => { if (event.button === 0) onClear?.(); }}
       onCreated={({ gl }) => {
         gl.toneMapping = THREE.AgXToneMapping;
-        gl.toneMappingExposure = 1.15;
+        gl.toneMappingExposure = fine ? 1.075 : 1.15;
         gl.outputColorSpace = THREE.SRGBColorSpace;
         gl.shadowMap.type = THREE.PCFShadowMap;
       }}
@@ -468,7 +493,7 @@ export default function PartsTractorScene({
         onSelect={onSelect}
         onReady={onReady}
       />
-      <OrbitControls makeDefault enableDamping={!reduced} dampingFactor={orbitDamping()} minDistance={showcase.orbitMin} maxDistance={80} maxPolarAngle={Math.PI / 2.05} />
+      <OrbitControls makeDefault enableDamping={!reduced} dampingFactor={orbitDamping()} minDistance={fine ? .12 : showcase.orbitMin} maxDistance={80} maxPolarAngle={Math.PI / 2.05} />
     </Canvas>
   );
 }

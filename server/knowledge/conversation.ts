@@ -1,6 +1,8 @@
 import { spokenNameplate, starterFreeSpin } from './operator-language';
 import { cellRequest } from './table-selection';
 import { isSymptomDetailAnswer } from '../diagnosis/symptom-inquiry';
+import { sixMSuffix } from '../diagnosis/six-m-service';
+import { correctedCode, displayReading } from '../diagnosis/electric-report';
 import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
 import { controllerDetailAnswer } from './controller-details';
@@ -19,6 +21,8 @@ export interface DiagnosticContext {
   fieldReport?: FieldReport;
   /** Do not reapply the previous vehicle form or its engine and codes. */
   switchedMachine?: true;
+  /** First turn belonging to the current machine, when explicitly changed. */
+  vehicleStart?: number;
   /** Actual earlier user report plus an identity-only or edition-only answer. */
   completedLookup?: string;
   unavailableLookupTurns?: number;
@@ -82,6 +86,15 @@ function identityOnly(text: string, model?: string): boolean {
   // A recognized short model answer still completes the previous diagnosis.
   return !remainder || Boolean(model && remainder.toLowerCase().replace(/[\s\-_/()（）]/g, '') ===
     model.toLowerCase().replace(/[\s\-_/()（）]/g, ''));
+}
+
+// A model correction between the electric T70 and a diesel 6M must retire
+// incompatible observations. A bare alarm, example or edition does not.
+function correctedTractor(text: string, prior?: string) {
+  if (!prior) return;
+  const label = text.normalize('NFKC').trim().match(/^(?:我?(?:刚才)?(?:记错|看错|说错|报错)了?|更正|不是这[个台辆]车)[，,：: ]*(?:其实|实际|我说的|型号)?(?:是|为)?\s*((?:约翰迪尔\s*)?6M-?(?:1654|1854|2104)(?:\s*\(?G4\)?)?|(?:(?:国科)?鸿鹄\s*)?T-?70)[。!！]*$/i)?.[1];
+  if (label && (/^t-?70$/i.test(prior) && /6M/i.test(label) ||
+      /^6m-?\d{4}/i.test(prior) && /T-?70/i.test(label))) return label;
 }
 
 function correctionText(text: string): string {
@@ -263,7 +276,10 @@ export function resolveDiagnosticContext(
   // An unbound chat may keep sending the old vehicle form after a switch.
   // Retain only declarations the user gave about the replacement vehicle.
   let switchedMachine = false;
+  let vehicleStart: number | undefined;
   let currentDeclaration = '';
+  let displayCode: string | undefined;
+  let pendingCode = false;
 
   let fieldReport: FieldReport | undefined;
   let completedLookup: string | undefined;
@@ -274,17 +290,32 @@ export function resolveDiagnosticContext(
     completedLookup = undefined;
     const previousUnknown = unavailableLookupTurns;
     unavailableLookupTurns = 0;
-    const switchVehicle = changesMachine(message.content);
-    if (switchVehicle) switchedMachine = true;
-    const statement = message.content.trim();
+    const replacement = correctedTractor(message.content, scope.model ?? (switchedMachine ? undefined : explicitScope.model));
+    const switchVehicle = !!replacement || changesMachine(message.content);
+    if (switchVehicle) {
+      switchedMachine = true;
+      vehicleStart = index;
+    }
+    const statement = replacement ?? message.content.trim();
+    // “不是 E01” retracts a code only when the operator already reported
+    // that very code on this vehicle. Keep the user's raw words for triage.
+    const displayText = statement.normalize('NFKC').replace(/\s+/g, '');
+    const recode = !switchVehicle && correctedCode(displayCode, displayText);
+    if (recode) displayCode = recode.code;
     // Keep the starter in an explicit correction. Removing the first
     // clause alone leaves "转了不着" with no subject.
     const correction = /^(?:我(?:这个|这台)?|这车)?(?:不是|并非)(?:马达|起动机|启动机)(?:没转|不转)[，,\s]*(?:而是|是)(?:能转|转了)(?:但|却|就是)?(?:没着|不着|打不着)(?:火)?[。.!！]?$/.test(statement);
     // An explicit “不是马达不转，是空转带不动发动机” must retain its
     // subject. Removing it turns the correction into apparent wheelspin.
-    const corrected = starterFreeSpin(statement) ? statement :
+    const corrected = recode ? (recode.code ? '更正故障码为' + recode.code : '原报码已撤回') :
+      starterFreeSpin(statement) ? statement :
       correction ? '起动机能转但发动机没着火' : correctionText(spokenNameplate(statement));
-    const declaration = removeDeniedIdentities(corrected, switchedMachine ? scope : { ...explicitScope, ...scope });
+    // A bare negative after the stop check is not a correction of the
+    // machine identity. It cannot establish that either part has stopped.
+    const previous = history[index - 1];
+    const negativeStop = /^(?:不是|不是的)[。！!？?]*$/.test(statement) &&
+      previous?.role === 'assistant' && previous.content.includes('从安全位置看，车和机具都已停稳了吗？');
+    const declaration = removeDeniedIdentities(negativeStop ? '无法确认是否停稳' : corrected, switchedMachine ? scope : { ...explicitScope, ...scope });
     const text = declaration.text;
     const lastDeclaration = currentDeclaration;
     currentDeclaration = text;
@@ -383,6 +414,12 @@ export function resolveDiagnosticContext(
     // This is an answer to the immediately preceding nameplate question,
     // not a second machine. Recheck the original request, not just the
     // assistant text, and leave corrections or danger on the normal path.
+    const suffix = !switchVehicle && !pendingIdentity.size && (!explicitScope.model || switchedMachine) &&
+      last?.role === 'assistant' && sixMSuffix(history.slice(Math.max(0, index - 4), index + 1), scope);
+    if (suffix) {
+      scope.model = suffix;
+      continue;
+    }
     const pumpValue = !switchVehicle && !pendingIdentity.size && last?.role === 'assistant' &&
       last.content.includes('发动机铭牌') && machine && /^ME30[04]$/i.test(machine) &&
       compactPumpInquiry(history.slice(Math.max(index - 2, 0), index + 1), machine.toUpperCase());
@@ -456,6 +493,18 @@ export function resolveDiagnosticContext(
     if (detected.configurations.length) configurations = detected.configurations;
     if (detected.driveConfigurations.length) drives = detected.driveConfigurations;
 
+    if (changed || pendingIdentity.size || detected.ambiguous) {
+      displayCode = undefined;
+      pendingCode = false;
+    }
+    if (!recode && (scope.brand ?? explicitScope.brand) === '鸿鹄' &&
+        /^t-?70$/i.test(scope.model ?? (switchedMachine ? '' : explicitScope.model ?? ''))) {
+      const reading = displayReading(displayText, pendingCode);
+      if (reading) {
+        displayCode = reading.code;
+        pendingCode = true;
+      }
+    }
     const body = withoutSelection(text);
     const identity = !body || identityOnly(text, model);
     // A selector-only “换成 X” can request the same lookup for a different
@@ -476,7 +525,7 @@ export function resolveDiagnosticContext(
       const last = history[index - 1];
       // Removing the word “拖拉机” can turn “手扶拖拉机” into a verb
       // or erase the only equipment cue in an unlabelled-machine report.
-      const observation = !scope.model && !scope.brand && /手扶|小厂|手搓|自己攒|小型拖拉机|小拖拉机|拼装|单缸|没(?:有)?铭牌/.test(text) ? text : body;
+      const observation = !scope.model && !scope.brand && /手扶|小厂|手搓|自己攒|小型拖拉机|小拖拉机|拼装|单缸|没(?:有)?铭牌|拖拉机起不来|(?:在|到|进)拖拉机(?:下|底)/.test(text) ? text : body;
       fieldReport = observeTurn(prior, observation, last?.role === 'assistant' ? last.content : undefined);
       if (prior && !fieldReport && /规格|胎压|保养周期|手册|说明书|[Kk][Bb]-|\d{3,7}\.\d{1,2}/.test(body)) symptoms = [];
       if (prior && fieldReport && (prior.family !== fieldReport.family ||
@@ -532,7 +581,7 @@ export function resolveDiagnosticContext(
   return {
     currentQuery,
     ...(fieldReport ? { fieldReport } : {}),
-    ...(switchedMachine && { switchedMachine: true as const }),
+    ...(switchedMachine && { switchedMachine: true as const, vehicleStart }),
     ...(completedLookup ? { completedLookup } : {}),
     ...(unavailableLookupTurns ? { unavailableLookupTurns } : {}),
     topicRoot: symptoms[0] ?? '',

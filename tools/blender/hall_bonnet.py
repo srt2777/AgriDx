@@ -4,6 +4,7 @@ uniformly scaled boxes. The radiator, drip rail and lamps share seam curves.
 import math
 from mathutils import Vector
 
+import hall_geometry as geometry
 from hall_cabin import projector
 from hall_geometry import (component, SIGNS, X, Y, Z, bolt, box, cylinder, disc, lettering, part,
                            plate, rot, skin, surface_snapshot, tubing)
@@ -106,7 +107,17 @@ def hood(kind, workshop_font=None):
         return ([side(-1,v,t) for t in (1,.73,.48,.23,.09,.025)] +
                 [front((i-14)/14,v) for i in range(29)] +
                 [side(1,v,t) for t in (.025,.09,.23,.48,.73,1)])
-    skin([loop(v) for v in (0,.04,.20,.44,.641,.84,.964,1.)], 'mesh')
+    masks = [loop(v) for v in (0,.04,.20,.44,.641,.84,.964,1.)]
+    if geometry.FINE:
+        # A lifting cover needs a folded return, not an opaque volume
+        # across the fan. Keep a continuous, hollow U-shaped shell.
+        for row in masks:
+            inside = []
+            for j, point in enumerate(row):
+                offset = (row[min(j+1,len(row)-1)] - row[max(0,j-1)]).cross(Z)
+                inside.append(point-offset.normalized()*.009)
+            row.extend(reversed(inside))
+    skin(masks, 'mesh')
     for level,r,m in ((.004,.019,'seal'),(.031,.011,'cast'),(.99,.011,'seal')):
         tubing(loop(level),r,m,8,1,.16)
     # Thin louvres across a curved opening. Each bar is a raised narrow
@@ -153,7 +164,7 @@ def hood(kind, workshop_font=None):
                 yb = join-.016 + u*(-.055-join+.016)
                 ym = (yt+yb)*.5
                 seam = 1.523 + .032*math.sin(u*math.pi) + u*.103
-                low = 1.077+.072*u
+                low = 1.201+.117*u if geometry.FINE else 1.077+.072*u
                 if upper_section:
                     pairs = [(yt,crown_z(yt)-.116,-.035), (yt,crown_z(yt)-.149,-.009),
                              (yt,crown_z(yt)-.195,-.007), ((yt+ym)/2, (crown_z(yt)-.142+seam)/2,-.005),
@@ -162,9 +173,10 @@ def hood(kind, workshop_font=None):
                     pairs = [(ym,seam-.004,-.031),(ym,seam-.023,-.015),
                              ((ym+yb)/2,(low+seam)/2,-.008),(yb,low+.064,-.011),
                              (yb,low+.024,-.029),(yb,low,-.088)]
+                inner = -.094 if geometry.FINE else -.225
                 sheets.append([at(y,z,x) for y,z,x in pairs] +
-                              [at(pairs[-1][0],pairs[-1][1],-.225),
-                               at(pairs[0][0],pairs[0][1],-.222)])
+                              [at(pairs[-1][0],pairs[-1][1],inner),
+                               at(pairs[0][0],pairs[0][1],inner+.003)])
             skin(sheets, side_color if upper_section else 'paint')
         # The sweep of the belt line also defines the lower boundary of the
         # radiator side opening. A small offset keeps the panels serviceable.
@@ -210,14 +222,14 @@ def hood(kind, workshop_font=None):
         if not jd:
             points = [at(-1.483,1.609),at(-1.213,1.617),at(-.879,1.647),at(-.197,1.71)]
             tubing(points,.014,'trim' if not red else 'decal',8)
-        tube = [at(-.985,1.208),at(-.821,1.42),at(-.571,1.428),at(-.347,1.39)]
+        tube = [at(-.985,1.321 if geometry.FINE else 1.208),at(-.821,1.42),at(-.571,1.428),at(-.347,1.39)]
         tubing(tube,.009,'satin',8)
         box(at(-.615,1.481),(.029,.123,.076),'seal',.012,rot(x=.048))
         box(at(-.615,1.481,.021),(.018,.079,.041),'steel',.006)
         # Side cover fasteners and an inset serial plate. No invented
         # serial, certification or warning text on the plate.
         for k in range(3):
-            bolt(at(-.933+.263*k,1.176), s*X, .013)
+            bolt(at(-.933+.263*k,1.341 if geometry.FINE else 1.176), s*X, .013)
         box(at(-.783,1.442,.009),(.018,.085,.122),'seal',.006)
         box(at(-.783,1.476,.021),(.008,.076,.03),'ochre',.002)
         box(at(-.783,1.423,.021),(.008,.07,.056),'alloy',.002)
@@ -275,10 +287,15 @@ def hood(kind, workshop_font=None):
 
     # Underside stays closed during a turntable orbit, but the two access
     # panels remain separate from the main colour and the rear bulkhead.
-    if not workshop_font:
+    if not workshop_font and not geometry.FINE:
         box((0,-.821,1.426),(.782,1.529,.674),'cast',.072)
-    box((0,-.152,1.793),(1.113,.192,.767),'black',.073)
-    if not workshop_font:
+    if geometry.FINE:
+        part('frame')
+        box((0,-.093,1.752),(.939,.091,.886),'black',.032)
+        part('hood')
+    else:
+        box((0,-.152,1.793),(1.113,.192,.767),'black',.073)
+    if not workshop_font and not geometry.FINE:
         box((0,nose+.545,1.216),(.735,.691,.268),'axle',.056)
     # No replica logo. The latch and black centre strip frame the projector pods.
     tubing([front(0,v,-.031) for v in (.029,.662,.98)],.019,'black',12)

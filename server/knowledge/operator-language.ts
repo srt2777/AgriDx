@@ -8,6 +8,13 @@ const compact = (s: string) => s.normalize('NFKC').replace(/[，。！？、,.?!
  * Keep punctuation inside model numbers. Let the scope resolver validate it. */
 export function spokenNameplate(text: string) {
   const value = text.normalize('NFKC').trim().replace(/\s/g, '').replace(/[。.!?]+$/, '');
+  // Transcribed letters and Chinese digits are accepted only next to a
+  // spoken brand. Preserve all surrounding denials and scope qualifiers.
+  const honghu = /鸿鹄(?:那个|这台|那台|的)?[tT]-?七[零〇](?![零一二三四五六七八九十a-zA-Z0-9])/;
+  if (honghu.test(value) &&
+      !/(?:不是|并非|并不是|不确定|不叫|好像|可能是|还是).{0,8}鸿鹄|代码|报码|故障码|序列号|零件号|编号|控制器型号|电机型号|充电器型号|对比|比较|举例|(?:和|跟|或者|还是)鸿鹄/.test(value)) {
+    return value.replace(honghu, '鸿鹄 T70 ');
+  }
   // Treat a misheard *denied* brand as a denial only. Require the
   // explicitly supplied replacement plate before separating its fields.
   // A bare alias never selects a tractor for a real-world repair.
@@ -38,8 +45,8 @@ function description(text: string) {
 export type HitchObservation = 'loaded' | 'both' | 'lower' | 'unknown-load';
 const liftFail = /(?:升|抬|提|举)不(?:动|起(?:来)?|上(?:来|去)?)|(?:不|没法|没能|不能)(?:抬|提|升|举)|(?:提升|升降)(?:没反应|不动)/;
 const hasHitch = /农具|机具|犁|悬挂|旋耕机|后提升|提升臂|耙子/;
-const emptyWorks = /^(?:(?:空车|空着)(?:不挂|没挂|不带|没带)|空载|空车|空着|没(?:有)?(?:挂|带)|不(?:挂|带))(?:上|着)?(?:农具|机具|东西|犁|旋耕机|耙子)?(?:时|的时候)?(?:它|还|都|也){0,3}(?:(?:能|可以)(?:够|正常|够正常|往上)?(?:抬|升|举|提)(?:起来|上去|上来)?|(?:抬|举|提|升)得(?:起来|动|上去|上来)|没问题|一切正常|还行|能动|没事|没毛病)/;
-const loadFails = /^(?:一?(?:挂|带|套|接|配)(?:上|着)?(?:了|个|那|这)?(?:农具|机具|东西|犁子?|旋耕机|耙子|载|重)|(?:农具|机具|犁子?|旋耕机|耙子)一(?:挂|装)(?:上|好)?|一(?:挂|带)(?:上去|上)?|重载)(?:它|了|以后|后|就是|就|马上|根本|完全|却|再|怎么也){0,4}(?:不行|(?:升|抬|提|举)不(?:动|了|起(?:来)?|上(?:来|去)?)|(?:不|没法|没能|不能)(?:抬|提|升|举)|没反应)(?:了)?$/;
+const emptyWorks = /^(?:(?:空车|空着)(?:不挂|没挂|不带|没带)|空载|空车|空着|空(?=的时候)|没(?:有)?(?:挂|带)|不(?:挂|带))(?:上|着)?(?:农具|机具|东西|犁|旋耕机|耙子)?(?:时|的时候)?(?:它|还|都|也){0,3}(?:(?:能|可以)(?:够|正常|够正常|往上)?(?:抬|升|举|提)(?:起来|上去|上来)?|(?:抬|举|提|升)得(?:起来|动|上去|上来)|没问题|一切正常|还行|能动|没事|没毛病)/;
+const loadFails = /^(?:一?(?:挂|带|套|接|配)(?:上|着)?(?:了|个|那|这)?(?:农具|机具|东西|犁子?|旋耕机|耙子|载|重)|(?:农具|机具|犁子?|旋耕机|耙子)一(?:挂|装)(?:上|好)?|一(?:挂|带)(?:上去|上)?|重载)(?:它|了|以后|后|就是|就|才|马上|根本|完全|却|再|怎么也){0,4}(?:不行|(?:升|抬|提|举)不(?:动|了|起(?:来)?|上(?:来|去)?)|(?:不|没法|没能|不能)(?:抬|提|升|举)|没反应)(?:了)?$/;
 const eachLoad = /^(?:带不带|挂不挂|有没有挂|带和不带|挂和不挂|不论轻重|轻重载|空载重载|空车重车)(?:农具|机具|犁|耙子|东西)?(?:都|全|均|一样|是一样|一样的|根本|完全|也){1,5}(?:(?:升|抬|提|举)不(?:动|起(?:来)?|上(?:来|去)?)|(?:不|不能|没法)(?:抬|举|提|升)|没反应|不动)$/;
 
 export function hitchObservation(raw: string, previousLift = false): HitchObservation | undefined {
@@ -53,8 +60,10 @@ export function hitchObservation(raw: string, previousLift = false): HitchObserv
   t = t.replace(/^(?:(?:小作坊|小厂|自己)(?:拼起来|攒|改装|组装)的)?(?:单缸车|单缸拖拉机|小四轮)?(?:尾巴上|车尾|后头)(?:那块|那边|那个)?(?=带|挂)/, '');
   if (previousLift) t = t.replace(/^(?:刚才|我)?(?:说反了|讲反了|说错了|更正一下)(?:其实|是)?/, '');
   const hitch = previousLift || hasHitch.test(raw);
+  if (/^(?:那个|这个)?(?:后面|后边|后头)?(?:吊|挂)(?:着|的|了){0,2}(?:犁|农具|机具|耙子|旋耕机)(?:它|就|老是|怎么也|根本){0,3}(?:抬|升|举|提)不(?:上去|起来|动)(?:了|啊|呀)?$/.test(t)) return 'unknown-load';
   if (eachLoad.test(t) && (hitch || /升|抬|举|提/.test(t))) return 'both';
   if (hitch && /^(?:挂(?:上|着)?|带(?:上|着)?)?(?:农具|机具|犁|旋耕机|耙子)?(?:能(?:抬|升|举|提)(?:起来)?)?(?:就是|但是|可|却)?(?:(?:降|放|落)不下(?:来|去)?|(?:放|降|落)下(?:来|去)?(?:它|就)?(?:完全)?不动|不往下降|(?:不能|无法)下降)$/.test(t)) return 'lower';
+  if (/^(?:那个|这个|挂着的|后面的)?(?:农具|机具|犁子?|耙子)(?:它|就|怎么也|根本){0,3}(?:抬|提|举|升)不(?:动|起(?:来)?|上去)$/.test(t)) return 'unknown-load';
   const empty = emptyWorks.exec(t);
   const reverse = empty ? -1 : t.search(/空(?:载|车|着)|没挂|没带|不挂|不带/);
   const split = empty?.[0] ?? (reverse > 0 ? emptyWorks.exec(t.slice(reverse))?.[0] : '');
@@ -77,6 +86,7 @@ export function unloadedLift(text: string) {
 export function emptyLiftAnswer(text: string) {
   const t = compact(text).replace(/^(?:刚才|之前|是的|我记得){0,2}/, '');
   if (/^(?:空着|空车|空载|没挂(?:农具|犁)|不挂(?:农具|犁))(?:时候|的?时候|时)?(?:也|都|一样|还是)?(?:(?:抬|升|提|举)不(?:动|起来)|不(?:抬|提|升|举)|没反应|不动|不行)(?:了)?$/.test(t)) return 'both';
+  if (/^空(?:着|载)(?:是|就)?(?:能|可以)(?:升|抬|提|举)?起来(?:的|了)?$/.test(t)) return 'loaded';
   if (emptyWorks.exec(t)?.[0] === t || /^空(?:载|车|着|手)(?:就|还|都)?(?:行|可以|正常|没问题)(?:啊|呀|呢|的)?$/.test(t)) return 'loaded';
 }
 

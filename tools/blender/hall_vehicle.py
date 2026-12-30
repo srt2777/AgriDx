@@ -1,4 +1,5 @@
 """Tyres, chassis and coachwork for the four exhibition tractors."""
+import hall_geometry as geometry
 from hall_bonnet import hood
 from hall_cabin import cab
 from hall_linkage import rear_linkage
@@ -269,7 +270,12 @@ def deck(kind, rear, workshop=False):
     jd = kind == 'a2'
     frame = 'paint' if jd else 'cast'
     # Gear case, oil pan, underslung prop shaft and cast crossmembers.
-    if not workshop:
+    if geometry.FINE:
+        # Leave the space for the sump instead of the monolithic filler.
+        box((0,.6,.785),(.641,1.879,.494),'axle',.097)
+        disc((0,-.363,.991),Y,.241,.275,'cast',40)
+        box((0,-1.395,.843),(.664,1.348,.198),'cast',.044)
+    elif not workshop:
         box((0,.246,.785),(.641,2.587,.494),'axle',.097)
         box((0,-1.395,.981),(.677,1.348,.368),'cast',.044)
         box((0,-1.692,.832),(.588,.659,.304),'black',.053)
@@ -283,14 +289,17 @@ def deck(kind, rear, workshop=False):
         line = [(-2.195,1.18),(-1.874,1.174),(-1.125,1.128),(.02,1.074),
                 (.349,.948),(.349,.661),(-.502,.645),(-.841,.691),
                 (-.967,.845),(-1.684,.853),(-1.87,.722),(-2.196,.722)]
+        if geometry.FINE:
+            # The power pack sits between these beams, below the lifting skirt.
+            line = [(y, min(z, 1.055 - .045*(y+2.195)/2.544)) for y,z in line]
         plate([(s*.357,y,z) for y,z in line],X*.143,frame,.018)
         for k in range(14):
-            bolt((s*.429,-2.094+k*.156,1.042-k*.006),s*X,.017,'steel')
+            bolt((s*.429,-2.094+k*.156,(1.011 if geometry.FINE else 1.042)-k*.006),s*X,.017,'steel')
         for dx in (.163,.286):
             cylinder((s*dx,-2.119,.763),(s*dx,-1.631,.81),.076,'cast')
         component('fuel_tank')
         # Saddle tank with a fill neck, straps, lower guard and step supports.
-        x = .653*s
+        x = (.679 if geometry.FINE else .653)*s
         box((x,-.132,.876),(.417,.619,.708),'vinyl',.092,n=5)
         box((x,-.263,1.208),(.374,.328,.189),'vinyl',.057)
         box((x,-.131,.526),(.416,.636,.073),'black',.03)
@@ -309,6 +318,10 @@ def deck(kind, rear, workshop=False):
             box((s*.853,y,.865),(.031,.058,.552),'cast',.012)
             bolt((s*.866,y,.629),X*s,.018)
         for j in range(3):
+            if geometry.FINE:
+                tubing([(s*.454,-.952,1.032),(s*(.512+.019*j),-.75,1.092+j*.024),
+                        (s*(.544+.028*j),-.43,1.121+j*.047), (s*.566,-.361,1.05)],.013,'rubber',8)
+                continue
             tubing([(s*.48,-.952,1.126),(s*(.572+.019*j),-.75,1.258+j*.024),
                     (s*(.592+.029*j),-.43,1.27+j*.041), (s*.529,-.361,1.05)],.013,'rubber',8)
         component()
@@ -336,7 +349,7 @@ def deck(kind, rear, workshop=False):
             for j in range(4):
                 disc((x,.164+j*.061,z),X,.008,.012,'shadow',9)
     for y in (-.873,-.706,-.517):
-        box((0,y,.949),(.903,.082,.237),'axle',.019)
+        box((0,y,.825 if geometry.FINE else .949),(.903,.082,.237),'axle',.019)
 
 
 def exhaust(kind):
@@ -345,6 +358,8 @@ def exhaust(kind):
     jd, cvt = kind=='a2', kind=='a3'
     side = -1 if jd or cvt else 1
     x, y = side*(.636 if jd else .657), -.315 if jd else -.278
+    if geometry.FINE:
+        x = side*.738
     z = 2.715 if jd else 2.817 if kind == 'a1' else 2.853
     width = .092 if jd or cvt else .083
     box((x,y,1.495), (.216,.31,.594), 'black', .068, n=5)
@@ -518,3 +533,6 @@ def tractor(wheelbase=2.8, rear_radius=.963, front_radius=.739, wheel_track=1.90
     else:
         cab(.717,1.221,1.815,1.424,1.526,'shell',kind)
     rear_linkage(rear, kind)
+    if geometry.FINE:
+        from hall_precision import internals
+        internals(rear)

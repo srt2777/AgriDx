@@ -1,3 +1,5 @@
+import { serviceIds } from '../../shared/service-topics';
+import { packServiceEntries } from '../../shared/retrieval-service';
 import { manualDirectory, type ManualLibrary } from '../../shared/retrieval-manual';
 import { isPrintedCause, isTableSource, packFaultTables } from '../../shared/retrieval-symptoms';
 import { MANUAL_TOPIC } from '../../server/knowledge/manual-topic';
@@ -26,7 +28,7 @@ import { fenderIndexKeys } from '../../server/knowledge/fender-chart';
 import { rimTreadIndexKey } from '../../server/knowledge/rim-tread';
 import { axleIndexKeys } from '../../server/knowledge/axle-chart';
 import { sriSpeedIndexKeys } from '../../server/knowledge/sri-speed';
-import { controllerRowKey, figureBucket, packView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
+import { controllerRowKey, figureBucket, packView, unpackView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
 
 /** Compile only public, validated evidence. Neither diagnostic questions nor
  * browser sessions are inputs, and no original PDF is embedded. */
@@ -44,6 +46,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
   const ranges: CompiledRetrieval['ranges'] = [];
   const identities: KnowledgeChunk[] = [];
   const locations = new Map<string, number>();
+  const service: KnowledgeChunk[][] = [];
   let views: KnowledgeChunk[] = [];
   const profiles: RetrievalProfile[] = [], parts: string[] = [];
   const ids = new Map<string, number>();
@@ -118,6 +121,9 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     }
     const prepared = editions.map(view => prepareChunk(view));
     const fact = prepared.map(view => packView(view, profiles, ids));
+    if (onIntake && chunk.entryId && serviceIds.has(chunk.entryId)) {
+      service.push(fact.map(view => unpackView(view, profiles).chunk));
+    }
     // Include secondary manuals as well as the main one. A table row may
     // straddle a shard boundary and each edition may list different models.
     for (const [profile, evidence, terms] of fact) {
@@ -168,6 +174,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       const bundle = packFaultTables(data, digest, tables.map(prepareChunk));
       intake.faultTables = { digest: emit(bundle), count: tables.length };
     }
+    if (service.length) intake.service = emit(packServiceEntries(intake, digest, service));
     if (library) intake.manual = emit(manualDirectory(intake, library, locations, { profiles: profileDigest, perPart, parts }));
     onIntake(emit(intake));
   }

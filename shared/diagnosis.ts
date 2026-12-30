@@ -1,3 +1,4 @@
+import type { Illustration } from './section-links';
 import type { AnswerStyle } from './answer-preference';
 /** Public diagnosis modes and decisions, without server initialization. */
 export const DIAGNOSIS_MODES = ['auto', 'knowledge_only', 'ai_assisted'] as const;
@@ -20,6 +21,7 @@ export interface RetrievalBasis {
 }
 /** Only server-built, grounded facts enter the structured answer. */
 export interface DiagnosticReply {
+  illustration?: Illustration;
   answerStyle?: AnswerStyle;
   /** Stable across restoration from a saved turn. Contains no chat text. */
   feedbackKey?: string;

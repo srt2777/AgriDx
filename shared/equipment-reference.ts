@@ -45,6 +45,8 @@ export const assemblies: Record<string, Description> = {
   frontHitch: part('前悬挂', 'Front linkage', '这台展机选装前悬挂。可对照两侧下拉杆和收起的上拉杆。', 'This example shows the optional front hitch with lower links and a stowed top link.', [.02, .03, .49], 'front'),
   front: part('前轮组', 'Front wheels', '从侧面比较前后轮的位置、直径和轮胎花纹。', 'Compare front and rear tire positions, diameters and treads from the side.', [.05, 0, .23], 'side'),
   rear: part('后轮组', 'Rear wheels', '查看后轮轮辋、轮毂与车身的相对位置。', 'Inspect the rear rims and hubs in relation to the chassis.', [-.05, 0, -.22], 'side'),
+  engine: part('发动机', 'Engine', '沿气缸列观察线束、起动机和带轮。内部结构和走线为示意。', 'Inspect the cylinder bank, starter and pulleys. Internal layout and wiring are illustrative.', [.33, .128, .018], 'side'),
+  radiator: part('散热器', 'Radiator', '芯体位于风扇前方，可从侧面查看水管与冷却组件。', 'The core is in front of the fan. Inspect the hoses and cooling pack from the side.', [-.267, .13, .164], 'angle'),
   hood: part('发动机罩', 'Hood', '前部格栅和侧面开口构成机罩的通风区域。', 'Look for the grille and side openings on the engine cover.', [0, .2, .24]),
   exhaust: part('排气管', 'Exhaust', '立管沿驾驶室前侧布置，可从上方看清出口朝向。', 'Follow the upright pipe by the cab to its outlet.', [.25, .23, 0]),
   cab: part('驾驶室', 'Cab', '观察立柱、顶棚、玻璃与整机视野的关系。', 'Trace the pillars, roof and glazing around the operator’s field of view.', [0, .36, -.08]),

@@ -1,3 +1,5 @@
+import SectionPage from '@/features/sections/SectionPage';
+import { sectionFrom } from '@/features/sections/route';
 import { Button } from '@/components/ui/button';
 import ModelLoading from '@/components/ModelLoading';
 import { useUiCopy } from '@/ui/useUiCopy';
@@ -108,6 +110,10 @@ export default function ModelPage() {
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
+  const section = sectionFrom('t70', params);
+  if (section && !customModel && !readingModels && !generating) {
+    return <SectionPage machine="t70" section={section} zh={lang === 'zh'} />;
+  }
   return <div className="model-page mx-auto max-w-[1240px] px-4 pb-16 pt-4 md:px-6 md:pt-6">
     <header className="model-heading flex flex-wrap items-center justify-between gap-3">
       <div>

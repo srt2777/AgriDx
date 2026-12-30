@@ -76,7 +76,7 @@ function fixture() {
     filters: save({}), search: [save([])], rowsPerSearchBlock: 5000 };
   const view: KnowledgeViewManifest = { ...revision, schema: 1, chunks: 5, builtAt: '2026-12-18T00:00:00Z',
     catalog: save(published), points: save(points) };
-  return { files, published, view, save };
+  return { files, published, view, save, archive };
 }
 
 test('跳过重复版本和滞后缓存，条目数不变时仍能切换修改后的知识版本', () => {
@@ -143,7 +143,7 @@ test('图谱只复用近期读完的小块，按解压字节和分片数淘汰�
 });
 
 test('压缩点云及目录同版校验，定位单条按需加载，损坏后可恢复', async t => {
-  const { files, view, save, published } = fixture();
+  const { files, view, save, published, archive } = fixture();
   const original = Object.getOwnPropertyDescriptor(globalThis, 'document');
   Object.defineProperty(globalThis, 'document', { configurable: true, value: { baseURI: 'https://site.invalid/app/' } });
   t.after(() => {
@@ -193,6 +193,27 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   assert.equal((await publishedCatalog('collection=archive&entry=C', signal, fast))?.library?.total, 0);
   assert.equal((await publishedCatalog('collection=learning&entry=C', signal, fast))?.library?.entries[0].entryId, 'C');
   assert.equal((await publishedCatalog('entry=missing', signal, fast))?.library?.total, 0);
+  const entry = 'KB-JD-TEST-01';
+  const editions = [{ ...archive(entry, '九月'), sourceId: 'SRC-TEST-10' }, { ...archive(entry, '八月'), sourceId: 'SRC-TEST-1' }];
+  const ranges = indexLibraryEntries(['A', 'C', entry], save);
+  const withEditions = (rows: unknown[]) => {
+    const shard = save([archive('A', '前桥'), {}, rows]);
+    return { ...view, catalog: save({ ...published, entryRanges: ranges, shards: [shard] }) };
+  };
+  const exact = withEditions(editions);
+  const cite = (source = 'SRC-TEST-1', version = exact) => publishedCatalog(
+    new URLSearchParams({ collection: 'archive', entry, q: entry + ' ' + source }).toString(), signal, version);
+  reads.length = 0;
+  assert.deepEqual(parseKnowledgeCatalog(await cite()).library?.entries, [editions[1]]);
+  assert.deepEqual(reads, [exact.catalog, ranges[0].digest, save([archive('A', '前桥'), {}, editions])]);
+  assert.deepEqual((await cite('SRC-TEST-10'))?.library?.entries, [editions[0]]);
+  assert.equal((await cite('SRC-TEST-2'))?.library?.total, 0);
+  await assert.rejects(cite(undefined, withEditions([editions[1], editions[1]])), /Ambiguous source/);
+  await assert.rejects(cite(undefined, withEditions([editions[1], editions[0], archive('other', '错位')])), /point and evidence/);
+  await assert.rejects(cite(undefined, withEditions([])), /point and evidence/);
+  corrupt = ranges[0].digest;
+  await assert.rejects(cite(), /digest mismatch/);
+  corrupt = '';
   const wrong = { ...view, catalog: save({ ...published, entryRanges: indexLibraryEntries(['B', 'C', 'A'], save) }) };
   await assert.rejects(publishedCatalog('entry=A', signal, wrong), /point and evidence differ/);
   corrupt = entryRanges[0].digest;

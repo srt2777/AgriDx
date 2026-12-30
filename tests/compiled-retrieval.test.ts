@@ -1,3 +1,4 @@
+import { packServiceEntries, readServiceEntries } from '../shared/retrieval-service';
 import { indexLibraryEntries } from '../shared/library-entry-index';
 import { manualDirectory, readManualEntry } from '../shared/retrieval-manual';
 import assert from 'node:assert/strict';
@@ -387,6 +388,7 @@ test('初次描述先识别机型，证据目录留给具体提问；保留试�
   assert.throws(() => readIntake(compact, { ...view, chunks: view.chunks + 1 }, id));
   assert.throws(() => readIntake(compact, { ...view, snapshotSha256: 'b'.repeat(64) }, id));
   assert.throws(() => readIntake({ ...compact, vocabulary: data.vocabulary }, view, id));
+  assert.throws(() => readIntake({ ...compact, service: 'wrong' }, view, id));
   const initial = { role: 'user' as const, content: '车后面挂犁那块不对劲' };
   const history = [initial];
   assert.ok(canIdentifyTurn({ history }));
@@ -574,4 +576,52 @@ test('图注仅缩小传输范围，保留同名和碰撞分片，旧版及越�
   assert.equal(figureParts(data, { ...scope, manualNumbers: ['OMY'] }, key), undefined);
   data.figures.OMX.push([2, value]);
   assert.equal(figureParts(data, scope, key), undefined);
+});
+
+test('常用服务资料与同一检索快照绑定，保留同号异版，不接受无关或重复记录', () => {
+  const retrieval = 'a'.repeat(64);
+  const entryId = 'KB-JD-6M-20261013-094';
+  const a = { ...fact, entryId }, b = { ...alternate, entryId };
+  const bundle = roundTrip(packServiceEntries(view, retrieval, [[a, b]]));
+  assert.deepEqual(readServiceEntries(bundle, view, retrieval).get(entryId), [a, b]);
+  assert.throws(() => readServiceEntries(bundle, view, 'b'.repeat(64)));
+  assert.throws(() => readServiceEntries(bundle, { ...view, archivedEntries: 2 }, retrieval));
+  assert.throws(() => readServiceEntries(bundle, { ...view, snapshotSha256: '9'.repeat(64) }, retrieval));
+  for (const records of [[], [[]], [[a], [a]], [[a, fact]], [[fact]], [[{ ...a, editionEvidence: [b] }]],
+    [[{ ...b, applicability: 'matched' }]], [[{ ...a, text: undefined }]]]) {
+    assert.throws(() => readServiceEntries({ ...bundle, records }, view, retrieval));
+  }
+});
+
+test('导出的常用资料与完整分片逐版一致，快捷副本不改变检索摘要和正式归档数', async t => {
+  const dir = mkdtempSync(join(tmpdir(), 'service-entries-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const { data } = fixture();
+  const entryId = 'KB-JD-6M-20261013-094';
+  const chunks = [{ ...fact, entryId, editionEvidence: [{ ...alternate, entryId }] }, hint, learning];
+  const { fileCount, manualSourceIds, retrievalOrganization, causal } = data;
+  const snapshot = { ...revision, chunks, fileCount, manualSourceIds, causal,
+    retrievalOrganization: { ...retrievalOrganization, entryComponents: { [entryId]: ['front'] } } };
+  const regular = exportCompiledRetrieval(snapshot, [], dir);
+  let identity = '';
+  const retrieval = exportCompiledRetrieval(snapshot, [], dir, sha => { identity = sha; });
+  assert.equal(retrieval, regular);
+  const read = async (sha: string) => {
+    const bytes = readFileSync(join(dir, 'knowledge-retrieval-' + sha + '.bin'));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), sha);
+    return JSON.parse(gunzipSync(bytes).toString());
+  };
+  const intake = readIntake(await read(identity), view, retrieval);
+  assert.equal(intake.archivedEntries, 1);
+  assert.equal(intake.count, 3);
+  assert.ok(intake.service);
+  const records = readServiceEntries(await read(intake.service), intake, retrieval);
+  const complete = await compiledReader(await readRetrievalIndex(retrieval, view, read), view)(read);
+  const editions = complete.prepared[0];
+  assert.ok(Array.isArray(editions));
+  assert.equal(editions.length, 2);
+  assert.equal(records.size, 1);
+  assert.deepEqual(records.get(entryId), roundTrip(editions.map(view => view.chunk)));
+  assert.throws(() => readIntake({ ...intake, service: '../unexpected' }, view, retrieval));
+  assert.equal(readIntake({ ...intake, service: undefined }, view, retrieval).service, undefined);
 });

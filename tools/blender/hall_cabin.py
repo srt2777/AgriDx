@@ -2,6 +2,7 @@
 import math
 from mathutils import Vector
 
+import hall_geometry as geometry
 from hall_geometry import (add, component, SIGNS, TAU, X, Y, Z, bolt, box, cos, cylinder, disc, part,
                            plate, ring, rot, sin, skin, spin, tubing)
 
@@ -241,6 +242,9 @@ def cab(center_y, bottom, height, width, depth, top='paint', kind='combine'):
     rod_y = rear-.018
     cylinder((-.238, rod_y, top_z-.073),(.196,rod_y+.045,back_sill+.09),.012,'seal',9)
     interior(y,z,w,d,height)
+    if geometry.FINE:
+        from hall_precision import instruments
+        instruments(y, z)
 
 
 def interior(y,z,w,d,height):

@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { disposeStudioModel, readStudioModel } from '../../lib/studio-model';
+import { motionDetail } from '../../features/campus-equipment/motion-detail';
 import { finishSurface } from '../../lib/studio-finish';
 import { viewerLighting } from '../../lib/viewer-lighting';
 import { catalogByName, type CatalogPart } from './parts-catalog';
@@ -32,6 +33,7 @@ export type PreparedTractor = {
   root: THREE.Group;
   records: PartRecord[];
   lighting: ReturnType<typeof viewerLighting>;
+  motion?: Awaited<ReturnType<typeof motionDetail>>;
   dispose: () => void;
 };
 
@@ -69,7 +71,7 @@ function slotFor(material: THREE.Material): MaterialSlot {
   };
 }
 
-function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, lighting: PreparedTractor['lighting'], baked: boolean) {
+function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, lighting: PreparedTractor['lighting'], baked: boolean, focus?: { value: number }) {
   const source = mesh.material;
   const list = (Array.isArray(source) ? source : [source]).filter(Boolean);
   const clones = list.map(material => {
@@ -81,7 +83,7 @@ function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, lighting:
     if (paint.isMeshStandardMaterial) {
       if (baked && mesh.geometry.hasAttribute('color')) {
         paint.vertexColors = true;
-        finishSurface(paint, lighting);
+        finishSurface(paint, lighting, focus);
       } else {
         paint.vertexColors = false;
         paint.onBeforeCompile = lighting.bind;
@@ -94,7 +96,7 @@ function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, lighting:
   mesh.receiveShadow = true;
 }
 
-// The T70 contains almost 250,000 triangles. Most parts are never highlighted.
+// Lightweight assemblies use explicit edges. Most parts are never highlighted.
 // Build each outline only on first use and retain it with its original mesh.
 function outlineController(meshes: THREE.Mesh[], material: THREE.Material) {
   const outlines: THREE.LineSegments[] = [];
@@ -120,13 +122,19 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
     const partId = object.userData?.part_id;
     if (typeof partId !== 'string' || hasPartChild(object)) return;
     const catalog = lookup(object.name);
-    const dir = asVec3(object.userData.explode_dir, catalog?.node.explodeDir ?? [0, 0, 0]);
+    const dir = asVec3(object.userData.inspection_offset ?? object.userData.explode_dir,
+      catalog?.node.explodeDir ?? [0, 0, 0]);
     const slots: MaterialSlot[] = [];
     const meshes: THREE.Mesh[] = [];
+    const baked = object.userData.surface_visibility === true;
+    // The fine T70 already has surface normals for its silhouettes.
+    // Walking 850k triangles to allocate duplicate edges on first hover
+    // would stall the UI and include the optional motion indices.
+    const focus = baked && object.userData.source_part ? { value: 0 } : undefined;
     object.traverse(child => {
       const mesh = child as THREE.Mesh;
       if (!mesh.isMesh || !mesh.geometry) return;
-      prepareMesh(mesh, originals, lighting, object.userData.surface_visibility === true);
+      prepareMesh(mesh, originals, lighting, baked, focus);
       meshes.push(mesh);
       const mats = mesh.material;
       for (const material of (Array.isArray(mats) ? mats : [mats])) slots.push(slotFor(material));
@@ -139,7 +147,7 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
       base: object.position.clone(),
       dir: new THREE.Vector3(dir[0], dir[1], dir[2]),
       slots,
-      setOutline: outlineController(meshes, edgesMaterial),
+      setOutline: focus ? visible => { focus.value = visible ? 1 : 0; } : outlineController(meshes, edgesMaterial),
     });
   });
 
@@ -155,13 +163,22 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
  * The T70 carries embedded WebP maps. The diesel workshop version has
  * procedural paint and baked visibility. Both use the same GLB decoder.
  * Node scale stays as exported; it undoes the quantization, so positions move in parent metres.
- * Honghu T70 uses the same rule: explode adds explode_dir to the node position and leaves scale alone.
+ * T70 hub offsets retain the wheel centreline. Node scale stays fixed.
  */
 export async function loadPartsTractor(url: string, lookup: CatalogLookup, signal: AbortSignal): Promise<PreparedTractor> {
-  const { scene } = await readStudioModel(url, signal);
+  // Allow a discarded mount (including React Strict Mode) to abort
+  // before starting a second request for the large assembly.
+  await Promise.resolve();
+  signal.throwIfAborted();
+  const asset = await readStudioModel(url, signal);
+  const { scene } = asset;
   try {
     signal.throwIfAborted();
-    return preparePartsRoot(scene, lookup);
+    const motion = asset.parser.json.nodes?.some((node: { extras?: { surface_visibility?: boolean; source_part?: string } }) =>
+      node.extras?.surface_visibility && node.extras.source_part)
+      ? await motionDetail(asset) : undefined;
+    signal.throwIfAborted();
+    return { ...preparePartsRoot(scene, lookup), motion };
   } catch (error) {
     disposeStudioModel(scene);
     throw error;

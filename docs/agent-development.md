@@ -6,6 +6,16 @@
 
 给新参与者的背景介绍、Jev 研究与 20 个工具链接见 [Agent 与 Jev 学习资料](research/2026-10-31-agent-jev-tool-survey.md)。该资料为研究整理，不代表这些工具已接入项目。 2026-11-04新增[分项证据核对](research/2026-11-04-jev-evidence-review.md)，借鉴Jev分项判断思路，实际以本地元数据规则展示；未接入Jev模型或改变诊断执行。
 
+## 从对话到三维部件（4.2）
+
+`server/diagnosis/drawing-request.ts` 识别“能看看里面吗”“这个有图没”等追问，结合本轮明确的机型、系统和部件。`shared/cutaway-guide.ts` 限定机型可打开的剖面，`shared/section-parts.ts` 给每个可选择的零件分配稳定键。聊天、模型页、浏览器预览与服务端都校验组合。换车、排除项和危险信号优先，不能因为历史对话中有某个零件就判断它损坏。
+
+`server/diagnosis/six-m-service.ts` 区分起动机不转、转动慢、发动机已被带动但不着火等表现，按序列号和配置核对手册版本。`electric-intake.ts` 处理鸿鹄 T70 的充电、动力、温度及定位等现场描述。公开介绍能支持机型背景，不能用来解释未核实的代码或给出拆解操作。风险判断与处理由诊断链路负责。模型站的关联关系、部件说明和用户反馈都不充当手册证据。
+
+预览构建在 `shared/retrieval-service.ts` 中复用现有知识条及来源，按当前索引版本打包少量常用记录。打开引用时，`shared/library-citation.ts` 将知识条 ID 和来源 ID 配对，目录先找对应分片，再核对该版本的页码。完整 ID 对要求精确匹配，普通关键词仍支持模糊检索。证据缺失、手册印次不明时保留限制，并继续使用已有检索或追问逻辑。
+
+测试入口见 `tests/drawing-request.test.ts`、`tests/electric-intake.test.ts`、`tests/knowledge-6m-fault-table-editions.test.ts` 和 `tests/section-citations.test.ts`。[整机与剖面](../tools/blender/INSPECTION.md)列出视图入口及几何验证方法。
+
 ## 现场观察怎样影响检索顺序
 
 相关的故障案例、浏览器内存测量方法和复测命令见 [4.1.558 本地验收记录](research/2026-12-29-agent-gallery-validation.md)。
