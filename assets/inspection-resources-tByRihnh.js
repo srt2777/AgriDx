@@ -1,0 +1,1 @@
+import{aL as n}from"./three-DuBfEPLd.js";function p(r,e){const o=e.getRootNode(),t=new n(r,e);return{controls:t,dispose(){t.dispose(),t._interceptControlDown&&o.removeEventListener("keydown",t._interceptControlDown,{capture:!0}),t._interceptControlUp&&o.removeEventListener("keyup",t._interceptControlUp,{capture:!0})}}}export{p as a};
