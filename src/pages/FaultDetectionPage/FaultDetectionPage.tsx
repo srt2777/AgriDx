@@ -6,8 +6,9 @@ import { useLang } from '@/hooks/useLang';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
 import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import { catalogParts, partTitle, resolveSelection, selectionForPart } from '@/components/parts-tractor/parts-catalog';
+import { INTERNAL_PARTS } from '@/components/parts-tractor/parts-motion';
 import { lightStudio } from '@/components/parts-tractor/parts-interaction';
-import modelPreview from './diesel-preview.webp';
+import modelPreview from '@/components/parts-tractor/diesel-preview.webp';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { CHECKS, DEMO_RECORD_KEY, EVIDENCE_QUERY, SCENARIOS,
   demoEvidence, diagnosisDraft, parseRecords, type DemoRecord, type Scenario } from './demo';
@@ -52,7 +53,10 @@ export default function FaultDetectionPage() {
     return () => window.clearTimeout(timer);
   }, [modelMode, loading]);
   const modelPlaceholder = <div className="fault-model-stage">
-    <span className="fault-model-loading" role="status">{t('正在准备结构示意…', 'Preparing schematic…')}</span>
+    <div className="fault-model-poster">
+      <img src={modelPreview} width="720" height="497" alt="" />
+      <span className="fault-model-loading" role="status">{t('正在载入柴油结构模型…', 'Loading diesel model…')}</span>
+    </div>
   </div>;
   const telemetry = useTelemetry({ modelId: 'diesel', partId: 'engine', window: '1h' });
   const evidence = failed ? null : demoEvidence(catalog);
@@ -71,6 +75,8 @@ export default function FaultDetectionPage() {
   const timelineEndMs = timeline.points.at(-1)?.point.elapsedMs ?? 1000;
   const maxSeconds = Math.max(1, Math.ceil(timelineEndMs / 1000));
   const selectedPart = resolveSelection(selection);
+  const studio = new URLSearchParams({ machine: 'diesel' });
+  if (selectedPart) studio.set('part', selectedPart.node.name);
   const currentRecords = records.filter(row => row.scenario === scenario);
   const activeMetric = activeRow?.channel;
   const values = replayPoints.map(item => item.point.value);
@@ -105,10 +111,16 @@ export default function FaultDetectionPage() {
     setScenario(next); setCursor(resetForRun()); setPlaying(false); setSelection(null); setMetric('temperature');
     setIsolate(false); setChecksOpen(false); setEvidenceOpen(false); setNote(''); setCheckId('scope');
   }
+  function inspectPart(name: string | null) {
+    setModelMode('active');
+    setSelection(name);
+    const part = resolveSelection(name);
+    setIsolate(!!part && INTERNAL_PARTS.has(part.node.partId));
+  }
   function selectAlert() {
     setPlaying(false); setMetric('temperature'); setCursor(cursorAt(timeline, 45000));
-    setSelection(selectionForPart('radiator')); setIsolate(true); setChecksOpen(true); setEvidenceOpen(true);
-    setModelMode('active'); setModelOpen(true);
+    inspectPart(selectionForPart('radiator'));
+    setChecksOpen(true); setEvidenceOpen(true); setModelOpen(true);
     window.setTimeout(() => checksRef.current?.focus({ preventScroll: true }), 0);
   }
   function saveCheck(event: FormEvent) {
@@ -147,20 +159,20 @@ export default function FaultDetectionPage() {
       }}>
         <summary><span>02 / {t('柴油拖拉机结构示意', 'DIESEL STRUCTURE SCHEMATIC')}</span><span>{modelOpen ? '−' : '+'}</span></summary>
         {modelOpen && <><p>{t('通用柴油结构模型，不是久保田 LX2620 的精确模型；高亮仅表示关联部件，不表示已确认损坏。', 'Generic diesel schematic, not an exact Kubota LX2620 model. Highlighting indicates association, not confirmed damage.')}</p>
-          <div className="fault-model-tools"><label>{t('选择部件', 'Select part')}<select ref={partControl} aria-label={t('选择部件', 'Select part')} value={selection ?? ''} onChange={e => { setModelMode('active'); setSelection(e.target.value || null); }}><option value="">{t('整机', 'Whole machine')}</option>{catalogParts('diesel').map(part => <option key={part.name} value={selectionForPart(part.partId)}>{partTitle(part, zh ? 'zh' : 'en')}</option>)}{selection && selectedPart && !catalogParts('diesel').some(part => selectionForPart(part.partId) === selection) && <option value={selection}>{partTitle(selectedPart.node, zh ? 'zh' : 'en')}</option>}</select></label>
-            <button type="button" aria-pressed={isolate} onClick={() => { setModelMode('active'); setIsolate(v => !v); }}>{t('隔离选中部件', 'Isolate selection')}</button></div>
+          <div className="fault-model-tools"><label>{t('选择部件', 'Select part')}<select ref={partControl} aria-label={t('选择部件', 'Select part')} value={selection ?? ''} onChange={e => inspectPart(e.target.value || null)}><option value="">{t('整机', 'Whole machine')}</option>{catalogParts('diesel').map(part => <option key={part.name} value={selectionForPart(part.partId)}>{partTitle(part, zh ? 'zh' : 'en')}</option>)}{selection && selectedPart && !catalogParts('diesel').some(part => selectionForPart(part.partId) === selection) && <option value={selection}>{partTitle(selectedPart.node, zh ? 'zh' : 'en')}</option>}</select></label>
+            <button type="button" aria-pressed={isolate} disabled={!selection} onClick={() => { setModelMode('active'); setIsolate(v => !v); }}>{t('隔离选中部件', 'Isolate selection')}</button></div>
           {modelMode === 'preview' ? <div className="fault-model-stage">
             <button type="button" className="fault-model-preview" onClick={() => {
               setModelMode('active');
               partControl.current?.focus({ preventScroll: true });
             }}>
-              <img src={modelPreview} width="715" height="570" alt="" />
+              <img src={modelPreview} width="720" height="497" alt="" />
               <span><Box size={18} aria-hidden />{t('打开三维交互', 'Open interactive 3D')}</span>
             </button>
           </div> : modelMode === 'defer' ? modelPlaceholder : <Suspense fallback={modelPlaceholder}>
             <FaultModel selection={selection} onSelect={setSelection} reduced={reduced} zh={zh} isolate={isolate} />
           </Suspense>}
-          <p className="fault-model-selection">{t('当前选择', 'Selection')}: {selectedPart ? partTitle(selectedPart.node, zh ? 'zh' : 'en') : t('整机', 'Whole machine')} · <Link to="/models">{t('打开完整模型工坊', 'Open model studio')}</Link></p></>}
+          <p className="fault-model-selection">{t('当前选择', 'Selection')}: {selectedPart ? partTitle(selectedPart.node, zh ? 'zh' : 'en') : t('整机', 'Whole machine')} · <Link to={'/models?' + studio}>{t('打开完整模型工坊', 'Open model studio')}</Link></p></>}
       </details>
       <section className="fault-chart-panel fault-panel"><p className="fault-eyebrow">03 / TELEMETRY</p><h2>{t('参数趋势', 'Parameter trend')} · {activeMetric?.name[zh ? 'zh' : 'en'] ?? t('暂无已收到通道', 'No received channel')}</h2>
         <p>{t('横轴为已收到仿真样本的相对时间，纵轴量程来自目录；回放只显示已收到点。', 'X: received simulated sample time; Y: catalog range. Replay shows received points only.')}</p>

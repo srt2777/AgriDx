@@ -1,14 +1,14 @@
-import { lazy, Suspense, useCallback, useId, useMemo, useRef, useState, type ChangeEvent, type KeyboardEvent } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState, type ChangeEvent, type KeyboardEvent } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
-import { Camera, Download, Route, Upload, X } from 'lucide-react';
+import { Camera, Download, Focus, Image as Picture, LampCeiling, Layers3, Moon, Pause, Play, Route, Sun, Upload, X } from 'lucide-react';
 import { useReducedMotion } from 'framer-motion';
+import { useSceneDeadline } from '@/hooks/useSceneDeadline';
 import DeferredScene from '@/components/DeferredScene';
 import { PREMIUM_MOTION_ENABLED } from '@/components/motion/flag';
-import { BorderBeam } from '@/components/motion/BorderBeam';
-import { MorphingPanel } from '@/components/motion/MorphingPanel';
 import { TiltCard } from '@/components/motion/TiltCard';
-import ModelLoading from '@/components/ModelLoading';
-import PartsPreviewFallback from './PartsPreviewFallback';
+import { MorphingPanel } from '@/components/motion/MorphingPanel';
+import ProductRender from '@/features/campus-equipment/ProductRender';
+import PartsPreviewFallback, { PartsPoster } from './PartsPreviewFallback';
 import PartKnowledge from './PartKnowledge';
 import { publicAsset } from '@/lib/public-asset';
 import { probeWebGL } from '@/lib/webgl';
@@ -16,11 +16,12 @@ import { useLang } from '@/hooks/useLang';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { modelLog, partListIndex, partOutlines, recordStudioEvent, restorePartFocus } from './parts-interaction';
 import { drawStructureWatermark, focusSimulationDetails, type SimulationTarget } from './parts-simulation';
+import { visualSets } from './parts-motion';
 import { STUDIO_LIGHTS, STUDIO_PRESENTATIONS, type StudioLight, type StudioPresentation } from '@/components/studio-schematic';
 import PartsTractorScene from './PartsTractorScene';
 import { partTitle, resolveSelection, selectionForPart, type CatalogPart, type PartsModelId } from './parts-catalog';
 import { faultList, partExample } from './part-faults';
-import { DEFAULT_PARTS_MODEL, orderedParts, PARTS_MODEL_ORDER, PARTS_SHOWCASE, T70_WALKTHROUGH } from './parts-models';
+import { orderedParts, type studioEntry, PARTS_MODEL_ORDER, PARTS_SHOWCASE, T70_WALKTHROUGH } from './parts-models';
 import '../tractor-viewer.css';
 import './parts-studio.css';
 
@@ -34,7 +35,10 @@ function TelemetryLoadState({ lang, failed = false }: { lang: 'zh' | 'en'; faile
   </section>;
 }
 
-export default function PartsStudio({ onImport }: { onImport: (event: ChangeEvent<HTMLInputElement>) => void }) {
+export default function PartsStudio({ onImport, entry }: {
+  onImport: (event: ChangeEvent<HTMLInputElement>) => void;
+  entry: ReturnType<typeof studioEntry>;
+}) {
   const lang = useLang();
   const reduced = useReducedMotion() === true;
   const t = (zh: string, en: string) => lang === 'zh' ? zh : en;
@@ -42,49 +46,62 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   const [sceneAttempt, setSceneAttempt] = useState(0);
   const [lost, setLost] = useState(false);
   const [error, setError] = useState('');
-  const [selection, setSelection] = useState<string | null>(null);
-  const [focusRequest, setFocusRequest] = useState(0);
+  const [selection, setSelection] = useState<string | null>(entry.selection);
+  const [focusRequest, setFocusRequest] = useState(selection ? 1 : 0);
   const mobile = useIsMobile();
   const [coarse] = useState(() => typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches);
   const [outlineChoice, setOutlineChoice] = useState<boolean | null>(null);
   const outline = partOutlines(mobile, coarse, outlineChoice);
   const [listOnly, setListOnly] = useState(false);
+  const viewportRef = useRef<HTMLDivElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLElement>(null);
   const drawerRef = useRef<HTMLElement>(null);
   const returnFocus = useRef<HTMLElement | null>(null);
   const listId = useId();
+  const drawerId = useId();
   const [explode, setExplode] = useState(0);
-  const [engineRunning, setEngineRunning] = useState(false);
+  const [picture, setPicture] = useState(false);
+  const [modelId, setModelId] = useState<PartsModelId>(entry.model);
+  const [engine, setEngine] = useState<'closed' | 'running' | 'paused'>('closed');
+  const cutaway = engine !== 'closed' && modelId === 'diesel';
+  const engineRunning = cutaway && engine === 'running' && !reduced;
   const [engineSpeed, setEngineSpeed] = useState(2);
   const [light, setLight] = useState<StudioLight>('studio');
-  const [presentation, setPresentation] = useState<StudioPresentation>('solid');
+  const [display, setPresentation] = useState<StudioPresentation>('solid');
+  const [revealed, setRevealed] = useState<string | null>(() => {
+    const initial = resolveSelection(entry.selection, entry.model);
+    return initial && visualSets(entry.model).internal.has(initial.node.partId) ? entry.selection : null;
+  });
   const [faultPartId, setFaultPartId] = useState<string | null>(null);
   const [simulation, setSimulation] = useState<SimulationTarget | null>(null);
   const [shareNote, setShareNote] = useState('');
-  const [modelId, setModelId] = useState<PartsModelId>(DEFAULT_PARTS_MODEL);
   const [detailStep, setDetailStep] = useState<'overview' | 'faults' | 'log'>('overview');
-  const [log, setLog] = useState(() => modelLog('工坊就绪 · 鸿鹄 T70', 'Studio ready · Honghu T70'));
   const spec = PARTS_SHOWCASE[modelId];
+  const [log, setLog] = useState(() => modelLog('工坊就绪 · ' + spec.titleZh, 'Studio ready · ' + spec.titleEn));
   const modelUrl = publicAsset(spec.file);
   const parts = orderedParts(modelId);
   const resolved = resolveSelection(selection, modelId);
+  // A first visit to a concealed part should reveal the component itself.
+  // An explicit request for the solid view still wins, even for the same part.
+  const presentation = display === 'solid' && selection && selection === revealed &&
+    !cutaway && !faultPartId && !explode ? 'isolate' : display;
   const example = resolved ? partExample(resolved.node.partId, modelId) : null;
   const language = lang === 'zh' ? 'zh' : 'en';
   const faultNode = faultPartId ? parts.find(part => part.partId === faultPartId) : undefined;
-  const faultLabel = faultNode ? partTitle(faultNode, language, modelId) : t('未点亮', 'Off');
+  const faultLabel = faultNode ? partTitle(faultNode, language, modelId) : null;
   const activeSimulation = simulation?.modelId === modelId && simulation.selection === selection ? simulation : null;
 
   // A button can update before a demand-rendered canvas. Enable capture only
   // after this exact selection, lighting and camera request has been painted.
   const view = useMemo(() => ({
-    selection, focusRequest, outline, explode, engineRunning: engineRunning && modelId === 'diesel',
+    selection: cutaway ? selectionForPart('engine', 'diesel') : selection,
+    focusRequest, outline, explode, engineCutaway: cutaway, engineRunning,
     engineSpeed, presentation, light, faultPartId, simulationPartId: activeSimulation?.partId ?? null,
     reduced, modelId,
-  }), [selection, focusRequest, outline, explode, engineRunning, engineSpeed, presentation, light,
+  }), [selection, cutaway, focusRequest, outline, explode, engineRunning, engineSpeed, presentation, light,
     faultPartId, activeSimulation?.partId, reduced, modelId]);
   const [rendered, setRendered] = useState<typeof view | null>(null);
-  const ready = rendered !== null;
 
   const pushLog = useCallback((zh: string, en: string) => {
     setLog(previous => recordStudioEvent(previous, zh, en));
@@ -98,7 +115,11 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   const onLost = useCallback(() => setLost(true), []);
 
   function choose(name: string | null, fromCanvas = false) {
+    if (cutaway && name !== selectionForPart('engine', 'diesel')) closeCutaway();
     setSimulation(null);
+    setFaultPartId(null);
+    const item = resolveSelection(name, modelId);
+    setRevealed(item && visualSets(modelId).internal.has(item.node.partId) ? name : null);
     if (name) {
       returnFocus.current = !fromCanvas && panelRef.current?.contains(document.activeElement) ? document.activeElement as HTMLElement : null;
       setFocusRequest(value => value + 1);
@@ -106,10 +127,9 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
     setSelection(name);
     setDetailStep('overview');
     if (!name) return;
-    const next = resolveSelection(name, modelId);
-    if (!next) return;
-    const title = partTitle(next.node, 'zh', modelId);
-    pushLog(`点选 · ${title}`, `Selected · ${partTitle(next.node, 'en', modelId)}`);
+    if (!item) return;
+    const title = partTitle(item.node, 'zh', modelId);
+    pushLog(`点选 · ${title}`, `Selected · ${partTitle(item.node, 'en', modelId)}`);
   }
   function selectedListButton(name = selection ?? '') {
     const buttons = Array.from(listRef.current?.querySelectorAll<HTMLButtonElement>('button[data-selection]') ?? []);
@@ -119,6 +139,23 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
     const button = selectedListButton();
     button?.focus({ preventScroll: true });
     button?.scrollIntoView({ behavior: reduced ? 'instant' : 'smooth', block: 'nearest' });
+  }
+  function bringAssemblyIntoView(clickCount: number) {
+    // Below the canvas a tap can select a part without showing its effect.
+    // Keep the list in place for keyboard & assistive activation, and never
+    // move it when the preview is a static illustration.
+    if (!clickCount || staticView) return;
+    window.requestAnimationFrame(() => {
+      const viewport = viewportRef.current;
+      if (!viewport) return;
+      const box = viewport.getBoundingClientRect();
+      if (box.top < 52 || box.bottom > window.innerHeight) {
+        const card = viewport.closest<HTMLElement>('.parts-stage-card');
+        const top = card?.querySelector('.parts-topbar')?.getBoundingClientRect().height ?? 0;
+        const anchor = card && top + box.height + 205 <= window.innerHeight ? card : viewport;
+        anchor.scrollIntoView({ block: 'start', behavior: reduced ? 'instant' : 'smooth' });
+      }
+    });
   }
   function closeDetails() {
     const fallback = selectedListButton(resolved?.parent ? `group:${resolved.parent.name}` : selection ?? '');
@@ -136,8 +173,10 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
   function switchModel(next: PartsModelId) {
     if (next === modelId) return;
     const item = PARTS_SHOWCASE[next];
+    setPicture(false);
     setModelId(next);
     setSelection(null);
+    setRevealed(null);
     setDetailStep('overview');
     setExplode(0);
     setFaultPartId(null);
@@ -145,27 +184,42 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
     setRendered(null);
     setError('');
     setShareNote('');
-    setEngineRunning(false);
+    setEngine('closed');
+    setPresentation('solid');
     setLog(modelLog(`切换机型 · ${item.titleZh}`, `Model · ${item.titleEn}`));
-  }
-  function pauseEngine() {
-    setEngineRunning(false);
-    pushLog('发动机动画已暂停', 'Engine animation paused');
   }
   function toggleList() {
     setListOnly(value => !value);
-    if (engineRunning) pauseEngine();
+    if (cutaway) closeCutaway();
     setRendered(null);
   }
-  function toggleEngineMotion() {
-    if (modelId === 'diesel' && engineRunning) { pauseEngine(); return; }
-    if (modelId !== 'diesel') switchModel('diesel');
+  function closeCutaway() {
+    setEngine('closed');
     setSelection(null);
-    setPresentation('xray');
-    setEngineRunning(true);
-    pushLog('发动机联动演示', 'Engine animation started');
+    setPresentation('solid');
+    setExplode(0);
+    pushLog('返回整机', 'Whole tractor');
+  }
+  function toggleEngineMotion() {
+    if (engineRunning) {
+      setEngine('paused');
+      pushLog('发动机动画已暂停', 'Engine animation paused');
+      return;
+    }
+    if (!cutaway) {
+      if (modelId !== 'diesel') switchModel('diesel');
+      setSimulation(null);
+      setFaultPartId(null);
+      setSelection(null);
+      setExplode(0);
+      setPresentation('isolate');
+    }
+    setEngine(reduced ? 'paused' : 'running');
+    if (reduced) pushLog('发动机剖面', 'Engine cutaway');
+    else pushLog('发动机联动演示', 'Engine animation started');
   }
   function toggleFault(partId: string) {
+    if (cutaway) closeCutaway();
     setSimulation(null);
     const next = faultPartId === partId ? null : partId;
     setFaultPartId(next);
@@ -185,6 +239,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
     const next = resolveSelection(target.selection, target.modelId);
     if (!next || next.node.partId !== target.partId || target.source !== 'simulated') return;
     returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    if (cutaway) closeCutaway();
     switchModel(target.modelId);
     setFaultPartId(null);
     setSimulation(target);
@@ -221,6 +276,8 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
 
   const graphics = !supported || lost || !!error;
   const staticView = graphics || listOnly;
+  const opening = !staticView && !rendered;
+  useSceneDeadline(opening, modelId + sceneAttempt, () => setError('Scene unavailable'));
   function retryGraphics() {
     setListOnly(false);
     setRendered(null);
@@ -234,94 +291,60 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
 
   return (
     <div className={`parts-studio${resolved ? ' is-part-open' : ''}${reduced ? ' is-reduced' : ''}${staticView ? ' is-list-view' : ''}`} onKeyDown={event => {
-      if (event.key === 'Escape' && resolved && !['INPUT', 'SELECT', 'TEXTAREA'].includes((event.target as HTMLElement).tagName)) {
-        event.stopPropagation(); closeDetails();
+      if (picture) return;
+      if (event.key === 'Escape' && (resolved || cutaway) && !['INPUT', 'SELECT', 'TEXTAREA'].includes((event.target as HTMLElement).tagName)) {
+        event.stopPropagation();
+        if (cutaway) closeCutaway();
+        else closeDetails();
       }
     }}>
+      {picture && <div className="equipment-gallery">
+        <ProductRender workshop={modelId} exploded={explode >= 1} heading={t(spec.titleZh, spec.titleEn)}
+          zh={language === 'zh'} close={() => setPicture(false)} />
+      </div>}
       <section className="parts-stage-card" aria-label={t(spec.titleZh, spec.titleEn)}>
-        <div className="parts-stage-head">
-          <span className="min-w-0">
-            <span className="block text-sm font-medium">{t(spec.titleZh, spec.titleEn)}</span>
-            <span className="block text-[11px] text-muted-foreground">{t(spec.summaryZh, spec.summaryEn)}</span>
-            <span className="block text-[11px] text-muted-foreground">{t('结构示意，不代表实车 CAD', 'Structural schematic, not actual vehicle CAD')}</span>
-          </span>
-          <span className="shrink-0 rounded-full bg-primary/10 px-2.5 py-1 text-[10px] text-primary">GLB · Meshopt · WebP</span>
-        </div>
-        <div className="studio-bar">
+        <div className="studio-bar parts-topbar">
           <div className="studio-bar-group" role="group" aria-label={t('机型', 'Machine')}>
             {PARTS_MODEL_ORDER.map(id => {
               const item = PARTS_SHOWCASE[id];
-              const selectedModel = modelId === id;
-              return (
-                <TiltCard key={id} className="studio-tilt">
-                  <button type="button" className={`studio-chip${selectedModel && PREMIUM_MOTION_ENABLED ? ' is-beamed' : ''}`} aria-pressed={selectedModel} onClick={() => switchModel(id)}>
-                    {selectedModel && PREMIUM_MOTION_ENABLED && <BorderBeam />}
-                    {t(item.titleZh, item.titleEn)}
-                  </button>
-                </TiltCard>
-              );
+              const tab = <button key={id} type="button" className="studio-chip" aria-pressed={modelId === id} onClick={() => switchModel(id)}>
+                {t(item.titleZh, item.titleEn)}
+              </button>;
+              return PREMIUM_MOTION_ENABLED ? <TiltCard key={id} className="studio-tilt">{tab}</TiltCard> : tab;
             })}
           </div>
-          <div className="studio-bar-group" role="group" aria-label={t('棚拍灯光', 'Studio lighting')}>
-            {STUDIO_LIGHTS.map(item => (
-              <button key={item.id} type="button" className="studio-chip" aria-pressed={light === item.id} onClick={() => setLight(item.id)}>{t(item.zh, item.en)}</button>
-            ))}
-          </div>
-          <div className="studio-bar-group" role="group" aria-label={t('部件显示', 'Part display')}>
-            {STUDIO_PRESENTATIONS.map(item => (
-              <button key={item.id} type="button" className="studio-chip" aria-pressed={presentation === item.id} onClick={() => setPresentation(item.id)}>{t(item.zh, item.en)}</button>
-            ))}
-          </div>
-          <button type="button" className="studio-chip" disabled={staticView} aria-pressed={outline} onClick={() => setOutlineChoice(!outline)}>{t('选中描边', 'Selection outline')}</button>
-          <button type="button" className="studio-chip" disabled={staticView || !ready || !resolved} onClick={() => setFocusRequest(value => value + 1)}>{t('聚焦选中', 'Focus selection')}</button>
-          <button type="button" className="studio-chip" aria-pressed={staticView} disabled={graphics} onClick={toggleList}>{t('二维部件列表', '2D parts list')}</button>
-          <button type="button" className="studio-chip" disabled={reduced || staticView} aria-pressed={modelId === 'diesel' && engineRunning} onClick={toggleEngineMotion}>{modelId === 'diesel' && engineRunning ? t('暂停发动机', 'Pause engine') : t('发动机联动', 'Engine motion')}</button>
-          {modelId === 'diesel' && <label className="studio-bar-group text-xs">{t('发动机转速', 'Engine speed')}<select aria-label={t('发动机转速', 'Engine speed')} value={engineSpeed} onChange={event => setEngineSpeed(Number(event.target.value))} className="studio-chip"><option value={1}>0.5×</option><option value={2}>1×</option><option value={4}>2×</option></select></label>}
-          <button type="button" className={PREMIUM_MOTION_ENABLED ? 'studio-save glass-press' : 'studio-save'} data-motion={PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined} disabled={rendered !== view || staticView} onClick={() => { void saveIllustration(); }}>
-            <Camera size={16} />{t('保存结构示意', 'Save structure illustration')}
-          </button>
+          {!staticView && <div className="studio-bar-group parts-lights" role="group" aria-label={t('棚拍灯光', 'Studio lighting')}>
+            {STUDIO_LIGHTS.map(item => {
+              const Icon = item.id === 'night' ? Moon : item.id === 'studio' ? LampCeiling : Sun;
+              const label = t(item.zh, item.en);
+              return <button key={item.id} type="button" className="studio-chip" title={label} aria-label={label} aria-pressed={light === item.id} onClick={() => setLight(item.id)}>
+                <Icon size={17} aria-hidden="true" /><span>{label}</span>
+              </button>;
+            })}
+          </div>}
+          {!staticView && <button type="button" className="studio-save" aria-label={t('保存结构示意', 'Save structure illustration')}
+            title={t('保存结构示意', 'Save structure illustration')} disabled={rendered !== view} onClick={() => { void saveIllustration(); }}>
+            <Camera size={17} aria-hidden="true" /><span>{t('保存结构示意', 'Save view')}</span>
+          </button>}
           <p className="studio-share-note" aria-live="polite">{shareNote}</p>
         </div>
-        {modelId === 't70' && <details className="parts-walkthrough">
-          <summary><Route size={17} aria-hidden="true" />{t('鸿鹄 T70 部件导览', 'Honghu T70 part guide')}</summary>
-          <ol>
-            {T70_WALKTHROUGH.map(({ name, presentation: view }, index) => {
-              const item = resolveSelection(name, modelId);
-              if (!item) return null;
-              const showXray = view === 'xray' && !staticView;
-              return <li key={name}>
-                <button type="button" aria-pressed={selection === name} onClick={event => {
-                  setFaultPartId(null);
-                  setExplode(0);
-                  if (!staticView) setPresentation(view);
-                  choose(name);
-                  returnFocus.current = event.currentTarget;
-                }}>
-                  <span aria-hidden="true">{index + 1}</span>
-                  {partTitle(item.node, language, modelId)}
-                  {showXray && <small>{t('透视', 'X-ray')}</small>}
-                </button>
-              </li>;
-            })}
-          </ol>
-        </details>}
         {activeSimulation && <p className="parts-simulation-note" data-source="simulated" role="status"><strong>{t('仿真数据 · 告警结构定位', 'Simulated data · Alert structure selection')}</strong><span>{selectedLabel} · <time dateTime={new Date(activeSimulation.at).toISOString()}>{new Date(activeSimulation.at).toLocaleTimeString(language === 'zh' ? 'zh-CN' : 'en-GB', { hour12: false })}</time> · {t('所选样本的定位；当前告警以面板为准。', 'Selection from that sample; current alerts are in the panel.')}</span><button type="button" onClick={() => setSimulation(null)}>{t('清除定位高亮', 'Clear selection highlight')}</button></p>}
-        <div className="model-stage parts-stage" aria-busy={!staticView && rendered !== view} data-model={modelId} data-outline={outline ? 'on' : 'off'} data-engine={modelId === 'diesel' && engineRunning && !reduced && !staticView ? 'running' : 'paused'} data-component={selection ?? 'all'} data-fault={faultPartId ?? ''} data-simulation={activeSimulation?.partId ?? ''} data-explode={explode >= 1 ? 'open' : 'closed'}>
-          <div className="parts-viewport" tabIndex={staticView ? -1 : 0} role="group" aria-label={t('结构示意视图；可用二维列表选择部件', 'Structure view; use the 2D list to select parts')} onPointerDownCapture={event => {
+        <div className="model-stage parts-stage" aria-busy={!staticView && rendered !== view} data-model={modelId} data-outline={outline ? 'on' : 'off'} data-cutaway={cutaway && !staticView} data-presentation={presentation} data-engine={modelId === 'diesel' && engineRunning && !reduced && !staticView ? 'running' : 'paused'} data-component={view.selection ?? 'all'} data-fault={faultPartId ?? ''} data-simulation={activeSimulation?.partId ?? ''} data-explode={explode >= 1 ? 'open' : 'closed'}>
+          <div className="parts-viewport" ref={viewportRef} tabIndex={staticView ? -1 : 0} role="group" aria-label={t('结构示意视图；可用二维列表选择部件', 'Structure view; use the 2D list to select parts')} onPointerDownCapture={event => {
             if ((event.target as HTMLElement).tagName === 'CANVAS') event.currentTarget.focus({ preventScroll: true });
           }}>
-            <div className="parts-kpi" aria-label={t('示例概览', 'Example overview')}>
-              <TiltCard className="parts-kpi-card"><span className="parts-chip">{t('示例数据', 'Example data')}</span></TiltCard>
-              <TiltCard className="parts-kpi-card"><span><b>{parts.length}</b> {t('部件', 'Parts')}</span></TiltCard>
-              <TiltCard className="parts-kpi-card"><span><b>{selectedLabel}</b> {t('选中', 'Selected')}</span></TiltCard>
-              <TiltCard className="parts-kpi-card"><span><b>{Math.round(explode * 100)}%</b> {t('爆炸', 'Explode')}</span></TiltCard>
-              <TiltCard className="parts-kpi-card"><span><b>{faultLabel}</b> {t('故障', 'Fault')}</span></TiltCard>
+            <div className="parts-kpi" aria-live="polite" aria-label={t('结构示意', 'Structure illustration')}>
+              {cutaway && !staticView ? <b>{t('直列六缸 · 联动示意', 'Inline six · Cutaway')}</b> :
+                <span>{t('结构示意', 'Illustration')} · {parts.length} {t('个部件', 'parts')}</span>}
+              {selection && !cutaway && <b>{selectedLabel}</b>}
+              {explode > 0 && explode < 1 && <span>{Math.round(explode * 100)}%</span>}
+              {faultLabel && <span>{t('故障示例', 'Example fault')} · {faultLabel}</span>}
             </div>
             {staticView ? (
               <PartsPreviewFallback modelId={modelId} exploded={explode >= 1} reason={graphics ? lost ? 'lost' : error ? 'error' : 'unsupported' : 'manual'} onRetry={retryGraphics} onShowParts={showParts} />
             ) : (
               <ErrorBoundary key={sceneAttempt} fallback={<PartsPreviewFallback modelId={modelId} exploded={explode >= 1} reason="error" onRetry={retryGraphics} onShowParts={showParts} />} onError={error => onError(error instanceof Error ? error.message : String(error))}>
-              <DeferredScene fallback={<ModelLoading />}>
+              <DeferredScene priority fallback={null}>
                 <PartsTractorScene
                   key={sceneAttempt}
                   url={modelUrl}
@@ -336,16 +359,83 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
               </DeferredScene>
               </ErrorBoundary>
             )}
-            {!staticView && !ready && !error && <div className="parts-loading"><ModelLoading /></div>}
-            <ol className="parts-event-log" aria-label={t('示例记录', 'Example log')}>
-              {log.map(item => <li key={item.id}>{language === 'zh' ? item.zh : item.en}</li>)}
-            </ol>
+            {opening && <div className="parts-loading">
+              <PartsPoster modelId={modelId} exploded={explode >= 1} />
+              <span role="status">{t('正在载入三维视图…', 'Opening 3D view…')}</span>
+            </div>}
           </div>
-          <aside className="parts-panel" ref={panelRef}>
-            <p>{t('部件', 'Parts')}<span className="parts-chip">{t('示例数据', 'Example data')}</span></p>
-            <p className="parts-panel-note">{staticView ? t('从列表选择部件，下方查看详情与知识目录。状态和故障是示例，没有接入实车。', 'Select a part from the list to see details and source links below. Status and faults are examples, with no live machine attached.') : t('点选部件后查看详情。状态和故障是示例，没有接入实车。', 'Select a part to view details. Status and faults are examples, with no live machine attached.')}</p>
-            <div className="parts-fault">
-              <p>{t('故障示意', 'Fault example')}</p>
+          <div className="parts-view-controls">
+            <div className="parts-explode">
+              <label className="sr-only" htmlFor="parts-explode-range">{t('展开程度', 'Explode amount')}</label>
+              <input id="parts-explode-range" type="range" min={0} max={1} step={0.01} value={explode} onChange={event => setExplode(Number(event.target.value))} />
+              <button type="button" aria-pressed={explode >= 1} onClick={toggleExplode}>{explode >= 1 ? t('收起', 'Assemble') : t('展开', 'Explode')}</button>
+              {!cutaway && <button type="button" className="parts-product" aria-haspopup="dialog" onClick={() => setPicture(true)}>
+                <Picture size={16} aria-hidden="true" />
+                {explode >= 1 ? t('分解图', 'Diagram') : t('产品图', 'Render')}
+              </button>}
+            </div>
+            <div className="studio-bar parts-actions">
+              {!staticView && <>
+                <div className="studio-bar-group" role="group" aria-label={t('部件显示', 'Part display')}>
+                  {STUDIO_PRESENTATIONS.map(item => (
+                    <button key={item.id} type="button" className="studio-chip" aria-pressed={presentation === item.id} onClick={() => { setRevealed(null); setPresentation(item.id); }}>{t(item.zh, item.en)}</button>
+                  ))}
+                </div>
+                <button type="button" className="studio-chip parts-outline" aria-pressed={outline} onClick={() => setOutlineChoice(!outline)}>{t('描边', 'Outline')}</button>
+                {resolved && <button type="button" className="studio-chip" onClick={() => setFocusRequest(value => value + 1)}><Focus size={15} aria-hidden="true" />{t('聚焦', 'Focus')}</button>}
+              </>}
+              {resolved && <button type="button" className="studio-chip parts-detail-link" aria-controls={drawerId}
+                onClick={() => focusSimulationDetails(drawerRef.current, reduced)}>{t('部件详情', 'Details')}</button>}
+              {!graphics && <button type="button" className="studio-chip" aria-pressed={listOnly} onClick={toggleList}>{staticView ? t('返回三维', 'Return to 3D') : t('二维列表', 'Parts list')}</button>}
+              {!staticView && <div className="parts-motion-tools">
+                {(!cutaway || !reduced) && <button type="button" className="studio-chip parts-engine" aria-pressed={engineRunning} onClick={event => {
+                  if (!cutaway) bringAssemblyIntoView(event.detail);
+                  toggleEngineMotion();
+                }}>
+                  {engineRunning ? <Pause size={15} /> : reduced ? <Layers3 size={15} /> : <Play size={15} />}
+                  {engineRunning ? t('暂停', 'Pause') : cutaway ? t('继续', 'Resume') : reduced ? t('发动机剖面', 'Engine cutaway') : t('发动机联动', 'Engine motion')}
+                </button>}
+                {cutaway && !reduced && <select aria-label={t('演示速度', 'Playback speed')} value={engineSpeed} onChange={event => setEngineSpeed(Number(event.target.value))} className="studio-chip">
+                  <option value={1}>0.5×</option><option value={2}>1×</option><option value={4}>2×</option>
+                </select>}
+                {cutaway && <button type="button" className="studio-chip parts-reassemble" onClick={event => {
+                  closeCutaway();
+                  bringAssemblyIntoView(event.detail);
+                }}>{t('返回整机', 'Whole tractor')}</button>}
+              </div>}
+            </div>
+            {modelId === 't70' && <details className="parts-walkthrough">
+              <summary><Route size={17} aria-hidden="true" />{t('鸿鹄 T70 部件导览', 'Honghu T70 part guide')}</summary>
+              <ol>
+                {T70_WALKTHROUGH.map(({ name, presentation: view }, index) => {
+                  const item = resolveSelection(name, modelId);
+                  if (!item) return null;
+                  const showXray = view === 'xray' && !staticView;
+                  return <li key={name}>
+                    <button type="button" aria-pressed={selection === name} onClick={event => {
+                      setFaultPartId(null);
+                      setExplode(0);
+                      if (!staticView) setPresentation(view);
+                      choose(name);
+                      bringAssemblyIntoView(event.detail);
+                      returnFocus.current = event.currentTarget;
+                    }}>
+                      <span aria-hidden="true">{index + 1}</span>
+                      {partTitle(item.node, language, modelId)}
+                      {showXray && <small>{t('透视', 'X-ray')}</small>}
+                    </button>
+                  </li>;
+                })}
+              </ol>
+            </details>}
+          </div>
+          <aside className="parts-panel" ref={panelRef} onClick={event => {
+            const button = (event.target as HTMLElement).closest('button');
+            if (button && !button.hasAttribute('aria-expanded')) bringAssemblyIntoView(event.detail);
+          }}>
+            <details className="parts-fault">
+              <summary>{t('故障示意', 'Example faults')}<span className="parts-chip">{t('示例数据', 'Demo')}</span></summary>
+              <p className="parts-panel-note">{t('点选部件模拟故障，未接入实车。', 'Select a simulated fault. No live vehicle data.')}</p>
               <div className="parts-fault-list" role="group" aria-label={t('带示例故障的部件', 'Parts with example faults')}>
                 {faultList(modelId).map(partId => {
                   const node = parts.find(part => part.partId === partId);
@@ -357,10 +447,10 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
                   );
                 })}
               </div>
-            </div>
+            </details>
             <div className="parts-tree">
-              <p id={listId}>{t('二维部件列表', '2D parts list')}</p>
-              <p className="parts-panel-note">{t('方向键移动，回车或空格选择；Esc 关闭详情。', 'Arrow keys move; Enter or Space selects; Esc closes details.')}</p>
+              <p id={listId}>{t('部件列表', 'Parts')}</p>
+              <p className="sr-only">{t('方向键移动，回车或空格选择；Esc 关闭详情。', 'Arrow keys move; Enter or Space selects; Esc closes details.')}</p>
               <div className="parts-tree-list" role="group" aria-labelledby={listId} ref={listRef} onKeyDown={navigateParts}>
                 <button type="button" className="parts-whole" data-selection="" aria-pressed={selection === null} onClick={() => choose(null)}>{t('整机', 'Whole machine')}</button>
                 {parts.map(part => <TreeNode key={part.name} part={part} selection={selection} lang={language} model={modelId} onSelect={choose} />)}
@@ -368,7 +458,7 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
             </div>
             {error && <p role="alert" className="parts-missing">{error}</p>}
           </aside>
-          <aside className="parts-drawer" ref={drawerRef} tabIndex={-1} aria-label={t('部件详情', 'Part detail')} aria-live="polite" aria-hidden={resolved ? undefined : true} inert={resolved ? undefined : true}>
+          <aside className="parts-drawer" id={drawerId} ref={drawerRef} tabIndex={-1} aria-label={t('部件详情', 'Part detail')} aria-live="polite" aria-hidden={resolved ? undefined : true} inert={resolved ? undefined : true}>
             <div className="parts-drawer-head">
               <p>{t('部件详情', 'Part detail')}<span className="parts-chip">{t('示例数据', 'Example data')}</span></p>
               <button type="button" className="parts-drawer-close" onClick={closeDetails} aria-label={t('关闭部件详情', 'Close part detail')}><X size={16} /></button>
@@ -420,12 +510,13 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
             </ErrorBoundary>}
           </aside>
         </div>
-        <div className="parts-explode">
-          <label className="sr-only" htmlFor="parts-explode-range">{t('爆炸程度', 'Explode amount')}</label>
-          <input id="parts-explode-range" type="range" min={0} max={1} step={0.01} value={explode} onChange={event => setExplode(Number(event.target.value))} />
-          <button type="button" aria-pressed={explode >= 1} onClick={toggleExplode}>{t('爆炸展开', 'Explode')}</button>
-        </div>
         <div className="parts-stage-foot">
+          <details className="parts-history">
+            <summary>{t('操作记录', 'Activity')}</summary>
+            <ol aria-label={t('示例记录', 'Example log')}>
+              {log.map(item => <li key={item.id}>{language === 'zh' ? item.zh : item.en}</li>)}
+            </ol>
+          </details>
           <a href={modelUrl} download className="inline-flex items-center gap-1.5 font-medium text-primary"><Download className="size-3.5" />{t(modelId === 't70' ? '下载鸿鹄 T70' : '下载部件模型', modelId === 't70' ? 'Download Honghu T70' : 'Download parts model')}</a>
           <label className="inline-flex cursor-pointer items-center gap-1.5 text-muted-foreground hover:text-primary">
             <Upload className="size-3.5" />{t('导入 GLB 预览', 'Import GLB')}

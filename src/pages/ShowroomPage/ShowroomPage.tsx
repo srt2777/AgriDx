@@ -4,21 +4,31 @@
  *
  * Tractor chase camera, field driving, weather and four interactive exhibits.
  */
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import {
   ArrowLeft, Camera, CircleHelp, Cloud, CloudDrizzle, CloudFog, CloudLightning, CloudRain, CloudRainWind,
-  CloudSnow, CloudSun, Sun, Volume2, VolumeX, Wind, X,
+  CloudSnow, CloudSun, Orbit, ScanLine, Sun, Volume2, VolumeX, Wind, X,
 } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import './showroom.css';
 import { useLang } from '@/hooks/useLang';
+import { ErrorBoundary } from 'react-error-boundary';
+import { useSceneDeadline } from '@/hooks/useSceneDeadline';
+import { probeWebGL } from '@/lib/webgl';
+import preview from '@/components/parts-tractor/t70.webp';
 import ShowroomScene from './ShowroomScene';
+import { canDrive, fieldInspection, fieldLink, fieldParts, fieldTitle, fieldTractors, type FieldTractor } from './field-fleet';
+import { exhibitPath } from '@/features/campus-equipment/inspection';
+import { publicAsset } from '@/lib/public-asset';
 import DiagnosisKiosk from './DiagnosisKiosk';
-import { FIELD, NANJING, QUALITY_TIERS, startingQuality, SHOWROOM_ZONES, SUITABILITY_COPY, WEATHER_PRESETS, forecast24h, forecastBarHeightPx, FORECAST_CHART_HEIGHT_PX, suitabilityFor, t70PartById, weatherById, zoneById, type QualityId, type WeatherId, type ZoneId } from './showroom-data';
+import { FIELD, NANJING, QUALITY_TIERS, startingQuality, SHOWROOM_ZONES, SUITABILITY_COPY, WEATHER_PRESETS, forecast24h, forecastBarHeightPx, FORECAST_CHART_HEIGHT_PX, suitabilityFor, weatherById, zoneById, type QualityId, type WeatherId, type ZoneId } from './showroom-data';
 import { blendWeather, nanjingForecastUrl, nextWeatherId, parseNanjingLive, WEATHER_TRANSITION_SECONDS, type NanjingLive } from './showroom-weather';
 import type { BlendedWeather } from './showroom-weather';
 import { planGuideRoute } from './showroom-drive';
 import { createSim } from './showroom-state';
+
+const FieldPreviewLinks = typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__
+  ? lazy(async () => ({ default: (await import('@/dev-preview/PreviewStatus')).PreviewLinks })) : null;
 
 function WeatherMark({ id }: { id: WeatherId }) {
   const Icon = {
@@ -28,15 +38,57 @@ function WeatherMark({ id }: { id: WeatherId }) {
   return <Icon size={18} aria-hidden="true" />;
 }
 
+type Unavailable = 'unsupported' | 'lost' | 'error';
+
+function FieldCover({ machineId, reason, retry }: { machineId: FieldTractor; reason?: Unavailable; retry?: () => void }) {
+  const zh = useLang() === 'zh';
+  const message = !reason ? (zh ? '正在进入农田展场…' : 'Opening the farm…')
+    : reason === 'lost' ? (zh ? '三维显示已中断。' : 'The 3D view was interrupted.')
+    : reason === 'unsupported' ? (zh ? '当前设备暂时无法显示三维场景。' : '3D is unavailable on this device.')
+    : (zh ? '暂时无法加载农田展场。' : 'The field could not load.');
+  return <section className={'showroom-cover ' + (reason ? 'showroom-unavailable' : 'showroom-loader')} data-reason={reason}>
+    <img src={machineId === 't70' ? preview : publicAsset(exhibitPath(machineId, 'webp'))} alt="" />
+    <strong>{fieldTitle(machineId, zh)}</strong>
+    <p role="status">{message}</p>
+    <nav>
+      {retry && <button type="button" onClick={retry}>{zh ? '重试' : 'Retry'}</button>}
+      {reason && <Link to={fieldInspection(machineId)}>{zh ? '浏览部件' : 'Browse parts'}</Link>}
+      <Link to="/">{zh ? '返回首页' : 'Back home'}</Link>
+    </nav>
+  </section>;
+}
+
 export default function ShowroomPage() {
+  const id = new URLSearchParams(useLocation().search).get('machine');
+  const machineId = canDrive(id) ? id : 't70';
+  return <Exhibit key={machineId} machineId={machineId} />;
+}
+
+function Exhibit({ machineId }: { machineId: FieldTractor }) {
+  const [unavailable, setUnavailable] = useState<Unavailable | null>(() => probeWebGL() ? null : 'unsupported');
+  const lost = useCallback(() => setUnavailable('lost'), []);
+  const retry = () => setUnavailable(probeWebGL() ? null : 'unsupported');
+  if (unavailable) return <FieldCover machineId={machineId} reason={unavailable} retry={retry} />;
+  return <ErrorBoundary fallback={<FieldCover machineId={machineId} reason="error" retry={retry} />} onError={() => setUnavailable('error')}>
+    <Field machineId={machineId} onLost={lost} onFailure={() => setUnavailable('error')} />
+  </ErrorBoundary>;
+}
+
+function Field({ machineId, onLost, onFailure }: { machineId: FieldTractor; onLost: () => void; onFailure: () => void }) {
+  const { search } = useLocation();
+  const navigate = useNavigate();
   const lang = useLang();
   const zh = lang === 'zh';
-  const [sim] = useState(() => createSim(new URLSearchParams(window.location.hash.split('?')[1]).get('at') === 'field'));
+  const [sim] = useState(() => createSim(new URLSearchParams(search).get('at') === 'field'));
+  const [initialWeather] = useState(() => {
+    const choice = new URLSearchParams(search).get('weather');
+    return WEATHER_PRESETS.find(preset => preset.id === choice)?.id ?? 'sunny';
+  });
 
-  const [progress, setProgress] = useState(0);
   const [ready, setReady] = useState(false);
-  const [weatherId, setWeatherId] = useState<WeatherId>('sunny');
-  const [weather, setWeather] = useState<BlendedWeather>({ ...weatherById('sunny'), blend: 1 });
+  useSceneDeadline(!ready, machineId, onFailure);
+  const [weatherId, setWeatherId] = useState<WeatherId>(initialWeather);
+  const [weather, setWeather] = useState<BlendedWeather>({ ...weatherById(initialWeather), blend: 1 });
   const [autoCycle, setAutoCycle] = useState(false);
   // 南京实时天气（Open-Meteo 免 key）：成功时覆盖面板数值与 24 h
   // 预报；失败/超时则为 null，面板明确标注“演示”，不编造数值。
@@ -54,30 +106,14 @@ export default function ShowroomPage() {
   const [partId, setPartId] = useState<string | null>(null);
   const [kioskOpen, setKioskOpen] = useState(false);
   const [hud, setHud] = useState({ x: sim.tractor.x, z: sim.tractor.z, speedKmh: 0 });
-  const [webgpu, setWebgpu] = useState<'checking' | 'available' | 'unavailable'>('checking');
-  const [rapierReady, setRapierReady] = useState(false);
+  const [inspect, setInspect] = useState(true);
+  const [sensors, setSensors] = useState(false);
   const [soundOn, setSoundOn] = useState(false);
-  const [helpOpen, setHelpOpen] = useState(false);
+  const help = useRef<HTMLDialogElement>(null);
+  const [readingHelp, setReadingHelp] = useState(false);
   const liveRequest = useRef<AbortController | null>(null);
-  const weatherFromRef = useRef(weatherById('sunny'));
+  const weatherFromRef = useRef(weatherById(initialWeather));
   const audioRef = useRef<{ ctx: AudioContext; gain: GainNode; source: AudioBufferSourceNode } | null>(null);
-
-  // WebGPU capability probe (badge only — R3F 9 renders on WebGL2; see notes).
-  useEffect(() => {
-    let alive = true;
-    const nav = navigator as Navigator & { gpu?: { requestAdapter: () => Promise<unknown> } };
-    if (!nav.gpu) {
-      setWebgpu('unavailable');
-      return;
-    }
-    nav.gpu
-      .requestAdapter()
-      .then((adapter) => alive && setWebgpu(adapter ? 'available' : 'unavailable'))
-      .catch(() => alive && setWebgpu('unavailable'));
-    return () => {
-      alive = false;
-    };
-  }, []);
 
   // Weather transitions: blend 3–5 s toward the target preset.
   const requestWeather = useCallback((id: WeatherId) => {
@@ -122,20 +158,6 @@ export default function ShowroomPage() {
   }, []);
 
   useEffect(() => () => liveRequest.current?.abort(), []);
-
-  // Shareable weather preset, e.g. /#/showroom?weather=rain.
-  useEffect(() => {
-    const query = window.location.hash.split('?')[1];
-    if (!query) return;
-    const params = new URLSearchParams(query);
-    const w = params.get('weather');
-    if (w && WEATHER_PRESETS.some((p) => p.id === w)) {
-      setLive(null);
-      setWeatherMode('demo');
-      weatherFromRef.current = weatherById(weatherIdRef.current);
-      setWeatherId(w as WeatherId);
-    }
-  }, []);
 
   useEffect(() => {
     const from = weatherFromRef.current;
@@ -233,13 +255,16 @@ export default function ShowroomPage() {
   }, [soundOn, sim]);
 
   useEffect(() => {
+    if (!ready) return;
     const driveKeys = new Set(['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight',
       'KeyW', 'KeyA', 'KeyS', 'KeyD', 'Space', 'ShiftLeft', 'ShiftRight']);
     const down = (event: KeyboardEvent) => {
-      if (!driveKeys.has(event.code) || event.altKey || event.ctrlKey || event.metaKey) return;
+      if (help.current?.open || !driveKeys.has(event.code) || event.altKey || event.ctrlKey || event.metaKey) return;
       const target = event.target;
       if (target instanceof HTMLElement && (target.isContentEditable ||
-        target.closest('input, textarea, select, [role="dialog"]'))) return;
+        target.closest('input, textarea, select, dialog, [role="dialog"]'))) return;
+      if (event.code === 'Space' && target instanceof Element && target.closest('button, a')) return;
+      if (event.code.startsWith('Arrow') || /^Key[WASD]$/.test(event.code)) setInspect(false);
       if (event.code === 'Space' || event.code.startsWith('Arrow')) event.preventDefault();
       sim.keys.add(event.code);
     };
@@ -254,13 +279,9 @@ export default function ShowroomPage() {
       window.removeEventListener('keyup', up);
       window.removeEventListener('blur', clearKeys);
       document.removeEventListener('visibilitychange', clearKeys);
+      clearKeys();
     };
-  }, [sim]);
-
-  useEffect(() => {
-    const timer = window.setInterval(() => setRapierReady(sim.rapierReady), 300);
-    return () => window.clearInterval(timer);
-  }, [sim]);
+  }, [ready, sim]);
 
   const onZoneSelect = useCallback((id: ZoneId) => {
     setFocusZone(id);
@@ -269,17 +290,18 @@ export default function ShowroomPage() {
   }, []);
 
   const autoDriveTo = useCallback((id: ZoneId) => {
+    setInspect(false);
     sim.autopilot = { zone: id, route: planGuideRoute(sim.tractor, id), index: 0 };
   }, [sim]);
 
   const onPosition = useCallback((x: number, z: number, speedKmh: number) => {
-    setHud({ x, z, speedKmh });
+    setHud(prev => (
+      Math.abs(prev.x - x) < .01 && Math.abs(prev.z - z) < .01 && Math.abs(prev.speedKmh - speedKmh) < .01
+        ? prev : { x, z, speedKmh }
+    ));
   }, []);
 
-  const onProgress = useCallback((value: number) => {
-    setProgress(Math.round(value));
-    if (value >= 100) setReady(true);
-  }, []);
+  const onReady = useCallback(() => setReady(true), []);
 
   const onPartSelect = useCallback((id: string) => {
     setPartId(id);
@@ -297,6 +319,7 @@ export default function ShowroomPage() {
     const cy = rect.top + rect.height / 2;
     const dx = Math.max(-1, Math.min(1, (clientX - cx) / (rect.width / 2)));
     const dy = Math.max(-1, Math.min(1, (clientY - cy) / (rect.height / 2)));
+    if (Math.hypot(dx, dy) > .12) setInspect(false);
     sim.joystick = { x: dx, y: dy };
     const knob = el.querySelector<HTMLElement>('.showroom-joy-knob');
     if (knob) knob.style.transform = `translate(${dx * 28}px, ${dy * 28}px)`;
@@ -320,70 +343,90 @@ export default function ShowroomPage() {
   const forecastMin = Math.min(...forecast.map((f) => f.tempC));
   const forecastMax = Math.max(...forecast.map((f) => f.tempC));
   const zone = focusZone ? zoneById(focusZone) : null;
-  const part = partId ? t70PartById(partId) : null;
+  const part = partId ? fieldParts(machineId).find(item => item.id === partId) : null;
+  const title = fieldTitle(machineId, zh);
+  const conventional = machineId !== 't70';
+  const sensorName = conventional ? (zh ? '部件标注' : 'Part labels') : (zh ? '传感器标注' : 'Sensor labels');
+  const changeMachine = (next: string) => {
+    if (!canDrive(next) || next === machineId) return;
+    const params = new URLSearchParams(search);
+    if (weatherMode === 'demo') params.set('weather', weatherId);
+    navigate(fieldLink(next, params.toString()), { replace: true });
+  };
+  const wheelExhibit = zone?.id === 'tractor' && conventional;
   const mapX = ((hud.x + FIELD.halfX) / (FIELD.halfX * 2)) * 100;
   const mapZ = ((hud.z + FIELD.halfZ) / (FIELD.halfZ * 2)) * 100;
 
   return (
-    <div className={zone || part ? 'showroom-page showroom-has-card' : 'showroom-page'}>
+    <>
+    {!ready && <FieldCover machineId={machineId} />}
+    <div className={zone || part ? 'showroom-page showroom-has-card' : 'showroom-page'} inert={!ready}>
       <div className="showroom-canvas">
         <ShowroomScene
+          machineId={machineId}
           sim={sim}
+          inspect={inspect}
+          sensors={sensors}
           weather={sceneWeather}
           quality={quality}
+          paused={readingHelp}
           photoRequest={photoRequest}
           onPosition={onPosition}
-          onProgress={onProgress}
+          onReady={onReady}
+          onLost={onLost}
           onPartSelect={onPartSelect}
           onZoneSelect={onZoneSelect}
           onAutopilotArrived={setFocusZone}
         />
       </div>
 
-      {!ready && (
-        <div className="showroom-loader" role="status">
-          <div className="showroom-loader-inner">
-            <strong>{zh ? '智能农机装备农田展场' : 'Smart Agri-Machinery Farm Showroom'}</strong>
-            <span>{zh ? '正在加载农田展场与鸿鹄 T70 模型…' : 'Loading the farm field and the Honghu T70…'}</span>
-            <div className="showroom-progress"><i style={{ width: `${progress}%` }} /></div>
-            <span>{progress}%</span>
-          </div>
-        </div>
-      )}
-
       {/* Top navigation */}
       <header className="showroom-topbar">
         <Link className="showroom-back" to="/" aria-label={zh ? '返回首页' : 'Back home'}>
           <ArrowLeft size={18} aria-hidden="true" /><span>{zh ? '首页' : 'Home'}</span>
         </Link>
-        <strong className="showroom-title">{zh ? '智能农机装备农田展场' : 'Smart Agri-Machinery Farm Showroom'}</strong>
+        <strong className="showroom-title">{title}</strong>
         <nav className="showroom-zonenav" aria-label={zh ? '展区' : 'Zones'}>
           {SHOWROOM_ZONES.map((item) => (
             <button key={item.id} type="button" className={focusZone === item.id ? 'active' : ''} onClick={() => onZoneSelect(item.id)}>
-              {zh ? item.zh : item.en}
+              {item.id === 'tractor' ? zh ? '切换展机' : 'Machines' : zh ? item.zh : item.en}
             </button>
           ))}
         </nav>
-        <select className="showroom-zone-select" aria-label={zh ? '选择展区' : 'Select zone'}
+        <select className="showroom-zone-select" aria-label={zh ? '选择展机或展区' : 'Select tractor or zone'}
           value={focusZone ?? ''} onChange={event => {
+            if (canDrive(event.target.value)) return changeMachine(event.target.value);
             const choice = SHOWROOM_ZONES.find(item => item.id === event.target.value);
             if (choice) onZoneSelect(choice.id);
             else setFocusZone(null);
           }}>
-          <option value="">{zh ? '展区' : 'Zones'}</option>
-          {SHOWROOM_ZONES.map(item => <option key={item.id} value={item.id}>{zh ? item.zh : item.en}</option>)}
+          <option value="">{title.split(' ').at(-1)}</option>
+          <optgroup label={zh ? '切换展机' : 'Machines'}>
+            {fieldTractors.map(id => <option key={id} value={id} disabled={id === machineId}>{fieldTitle(id, zh)}</option>)}
+          </optgroup>
+          <optgroup label={zh ? '展区' : 'Zones'}>
+            {SHOWROOM_ZONES.map(item => <option key={item.id} value={item.id}>{item.id === 'tractor' ? title : zh ? item.zh : item.en}</option>)}
+          </optgroup>
         </select>
         <div className="showroom-top-actions">
-          <span className="showroom-backend" title={zh ? 'R3F 9 尚无稳定的 WebGPURenderer 绑定，本场景用 WebGL2 渲染；WebGPU 仅作能力探测（见实现笔记）。' : 'R3F 9 has no stable WebGPURenderer binding; this scene renders on WebGL2. WebGPU is probed only.'}>
-            {webgpu === 'available' ? 'WebGPU ✓' : webgpu === 'unavailable' ? 'WebGL2' : '…'}
-          </span>
-          <span className="showroom-physics" title={zh ? '驾驶物理：Rapier 射线车辆控制器（每轮射线 + 刚体碰撞）；初始化失败时退回运动学模型。' : 'Drive physics: Rapier raycast vehicle; kinematic fallback if init fails.'}>
-            {rapierReady ? 'Rapier ✓' : 'Rapier…'}
-          </span>
+          <button type="button" className="showroom-inspect" aria-pressed={inspect}
+            onClick={() => setInspect(active => !active)}
+            aria-label={zh ? '绕车查看' : 'Orbit tractor'}
+            title={zh ? '绕车查看，拖动旋转、双指缩放。开始驾驶后自动跟车。' : 'Drag to orbit, pinch to zoom. Driving restores the chase view.'}>
+            <Orbit size={18} aria-hidden="true" /><span>{zh ? '看车' : 'Orbit'}</span>
+          </button>
+          <button type="button" onClick={() => setSensors(visible => !visible)} aria-pressed={sensors}
+            aria-label={sensorName} title={sensorName}>
+            <ScanLine size={18} aria-hidden="true" /><span>{zh ? '标注' : 'Labels'}</span>
+          </button>
           <button type="button" onClick={() => setSoundOn((v) => !v)} aria-pressed={soundOn} aria-label={zh ? '环境音' : 'Ambient sound'} title={zh ? '环境音（雨声/风声），默认关闭' : 'Ambient sound, off by default'}>
             {soundOn ? <Volume2 size={18} aria-hidden="true" /> : <VolumeX size={18} aria-hidden="true" />}
           </button>
-          <button type="button" onClick={() => setHelpOpen((v) => !v)} aria-label={zh ? '操作说明' : 'Help'}><CircleHelp size={18} aria-hidden="true" /></button>
+          <button type="button" aria-haspopup="dialog" onClick={() => {
+            sim.keys.clear();
+            help.current?.showModal();
+            setReadingHelp(true);
+          }} aria-label={zh ? '操作说明' : 'Help'}><CircleHelp size={18} aria-hidden="true" /></button>
         </div>
       </header>
 
@@ -471,7 +514,7 @@ export default function ShowroomPage() {
           })}
           <span className="showroom-map-player" style={{ left: `${mapX}%`, top: `${mapZ}%` }} />
         </div>
-        <span>{zh ? '驾驶中' : 'Driving'} · {hud.speedKmh.toFixed(1)} km/h</span>
+        <span>{inspect ? (zh ? '绕车查看' : 'Inspecting') : zh ? '驾驶中' : 'Driving'} · {hud.speedKmh.toFixed(1)} km/h</span>
       </aside>
 
       <div className="showroom-drive-hud">
@@ -512,9 +555,17 @@ export default function ShowroomPage() {
       {zone && (
         <article className="showroom-card">
           <button type="button" className="showroom-icon-btn" onClick={() => setFocusZone(null)} aria-label={zh ? '关闭' : 'Close'}><X size={17} aria-hidden="true" /></button>
-          <span className="showroom-card-tag" style={{ background: zone.color }}>{zh ? zone.taglineZh : zone.taglineEn}</span>
+          <span className="showroom-card-tag" style={{ background: zone.color }}>{wheelExhibit ? title : zh ? zone.taglineZh : zone.taglineEn}</span>
           <h2>{zh ? zone.zh : zone.en}</h2>
-          <p>{zh ? zone.bodyZh : zone.bodyEn}</p>
+          <p>{wheelExhibit ? zh ? '环绕查看整机，打开标注定位部件。驾驶和天气效果为场景演示。'
+            : 'Orbit the tractor and switch on labels to find parts. Driving and weather are illustrative.'
+            : zh ? zone.bodyZh : zone.bodyEn}</p>
+          {zone.id === 'tractor' && <div className="showroom-machines">
+            <select aria-label={zh ? '切换展机' : 'Change tractor'} value={machineId} onChange={e => changeMachine(e.target.value)}>
+              {fieldTractors.map(id => <option key={id} value={id}>{fieldTitle(id, zh)}</option>)}
+            </select>
+            <Link to={fieldInspection(machineId)}>{zh ? '查看结构' : 'Explore parts'}</Link>
+          </div>}
           <div className="showroom-card-actions">
             {zone.id !== 'tractor' && <button type="button" onClick={() => autoDriveTo(zone.id)}>{zh ? '自动驾驶前往' : 'Auto-drive there'}</button>}
             {zone.id === 'agridex' && <button type="button" onClick={() => setKioskOpen(true)}>{zh ? '打开诊断台' : 'Open diagnosis desk'}</button>}
@@ -522,31 +573,40 @@ export default function ShowroomPage() {
         </article>
       )}
 
-      {/* T70 part card */}
+      {/* Keep the part label and catalogue tied to the vehicle in view. */}
       {part && (
         <article className="showroom-card showroom-part-card">
           <button type="button" className="showroom-icon-btn" onClick={() => setPartId(null)} aria-label={zh ? '关闭' : 'Close'}><X size={17} aria-hidden="true" /></button>
-          <span className="showroom-card-tag">{zh ? '鸿鹄 T70 · 部件' : 'Honghu T70 · Part'}</span>
+          <span className="showroom-card-tag">{title}{zh ? ' · 部件' : ' · Part'}</span>
           <h2>{zh ? part.zh : part.en}</h2>
           <p>{zh ? part.detailZh : part.detailEn}</p>
+          <Link className="showroom-part-link" to={fieldInspection(machineId, part.id)}>{zh ? '查看这个部件' : 'Inspect this part'}</Link>
         </article>
       )}
 
       {kioskOpen && <DiagnosisKiosk lang={lang} onClose={() => setKioskOpen(false)} />}
 
-      {helpOpen && (
-        <div className="showroom-help" role="dialog" aria-label={zh ? '操作说明' : 'Controls'}>
-          <button type="button" className="showroom-icon-btn" onClick={() => setHelpOpen(false)} aria-label={zh ? '关闭' : 'Close'}><X size={17} aria-hidden="true" /></button>
+      <dialog className="showroom-help" ref={help} onClose={() => setReadingHelp(false)} aria-label={zh ? '操作说明' : 'Controls'}
+        onClick={event => {
+          if (event.target !== event.currentTarget) return;
+          const bounds = event.currentTarget.getBoundingClientRect();
+          if (event.clientX < bounds.left || event.clientX > bounds.right ||
+              event.clientY < bounds.top || event.clientY > bounds.bottom) event.currentTarget.close();
+        }}>
+          <button type="button" className="showroom-icon-btn" onClick={() => help.current?.close()} aria-label={zh ? '关闭' : 'Close'}><X size={17} aria-hidden="true" /></button>
           <h2>{zh ? '操作说明' : 'Controls'}</h2>
           <ul>
             <li>{zh ? '↑/↓ 或 W/S 前进后退，←/→ 或 A/D 转向，空格刹车；触屏使用左下摇杆' : '↑/↓ or W/S to drive, ←/→ or A/D to steer, Space to brake. Use the joystick on touchscreens.'}</li>
             <li>{zh ? '点击展区查看介绍，可选择自动驾驶前往，方向键或摇杆可接管' : 'Select a zone for details. Start auto-drive from its card and take over with the keys or joystick.'}</li>
+            <li>{zh ? '点“看车”后拖动环视，滚轮或双指缩放。打开标注查看部件。开始驾驶后自动跟车。'
+              : 'Select Orbit and drag to look around. Pinch or scroll to zoom. Labels identify parts. Driving restores the chase view.'}</li>
             <li>{zh ? '露天农田展场：沿土路驾驶，Shift 加速（最高约 8.8 m/s），雨雪天路面较滑' : 'Open-air farm field: drive along the dirt track, Shift to boost (top ≈ 8.8 m/s), slippery when wet or snowy'}</li>
-            <li>{zh ? '右上角切换天气（实时模式取南京 Open-Meteo，断网自动回演示模式并标明；雨天可开关屏幕雨滴）；<Camera size={17} aria-hidden="true" /><span>4K</span> 出一张 3840×2160 展板图' : 'Top right switches weather (live Nanjing via Open-Meteo; offline it falls back to demo mode and says so; screen droplets toggle in rain); <Camera size={17} aria-hidden="true" /><span>4K</span> exports a 3840×2160 still'}</li>
-            <li>{zh ? '农田分块种水稻/小麦/玉米（不同生长阶段），低画质自动减少作物密度保流畅；链接加 ?weather=rain 可直接进指定天气驾驶' : 'The field grows rice, wheat and corn in plots at different stages; low quality thins the crops to hold frame rate; add ?weather=rain to a link to start driving in that weather'}</li>
+            <li>{zh ? '天气面板可切换演示天气和南京实时天气，雨天可关闭镜头水滴。点相机保存 4K 画面。' : 'Use the weather panel for demo presets or live Nanjing weather. Toggle lens drops in the rain. Select the camera to save a 4K image.'}</li>
+            <li>{zh ? '田里分区种植水稻、小麦和玉米。画面卡顿时可以调低画质。' : 'The plots contain rice, wheat and corn. Lower the quality if the view stutters.'}</li>
           </ul>
-        </div>
-      )}
+          {readingHelp && FieldPreviewLinks && <Suspense fallback={null}><FieldPreviewLinks /></Suspense>}
+      </dialog>
     </div>
+    </>
   );
 }

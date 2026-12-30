@@ -26,7 +26,7 @@ async function prepareImage(url: string): Promise<string> {
     const context = canvas.getContext('2d'); if (!context) throw new Error('无法处理参考图片 / Image processing unavailable');
     context.drawImage(image, 0, 0, canvas.width, canvas.height);
     const result = canvas.toDataURL('image/webp', 0.9);
-    if (result.length > 2 * 1024 * 1024 * 4 / 3) throw new Error('参考图片压缩后仍超过 2 MB / Compressed image exceeds 2 MB');
+    if (result.length > 2 * 1024 * 1024 * 4 / 3) throw new Error('图片压缩后仍过大，请降低分辨率 / Reduce the image resolution and try again');
     return result;
   } finally { image.close(); }
 }

@@ -1,4 +1,4 @@
-export type GraphicsReason = 'loading' | 'unsupported' | 'lost';
+export type GraphicsReason = 'loading' | 'unsupported' | 'lost' | 'error';
 
 /** True when a throwaway canvas can create the WebGL 2 context required by Three.js. The probe is released immediately. */
 export function probeWebGL(): boolean {
@@ -21,4 +21,9 @@ export function bindContextLoss(canvas: HTMLCanvasElement, onLost: () => void): 
   };
   canvas.addEventListener('webglcontextlost', handleLoss);
   return () => canvas.removeEventListener('webglcontextlost', handleLoss);
+}
+
+export function watchViewport(resize: () => void) {
+  window.addEventListener('resize', resize);
+  return () => window.removeEventListener('resize', resize);
 }

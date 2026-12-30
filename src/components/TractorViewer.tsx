@@ -1,29 +1,31 @@
-import { useUiCopy } from '@/ui/useUiCopy';
 import { lazy, Suspense, useState, useEffect, useRef, useCallback, useId } from 'react';
-import { Canvas, useThree } from '@react-three/fiber';
-import { Bounds, OrbitControls, Grid } from '@react-three/drei';
+import { Canvas } from '@react-three/fiber';
+import { OrbitControls, useGLTF } from '@react-three/drei';
+import { useSceneDeadline } from '@/hooks/useSceneDeadline';
+import { probeWebGL } from '@/lib/webgl';
 import { ErrorBoundary } from 'react-error-boundary';
 import { Camera, Focus, Loader2, MapPin, MonitorPlay, Pause, Play, RotateCcw, ScanLine, X } from 'lucide-react';
 import * as THREE from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { useStudioLight } from '@/hooks/useStudioLight';
+import { EnvironmentLight, StudioBackground } from './parts-tractor/StudioBackground';
+import { StudioRig } from './parts-tractor/StudioLighting';
+import dieselPoster from './parts-tractor/diesel-preview.webp';
+import { lightStudio } from './parts-tractor/parts-interaction';
 import TractorModel from './TractorModel';
-import { HONGHU_T70_PARTS_URL, TRACTOR_COMPONENTS, TRACTOR_MODEL_URL, type TractorComponent } from './tractor-model-info';
+import { TRACTOR_COMPONENTS, TRACTOR_MODEL_URL, type TractorComponent } from './tractor-model-info';
 import TractorFraming from './TractorFraming';
 import { TRACTOR_VIEWS, type TractorView } from './tractor-view-config';
 import { modelPreviewFallback } from '@/lib/scene-fallback-copy';
 import {
   SCHEMATIC_HUD,
   STUDIO_LIGHTS,
-  STUDIO_LIGHT_LOOK,
   STUDIO_PRESENTATIONS,
   STUDIO_TURNTABLE_SPEED,
-  schematicSpan,
   type StudioLight,
   type StudioPresentation,
 } from './studio-schematic';
 import { useLang } from '@/hooks/useLang';
-import { useTheme } from '@/hooks/useTheme';
 import { LiquidGlass } from '@/components/ui/liquid-glass';
 import { LiquidSelection } from '@/components/ui/liquid-selection';
 import { LayoutGroup, useReducedMotion } from 'framer-motion';
@@ -33,7 +35,7 @@ import './tractor-viewer.css';
 const TractorOutline = lazy(() => import('./TractorOutline'));
 
 // 相机初始配置（常量避免重渲染触发重置）
-const CAMERA_CONFIG = { position: [6.5, 4, 6.5] as [number, number, number], fov: 40 };
+const CAMERA_CONFIG = { position: [5.2, 2.5, 5.8] as [number, number, number], fov: 27 };
 
 // OrbitControls 内置自动旋转配置常量
 const AUTO_ROTATE_SPEED = 0.8;
@@ -43,24 +45,16 @@ const GL_CONFIG = { antialias: true, alpha: true } as const;
 // Stable config: a fresh object each render rebuilds the WebGL context. Buffer is kept so a screenshot can read the frame.
 const GL_STUDIO = { antialias: true, alpha: true, preserveDrawingBuffer: true } as const;
 const DPR_CONFIG: [number, number] = [1, 1.5];
-const LIGHT_COLORS = {
-  dark: { background: '#18232e', fog: '#18232e', cell: '#344654', section: '#657c8b' },
-  light: { background: '#eef3ef', fog: '#eef3ef', cell: '#d9e3dc', section: '#c3d2c7' },
-} as const;
+// Covers the original normalized mesh and all seven separated systems.
+const LIGHT_VOLUME = { center: new THREE.Vector3(0, .4, 0), radius: 3.3, extent: 4.1, near: .22, far: 45, normalBias: .004 };
 
-interface ModelFallbackProps {
-  error: unknown;
-  resetErrorBoundary?: () => void;
-}
-
-function ModelFallback({ error }: ModelFallbackProps) {
+function ModelFallback({ schematic, retry }: { schematic: boolean; retry: () => void }) {
   const lang = useLang();
-  const message = error instanceof Error ? error.message : String(error);
   return (
-    <div className="flex h-full w-full flex-col items-center justify-center gap-3 rounded-2xl border border-border/50 bg-gradient-to-br from-muted/30 to-transparent text-muted-foreground">
-      <MonitorPlay className="size-12 opacity-50" />
+    <div data-graphics="error" className="flex h-full w-full flex-col items-center justify-center gap-3 rounded-2xl border border-border/50 bg-gradient-to-br from-muted/30 to-transparent text-muted-foreground">
+      {schematic && <img src={dieselPoster} alt={lang === 'zh' ? '柴油机静态示意' : 'Static diesel illustration'} className="max-h-[68%] max-w-[80%] object-contain" />}
       <div className="text-sm">{lang === 'zh' ? '3D 模型加载失败' : 'Unable to load the 3D model'}</div>
-      <div className="max-w-[80%] truncate text-xs opacity-60">{message.slice(0, 60)}</div>
+      <button type="button" onClick={retry} className="min-h-11 rounded-lg bg-primary px-5 text-sm text-primary-foreground">{lang === 'zh' ? '重试' : 'Retry'}</button>
     </div>
   );
 }
@@ -75,59 +69,6 @@ function CanvasLoadingPlaceholder() {
   );
 }
 
-// 程序化环境光照组件：使用 three.js 内置 RoomEnvironment
-// 零网络请求，不依赖外部 HDR 贴图，避免跨域/CDN 不可达问题
-function ProgrammaticEnvironment() {
-  const { scene, gl, invalidate } = useThree();
-
-  useEffect(() => {
-    const pmremGenerator = new THREE.PMREMGenerator(gl);
-    const envScene = new RoomEnvironment();
-    const environment = pmremGenerator.fromScene(envScene, 0.04);
-    scene.environment = environment.texture;
-    invalidate();
-
-    return () => {
-      scene.environment = null;
-      environment.dispose();
-      envScene.dispose();
-      pmremGenerator.dispose();
-    };
-  }, [scene, gl, invalidate]);
-
-  return null;
-}
-
-function StudioAtmosphere({ light }: { light: StudioLight }) {
-  const look = STUDIO_LIGHT_LOOK[light];
-  const { scene, invalidate } = useThree();
-  useEffect(() => {
-    const previous = scene.background;
-    scene.background = new THREE.Color(look.background);
-    invalidate();
-    return () => {
-      scene.background = previous;
-    };
-  }, [scene, look.background, invalidate]);
-  return (
-    <>
-      <fog attach="fog" args={[look.fog, 8, 22]} />
-      <ambientLight intensity={look.ambient} />
-      <hemisphereLight args={[look.hemiSky, look.hemiGround, look.hemi]} />
-      <directionalLight position={[5, 8, 5]} intensity={look.key} color={look.keyColor} castShadow shadow-mapSize={[1024, 1024]} />
-      <directionalLight position={[-3, 4, -2]} intensity={look.fill} color={look.fillColor} />
-    </>
-  );
-}
-
-/**
- * 3D 拖拉机查看器
- * - 使用本地原创分组件拖拉机结构示意 GLB，保留旧模型原件
- * - 环境光照使用 three.js 内置 RoomEnvironment 程序化生成，零网络依赖
- * - 模型工坊可启停自转；无控制栏的首页预览静止，交互后按所选状态恢复
- * - 支持鼠标/触屏拖拽旋转、滚轮缩放
- * - WebGL 不可用时降级为占位提示
- */
 export default function TractorViewer({ component = 'all', exploded = false, modelUrl = TRACTOR_MODEL_URL, controls = false, studio = false, onComponentChange, focusRequest = 0 }: {
   component?: TractorComponent;
   exploded?: boolean;
@@ -139,10 +80,11 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
 }) {
   const selectionGroup = useId();
   const lang = useLang();
-  const { format } = useUiCopy(lang);
+  const labels = useRef<HTMLDivElement>(null);
   const reducedMotion = useReducedMotion();
   const [view, setView] = useState<TractorView>('isometric');
-  const [showHotspots, setShowHotspots] = useState(true);
+  const [hotspotChoice, setShowHotspots] = useState<boolean | null>(null);
+  const showHotspots = hotspotChoice ?? exploded;
   const [outlineEnabled, setOutlineEnabled] = useState(() => window.innerWidth >= 640 && !window.matchMedia('(pointer: coarse)').matches);
   const [outlineFailed, setOutlineFailed] = useState(false);
   const [localFocusRequest, setLocalFocusRequest] = useState(0);
@@ -150,32 +92,37 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
   const interactive = controls && modelUrl === TRACTOR_MODEL_URL && !!onComponentChange;
   const selectedComponent = modelUrl === TRACTOR_MODEL_URL ? component : 'all';
   const selectedInfo = TRACTOR_COMPONENTS.find(item => item.id === selectedComponent)!;
-  // 无控制栏的首页预览保持静止，避免移除暂停入口后出现无法停止的自转。
-  const [autoRotate, setAutoRotate] = useState(() => controls && !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  // Keep the fitted product angle until the user starts the turntable.
+  const [autoRotate, setAutoRotate] = useState(false);
   const [light, setLight] = useState<StudioLight>('studio');
   const [presentation, setPresentation] = useState<StudioPresentation>('solid');
   const [shareNote, setShareNote] = useState('');
-  const [span, setSpan] = useState<ReturnType<typeof schematicSpan>>(null);
-  const [webglSupported] = useState(() => {
-    try {
-      const context = document.createElement('canvas').getContext('webgl2');
-      context?.getExtension('WEBGL_lose_context')?.loseContext();
-      return !!context;
-    } catch {
-      return false;
-    }
-  });
-  const [modelError, setModelError] = useState<{ url: string; message: string } | null>(null);
+  const [constrained] = useState(lightStudio);
+  const [webglSupported] = useState(probeWebGL);
+  const [modelError, setModelError] = useState<string | null>(null);
   const [loadedModel, setLoadedModel] = useState<{ url: string; object: THREE.Object3D } | null>(null);
   const modelObject = loadedModel?.url === modelUrl ? loadedModel.object : null;
   const modelLoaded = !!modelObject;
+  const fail = useCallback(() => {
+    setModelError(modelUrl);
+    setLoadedModel(null);
+  }, [modelUrl]);
+  useSceneDeadline(webglSupported && !modelLoaded && modelError !== modelUrl, modelUrl, fail);
+  useEffect(() => () => {
+    if (modelUrl.startsWith('blob:')) useGLTF.clear(modelUrl);
+  }, [modelUrl]);
+  function retry() {
+    if (modelUrl.startsWith('blob:')) useGLTF.clear(modelUrl);
+    setModelError(null);
+    refitAfterLayout.current = true;
+  }
   const controlsRef = useRef<OrbitControlsImpl | null>(null);
   const stageRef = useRef<HTMLDivElement>(null);
   const autoRotateTimerRef = useRef<number | null>(null);
   const refitAfterLayout = useRef(true);
   useEffect(() => { refitAfterLayout.current = true; }, [modelUrl, exploded]);
 
-  const isDark = useTheme() === 'dark';
+  const pixels = useStudioLight(webglSupported);
   const schematic = modelUrl === TRACTOR_MODEL_URL;
   const rotateSpeed = studio ? STUDIO_TURNTABLE_SPEED : AUTO_ROTATE_SPEED;
   const showStudio = studio && controls;
@@ -230,7 +177,7 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
     };
   }, [autoRotate, view]);
 
-  // Bounds handles framing; OrbitControls remains the single manual controller.
+  // OrbitControls remains the single manual controller.
   const handleControlsRef = useCallback(
     (node: OrbitControlsImpl | null) => {
       controlsRef.current = node;
@@ -248,27 +195,17 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
     orbit.autoRotate = autoRotate && view === 'isometric';
   }, [rotateSpeed, autoRotate, view]);
 
-  const publishSpan = useCallback((object: THREE.Object3D) => {
-    if (!studio) {
-      setSpan(null);
-      return;
-    }
-    const size = new THREE.Box3().setFromObject(object).getSize(new THREE.Vector3());
-    setSpan(schematicSpan(size));
-  }, [studio]);
   const handleModelLoaded = useCallback(
     (object: THREE.Object3D) => {
       setLoadedModel({ url: modelUrl, object });
-      publishSpan(object);
     },
-    [modelUrl, publishSpan],
+    [modelUrl],
   );
-  const handleLayoutSettled = useCallback((object: THREE.Object3D) => {
-    publishSpan(object);
+  const handleLayoutSettled = useCallback(() => {
     if (!refitAfterLayout.current) return;
     refitAfterLayout.current = false;
     setLayoutRevision(value => value + 1);
-  }, [publishSpan]);
+  }, []);
   const saveIllustration = useCallback(async () => {
     const canvas = stageRef.current?.querySelector('canvas');
     const title = lang === 'zh' ? SCHEMATIC_HUD.zh.title : SCHEMATIC_HUD.en.title;
@@ -321,7 +258,8 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
     const preview = modelPreviewFallback(lang);
     return (
       <div className="flex h-full w-full flex-col items-center justify-center gap-3 rounded-2xl border border-border/50 bg-gradient-to-br from-muted/30 to-transparent text-muted-foreground">
-        <MonitorPlay className="size-16 opacity-40" />
+        {schematic ? <img src={dieselPoster} alt={lang === 'zh' ? '柴油机静态示意' : 'Static diesel illustration'} className="max-h-[64%] max-w-[80%] object-contain" /> :
+          <MonitorPlay className="size-16 opacity-40" />}
         <div className="text-sm font-medium">{preview.title}</div>
         <div className="text-xs opacity-60">{preview.note}</div>
         <div className="text-xs opacity-60">{preview.hint}</div>
@@ -329,15 +267,8 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
     );
   }
 
-  if (modelError?.url === modelUrl) {
-    return <ModelFallback error={modelError.message} />;
-  }
+  if (modelError === modelUrl) return <ModelFallback schematic={schematic} retry={retry} />;
 
-  const palette = isDark ? LIGHT_COLORS.dark : LIGHT_COLORS.light;
-  const look = STUDIO_LIGHT_LOOK[light];
-  const hud = lang === 'zh' ? SCHEMATIC_HUD.zh : SCHEMATIC_HUD.en;
-  const gridCell = studio ? look.cell : palette.cell;
-  const gridSection = studio ? look.section : palette.section;
 
   return (
     <div className={`tractor-viewer relative h-full w-full${showStudio ? ' is-studio' : ''}`} data-component={selectedComponent} data-model-state={modelLoaded ? 'ready' : 'loading'} data-studio-light={showStudio ? light : undefined} data-presentation={showStudio ? presentation : undefined}>
@@ -356,61 +287,36 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
       <div className="tractor-stage" ref={stageRef}>
       <ErrorBoundary
         resetKeys={[modelUrl]}
-        FallbackComponent={ModelFallback}
-        onError={(e: unknown) => {
-          const msg = e instanceof Error ? e.message : String(e);
-          setModelError({ url: modelUrl, message: msg });
-        }}
+        fallback={<ModelFallback schematic={schematic} retry={retry} />}
+        onError={fail}
       >
         <Canvas
+          key={modelUrl}
           className="tractor-canvas"
           frameloop={autoRotate && view === 'isometric' ? 'always' : 'demand'}
           shadows
           camera={CAMERA_CONFIG}
           gl={studio ? GL_STUDIO : GL_CONFIG}
           dpr={DPR_CONFIG}
+          onCreated={({ gl }) => {
+            gl.toneMapping = THREE.AgXToneMapping;
+            gl.toneMappingExposure = 1.15;
+            gl.outputColorSpace = THREE.SRGBColorSpace;
+            gl.shadowMap.type = THREE.PCFShadowMap;
+          }}
         >
-          {studio ? <StudioAtmosphere light={light} /> : <>
-            <fog attach="fog" args={[palette.fog, 8, 20]} />
-            <ambientLight intensity={0.5} />
-            <hemisphereLight args={['#FFF8E7', '#C8B89A', 0.6]} />
-            <directionalLight position={[5, 8, 5]} intensity={1.2} castShadow shadow-mapSize={[1024, 1024]} />
-            <directionalLight position={[-3, 4, -3]} intensity={0.3} color="#E8D5B7" />
-          </>}
-
-          {/* 程序化环境光照（零网络依赖，替代 drei Environment preset 的 HDR 贴图） */}
-          <ProgrammaticEnvironment />
-
-          {/* 地面网格 */}
-          <Grid
-            args={[20, 20]}
-            cellSize={1}
-            cellThickness={0.5}
-            cellColor={gridCell}
-            sectionSize={5}
-            sectionThickness={1}
-            sectionColor={gridSection}
-            fadeDistance={15}
-            fadeStrength={1}
-            position={[0, -0.4, 0]}
-          />
-
-          {/* 地面接影 */}
-          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.401, 0]} receiveShadow>
-            <planeGeometry args={[20, 20]} />
-            <shadowMaterial transparent opacity={0.25} />
-          </mesh>
+          <StudioBackground light={light} onLost={fail} />
+          <StudioRig light={light} volume={LIGHT_VOLUME} shadowSize={constrained ? 768 : 1536} />
+          {pixels !== undefined && <EnvironmentLight pixels={pixels} size={constrained ? 64 : 128} />}
 
           {/* Suspense fallback 必须是 three.js 对象，不能放 HTML 元素 */}
           <Suspense fallback={<CanvasLoadingPlaceholder />}>
-            <Bounds margin={1.25} maxDuration={reducedMotion ? 0 : 0.9}>
               <TractorModel onLoaded={handleModelLoaded} onLayoutSettled={handleLayoutSettled} component={selectedComponent}
                 exploded={exploded} modelUrl={modelUrl} interactive={interactive} showHotspots={interactive && showHotspots}
-                presentation={studio && schematic ? presentation : 'solid'} leaders={studio && exploded && schematic}
+                presentation={studio && schematic ? presentation : 'solid'} labels={labels}
                 onComponentSelect={handleComponentSelect} />
-              <TractorFraming model={modelObject} component={selectedComponent} view={view}
+              <TractorFraming original={schematic} model={modelObject} component={selectedComponent} view={view}
                 request={focusRequest + localFocusRequest} layoutRevision={layoutRevision} />
-            </Bounds>
           </Suspense>
 
           {interactive && modelObject && selectedComponent !== 'all' && outlineEnabled && !outlineFailed && <ErrorBoundary
@@ -421,8 +327,8 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
           <OrbitControls
             makeDefault
             ref={handleControlsRef}
-            enableDamping={autoRotate && view === 'isometric'}
-            dampingFactor={0.05}
+            enableDamping={!reducedMotion}
+            dampingFactor={.15}
             minDistance={2}
             maxDistance={18}
             maxPolarAngle={Math.PI / 2.2}
@@ -436,24 +342,30 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
 
       {/* HTML loading 提示放在 Canvas 外部（DOM 层），避免 R3F 校验 HTML 元素 */}
       {!modelLoaded && (
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-          <div className="flex items-center gap-2 rounded-full bg-card/80 px-4 py-2 text-xs text-muted-foreground backdrop-blur-sm shadow-sm">
+        <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-3 bg-muted/95">
+          {schematic && <img src={dieselPoster} alt="" className="max-h-[70%] max-w-[90%] object-contain" />}
+          <div role="status" className="flex items-center gap-2 rounded-full bg-card/80 px-4 py-2 text-xs text-muted-foreground backdrop-blur-sm shadow-sm">
             <Loader2 className="size-4 animate-spin" />
             {lang === 'zh' ? '模型加载中…' : 'Loading model…'}
           </div>
         </div>
       )}
 
-      <div className="tractor-model-badge absolute left-3 top-3 rounded-full border border-border/50 bg-card/85 px-3 py-1.5 text-[10px] text-muted-foreground backdrop-blur">
-        {format(modelUrl === TRACTOR_MODEL_URL
-          ? lang === 'zh' ? '原创结构示意 · 非实机 CAD' : 'Original schematic · Not machine CAD'
-          : modelUrl === HONGHU_T70_PARTS_URL
-            ? lang === 'zh' ? '鸿鹄 T70 · 照片色' : 'Honghu T70 · Photo colors'
-            : lang === 'zh' ? '本地模型 · 尺寸待核验' : 'Local model · Dimensions unverified')}
-      </div>
+      {interactive && showHotspots && modelLoaded && <div className="tractor-hotspots" ref={labels}>
+        {TRACTOR_COMPONENTS.filter(info => info.id !== 'all' && (selectedComponent === 'all' || selectedComponent === info.id)).map(info => {
+          const name = lang === 'zh' ? info.zh : info.en;
+          return <button key={info.id} data-system={info.id} type="button" className="tractor-hotspot"
+            aria-pressed={selectedComponent === info.id} aria-label={lang === 'zh' ? '选择' + name : 'Select ' + name}
+            onClick={() => handleComponentSelect(info.id)}>
+            <span className="tractor-leader-line" />
+            <span className="tractor-hotspot-dot" />
+            <span className="tractor-hotspot-label">{name}</span>
+          </button>;
+        })}
+      </div>}
       {interactive && <div className="tractor-viewer-tools" role="group" aria-label={lang === 'zh' ? '模型标注与描边' : 'Model annotations and outline'}>
         <button type="button" className="tractor-tool-button" aria-label={lang === 'zh' ? '显示部件热点' : 'Show component hotspots'}
-          title={lang === 'zh' ? '部件热点' : 'Component hotspots'} aria-pressed={showHotspots} onClick={() => setShowHotspots(value => !value)}><MapPin size={16} /></button>
+          title={lang === 'zh' ? '部件热点' : 'Component hotspots'} aria-pressed={showHotspots} onClick={() => setShowHotspots(!showHotspots)}><MapPin size={16} /></button>
         <button type="button" className="tractor-tool-button" aria-label={lang === 'zh' ? '选中部件描边' : 'Selected component outline'}
           title={lang === 'zh' ? '选中描边' : 'Selection outline'} aria-pressed={outlineEnabled && !outlineFailed}
           disabled={selectedComponent === 'all' || outlineFailed} onClick={() => setOutlineEnabled(value => !value)}><ScanLine size={16} /></button>
@@ -462,7 +374,6 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
         <header><h3>{lang === 'zh' ? selectedInfo.zh : selectedInfo.en}</h3>
           <button type="button" className="tractor-card-close" aria-label={lang === 'zh' ? '返回整机' : 'Return to whole machine'} onClick={() => handleComponentSelect('all')}><X size={14} /></button>
         </header>
-        <p>{lang === 'zh' ? selectedInfo.descriptionZh : selectedInfo.descriptionEn}</p>
         <button type="button" className="tractor-card-focus" onClick={focusSelected}><Focus size={13} />{lang === 'zh' ? '聚焦部件' : 'Focus component'}</button>
       </section>}
       {controls && <div className="model-control-shell" role="group" aria-label={lang === 'zh' ? '模型视角与旋转控制' : 'Model view and rotation controls'}><LiquidGlass variant="regular" lens displacementScale={36} className="model-control-glass" contentClassName="model-control-content">
@@ -477,14 +388,7 @@ export default function TractorViewer({ component = 'all', exploded = false, mod
         </div></LayoutGroup>
         <button type="button" aria-label={lang === 'zh' ? '恢复模型视角' : 'Reset model view'} onClick={() => { setView('isometric'); handleComponentSelect('all'); }} className="model-icon-button"><RotateCcw size={16} /></button>
       </LiquidGlass></div>}
-      <div className="pointer-events-none absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap text-[10px] text-muted-foreground/70">
-        {format(lang === 'zh' ? '拖动旋转 · 滚轮缩放' : 'Drag to rotate · Scroll to zoom')}
-      </div>
-      {showStudio && span && <aside className="studio-hud" aria-label={hud.title}>
-        <strong>{hud.title}</strong>
-        <p className="studio-hud-span">{format(lang === 'zh' ? `宽 ${span.width} · 高 ${span.height} · 长 ${span.length}` : `W ${span.width} · H ${span.height} · L ${span.length}`)}</p>
-        <small>{hud.note}</small>
-      </aside>}
+
       </div>
     </div>
   );

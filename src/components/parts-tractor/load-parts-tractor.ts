@@ -1,6 +1,6 @@
-import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import * as THREE from 'three';
+import { disposeStudioModel, readStudioModel } from '../../lib/studio-model';
+import { finishSurface } from '../../lib/studio-finish';
 import { viewerLighting } from '../../lib/viewer-lighting';
 import { catalogByName, type CatalogPart } from './parts-catalog';
 
@@ -69,18 +69,23 @@ function slotFor(material: THREE.Material): MaterialSlot {
   };
 }
 
-function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, lighting: PreparedTractor['lighting']) {
+function prepareMesh(mesh: THREE.Mesh, originals: Set<THREE.Material>, lighting: PreparedTractor['lighting'], baked: boolean) {
   const source = mesh.material;
   const list = (Array.isArray(source) ? source : [source]).filter(Boolean);
   const clones = list.map(material => {
     originals.add(material);
     const clone = material.clone();
-    // Hunyuan part splits wrote COLOR_0 over the photo albedo. Clones ignore vertex
-    // colors so a returning attribute cannot repaint the shell; the texture stays in front.
+    // The diesel's greyscale visibility is intentional. Only enable it on
+    // marked meshes. The T70 photo atlas must ignore stray vertex colours.
     const paint = clone as THREE.MeshStandardMaterial;
     if (paint.isMeshStandardMaterial) {
-      paint.vertexColors = false;
-      paint.onBeforeCompile = lighting.bind;
+      if (baked && mesh.geometry.hasAttribute('color')) {
+        paint.vertexColors = true;
+        finishSurface(paint, lighting);
+      } else {
+        paint.vertexColors = false;
+        paint.onBeforeCompile = lighting.bind;
+      }
     }
     return clone;
   });
@@ -121,7 +126,7 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
     object.traverse(child => {
       const mesh = child as THREE.Mesh;
       if (!mesh.isMesh || !mesh.geometry) return;
-      prepareMesh(mesh, originals, lighting);
+      prepareMesh(mesh, originals, lighting, object.userData.surface_visibility === true);
       meshes.push(mesh);
       const mats = mesh.material;
       for (const material of (Array.isArray(mats) ? mats : [mats])) slots.push(slotFor(material));
@@ -139,44 +144,28 @@ export function preparePartsRoot(root: THREE.Group, lookup: CatalogLookup = name
   });
 
   const dispose = () => {
-    const geometries = new Set<THREE.BufferGeometry>();
-    const materials = new Set<THREE.Material>(originals);
-    const textures = new Set<THREE.Texture>();
-    root.traverse(object => {
-      const mesh = object as THREE.Mesh;
-      if (mesh.geometry) geometries.add(mesh.geometry);
-      const mats = mesh.material ? (Array.isArray(mesh.material) ? mesh.material : [mesh.material]) : [];
-      for (const material of mats) {
-        if (!material) continue;
-        materials.add(material);
-        for (const value of Object.values(material)) {
-          if (value && (value as THREE.Texture).isTexture) textures.add(value as THREE.Texture);
-        }
-      }
-    });
     lighting.dispose();
-    materials.add(edgesMaterial);
-    for (const geometry of geometries) geometry.dispose();
-    for (const material of materials) material.dispose();
-    for (const texture of textures) texture.dispose();
+    disposeStudioModel(root, [...originals, edgesMaterial]);
   };
 
   return { root, records, lighting, dispose };
 }
 
 /**
- * Meshopt-compressed GLB with WebP images and KHR_mesh_quantization.
- * GLTFLoader decodes EXT_texture_webp through the browser image decoder.
+ * The T70 carries embedded WebP maps. The diesel workshop version has
+ * procedural paint and baked visibility. Both use the same GLB decoder.
  * Node scale stays as exported; it undoes the quantization, so positions move in parent metres.
  * Honghu T70 uses the same rule: explode adds explode_dir to the node position and leaves scale alone.
  */
-export async function loadPartsTractor(url: string, lookup?: CatalogLookup): Promise<PreparedTractor> {
-  if (!MeshoptDecoder.supported) throw new Error('Meshopt decoder is unavailable');
-  await MeshoptDecoder.ready;
-  const loader = new GLTFLoader();
-  loader.setMeshoptDecoder(MeshoptDecoder);
-  const gltf = await loader.loadAsync(url);
-  return preparePartsRoot(gltf.scene, lookup ?? (name => catalogByName(name)));
+export async function loadPartsTractor(url: string, lookup: CatalogLookup, signal: AbortSignal): Promise<PreparedTractor> {
+  const { scene } = await readStudioModel(url, signal);
+  try {
+    signal.throwIfAborted();
+    return preparePartsRoot(scene, lookup);
+  } catch (error) {
+    disposeStudioModel(scene);
+    throw error;
+  }
 }
 
 /** Raycaster tests invisible descendants as well. Ignore an isolated-away

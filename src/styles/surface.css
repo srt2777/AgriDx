@@ -122,6 +122,9 @@ html .new-version-shell[data-ui-version] .expo-world-canvas .scene-fallback {
   justify-content: flex-start;
   padding-top: 1.25rem;
 }
+html .new-version-shell[data-ui-version] .expo-world-canvas .scene-fallback:has(.scene-fallback-exhibit) {
+  padding: .5rem .65rem; justify-content: center;
+}
 html .new-version-shell[data-ui-version] .expo-world-canvas .scene-fallback-note {
   order: -1; color: var(--surface-sub); padding: 0 .6rem;
 }

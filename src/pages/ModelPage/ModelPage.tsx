@@ -2,11 +2,12 @@ import { Button } from '@/components/ui/button';
 import ModelLoading from '@/components/ModelLoading';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { lazy, Suspense, useEffect, useRef, useState, type ChangeEvent } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight, Box, Download, ExternalLink, Focus, ImagePlus, Layers3, Upload, X } from 'lucide-react';
 import DeferredScene from '@/components/DeferredScene';
 import SceneLoading from '@/components/SceneLoading';
 import { TRACTOR_COMPONENTS, TRACTOR_MODEL_URL, type TractorComponent } from '@/components/tractor-model-info';
+import { studioEntry } from '@/components/parts-tractor/parts-models';
 import { ModelPeek } from '@/components/CardPeek';
 import { useLang } from '@/hooks/useLang';
 import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
@@ -23,6 +24,8 @@ type ReferencePhoto = { angle: string; url: string; name: string; size: number }
 
 export default function ModelPage() {
   const lang = useLang();
+  const [params] = useSearchParams();
+  const entry = studioEntry(params);
   const { t, format, separator } = useUiCopy(lang);
   const [locator, setLocator] = useState(false);
   const [component, setComponent] = useState<TractorComponent>('all');
@@ -53,8 +56,12 @@ export default function ModelPage() {
     const file = event.target.files?.[0];
     event.target.value = '';
     if (!file) return;
-    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type) || file.size > 10 * 1024 * 1024) {
-      setError(t('请选择不超过 10 MB 的 JPG、PNG 或 WebP 图片。', 'Choose a JPG, PNG or WebP image up to 10 MB.'));
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+      setError(t('请选择 JPG、PNG 或 WebP 图片。', 'Choose a JPG, PNG or WebP image.'));
+      return;
+    }
+    if (file.size > 10 * 1024 * 1024) {
+      setError(t('图片过大，请压缩后重新选择。', 'Compress this image, then select it again.'));
       return;
     }
     const old = photos.find(photo => photo.angle === angle);
@@ -65,12 +72,13 @@ export default function ModelPage() {
   }
   async function selectModel(event: ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0]; event.target.value = '';
-    if (file) await loadModel(file).catch(() => {});
+    if (file) await loadModel(file).catch((cause: Error) => setError(cause.message));
   }
   async function loadModel(file: File) {
     setReadingModels(count => count + 1);
     try {
-      if (!file.name.toLowerCase().endsWith('.glb') || file.size > 25 * 1024 * 1024 || file.size < 24) throw new Error('format');
+      if (!file.name.toLowerCase().endsWith('.glb') || file.size < 24) throw new Error('format');
+      if (file.size > 25 * 1024 * 1024) throw new Error('oversize');
       const bytes = await file.arrayBuffer();
       const view = new DataView(bytes);
       if (view.getUint32(0, true) !== 0x46546c67 || view.getUint32(4, true) !== 2 || view.getUint32(8, true) !== file.size || view.getUint32(16, true) !== 0x4e4f534a) throw new Error('format');
@@ -83,8 +91,13 @@ export default function ModelPage() {
       setCustomModel({ url: makeUrl(file), name: file.name });
       setComponent('all'); setExploded(false); setError('');
     } catch (cause) {
-      setError(t('请选择完整的 GLB 2.0 文件（最多 25 MB），贴图与资源需内嵌；外部资源文件暂不支持。', 'Use a complete GLB 2.0 file up to 25 MB with embedded resources; external resources are not supported.'));
-      throw cause;
+      if (cause instanceof Error && cause.message === 'oversize') {
+        throw new Error(t('模型过大，请简化网格或压缩贴图后再导入。', 'Reduce the mesh complexity or compress the textures before importing.'));
+      }
+      if (cause instanceof Error && cause.message === 'external') {
+        throw new Error(t('请将贴图和其他资源嵌入模型，再导出为 GLB。', 'Embed textures and other resources before exporting the GLB.'));
+      }
+      throw new Error(t('无法读取模型，请重新导出完整的 GLB 2.0 文件。', 'Cannot read this model. Export a complete GLB 2.0 file and try again.'));
     } finally { setReadingModels(count => count - 1); }
   }
   function exportPlan() {
@@ -96,23 +109,23 @@ export default function ModelPage() {
   }
 
   return <div className="model-page mx-auto max-w-[1240px] px-4 pb-16 pt-4 md:px-6 md:pt-6">
-    <div className="model-heading mb-6 max-w-3xl">
-      <p className="text-xs font-semibold tracking-[.14em] text-primary">{t('整机与部件', 'MACHINE AND PARTS')}</p>
-      <h1 className="mt-3 text-3xl font-semibold tracking-tight text-foreground md:text-4xl" data-shared-target="models">{t('模型工坊', 'Model studio')}</h1>
-      <p className="mt-4 text-sm leading-7 text-muted-foreground">{t('切换鸿鹄 T70 和柴油拖拉机，观察部件联动、透视与拆解。维修时请核对本机手册。', 'Inspect the moving engine inside the diesel tractor using x-ray and exploded views, or switch to the electric Honghu T70 parts model. Repair decisions require model-specific evidence.')}</p>
-      <span className="wheat-line mt-5 w-56" aria-hidden="true" />
-    </div>
-    {!customModel && <div className="model-view-picker mb-4 flex flex-wrap gap-2" role="group" aria-label={t('查看方式', 'Model view')}>
-      <Button variant={locator ? 'outline' : 'default'} aria-pressed={!locator} onClick={() => setLocator(false)}><Layers3 size={16} />{t('联动与拆解', 'Motion and disassembly')}</Button>
-      <Button variant={locator ? 'default' : 'outline'} aria-pressed={locator} onClick={() => setLocator(true)}><Focus size={16} />{t('整机与部件定位', 'Machine and part locator')}</Button>
-    </div>}
-    {!locator && !customModel ? <Suspense fallback={<ModelLoading />}><PartsStudio onImport={selectModel} /></Suspense> : <div className="grid gap-5 lg:grid-cols-[1.65fr_1fr]">
+    <header className="model-heading flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 className="text-3xl font-semibold tracking-tight text-foreground md:text-4xl" data-shared-target="models">{t('模型工坊', 'Model studio')}</h1>
+        <p>{t('结构示意。尺寸和维修步骤请核对本机手册。', 'Illustrations only. Check dimensions and service steps in the machine manual.')}</p>
+      </div>
+      {!customModel && <div className="model-view-picker flex flex-wrap gap-2" role="group" aria-label={t('查看方式', 'Model view')}>
+        <Button variant={locator ? 'outline' : 'default'} aria-pressed={!locator} onClick={() => setLocator(false)}><Layers3 size={16} />{t('联动与拆解', 'Disassembly')}</Button>
+        <Button variant={locator ? 'default' : 'outline'} aria-pressed={locator} onClick={() => setLocator(true)}><Focus size={16} />{t('部件定位', 'Part locator')}</Button>
+      </div>}
+    </header>
+    {!locator && !customModel ? <Suspense fallback={<ModelLoading />}><PartsStudio onImport={selectModel} key={entry.model + '/' + entry.selection} entry={entry} /></Suspense> : <div className="grid gap-5 lg:grid-cols-[1.65fr_1fr]">
       <section className="min-w-0 overflow-hidden rounded-3xl border border-border bg-card">
         <div className="flex items-center justify-between border-b border-border px-5 py-4">
-          <span className="flex min-w-0 items-center gap-2 text-sm font-medium"><Box className="size-4 text-primary" /><span className="truncate">{customModel?.name ?? t('原创拖拉机结构示意', 'Original tractor schematic')}</span></span>
-          <span className="shrink-0 rounded-full bg-primary/10 px-2.5 py-1 text-[10px] text-primary">{customModel ? t('本地预览', 'Local preview') : format('GLB · 0.65 MB')}</span>
+          <span className="flex min-w-0 items-center gap-2 text-sm font-medium"><Box className="size-4 text-primary" /><span className="truncate">{customModel?.name ?? t('柴油拖拉机 · 系统定位', 'Diesel tractor · System locator')}</span></span>
+          {customModel && <span className="shrink-0 text-xs text-primary">{t('本地预览', 'Local preview')}</span>}
         </div>
-        <div className="model-stage h-[350px] sm:h-[420px] lg:h-[480px]" data-component={component}><DeferredScene fallback={<SceneLoading />}><TractorViewer controls studio modelUrl={customModel?.url ?? TRACTOR_MODEL_URL} component={component} exploded={exploded} onComponentChange={setComponent} focusRequest={focusRequest} /></DeferredScene></div>
+        <div className="model-stage model-locator-stage" data-component={component}><DeferredScene priority fallback={<SceneLoading />}><TractorViewer controls studio key={customModel?.url ?? 'diesel'} modelUrl={customModel?.url ?? TRACTOR_MODEL_URL} component={component} exploded={exploded} onComponentChange={setComponent} focusRequest={focusRequest} /></DeferredScene></div>
         <div className="flex flex-wrap items-center gap-3 border-t border-border px-5 py-4 text-xs">
           <a href={TRACTOR_MODEL_URL} download className="flex items-center gap-1.5 font-medium text-primary"><Download className="size-3.5" />{t('下载示意模型', 'Download schematic GLB')}</a>
           <label className="flex cursor-pointer items-center gap-1.5 text-muted-foreground hover:text-primary"><Upload className="size-3.5" />{t('导入 GLB 预览', 'Import GLB')}<input type="file" accept=".glb" className="sr-only" aria-label={t('导入 GLB 模型', 'Import GLB model')} onChange={selectModel} /></label>
@@ -121,8 +134,8 @@ export default function ModelPage() {
       </section>
       <aside className="min-w-0 rounded-3xl border border-border bg-card p-5 sm:p-6">
         <p className="flex items-center gap-2 text-sm font-semibold"><Layers3 className="size-4 text-primary" />{t('从整机到组件', 'From machine to component')}</p>
-        <p className="mt-3 text-xs leading-6 text-muted-foreground">{customModel ? t('本地模型的组件名称与尺寸尚未核验，先查看整体结构。', 'Component names and dimensions of the local model are not verified. Inspect its overall geometry first.') : t('选中组件，观察位置关系；展开示意查看被外壳遮挡的结构。模型没有绑定真实故障或实车尺寸。', 'Select a component or expand the schematic to inspect concealed structures. The model is not bound to real faults or measured dimensions.')}</p>
-        {!customModel && <p className="mt-3 text-xs leading-6 text-primary">{t('点击模型或热点选择部件，视角会自动聚焦。拖动旋转，滚动缩放。', 'Click the model or a hotspot to select a component and focus the view. Drag to rotate and scroll to zoom.')}</p>}
+        <p className="mt-3 text-xs leading-6 text-muted-foreground">{customModel ? t('本地模型的组件名称与尺寸尚未核验，先查看整体结构。', 'Component names and dimensions of the local model are not verified. Inspect its overall geometry first.') : t('按系统查看柴油拖拉机。展开后可以看到机罩下的部件。', 'Select a system on the diesel tractor or expand the view to see inside the hood.')}</p>
+        {!customModel && <p className="mt-3 text-xs leading-6 text-primary">{t('点选车身或系统名称可聚焦。拖动旋转，滚轮或双指缩放。', 'Select the machine or a system name to focus. Drag to rotate, pinch or scroll to zoom.')}</p>}
         <div className="mt-5 grid grid-cols-2 gap-2">{TRACTOR_COMPONENTS.map(item => <button type="button" key={item.id} disabled={!!customModel && item.id !== 'all'} aria-pressed={component === item.id} onClick={() => { setComponent(item.id); if (item.id !== 'all') setFocusRequest(previous => previous + 1); }} className={`model-part min-w-0 break-words rounded-xl border px-3 py-3 text-left text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-35 ${component === item.id ? 'is-on border-primary/40 bg-primary/10 text-primary' : 'border-border text-muted-foreground hover:border-primary/30'}`}>{t(item.zh, item.en)}<ModelPeek id={item.id} caption={t(item.zh, item.en)} /></button>)}</div>
         <div aria-live="polite" aria-atomic="true" className="mt-4 rounded-xl border border-primary/15 bg-primary/5 p-4">
           <p className="text-xs font-semibold text-foreground">{customModel ? t('本地模型 · 整机', 'Local model · Whole machine') : t(selectedComponent.zh, selectedComponent.en)}</p>

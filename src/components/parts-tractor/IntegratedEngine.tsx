@@ -1,15 +1,14 @@
-import { useLayoutEffect, useMemo, useRef } from 'react';
+import { useLayoutEffect, useMemo, useRef, type RefObject } from 'react';
 import { createPortal, useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import EngineMechanism from '@/components/engine-demo/EngineMechanism';
 import type { PartRecord, PreparedTractor } from './load-parts-tractor';
 import { fitEngineToPart } from './engine-fit';
-import type { StudioPresentation } from './parts-motion';
 
 /** Attach in engine-local coordinates, so the tractor's existing explode transform carries it. */
-export default function IntegratedEngine({ lighting, record, running, speed, explode, visible, presentation }: {
+export default function IntegratedEngine({ lighting, record, running, speed, spread }: {
   lighting: PreparedTractor['lighting'];
-  record: PartRecord; running: boolean; speed: number; explode: number; visible: boolean; presentation: StudioPresentation;
+  record: PartRecord; running: boolean; speed: number; spread: RefObject<number>;
 }) {
   const { invalidate } = useThree();
   const host = useRef<THREE.Group>(null);
@@ -41,7 +40,7 @@ export default function IntegratedEngine({ lighting, record, running, speed, exp
       material.emissiveIntensity = source.emissiveIntensity;
     }
   });
-  return createPortal(<group ref={host} visible={visible} position={fit.position} scale={fit.scale} userData={{ integratedEngine: true }}>
-    <EngineMechanism running={running} speed={speed} explode={explode} transparent={presentation !== 'solid' || running} />
+  return createPortal(<group ref={host} position={fit.position} scale={fit.scale} userData={{ integratedEngine: true }}>
+    <EngineMechanism running={running} speed={speed} spread={spread} />
   </group>, record.object);
 }

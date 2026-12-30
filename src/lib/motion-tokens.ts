@@ -28,6 +28,12 @@ export function frameEase(ratePerSecond: number, deltaSeconds: number, reduced: 
   return 1 - Math.exp(-ratePerSecond * Math.min(deltaSeconds, cap));
 }
 
+/** Fraction of the remaining angle to apply on this tick. A fixed
+ * per-frame coefficient makes the same gesture linger on a slow display. */
+export function orbitDamping(deltaSeconds = 1 / 60): number {
+  return frameEase(10, deltaSeconds > 0 ? deltaSeconds : 1 / 60, false, .24);
+}
+
 export function easeOutCubic(t: number): number {
   const clamped = Math.min(1, Math.max(0, t));
   return 1 - (1 - clamped) ** 3;

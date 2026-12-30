@@ -52,13 +52,13 @@ export const assemblies: Record<string, Description> = {
   hitch: part('后三点悬挂', 'Rear linkage', '上拉杆和两根下拉杆构成连接机具的三个挂接点。', 'An upper link and two lower links form three implement mounting points.', [0, .05, -.43], 'rear'),
   drive: part('地轮传动', 'Ground drive', '从地轮轴向上观察传动链和排种轴的位置。', 'Follow the chain from the ground wheel to the metering shaft.', [.32,.19,.16], 'side'),
   feeder: part('喂入段', 'Feeder', '连接割台与机体。观察作物从割台中心进入喂入通道的方向。', 'See how the feeder carries the crop from the centre of the header into the combine.', [0,.07,.31], 'angle'),
-  knife: part('割刀', 'Cutter bar', '沿割台前缘查看切割区。这里标出的割幅不包含两端的分禾器。', 'Inspect the cutting edge. The indicated working width excludes the outer dividers.', [0,-.07,.26], 'angle'),
+  knife: part('割刀', 'Cutter bar', '斜视可看刀片和护刃器，正面可看整排。名义割幅不含两端的分禾器。', 'Inspect sections and guards in the angled view. Switch to the front for the full row. The nominal width excludes the dividers.', [0,-.07,.26], 'angle'),
   threshing: part('脱粒滚筒', 'Threshing rotor', '滚筒位于外罩内。螺旋段与脱粒元件只展示相对布置，不能用来确定间隙或拆装顺序。', 'The rotor sits under the covers. Flighting and elements illustrate the layout only. Consult the machine manual for clearances and service.', [.31,.33,.05], 'side'),
   wheel: part('支撑轮', 'Support wheels', '从侧面观察轮组如何支承横向机架。', 'See how the wheels support the transverse frame.', [.1, -.075, -.18], 'side'),
   hopper: part('种箱', 'Seed hopper', '种箱位于排种单元上方，沿机架横向分布。', 'The seed supply sits above the metering units across the frame.', [0, .22, 0]),
   meter: part('排种单元', 'Metering units', '排种单元把种子从种箱送往各行的开沟位置。', 'The meters feed seed from the hoppers to each planting row.', [0, .055, .13]),
-  opener: part('开沟器', 'Openers', '从机具前方查看各行开沟器的间隔和排列。', 'Look across the row of openers from the front.', [0, -.11, .2], 'front'),
-  press: part('镇压轮', 'Press wheels', '位于开沟器后方，播种后压实种沟附近的土壤。', 'Located behind the openers, these wheels firm the soil along the seed furrow.', [0, -.1, -.27], 'rear'),
+  opener: part('开沟器', 'Openers', '从侧面看开沟圆盘和支架，切换到正面可对照各行排列。', 'Inspect the opener discs and supports from the side. Switch to the front to compare rows.', [0, -.11, .2], 'side'),
+  press: part('镇压轮', 'Press wheels', '镇压轮在开沟器后方，用来压实种沟附近的土壤。切到后方可看整排。', 'Behind the openers, these wheels firm the soil along the furrow. Use the rear view to see all rows.', [0, -.1, -.27], 'side'),
   tracks: part('履带行走装置', 'Running gear', '观察履带沿驱动轮、支重轮和导向轮的绕行路径。', 'Trace the track around its sprocket, rollers and idler.', [.2, -.12, 0], 'side'),
   body: part('收获机机体', 'Combine body', '外罩以内是作物流经的处理区域，内部机构未建模。', 'The covers enclose the crop-processing area. Internal mechanisms are omitted.', [-.28, .095, -.15]),
   bin: part('粮箱', 'Grain tank', '在机体上部暂存清选后的谷物，观察它与卸粮筒的位置。', 'Clean grain collects here. Check its position relative to the unloading tube.', [0, .32, -.16]),
@@ -70,7 +70,7 @@ export const assemblies: Record<string, Description> = {
   mast: part('传感器支杆', 'Sensor mast', '竖直支杆把上方的监测设备抬高，便于观察周边环境。', 'The vertical support raises the monitoring head for a clearer field of view.', [0, .27, -.12]),
   skids: part('起落架', 'Landing skids', '支撑机身，使机腹设备与地面留有间隙。', 'Support the aircraft and provide clearance below the fuselage.', [0, -.3, 0]),
   arms: part('机臂', 'Booms', '机臂从中央机架延伸到四个动力安装位置。', 'Four booms extend from the central frame towards the propulsion units.', [0, .12, -.17], 'top'),
-  rotor: part('旋翼组件', 'Rotors', '俯视可见四个轴位，侧视可比较上下两层桨叶。', 'View the four axes from above and the paired blades from the side.', [0, .34, 0], 'top'),
+  rotor: part('旋翼组件', 'Rotors', '俯视可见四个旋翼，每个桨毂连接两片桨叶。', 'Look down on four rotors with a pair of blades on each hub.', [0, .34, 0], 'top'),
   spray: part('喷洒组件', 'Spray hardware', '查看喷洒组件相对机臂与旋翼的位置。', 'Inspect the spray hardware in relation to the booms and rotors.', [0, -.13, -.2]),
   mount: part('固定支架', 'Mount', '从侧面观察终端与底座的连接位置。', 'Look at the joint between the terminal and the base.', [-.2, -.2, -.21], 'side'),
   display: part('显示终端', 'Display', '查看外壳、屏幕边框与操作区域。', 'Inspect the housing, bezel and operator controls.', [0, .05, -.06], 'front'),
@@ -80,6 +80,12 @@ export const assemblies: Record<string, Description> = {
 };
 
 export function assemblyLabel(key: string, zh: boolean, device?: DeviceId) {
+  if (key === 'meter' && device === 'b1') return zh
+    ? ['排种单元', '沿输种管看排种单元与开沟器的相对位置。点“单独查看”可看整排。']
+    : ['Metering units', 'Follow the seed tubes from the meters to the openers. Isolate the assembly to see the full row.'];
+  if (key === 'opener' && device === 'b3') return zh
+    ? ['开沟器', '开沟圆盘外侧是限深轮。转动模型可比较两者的位置，切到正面可看各行排列。']
+    : ['Openers', 'The gauge wheels sit outside the opener discs. Rotate to compare them or use the front view to see all rows.'];
   if (key === 'wheel' && device === 'b1') return zh
     ? ['钢质地轮', '从侧面比较钢圈、辐条与传动轴的位置。']
     : ['Steel ground wheels', 'Inspect the rim, spokes and drive shaft from the side.'];
@@ -303,7 +309,8 @@ export const exhibitDimensions: Partial<Record<DeviceId, Layout>> = {
     ],
     scope: ['展开喷洒姿态，轴距为对角电机中心在水平面的间距。切勿据此确定飞行净空。', 'Unfolded for spraying. The diagonal spans opposite motor centres in plan view. Do not use for flight clearance.'],
     source: ['大疆农业规格表', 'DJI Agriculture specifications'],
-    links: [{ title: 'T60', href: 'https://ag.dji.com/cn/mobile/t60/specs' }],
+    links: [{ title: 'T60', href: 'https://ag.dji.com/cn/mobile/t60/specs' },
+      { title: 'T60 / T25P · V1.0 · PDF 69', href: 'https://dl.djicdn.com/downloads/t60_t25p/20240118/T60_T25P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_v1.0_%E4%B8%AD.pdf#page=69' }],
   },
 };
 

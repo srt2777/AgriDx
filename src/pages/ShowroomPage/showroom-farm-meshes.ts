@@ -76,7 +76,7 @@ export function paintFarmGround(ctx: CanvasRenderingContext2D) {
 }
 
 // A plant has a unit height so the same mesh can be scaled per instance.
-export function cropGeometry(plot: CropPlot): THREE.BufferGeometry {
+export function cropGeometry(plot: CropPlot, fine = true): THREE.BufferGeometry {
   const pieces: THREE.BufferGeometry[] = [];
   const add = (source: THREE.BufferGeometry, color: string) => {
     const geometry = source.index ? source.toNonIndexed() : source;
@@ -91,14 +91,14 @@ export function cropGeometry(plot: CropPlot): THREE.BufferGeometry {
   };
   const stem = (from: THREE.Vector3, to: THREE.Vector3, radius: number, color: string) => {
     const axis = to.clone().sub(from);
-    const cylinder = new THREE.CylinderGeometry(radius * 0.56, radius, axis.length(), 5);
+    const cylinder = new THREE.CylinderGeometry(radius * 0.56, radius, axis.length(), fine ? 5 : 3, 1, !fine);
     cylinder.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), axis.normalize()));
     const center = from.clone().lerp(to, 0.5);
     cylinder.translate(center.x, center.y, center.z);
     add(cylinder, color);
   };
   const grain = (x: number, y: number, z: number, width: number, height: number, color: string) => {
-    const geometry = new THREE.IcosahedronGeometry(1, 0);
+    const geometry = fine ? new THREE.IcosahedronGeometry(1, 0) : new THREE.OctahedronGeometry(1);
     geometry.scale(width, height, width);
     geometry.translate(x, y, z);
     add(geometry, color);
@@ -107,7 +107,7 @@ export function cropGeometry(plot: CropPlot): THREE.BufferGeometry {
     const positions: number[] = [];
     const indices: number[] = [];
     const dx = Math.cos(angle), dz = Math.sin(angle);
-    const segments = 5;
+    const segments = fine ? 5 : 3;
     for (let i = 0; i <= segments; i++) {
       const t = i / segments;
       const spread = Math.max(0.02, Math.sin(Math.PI * t) ** 0.8) * width;

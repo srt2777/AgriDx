@@ -26,8 +26,8 @@ function FieldPrompt({ zh }: { zh: boolean }) {
     ['diagnosis', MessagesSquare, zh ? '智能诊断' : 'Diagnose'],
     ['search', Search, zh ? '查资料' : 'Search'],
   ] as const;
-  const hint = search ? (zh ? '输入机型、部件或故障码' : 'Model or fault code')
-    : (zh ? '例如，拖拉机启动后冒黑烟' : 'Black smoke on start');
+  const hint = search ? (zh ? '机型、部件或故障码' : 'Model or code')
+    : (zh ? '例如，启动冒黑烟' : 'Black smoke');
   return <form className="field-prompt" onSubmit={event => {
     event.preventDefault();
     const { path, state } = fieldIntent(mode, drafts[mode]);

@@ -432,52 +432,40 @@
   letter-spacing: 1px;
   margin-top: 8px;
 }
-.world-zone-label {
-  min-width: 126px;
-  text-align: left;
-  border: 1px solid color-mix(in srgb, var(--border) 27%, transparent);
-  border-radius: 10px;
-  color: var(--foreground);
-  padding: 10px 14px;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--card) 93%, transparent), color-mix(in srgb, var(--card) 94%, transparent));
-  box-shadow: 0 12px 28px var(--surface-shadow),
-    inset 0 1px 0 var(--glass-control-edge);
-  min-height: 44px;
-  transition:
-    border-color var(--motion-color, 180ms),
-    transform var(--motion-hover, 220ms) var(--motion-ease-standard, cubic-bezier(.2, .8, .2, 1));
-  position: relative;
+.world-signs {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
 }
+.world-zone-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-height: 38px;
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--card) 96%, transparent);
+  pointer-events: auto;
+  transition: border-color var(--motion-color, 180ms), background var(--motion-color, 180ms);
+}
+.world-zone-label:not([hidden]) { display: inline-flex; align-items: center; gap: 8px; }
 .world-zone-label::after {
   content: '';
-  height: 15px;
-  width: 1px;
-  background: linear-gradient(var(--zone-color), transparent);
   position: absolute;
   top: 100%;
   left: 50%;
+  height: 13px;
+  width: 1px;
+  background: var(--zone-color, var(--primary));
 }
-.world-zone-label > span {
-  color: color-mix(in srgb, var(--zone-color) var(--zone-tone), var(--foreground));
-  display: block;
-  font-size: 8px;
-  letter-spacing: 1.5px;
-  margin-bottom: 5px;
-}
-.world-zone-label strong {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 13px;
-  font-size: 12px;
-  font-weight: 500;
-  white-space: nowrap;
-}
+.world-zone-label > span { font-variant-numeric: tabular-nums; opacity: .6; }
+.world-zone-label strong { display: flex; align-items: center; gap: 6px; font-weight: 500; white-space: nowrap; }
+.world-zone-label strong svg { color: var(--primary); }
 .world-zone-label:hover,
-.world-zone-label.is-selected {
-  border-color: color-mix(in srgb, var(--zone-color) var(--zone-tone), var(--foreground));
-  transform: translateY(-3px);
-}
+.world-zone-label.is-selected { border-color: var(--primary); background: var(--card); }
 .expo-zone-card,
 .expo-catalog-sheet {
   position: absolute;
@@ -948,7 +936,6 @@
   min-height: 44px;
   font-size: 11px;
 }
-.world-loading,
 .world-fallback {
   position: absolute;
   inset: 0;
@@ -960,39 +947,6 @@
   color: var(--muted-foreground);
   pointer-events: none;
   background: color-mix(in srgb, var(--muted) 33%, transparent);
-}
-.world-loading {
-  z-index: 3;
-  background:
-    radial-gradient(42% 36% at 50% 46%, color-mix(in srgb, var(--hub-primary) 18%, transparent), transparent 72%);
-}
-.world-loading-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-  min-width: 220px;
-  padding: 22px 28px 18px;
-  border-radius: 18px;
-  color: var(--hub-foreground, var(--foreground));
-  letter-spacing: 0.04em;
-  background: color-mix(in srgb, var(--hub-card, var(--card)) 78%, transparent);
-  border: 1px solid color-mix(in srgb, var(--hub-primary, var(--primary)) 48%, transparent);
-  box-shadow:
-    0 18px 48px rgb(0 0 0 / 32%),
-    inset 0 1px 0 rgb(255 255 255 / 22%);
-  backdrop-filter: blur(16px);
-}
-.world-loading-ring {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  border: 1.5px solid color-mix(in srgb, var(--hub-primary, var(--primary)) 28%, transparent);
-  border-top-color: var(--hub-primary, var(--primary));
-  animation: expo-spin 900ms linear infinite;
-}
-@media (prefers-reduced-motion: reduce) {
-  .world-loading-ring { animation: none; border-top-color: var(--hub-primary, var(--primary)); }
 }
 .world-fallback {
   flex-direction: column;
@@ -1405,23 +1359,8 @@
   .expo-world-coordinate {
     display: none;
   }
-  .world-zone-label {
-    min-width: 88px;
-    padding: 8px 9px;
-    border-radius: 7px;
-  }
-  .world-zone-label > span {
-    font-size: 6px;
-    margin-bottom: 4px;
-    letter-spacing: 0.5px;
-  }
-  .world-zone-label strong {
-    font-size: 9px;
-    gap: 5px;
-  }
-  .world-zone-label strong svg {
-    width: 10px;
-  }
+  .world-zone-label { padding: 0 8px; min-height: 36px; }
+  .world-zone-label > span, .world-zone-label strong svg { display: none; }
   .expo-world-bottom {
     bottom: 20px;
     left: 12px;

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { autopilotInput, BOOST_MULTIPLIER, FIELD_PARAMS, hasManualInput, keysToDriveInput, planGuideRoute, resolveCollision, stepVehicle, steerAuthority, turnRadius, type Pose } from '../src/pages/ShowroomPage/showroom-drive';
-import { CROP_PLOTS, cropHeight, cropPlotAt, cropPlotCount, FIELD_OBSTACLES, gripForWeather, QUALITY_TIERS, startingQuality, terrainHeight } from '../src/pages/ShowroomPage/showroom-data';
+import { CROP_PLOTS, cropHeight, cropPlotAt, cropPlotCount, FIELD_OBSTACLES, fieldPixelRatio, gripForWeather, QUALITY_TIERS, startingQuality, terrainHeight } from '../src/pages/ShowroomPage/showroom-data';
 
 const start: Pose = { x: 0, z: 0, heading: 0, speed: 0, steer: 0 };
 
@@ -192,4 +192,17 @@ test('展厅在窄屏和低内存设备降低初始渲染成本，三档均保�
   assert.equal(startingQuality(1440, 4), 'medium');
   assert.equal(startingQuality(1440, 8, 8), 'high');
   assert.deepEqual(Object.keys(QUALITY_TIERS).sort(), ['high', 'low', 'medium']);
+});
+
+test('field rendering caps live buffers on high density displays and keeps regular HD canvases sharp', () => {
+  assert.equal(fieldPixelRatio('low', 390, 844, 3), 1);
+  assert.equal(fieldPixelRatio('medium', 960, 640, 3), 1.5);
+  assert.equal(fieldPixelRatio('high', 1920, 1080, 1), 1);
+  assert.equal(fieldPixelRatio('high', 912, 640, 2), 2);
+  for (const [x, y] of [[1440, 900], [1920, 1080], [3840, 2160]]) {
+    const dpr = fieldPixelRatio('high', x, y, 2);
+    const cap = Math.floor(x * dpr) * Math.floor(y * dpr);
+    assert.ok(cap <= 2048 * 1280 && cap >= 1920 * 1080);
+    assert.ok(fieldPixelRatio('medium', x, y, 2) < dpr);
+  }
 });

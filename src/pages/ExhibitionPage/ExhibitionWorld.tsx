@@ -1,25 +1,24 @@
 import { canvasFont } from '../../lib/canvas-font';
-import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { installSceneLighting } from '@/lib/scene-lighting';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Html, MeshReflectorMaterial, OrbitControls, RoundedBox, useGLTF } from '@react-three/drei';
+import { OrbitControls, RoundedBox } from '@react-three/drei';
 import { ErrorBoundary } from 'react-error-boundary';
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { readStudioLight, reflectionCards } from '@/lib/studio-environment';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import * as THREE from 'three';
 import { ArrowUpRight } from 'lucide-react';
-import TractorModel from '@/components/TractorModel';
-import { TRACTOR_MODEL_URL } from '@/components/tractor-model-info';
-import SceneFallback from '@/components/SceneFallback';
+import { useTourModels } from '@/features/campus-equipment/tour-models';
 import { useLang } from '@/hooks/useLang';
 import { useTheme } from '@/hooks/useTheme';
-import { frameEase, MOTION, rateFor } from '@/lib/motion-tokens';
-import { bindContextLoss, probeWebGL } from '@/lib/webgl';
-import { equipmentCamera } from '@/features/campus-equipment/campus-layout';
+import { frameEase, MOTION, orbitDamping, rateFor } from '@/lib/motion-tokens';
+import { bindContextLoss, watchViewport } from '@/lib/webgl';
+import { campusDistanceLimit, equipmentCamera, overviewScale, standPolarLimit, tourPixelRatio } from '@/features/campus-equipment/campus-layout';
 
 const CampusEquipment = lazy(() => import('@/features/campus-equipment/CampusEquipment'));
-useGLTF.preload(TRACTOR_MODEL_URL);
+const BackupTractor = lazy(() => import('@/components/TractorModel'));
 import {
-  initialDriveState,
+  initialDriveState, parkedCamera,
   nearbyZone,
   planRoute,
   stepDrive,
@@ -61,20 +60,29 @@ const SHADOW_OPTIONS = { type: THREE.PCFShadowMap };
 const CAMERA = { position: [23, 25, 29] as [number, number, number], fov: 35, near: 0.1, far: 150 };
 
 function LocalEnvironment() {
-  const { gl, scene } = useThree();
+  const { gl, scene, invalidate } = useThree();
+  useLayoutEffect(() => installSceneLighting(scene), [scene]);
   useEffect(() => {
-    const generator = new THREE.PMREMGenerator(gl);
-    const room = new RoomEnvironment();
-    const target = generator.fromScene(room, 0.025);
-    scene.environment = target.texture;
-    scene.environmentIntensity = 0.55;
+    const controller = new AbortController();
+    let studio: ReturnType<typeof reflectionCards> = null;
+    const intensity = scene.environmentIntensity;
+    readStudioLight(controller.signal).then(pixels => {
+      if (controller.signal.aborted) return;
+      studio = reflectionCards(gl, pixels, 64);
+      if (!studio) return;
+      scene.environment = studio.texture;
+      scene.environmentIntensity = .57;
+      invalidate();
+    }).catch(() => { /* Direct sun and fill are sufficient without reflections. */ });
     return () => {
-      scene.environment = null;
-      target.dispose();
-      room.dispose();
-      generator.dispose();
+      controller.abort();
+      if (studio && scene.environment === studio.texture) {
+        scene.environment = null;
+        scene.environmentIntensity = intensity;
+      }
+      studio?.dispose();
     };
-  }, [gl, scene]);
+  }, [gl, scene, invalidate]);
   return null;
 }
 
@@ -316,7 +324,6 @@ function Pavilion({
   reducedMotion: boolean;
   onSelect: (id: ZoneId) => void;
 }) {
-  const lang = useLang();
   const color = zone.color;
   const [hot, setHot] = useState(false);
   const rig = useRef<THREE.Group>(null);
@@ -365,22 +372,6 @@ function Pavilion({
         {zone.id === 'diagnosis' && <DiagnosisSculpture color={color} />}
         {zone.id === 'models' && <ModelSculpture color={color} />}
       </group>
-      <Html position={[0, 4, 0]} center zIndexRange={[8, 4]} className="world-label-wrap">
-        <button
-          type="button"
-          className={`world-zone-label${selected ? ' is-selected' : ''}`}
-          style={{ '--zone-color': color } as React.CSSProperties}
-          onClick={() => onSelect(zone.id)}
-        >
-          <span>
-            {zone.number} / {lang === 'zh' ? '展区' : 'ZONE'}
-          </span>
-          <strong>
-            {lang === 'zh' ? zone.zh : zone.en}
-            <ArrowUpRight size={13} />
-          </strong>
-        </button>
-      </Html>
     </group>
   );
 }
@@ -448,26 +439,13 @@ function GroundSweep({ play, reducedMotion }: { play: boolean; reducedMotion: bo
 
 function CampusFloor() {
   const dark = useTheme() === 'dark';
-  const small = useThree((state) => state.size.width < 700);
   const posts = useMemo(() => Array.from({ length: 12 }, (_, i) => -11 + i * 2), []);
   return (
     <group>
       <Block position={[0, -0.5, 0]} size={[29, 0.9, 24]} color={dark ? '#262628' : '#c4d3df'} />
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.035, 0]} receiveShadow>
         <planeGeometry args={[28.7, 23.7]} />
-        <MeshReflectorMaterial
-          resolution={small ? 128 : 256}
-          blur={small ? [0, 0] : [40, 20]}
-          mixBlur={small ? 0 : 0.75}
-          mixStrength={0.55}
-          mirror={0.14}
-          color={dark ? '#242426' : '#c5d5e0'}
-          roughness={dark ? 0.85 : 0.55}
-          metalness={0.74}
-          depthScale={0.4}
-          minDepthThreshold={0.4}
-          maxDepthThreshold={1.4}
-        />
+        <meshStandardMaterial color={dark ? '#25282b' : '#c4d0d7'} roughness={.54} metalness={.24} />
       </mesh>
       {[-1, 1].map((sign) => (
         <group key={sign}>
@@ -539,12 +517,12 @@ function SkyDome({ top, horizon, glow, glowAmount }: { top: string; horizon: str
       uGlow: { value: new THREE.Color(glow) },
       uGlowAmt: { value: glowAmount },
     },
-    vertexShader: 'varying vec3 vPos; void main() { vPos = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    vertexShader: 'varying vec3 vPos; void main() { vPos = position; gl_Position = projectionMatrix * vec4(mat3(modelViewMatrix) * position, 1.0); }',
     fragmentShader: 'varying vec3 vPos; uniform vec3 uTop; uniform vec3 uHorizon; uniform vec3 uGlow; uniform float uGlowAmt; void main() { float h = smoothstep(-10.0, 46.0, vPos.y); vec3 sky = mix(uHorizon, uTop, h); float d = vPos.y / 9.0; float band = exp(-d * d); sky = mix(sky, uGlow, band * uGlowAmt); gl_FragColor = vec4(sky, 1.0); }',
   }), [top, horizon, glow, glowAmount]);
   useEffect(() => () => material.dispose(), [material]);
   return (
-    <mesh>
+    <mesh frustumCulled={false}>
       <sphereGeometry args={[88, 20, 12]} />
       <primitive object={material} attach="material" />
     </mesh>
@@ -657,8 +635,12 @@ function WorldScene({
   onPosition,
   onNearby,
   onLoaded,
-}: WorldProps & { onLoaded: () => void }) {
-  const lang = useLang();
+  onLost,
+  signs,
+}: WorldProps & { onLoaded: () => void; signs: React.RefObject<HTMLDivElement | null> }) {
+  const models = useTourModels(equipmentFocus);
+  const tractor = models?.get('diesel');
+  const projection = useMemo(() => new THREE.Vector3(), []);
   const actor = useRef<THREE.Group>(null);
   const orbit = useRef<OrbitControlsImpl>(null);
   const vehicle = useRef(initialDriveState());
@@ -683,6 +665,7 @@ function WorldScene({
   const live = useRef(false);
   const announced = useRef(false);
   const { camera, size, invalidate, gl } = useThree();
+  useEffect(() => onLost && bindContextLoss(gl.domElement, onLost), [gl, onLost]);
   const dark = useTheme() === 'dark';
   const sky = dark
     ? { top: '#0b1b2b', horizon: '#183b53', fog: '#152c3b', glow: '#2a739c', glowAmount: 0.1, ambient: 0.85, sun: '#dfeef8' }
@@ -762,6 +745,11 @@ function WorldScene({
     };
   }, [gl, invalidate, mode, focus, equipmentFocus, reducedMotion]);
 
+  // Drei applies OrbitControls at -1. Choose its coast time before that tick.
+  useFrame((_, delta) => {
+    if (orbit.current) orbit.current.dampingFactor = orbitDamping(delta);
+  }, -2);
+
   useFrame((state, elapsed) => {
     if (!announced.current) {
       announced.current = true;
@@ -784,7 +772,7 @@ function WorldScene({
     } else vehicle.current.speed = 0;
     const current = vehicle.current;
     if (actor.current) {
-      actor.current.position.set(current.x, 0.4, current.z);
+      actor.current.position.set(current.x, 0, current.z);
       actor.current.rotation.y = current.heading;
     }
     const nextNear = nearbyZone(current.x, current.z);
@@ -808,8 +796,12 @@ function WorldScene({
         viewTarget.set(current.x, 0.5, current.z);
         viewPosition.set(current.x + 8, 7, current.z + 10);
         if (size.width < 650) viewPosition.set(current.x + 8, 11, current.z + 14);
+      } else if (equipmentFocus === 'diesel') {
+        const goal = parkedCamera(current, size.width / Math.max(1, size.height), size.width < 650);
+        viewTarget.set(...goal.look);
+        viewPosition.set(...goal.position);
       } else if (equipmentFocus && equipmentCamera(equipmentFocus, size.width < 650)) {
-        const goal = equipmentCamera(equipmentFocus, size.width < 650)!;
+        const goal = equipmentCamera(equipmentFocus, size.width < 650, size.width / Math.max(size.height, 1))!;
         viewTarget.set(...goal.look);
         viewPosition.set(...goal.position);
       } else if (focus) {
@@ -818,10 +810,11 @@ function WorldScene({
         viewPosition.set(zone.x + 9, 9, zone.z + 12);
         if (size.width < 650) viewPosition.set(zone.x + 10, 13, zone.z + 18);
       } else {
-        viewTarget.set(0, 0, 0);
-        const aspect = size.width / size.height;
-        const scale = Math.max(1, 1.25 / aspect);
-        viewPosition.set(23 * scale, 25 * scale, 29 * scale);
+        const aspect = size.width / Math.max(size.height, 1);
+        const scale = overviewScale(aspect);
+        // Lift the deck above the dock, leaving the near stands selectable.
+        viewTarget.set(1.25, 0, 2.68);
+        viewPosition.set(17 * scale, 30 * scale, 34 * scale).add(viewTarget);
         if (!reducedMotion && !userOrbit.current && !steered.current) {
           const follow = frameEase(rateFor(MOTION.ms.parallax), elapsed, false, 0.05);
           parallax.current.lerp(parallaxGoal.current, follow);
@@ -863,6 +856,32 @@ function WorldScene({
         }
       }
     }
+    // Keep the floor free of distance haze on a narrow, zoomed-out view.
+    // Ease into a softer background only when the camera approaches a stand.
+    const fog = state.scene.fog;
+    if (fog instanceof THREE.Fog) {
+      const range = orbit.current?.getDistance() ?? 50;
+      const wide = THREE.MathUtils.smoothstep(range, 6, 25);
+      fog.near = THREE.MathUtils.lerp(6.4, Math.max(48, range + 16), wide);
+      fog.far = THREE.MathUtils.lerp(16.2, Math.max(93, range + 40), wide);
+    }
+    // Position ordinary DOM buttons from the same camera pose as this
+    // frame. No secondary React roots, extra render loop or state per frame.
+    if (signs.current) {
+      camera.updateMatrixWorld();
+      for (let i = 0; i < signs.current.children.length; i++) {
+        const button = signs.current.children[i] as HTMLButtonElement;
+        const zone = WORLD_ZONES[i];
+        if (zone) projection.set(zone.x, 4.25, zone.z);
+        else projection.set(current.x, 2.15, current.z);
+        projection.project(camera);
+        button.hidden = Math.abs(projection.z) > 1 || Math.abs(projection.x) > 1 || Math.abs(projection.y) > 1;
+        if (button.hidden) continue;
+        const x = Math.round((1 + projection.x) * size.width / 2);
+        const y = Math.round((1 - projection.y) * size.height / 2);
+        button.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) translate(-50%, -100%)';
+      }
+    }
     if (streaks.current) {
       const speed = Math.abs(current.speed);
       const show = mode === 'drive' && !reducedMotion && speed > 1.1;
@@ -880,7 +899,7 @@ function WorldScene({
   return (
     <>
       <SkyDome top={sky.top} horizon={sky.horizon} glow={sky.glow} glowAmount={sky.glowAmount} />
-      <fog attach="fog" args={[sky.fog, 52, 120]} />
+      <fog attach="fog" args={[sky.fog, 115, 146]} />
       <ambientLight intensity={sky.ambient} color="#ededeb" />
       <directionalLight
         position={[-8, 18, 10]}
@@ -894,32 +913,28 @@ function WorldScene({
         shadow-camera-bottom={-18}
         shadow-camera-far={60}
         shadow-bias={-0.00015}
-        shadow-normalBias={0.025}
+        shadow-normalBias={0.009}
       />
       <directionalLight position={[8, 6, -12]} intensity={0.85} color="#a7d4ee" />
       <LocalEnvironment />
       <CampusFloor />
-      {onEquipmentSelect && <Suspense fallback={null}><CampusEquipment selected={equipmentFocus} onSelect={onEquipmentSelect} moving={equipmentMoving} reduced={reducedMotion} /></Suspense>}
+      {onEquipmentSelect && <Suspense fallback={null}><CampusEquipment models={models} selected={equipmentFocus} onSelect={onEquipmentSelect} moving={equipmentMoving} reduced={reducedMotion} /></Suspense>}
       <GroundSweep play={cinematic} reducedMotion={reducedMotion} />
       <Pollen live={live} reducedMotion={reducedMotion} />
       <WheatPatch position={[-11.2, 0.45, 3.2]} rotation={0.4} live={live} reducedMotion={reducedMotion} />
       <WheatPatch position={[11.1, 0.45, -2.4]} rotation={-0.5} live={live} reducedMotion={reducedMotion} />
-      <Flag position={[-4.6, 0, -8.2]} color="#85caff" live={live} reducedMotion={reducedMotion} />
-      <Flag position={[10.6, 0, 8.1]} color="#e9bb76" live={live} reducedMotion={reducedMotion} />
+      <Flag position={[-2.53, 0, -8.2]} color="#85caff" live={live} reducedMotion={reducedMotion} />
+      <Flag position={[12.76, 0, 6.75]} color="#e9bb76" live={live} reducedMotion={reducedMotion} />
       {WORLD_ZONES.map((zone) => (
         <Pavilion key={zone.id} zone={zone} selected={selected === zone.id} reducedMotion={reducedMotion} onSelect={onSelect} />
       ))}
       <group ref={actor} onClick={event => { event.stopPropagation(); onTractorSelect?.(); }}>
-        <ErrorBoundary FallbackComponent={WorldLost}>
+        {tractor && <primitive object={tractor} rotation-y={Math.PI} dispose={null} />}
+        {models === null && <ErrorBoundary FallbackComponent={WorldLost}>
           <Suspense fallback={null}>
-            <TractorModel />
+            <group position={[0, .4, 0]}><BackupTractor /></group>
           </Suspense>
-        </ErrorBoundary>
-          {onTractorSelect && <Html position={[0, 2, 0]} center zIndexRange={[8, 4]} className="world-label-wrap">
-            <button type="button" className="world-zone-label" onClick={onTractorSelect} aria-label={lang === 'zh' ? '中央拖拉机：查看结构与故障检测演示' : 'Central tractor: structure and fault detection demo'}>
-              <span>{lang === 'zh' ? '中央拖拉机' : 'TRACTOR'}</span><strong>{lang === 'zh' ? '结构 / 故障演示' : 'Structure / fault demo'}</strong>
-            </button>
-          </Html>}
+        </ErrorBoundary>}
       </group>
       <group ref={streaks} visible={false}>
         {[-0.42, 0, 0.42].map((x) => (
@@ -935,10 +950,11 @@ function WorldScene({
         enabled={mode === 'overview'}
         enablePan={false}
         enableDamping={!reducedMotion}
+        dampingFactor={orbitDamping()}
         minDistance={equipmentFocus ? 3 : 9}
-        maxDistance={100}
+        maxDistance={campusDistanceLimit}
         minPolarAngle={0.15}
-        maxPolarAngle={Math.PI / 2.4}
+        maxPolarAngle={equipmentFocus ? standPolarLimit : Math.PI / 2.4}
         touches={{ ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN }}
         onStart={() => {
           steered.current = true;
@@ -960,32 +976,26 @@ function WorldLost() {
 export default function ExhibitionWorld({ onLive, onLost, ...props }: WorldProps) {
   const lang = useLang();
   const [ready, setReady] = useState(false);
-  const [supported] = useState(probeWebGL);
-  const reported = useRef(false);
-  useEffect(() => {
-    if (!supported) onLost?.();
-  }, [supported, onLost]);
-  const loaded = useCallback(() => setReady(true), []);
-  const markLive = useCallback((canvas: HTMLCanvasElement) => {
-    if (reported.current) return;
-    reported.current = true;
+  const dpr = useSyncExternalStore(watchViewport, () =>
+    tourPixelRatio(!!props.equipmentFocus, window.innerWidth, window.innerHeight, window.devicePixelRatio), () => 1);
+  const signs = useRef<HTMLDivElement>(null);
+  const loaded = useCallback(() => {
+    setReady(true);
     onLive?.();
-    bindContextLoss(canvas, () => onLost?.());
-  }, [onLive, onLost]);
-  if (!supported) return <SceneFallback kind="campus" reason="unsupported" />;
+  }, [onLive]);
   return (
     <ErrorBoundary FallbackComponent={WorldLost} onError={() => onLost?.()}>
       <Canvas
         shadows={SHADOW_OPTIONS}
         camera={CAMERA}
         gl={GL_OPTIONS}
-        dpr={[1, 1.25]}
+        dpr={dpr}
         frameloop="demand"
         role="group"
         onCreated={({ gl }) => {
-          gl.toneMappingExposure = 0.8;
+          gl.toneMapping = THREE.AgXToneMapping;
+          gl.toneMappingExposure = 1.14;
           gl.domElement.style.touchAction = 'none';
-          markLive(gl.domElement);
         }}
         aria-label={
           lang === 'zh'
@@ -993,16 +1003,21 @@ export default function ExhibitionWorld({ onLive, onLost, ...props }: WorldProps
             : '3D machinery campus with three pavilions around a central plaza. Drag to orbit and pinch to zoom.'
         }
       >
-        <WorldScene {...props} onLoaded={loaded} />
+        <WorldScene {...props} signs={signs} onLoaded={loaded} onLost={onLost} />
       </Canvas>
-      {!ready && (
-        <div className="world-loading" role="status">
-          <div className="world-loading-card">
-            <span className="world-loading-ring" aria-hidden="true" />
-            <span>{lang === 'zh' ? '正在打开三维园区…' : 'Opening the 3D campus…'}</span>
-          </div>
-        </div>
-      )}
+      <div ref={signs} className="world-signs" hidden={!ready || !!props.equipmentFocus}>
+        {WORLD_ZONES.map(zone => (
+          <button type="button" key={zone.id} onClick={() => props.onSelect(zone.id)}
+            className={`world-zone-label${props.selected === zone.id ? ' is-selected' : ''}`}>
+            <span aria-hidden="true">{zone.number}</span>
+            <strong>{lang === 'zh' ? zone.zh : zone.en}<ArrowUpRight size={13} /></strong>
+          </button>
+        ))}
+        {props.onTractorSelect && <button type="button" className="world-zone-label" onClick={props.onTractorSelect}
+          aria-label={lang === 'zh' ? '中央拖拉机，查看结构与故障检测演示' : 'Central tractor, view structure and fault demo'}>
+          <strong>{lang === 'zh' ? '中央拖拉机' : 'Tractor'}<ArrowUpRight size={13} /></strong>
+        </button>}
+      </div>
     </ErrorBoundary>
   );
 }

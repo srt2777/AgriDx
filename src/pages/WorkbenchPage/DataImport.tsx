@@ -18,7 +18,8 @@ export function DataImport() {
   async function read(file: File | undefined) {
     if (!file) return; const token = ++request.current; setRows([]); setError(''); setMessage(''); setBusy(true);
     try {
-      if (file.size > MAX_FILE_BYTES || !/\.csv$/i.test(file.name)) throw new Error(t('请选择不超过 2 MB 的 UTF-8 CSV 文件。', 'Choose a UTF-8 CSV file up to 2 MB.'));
+      if (!/\.csv$/i.test(file.name)) throw new Error(t('请选择 UTF-8 编码的 CSV 文件。', 'Choose a UTF-8 CSV file.'));
+      if (file.size > MAX_FILE_BYTES) throw new Error(t('文件过大，请按日期拆分后分批导入。', 'Split the file by date and import each part separately.'));
       const parsed = parseCsv(await file.text()); if (token !== request.current) return;
       setRows(parsed); setName(file.name.slice(0, 100)); setTimeColumn(0); setValueColumn(1); setFormat('iso'); setUnit(''); setObject([work.brand?.name, work.model?.name].filter(Boolean).join(' '));
     } catch (e) { if (token === request.current) setError(e instanceof Error ? e.message : 'Import failed'); }
@@ -39,7 +40,7 @@ export function DataImport() {
     finally { setBusy(false); }
   }
   return <section className="wb-panel"><div className="wb-panel-heading"><div><p className="wb-eyebrow">LOCAL DATA</p><h2>{t('导入与字段映射', 'Import & field mapping')}</h2></div><button type="button" onClick={() => downloadFile('time_iso,value\r\n', 'sijia-observations-template.csv')}><Download size={15} />{t('下载空模板', 'Blank template')}</button></div>
-    <p className="wb-muted">{t('UTF-8 CSV · 2 MB / 5000 行 · 最多 5 个数据集。数据留在本浏览器，不上传；清除网站数据会删除记录。导入内容标为用户提供，未核验。', 'UTF-8 CSV · 2 MB / 5000 rows · up to 5 datasets. Stored in this browser, never uploaded; clearing site data removes records. Imports are unverified user observations.')}</p>
+    <p className="wb-muted">{t('支持 UTF-8 CSV，每份最多 5000 行，可保存 5 个数据集。数据仅保存在本浏览器，清除网站数据会删除记录。导入内容标为用户提供，未核验。', 'UTF-8 CSV, up to 5000 rows per file and 5 datasets. Stored in this browser only. Clearing site data removes records. Imports are unverified user observations.')}</p>
     <div className="wb-import-drop"><Upload size={26} /><label>{t('选择采集文件', 'Choose observations file')}<input type="file" accept=".csv,text/csv" disabled={busy} onChange={e => { void read(e.target.files?.[0]); e.target.value = ''; }} /></label><span>{busy ? t('读取中…', 'Reading…') : t('先选择文件，再映射时间与数值字段', 'Choose a file, then map time and value fields')}</span></div>
     {rows.length > 0 && <div className="wb-import-form"><ol className="wb-steps"><li className="is-done"><Check size={15} />{t('读取文件', 'Read file')}</li><li className="is-current">02 {t('映射字段', 'Map fields')}</li><li>03 {t('校验并保存', 'Validate & save')}</li></ol>
       <div className="wb-form-grid"><label>{t('数据集名称', 'Dataset name')}<input value={name} maxLength={100} onChange={e => setName(e.target.value)} /></label><label>{t('所属对象（自行填写）', 'Object (user supplied)')}<input value={object} maxLength={150} onChange={e => setObject(e.target.value)} /></label><label>{t('数值单位', 'Value unit')}<input value={unit} placeholder="°C / rpm / mm" maxLength={20} onChange={e => setUnit(e.target.value)} /></label>

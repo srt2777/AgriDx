@@ -14,9 +14,9 @@ export default function TractorOutline({ model, component }: { model: Object3D; 
     invalidate();
     return () => { invalidate(); };
   }, [selection, invalidate]);
-  return <EffectComposer autoClear={false} multisampling={0} enableNormalPass={false}>
+  return <EffectComposer autoClear multisampling={0} enableNormalPass={false}>
     <Outline selection={selection} visibleEdgeColor={0x30b67a} hiddenEdgeColor={0x30b67a}
       edgeStrength={3} resolutionScale={.75} xRay={false} blur={false} />
-    <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
+    <ToneMapping mode={ToneMappingMode.AGX} />
   </EffectComposer>;
 }

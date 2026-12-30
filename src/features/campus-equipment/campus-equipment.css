@@ -30,10 +30,6 @@
 .equipment-locate { color: var(--primary); margin-top: auto; font-size: 11px; }
 .campus-equipment-label { min-width: 150px; background: var(--card); }
 .campus-equipment-label small { display: block; color: var(--muted-foreground); font-size: 10px; margin-top: 5px; }
-.campus-equipment-detail dl { font-size: 12px; line-height: 1.9; margin-top: 15px; }
-.campus-equipment-detail dt { color: var(--muted-foreground); margin-top: 8px; }
-.campus-equipment-detail > p { font-size: 12px; line-height: 1.8; margin-top: 12px; }
-.expo-zone-card.campus-equipment-detail .floating-panel-content > p { display: block; }
 @media (max-width: 900px) { .campus-equipment-list { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 600px) {
   .campus-equipment-catalog { margin: 20px 14px; padding: 18px; }
@@ -42,4 +38,112 @@
   .campus-equipment-overview { gap: 16px; }
   .campus-equipment-overview figure { flex-basis: 95px; width: 95px; }
   .campus-equipment-overview dl { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
+}
+
+/* Allocate actual space to the viewer. On narrow screens the record belongs
+   below the canvas, clear of both the vehicle and the navigation controls. */
+.new-version-shell .expo-page .expo-world-stage {
+  --tour-tray: clamp(256px, 24vw, 310px);
+  --tour-tools: 78px;
+  container: tour / inline-size;
+  scroll-margin-top: 70px;
+}
+.new-version-shell .expo-page .expo-world-stage .expo-world-canvas { inset: 0; }
+.new-version-shell .expo-page .expo-world-stage[data-equipment] .expo-world-vignette { opacity: .2; }
+.new-version-shell .expo-page .expo-world-stage[data-equipment] .expo-world-canvas,
+.new-version-shell .expo-page .expo-world-stage[data-equipment] .expo-world-vignette {
+  right: var(--tour-tray);
+}
+.new-version-shell .expo-page .expo-world-stage[data-equipment] .expo-world-bottom {
+  right: calc(var(--tour-tray) + 30px);
+}
+.expo-world-stage .campus-machine-panel {
+  --ui-panel-origin: 100% 50%;
+  position: absolute;
+  z-index: 14;
+  inset: 0 0 0 auto;
+  width: var(--tour-tray);
+  padding: 24px 18px;
+  border-left: 1px solid var(--border);
+  color: var(--foreground);
+  background: var(--card);
+  overflow: auto;
+  overscroll-behavior: contain;
+  line-height: 1.45;
+}
+.campus-machine-panel > header { display: flex; align-items: start; gap: 8px; justify-content: space-between; }
+.campus-machine-panel > header span,
+.campus-machine-panel details :is(p, dt) { color: var(--muted-foreground); font-size: var(--ui-caption, 12px); }
+.campus-machine-panel h2 { font-size: clamp(1.05rem, 1.6vw, 1.25rem); font-weight: 600; margin-top: 5px; }
+.campus-machine-panel > header button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+.campus-machine-panel .campus-quick {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 8px; margin: 22px 0 16px;
+}
+.campus-machine-panel :is(a, summary) { font-size: var(--ui-body-sm, 14px); font-weight: 500; cursor: pointer; }
+.campus-machine-panel a { display: flex; align-items: center; justify-content: space-between; gap: 6px; min-height: 44px; }
+.campus-machine-panel .campus-quick :is(a, button) {
+  display: flex; align-items: center; justify-content: center; min-height: 44px; gap: .38rem;
+  color: var(--surface-blue); border: none; border-radius: var(--field-radius); padding: .4rem;
+  background: transparent; font: inherit; font-size: var(--ui-label); font-weight: 550; cursor: pointer;
+}
+.campus-machine-panel .campus-quick .campus-inspect {
+  grid-column: 1 / -1; padding-inline: 12px;
+  background: var(--field-action); color: var(--field-on-action);
+}
+.campus-machine-panel .campus-quick .campus-inspect svg:last-child { margin-left: auto; }
+.campus-machine-panel .campus-quick .campus-inspect:hover { background: var(--field-hover); }
+.campus-machine-panel .campus-quick .campus-field {
+  grid-column: 1 / -1; border: 1px solid var(--surface-rule);
+}
+.campus-machine-panel :is(button, a, summary):focus-visible { outline: 2px solid var(--surface-blue); outline-offset: 2px; }
+.campus-machine-panel > header button:hover,
+.campus-machine-panel .campus-quick :is(button, a:not(.campus-inspect)):hover { background: var(--surface-tint); }
+.campus-machine-panel details { border-top: 1px solid var(--border); }
+.campus-machine-panel summary { line-height: 44px; }
+.campus-machine-panel dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 12px; align-items: baseline; margin: 16px 0; }
+.campus-machine-panel dd { font-size: .875rem; }
+.campus-machine-panel details a { color: var(--primary); border-top: 1px solid var(--border); }
+@container tour (max-width: 370px) {
+  .campus-machine-panel .campus-category { display: none; }
+}
+@container tour (max-width: 820px) {
+  .new-version-shell .expo-page .expo-world-stage[data-equipment] .expo-world-canvas,
+  .new-version-shell .expo-page .expo-world-stage[data-equipment] .expo-world-vignette {
+    inset: 0 0 calc(var(--tour-tools) + 164px);
+  }
+  .new-version-shell .expo-page .expo-world-stage[data-equipment] .expo-world-bottom {
+    left: 10px;
+    right: 10px;
+    bottom: 12px;
+  }
+  .expo-world-stage .campus-machine-panel {
+    --ui-panel-origin: 50% 100%;
+    inset: auto 0 var(--tour-tools) 0;
+    width: auto;
+    height: 164px;
+    padding: 10px 16px 0;
+    border: 0;
+    border-top: 1px solid var(--border);
+  }
+  .expo-world-stage .campus-machine-panel:has(details[open]) { height: auto; max-height: calc(100% - 102px); }
+  .campus-machine-panel h2 { margin-top: 0; font-size: 1rem; }
+  .campus-machine-panel .campus-quick {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+    gap: .2rem; margin: .45rem 0 0;
+  }
+  .campus-machine-panel .campus-quick :is(a, button, .campus-inspect, .campus-field) {
+    grid-column: auto; flex-direction: column; border: 0; gap: .2rem;
+    min-height: 52px; padding: .35rem 0; font-size: .8rem; line-height: 1.25;
+  }
+  .campus-machine-panel .campus-quick .campus-inspect svg:last-child { display: none; }
+  .campus-machine-panel summary { line-height: 40px; }
+  .campus-machine-panel details { border-top: 0; }
+  .expo-world-stage .world-zone-label > span, .expo-world-stage .world-zone-label strong svg { display: none; }
 }

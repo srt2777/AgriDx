@@ -124,8 +124,8 @@ export const SHOWROOM_ZONES: ShowroomZone[] = [
     color: '#2e7d46',
     taglineZh: '鸿鹄 T70 · 中央主展区',
     taglineEn: 'Honghu T70 · Main exhibit',
-    bodyZh: '鸿鹄 T70 智能拖拉机：北斗定位、激光雷达与多路摄像头协同感知，农业绿与白色涂装，车漆带清漆层高光。点击车身传感器热点查看标注；按 E 上车驾驶，车轮转动、方向盘联动。',
-    bodyEn: 'The Honghu T70 smart tractor: BeiDou positioning, lidar and cameras sensing together. Tap a sensor hotspot for its label; press E to drive — wheels turn and the steering follows.',
+    bodyZh: '鸿鹄 T70 电动无人拖拉机。选择“看车”环绕整机，打开“标注”查看北斗天线、车顶传感器和电池舱。用方向键或摇杆驾驶。',
+    bodyEn: 'Explore the Honghu T70 electric tractor in Orbit. Show Labels for the BeiDou antenna, roof sensors and battery bay. Drive with the arrow keys or joystick.',
   },
   {
     id: 'diagnosis',
@@ -313,6 +313,18 @@ export function startingQuality(width: number, cores?: number, memoryGiB?: numbe
   if (width < 740 || (memoryGiB ?? Infinity) <= 2 || (cores ?? Infinity) <= 2) return 'low';
   if (width < 1180 || (memoryGiB ?? Infinity) <= 4 || (cores ?? Infinity) <= 4) return 'medium';
   return 'high';
+}
+
+/** Limit simultaneous colour, depth and antialiasing buffers on large and
+ * high-density displays. Still capture has a separate, temporary surface. */
+const fieldPixels: Record<QualityId, number> = {
+  high: 2048 * 1280,
+  medium: 1600 * 1200,
+  low: 1280 * 800,
+};
+export function fieldPixelRatio(quality: QualityId, width: number, height: number, density: number) {
+  const limit = Math.sqrt(fieldPixels[quality] / Math.max(1, width * height));
+  return Math.min(QUALITY_TIERS[quality].pixelRatio, density > 0 ? density : 1, limit);
 }
 
 export const QUALITY_TIERS: Record<QualityId, QualityTier> = {

@@ -3,15 +3,17 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { getEventListeners } from 'node:events';
 import { test } from 'node:test';
-import { Box3, DataTexture, Mesh, PerspectiveCamera, Spherical, Vector3, type Object3D } from 'three';
+import sharp from 'sharp';
+import { Box3, DataTexture, Mesh, PerspectiveCamera, Raycaster, Spherical, Vector2, Vector3, type Object3D } from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
-import { assemblyLabel, assemblies, exhibit, exhibitPath, hallAssets, isDevice, matchingEquipment, modelQuery,
+import { assemblyFocus, assemblyLabel, assemblies, exhibit, exhibitPath, hallAssets, isDevice, matchingEquipment, modelQuery,
   type CameraView, type DeviceId } from '../src/features/campus-equipment/inspection';
-import { cameraDirection, fitPerspective, glideView, type VertexGroup } from '../src/features/campus-equipment/camera-fit';
+import { cameraDirection, detailVertices, fitPerspective, glideView, resizeOrbit, verticalLimit, type VertexGroup } from '../src/features/campus-equipment/camera-fit';
 import { exhibitDimensions } from '../src/features/campus-equipment/exhibit-dimensions';
 import { HALL_EXAMPLE_DEVICES } from '../src/features/campus-equipment/hall-example-data';
 import { attachInspectionOrbit } from '../src/features/campus-equipment/inspection-resources';
+import { motionDetail } from '../src/features/campus-equipment/motion-detail';
 import { viewerLighting } from '../src/lib/viewer-lighting';
 
 test('leaving the gallery releases the original keyboard target, even mid-Control or after detachment', () => {
@@ -71,14 +73,17 @@ test('the specular lookup shares pixel data but has separate lifetimes for concu
 
 const near = (a: number, b: number, tolerance = .0001) => assert.ok(Math.abs(a - b) <= tolerance, a + ' vs ' + b);
 const digest = (data: Buffer) => createHash('sha256').update(data).digest('hex').slice(0, 12);
-const read = (id: DeviceId, kind: 'glb' | 'webp') => readFile(new URL('../public/' + exhibitPath(id, kind), import.meta.url));
+const read = (id: DeviceId, kind: 'glb' | 'webp' | 'studio') => readFile(new URL('../public/' + exhibitPath(id, kind), import.meta.url));
 
 function pointsIn(node: Object3D) {
   const points: number[] = [];
   let triangles = 0;
   node.traverse(obj => {
     if (!(obj instanceof Mesh)) return;
-    const { position, normal } = obj.geometry.attributes;
+    const { position, normal, color } = obj.geometry.attributes;
+    assert.equal(position.count, color.count);
+    assert.equal(color.itemSize, 4);
+    assert.equal(color.normalized, true);
     assert.equal(position.count, normal.count);
     assert.equal(obj.geometry.index.count % 3, 0);
     triangles += obj.geometry.index.count / 3;
@@ -86,6 +91,9 @@ function pointsIn(node: Object3D) {
     for (let i = 0; i < position.count; i++) {
       v.fromBufferAttribute(position, i).applyMatrix4(obj.matrixWorld);
       points.push(v.x, v.y, v.z);
+      if (color.getW(i) !== 1 || color.getX(i) !== color.getY(i) || color.getY(i) !== color.getZ(i)) {
+        assert.fail('the visibility attribute must not tint a surface or change its alpha');
+      }
       const n = v.fromBufferAttribute(normal, i).length();
       if (n < .99 || n > 1.01 || !Number.isFinite(n)) assert.fail('invalid surface normal in ' + node.name);
     }
@@ -95,8 +103,8 @@ function pointsIn(node: Object3D) {
 }
 
 function insideViewport(id: DeviceId, groups: VertexGroup[], aspect: number, view: CameraView) {
-  const pose = fitPerspective(groups, cameraDirection(view, id), aspect, 34);
-  const camera = new PerspectiveCamera(34, aspect, .01, 80);
+  const pose = fitPerspective(groups, cameraDirection(view, id), aspect, 24, .892);
+  const camera = new PerspectiveCamera(24, aspect, .01, 80);
   camera.position.setFromSpherical(pose.orbit).add(pose.target);
   camera.lookAt(pose.target);
   camera.updateMatrixWorld();
@@ -109,7 +117,75 @@ function insideViewport(id: DeviceId, groups: VertexGroup[], aspect: number, vie
       if (!(Math.abs(v.z) < 1)) assert.fail('vertex clipped by depth plane');
     }
   }
-  near(span, .86);
+  near(span, .892);
+}
+
+test('compact framing leaves both tool strips clear without shrinking a wide header', () => {
+  const width = 290, height = 336;
+  const camera = new PerspectiveCamera(24, width / height, .01, 80);
+  for (const [w, h, wide] of [[2.1, .65, true], [1, 2, false]] as const) {
+    const xyz = Float32Array.from([-w, -h, 0, w, h, 0]);
+    const pose = fitPerspective([{ xyz, shift: new Vector3() }], new Vector3(0, 0, 1),
+      camera.aspect, camera.fov, .892, verticalLimit(height, .892));
+    camera.position.setFromSpherical(pose.orbit).add(pose.target);
+    camera.lookAt(pose.target);
+    camera.updateMatrixWorld();
+    for (const start of [0, 3]) {
+      const p = new Vector3().fromArray(xyz, start).project(camera);
+      const clearance = (1 - Math.abs(p.y)) * height / 2;
+      assert.ok(clearance >= 62.99);
+      if (wide) near(Math.abs(p.x), .892);
+      else near(clearance, 63);
+    }
+  }
+  near(verticalLimit(920, .66), .66);
+});
+
+test('resizing after an orbit keeps the chosen angle, target and relative zoom', () => {
+  const start = { target: new Vector3(.7, .4, -.3), orbit: new Spherical(3.7, .97, -1.76) };
+  const full = resizeOrbit(start, .82, .54);
+  assert.notEqual(full.orbit, start.orbit);
+  assert.notEqual(full.target, start.target);
+  near(start.orbit.radius, 3.7);
+  near(full.orbit.radius * .54, start.orbit.radius * .82);
+  const landscape = resizeOrbit(full, .54, 1.8);
+  const compact = resizeOrbit(landscape, 1.8, .82);
+  for (const pose of [full, landscape, compact]) {
+    near(pose.orbit.phi, start.orbit.phi);
+    near(pose.orbit.theta, start.orbit.theta);
+    near(pose.target.distanceTo(start.target), 0);
+  }
+  near(compact.orbit.radius, start.orbit.radius);
+});
+
+// The width of a drill or cutter can be many times the height of each
+// working part. Opening a detail should show metal where the user is looking,
+// not just fit the bounding box or centre a hidden assembly.
+function checkWorkingParts(id: DeviceId, scene: Object3D, xyz: Float32Array, key: string, scale: number) {
+  const { view } = assemblyFocus(id, key);
+  const detail = detailVertices(id, key, view, xyz, scale);
+  if (key === 'knife' || key === 'meter') {
+    assert.ok(detail.length > 0 && detail.length < xyz.length / 2);
+    assert.equal(detailVertices(id, key, 'front', xyz, scale), xyz);
+  }
+  const ray = new Raycaster();
+  for (const aspect of [.72, 1.73]) {
+    const direction = cameraDirection(view, id);
+    const pose = fitPerspective([{ xyz: detail, shift: new Vector3() }], direction, aspect, 24, .66);
+    const eye = new PerspectiveCamera(24, aspect, .01, 80);
+    // The gallery scales every model into a three-unit cube. The independent
+    // glTF scene used by these tests is in the original metre coordinates.
+    eye.position.setFromSpherical(pose.orbit).add(pose.target).divideScalar(scale);
+    eye.lookAt(pose.target.divideScalar(scale));
+    eye.updateMatrixWorld();
+    const visible = [[0, 0], [.24, 0], [-.24, 0], [0, .22], [0, -.22], [.14, 0], [-.14, 0]].some(([x, y]) => {
+      ray.setFromCamera(new Vector2(x, y), eye);
+      const first = ray.intersectObject(scene).find(hit =>
+        hit.object instanceof Mesh && !hit.object.material.transparent);
+      return first && scene.getObjectByName(key)!.getObjectById(first.object.id);
+    });
+    assert.ok(visible, id + '/' + key + ' at ' + aspect);
+  }
 }
 
 test('twelve curated exhibits each have a real local poster, decodable model and addressable assembly meshes', async () => {
@@ -118,13 +194,22 @@ test('twelve curated exhibits each have a real local poster, decodable model and
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   for (const id of ids) {
     assert.ok(isDevice(id));
-    const { assemblies: names, model, poster, triangles } = hallAssets[id];
+    const { assemblies: names, model, poster, studio, triangles } = hallAssets[id];
     const image = await read(id, 'webp');
     assert.equal(image.toString('ascii', 8, 12), 'WEBP');
     assert.equal(digest(image), poster);
+    const full = await read(id, 'studio');
+    assert.equal(digest(full), studio);
+    assert.notEqual(studio, poster);
+    assert.equal(exhibitPath(id, 'studio'), 'models/campus/studio/' + id + '.webp?v=' + studio);
+    const thumb = await sharp(image).metadata(), photo = await sharp(full).metadata();
+    assert.equal(photo.format, 'webp');
+    assert.ok(thumb.hasAlpha && photo.hasAlpha && thumb.width <= 720 && photo.width >= 1920);
+    near(thumb.height / thumb.width, photo.height / photo.width, .002);
     const bytes = await read(id, 'glb');
     assert.equal(digest(bytes), model);
-    const { scene } = await loader.parseAsync(Uint8Array.from(bytes).buffer, '');
+    const gltf = await loader.parseAsync(Uint8Array.from(bytes).buffer, '');
+    const { scene } = gltf;
     scene.updateMatrixWorld(true);
     assert.deepEqual(scene.children.map(c => c.userData.assembly), names);
     const box = new Box3().setFromObject(scene, true);
@@ -142,6 +227,30 @@ test('twelve curated exhibits each have a real local poster, decodable model and
     insideViewport(id, parts, .69, 'angle');
     insideViewport(id, parts.map(p => ({ ...p, shift: new Vector3() })), 1.73, 'side');
     const bounds = (name: string) => new Box3().setFromObject(scene.getObjectByName(name)!, true);
+    // Each intended support touches the ground. A global bounding box can
+    // hide a floating axle or the deployed parking jack of the drill.
+    const supports: Partial<Record<DeviceId, string[]>> = {
+      b1: ['frame', 'wheel', 'press'], b3: ['wheel', 'press'],
+      c1: ['tracks'], d1: ['skids'], d2: ['mount'],
+    };
+    const grounded = supports[id] ?? ['front', 'rear'];
+    for (const name of grounded) near(bounds(name).min.y, 0);
+
+    // Rear lamps and the fender returns are asymmetric. Their outer box
+    // does not locate an axle. Independently check rim and tyre centres.
+    const axleZ = (name: 'front' | 'rear') => {
+      const rim = new Box3(), tyre = new Box3();
+      scene.getObjectByName(name)!.traverse(obj => {
+        if (!(obj instanceof Mesh)) return;
+        if (obj.material.name === 'rim') rim.expandByObject(obj, true);
+        if (obj.material.name === 'rubber') tyre.expandByObject(obj, true);
+      });
+      assert.ok(!tyre.isEmpty() && !rim.isEmpty(), id + ' · ' + name);
+      const centre = rim.getCenter(new Vector3());
+      near(centre.z, tyre.getCenter(new Vector3()).z);
+      near(centre.y, tyre.getCenter(new Vector3()).y);
+      return centre.z;
+    };
     for (const m of exhibitDimensions[id]?.measurements ?? []) {
       const distance = new Vector3(...m.from).distanceTo(new Vector3(...m.to));
       near(distance, m.mm / 1000);
@@ -150,8 +259,8 @@ test('twelve curated exhibits each have a real local poster, decodable model and
       if (m.key === 'width') near(distance, size.x);
       if (m.key === 'height') near(distance, size.y);
       if (m.key === 'wheelbase') {
-        near(m.from[2], bounds('rear').getCenter(new Vector3()).z);
-        near(m.to[2], bounds('front').getCenter(new Vector3()).z);
+        near(m.from[2], axleZ('rear'));
+        near(m.to[2], axleZ('front'));
       }
       const ruler = { xyz: Float32Array.from([...m.from, ...m.to], x => x * scale), shift: new Vector3() };
       insideViewport(id, [...parts.map(p => ({ ...p, shift: new Vector3() })), ruler], .64, m.view);
@@ -160,16 +269,14 @@ test('twelve curated exhibits each have a real local poster, decodable model and
     if (id === 'a1' || id === 'a3' || id === 'b2') {
       const [width, length, height, distance] = tractors[id];
       near(size.x, width); near(size.z, length); near(size.y, height);
-      near(bounds('front').min.y, 0); near(bounds('rear').min.y, 0);
-      near(bounds('front').getCenter(new Vector3()).z - bounds('rear').getCenter(new Vector3()).z, distance);
+      near(axleZ('front') - axleZ('rear'), distance);
       assert.equal(exhibitDimensions[id]?.measurements.length, 4);
     }
     if (id === 'a2') {
       // MR47 G4 in OMAL249104. The H1 tractor has a different wheelbase.
       near(size.x, 2.806); near(size.z, 5.58); near(size.y, 3.05);
       near(bounds('cab').max.y, 3.05);
-      near(bounds('front').min.y, 0); near(bounds('rear').min.y, 0);
-      near(bounds('front').getCenter(new Vector3()).z - bounds('rear').getCenter(new Vector3()).z, 2.8);
+      near(axleZ('front') - axleZ('rear'), 2.8);
       near(bounds('frontHitch').max.z, box.max.z);
       assert.ok(!names.includes('ballast'));
     }
@@ -192,6 +299,23 @@ test('twelve curated exhibits each have a real local poster, decodable model and
         }
       });
       assert.equal(caps.size, 4);
+      for (const station of caps.values()) {
+        near(station.getCenter(new Vector3()).y, .8);
+        near(station.getSize(new Vector3()).y, .055);
+      }
+      const tips: Vector3[] = [];
+      scene.getObjectByName('rotor')!.traverse(obj => {
+        if (!(obj instanceof Mesh) || obj.material.name !== 'trim') return;
+        const position = obj.geometry.getAttribute('position');
+        const v = new Vector3();
+        for (let i = 0; i < position.count; i++) {
+          v.fromBufferAttribute(position, i).applyMatrix4(obj.matrixWorld);
+          // Within each safety stripe all vertices are closer together
+          // than the separation between any two tips.
+          if (!tips.some(t => t.distanceTo(v) < .10)) tips.push(v.clone());
+        }
+      });
+      assert.equal(tips.length, 8);
       const a = caps.get('1/1')!.getCenter(new Vector3()), b = caps.get('-1/-1')!.getCenter(new Vector3());
       near(Math.hypot(a.x - b.x, a.z - b.z), 2.27);
     }
@@ -199,12 +323,11 @@ test('twelve curated exhibits each have a real local poster, decodable model and
       const rotor = bounds('threshing').getSize(new Vector3());
       near(rotor.z, 3.124); near(rotor.y, .762); near(rotor.x, .762);
       near(bounds('knife').getSize(new Vector3()).x, 10.668);
+      checkWorkingParts(id, scene, parts[names.indexOf('knife')].xyz, 'knife', scale);
       near(bounds('feeder').getSize(new Vector3()).x, 1.397);
-      near(bounds('front').min.y, 0); near(bounds('rear').min.y, 0);
     }
     if (id === 'b1') {
       near(bounds('wheel').max.y, .9);
-      near(bounds('wheel').min.y, 0);
       assert.ok(scene.getObjectByName('drive'));
     }
     if (id === 'd2') {
@@ -221,12 +344,14 @@ test('twelve curated exhibits each have a real local poster, decodable model and
     if (id === 'd3') {
       near(bounds('frame').min.y, .13);
       for (const name of ['front', 'rear']) {
-        near(bounds(name).min.y, 0); near(bounds(name).max.y, .336);
+        near(bounds(name).max.y, .336);
         near(bounds(name).getSize(new Vector3()).z, .336);
       }
     }
     if (id === 'b1' || id === 'b3') {
-      // The 24 separate rubber contact bands retain their row spacing.
+      const targets = id === 'b1' ? ['opener', 'press', 'meter'] : ['opener', 'press'];
+      for (const key of targets) checkWorkingParts(id, scene, parts[names.indexOf(key)].xyz, key, scale);
+      // A single tread on the drill and two separate closing tyres per row on the planter.
       const xs: number[] = [];
       scene.getObjectByName('press')!.traverse(obj => {
         if (obj instanceof Mesh && obj.material.name === 'rubber') {
@@ -236,11 +361,56 @@ test('twelve curated exhibits each have a real local poster, decodable model and
       });
       xs.sort((a, b) => a - b);
       const faces = xs.filter((val, i) => !i || val - xs[i - 1] > .001);
-      assert.equal(faces.length, 48);
-      near(bounds('press').min.y, 0);
+      const perRow = id === 'b1' ? 2 : 4;
+      assert.equal(faces.length, 24 * perRow);
       const spacing = id === 'b1' ? .15 : .508;
-      for (let i = 2; i < faces.length; i += 2) near(faces[i] - faces[i - 2], spacing);
-      for (let i = 0; i < faces.length; i += 2) near(faces[i + 1] - faces[i], .103);
+      for (let row = 0; row < 24; row++) {
+        const i = row * perRow;
+        const centre = (row - 11.5) * spacing;
+        near(faces[i], centre - .0515);
+        near(faces[i + perRow - 1], centre + .0515);
+        if (id === 'b3') {
+          near(faces[i + 1], centre - .0195);
+          near(faces[i + 2], centre + .0195);
+        }
+      }
+      const pitch = exhibitDimensions[id]!.measurements.find(m => m.key === 'pitch')!;
+      near(pitch.from[0], -spacing / 2);
+      near(pitch.to[0], spacing / 2);
+    }
+
+    // Extra index ranges may only change the drawn triangles while in
+    // motion. Bounds, assemblies and the original full indices are stable.
+    const original = new Map<Mesh, Uint16Array | Uint32Array>();
+    scene.traverse(node => {
+      if (node instanceof Mesh) original.set(node, node.geometry.index.array);
+    });
+    const detail = await motionDetail(gltf);
+    detail(true);
+    let moving = 0;
+    for (const [mesh, indices] of original) {
+      const geometry = mesh.geometry;
+      const { start, count } = geometry.drawRange;
+      if (!start) {
+        assert.equal(geometry.index.array, indices);
+        moving += indices.length / 3;
+        continue;
+      }
+      assert.equal(start, indices.length);
+      const range = geometry.index.array.subarray(start, start + count);
+      const vertices = geometry.attributes.position.count;
+      assert.ok(count > 0 && count < start && count % 3 === 0 && range.length === count);
+      assert.ok(range.every((i: number) => i < vertices));
+      moving += count / 3;
+    }
+    assert.ok(moving <= triangles);
+    if (id === 'a2') assert.ok(moving < triangles / 2);
+    detail(false);
+    for (const [mesh, indices] of original) {
+      const { start, count } = mesh.geometry.drawRange;
+      assert.equal(start, 0);
+      assert.equal(Math.min(count, mesh.geometry.index.count), indices.length);
+      assert.deepEqual(mesh.geometry.index.array.subarray(0, indices.length), indices);
     }
   }
 });

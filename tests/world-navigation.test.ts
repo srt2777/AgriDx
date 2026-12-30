@@ -4,6 +4,7 @@ import {
   initialDriveState,
   isWalkable,
   nearbyZone,
+  parkedCamera,
   planRoute,
   stepDrive,
   stepRoute,
@@ -80,4 +81,24 @@ test('四个展区及园区外沿可自动到达任一展区，沿途不穿过�
       assert.ok(Math.hypot(state.x - zone.arrival[0], state.z - zone.arrival[1]) < 0.1);
       assert.equal(nearbyZone(state.x, state.z), zone.id);
     }
+});
+
+test('central inspection follows the parked diesel and avoids pavilions along its line of sight', () => {
+  const parked = initialDriveState();
+  const right = stepDrive(parked, new Set(['right']), .05);
+  for (const location of [parked, right, { x: -3, z: 1, heading: 1 }, { x: 2.8, z: -3, heading: -2 }]) {
+    if (!isWalkable(location.x, location.z)) continue;
+    for (const [aspect, compact] of [[.6, true], [1, true], [1.35, true], [1.8, false]] as const) {
+      const { look, position } = parkedCamera(location, aspect, compact);
+      assert.equal(look[0], location.x);
+      assert.equal(look[2], location.z);
+      const radius = Math.hypot(position[0] - look[0], position[2] - look[2]);
+      assert.ok(radius > 4 && radius < 9);
+      for (let n = 0; n <= 20; n++) {
+        const x = look[0] + (position[0] - look[0]) * n / 20;
+        const z = look[2] + (position[2] - look[2]) * n / 20;
+        assert.ok(WORLD_ZONES.every(zone => Math.hypot(x - zone.x, z - zone.z) >= 3.09));
+      }
+    }
+  }
 });

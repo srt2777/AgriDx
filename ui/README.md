@@ -1,8 +1,14 @@
 # 司稼 · 农机工作台
 
-首页和功能页共用一套导航、字体、表单及交互状态。首页的手册、知识图谱、部件拆解分别采用带拖拉机标识的手册、齿轮点阵和分解轮毂。农田绿表示主操作，金色提示需要关注的信息，风险和错误另有文字与图标。材料图、天气及模型保留各自的数据含义。
+首页和功能页共用一套导航、字体、表单及交互状态。常用工具用书本、相连的节点和分层轮廓表示机型手册、知识图谱和整机拆解。三枚图标采用一致的线宽和一处金色标记。农田绿表示主操作，金色提示需要关注的信息，风险和错误另有文字与图标。材料图、天气及模型保留各自的数据含义。
 
 ![农机工作台](screenshots/home.webp)
+
+## 看整机与部件
+
+在农机展厅打开机型，拖动模型可绕车查看。点「产品图」检查车漆、玻璃和金属细节，双指缩放时以两指中点取景。点选被外壳挡住的部件可单独查看，点「显示周边部件」看它在整机上的位置。参考尺寸按展机配置标注，实车维修请核对铭牌和对应手册。
+
+![约翰迪尔 6M-2104 展机与部件浏览](screenshots/equipment.webp)
 
 ## 从目录查到原表
 
@@ -24,4 +30,4 @@
 
 - [字体与数字](../src/typography.css)和[画布字体](../src/lib/canvas-font.ts)使用现有系统字形，短编号、单位和故障码保持可读。
 - [颜色、边框和表面](../src/styles/surface.css)与[控件状态](../src/styles/platform.css)覆盖焦点、禁用、选中、深色和触摸。图表区分数据系列与警示语义。
-- [首页插图](../src/pages/ExhibitionPage/FieldArt.tsx)、[页面导航](../docs/modern-navigation.md)、[智能诊断](../src/pages/ChatPage/ChatPage.tsx)、[验证记录](VALIDATION.md)。
+- [常用工具图标](../src/pages/ExhibitionPage/FieldArt.tsx)、[页面导航](../docs/modern-navigation.md)、[智能诊断](../src/pages/ChatPage/ChatPage.tsx)、[验证记录](VALIDATION.md)。

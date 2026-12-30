@@ -4928,6 +4928,13 @@
       "base": "4.1.557",
       "version": "4.1.558",
       "date": "2026-12-29"
+    },
+    {
+      "id": "photographic-hall-20261229",
+      "kind": "feature",
+      "base": "4.1.558",
+      "version": "4.1.559",
+      "date": "2026-12-30"
     }
   ]
 }

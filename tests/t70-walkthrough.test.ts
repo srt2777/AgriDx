@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-import { resolveSelection, partTitle } from '../src/components/parts-tractor/parts-catalog';
-import { T70_WALKTHROUGH } from '../src/components/parts-tractor/parts-models';
+import { resolveSelection, partTitle, t70ModelPath } from '../src/components/parts-tractor/parts-catalog';
+import { PARTS_SHOWCASE, T70_WALKTHROUGH } from '../src/components/parts-tractor/parts-models';
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
@@ -12,15 +13,22 @@ test('T70 导览与工坊复用渲染、解码和顶点色处理', () => {
   const stage = read('../src/components/parts-tractor/PartsTractorScene.tsx');
   const model = read('../src/components/TractorModel.tsx');
   const loader = read('../src/components/parts-tractor/load-parts-tractor.ts');
-  assert.match(info, /models\/t70-parts\/t70_parts_meshopt\.glb/);
+  const asset = read('../src/lib/studio-model.ts');
+  const path = 'models/t70-parts/t70_parts_meshopt.glb';
+  const version = createHash('sha256').update(readFileSync(new URL('../public/' + path, import.meta.url))).digest('hex').slice(0, 12);
+  assert.equal(t70ModelPath, path + '?v=' + version);
+  assert.equal(PARTS_SHOWCASE.t70.file, t70ModelPath);
+  assert.match(info, /HONGHU_T70_PARTS_URL = publicAsset\(t70ModelPath\)/);
   assert.match(stage, /loadPartsTractor\(url/);
   assert.match(stage, /catalogByName\(name, modelId\)/);
-  assert.match(model, /three\/examples\/jsm\/libs\/meshopt_decoder\.module\.js/);
-  assert.match(model, /loader\.setMeshoptDecoder\(MeshoptDecoder\)/);
-  assert.match(model, /await MeshoptDecoder\.ready/);
+  assert.match(asset, /three\/examples\/jsm\/libs\/meshopt_decoder\.module\.js/);
+  assert.match(asset, /loader\.setMeshoptDecoder\(MeshoptDecoder\)/);
+  assert.match(asset, /await MeshoptDecoder\.ready/);
+  assert.match(asset, /readPackagedModel\(url, signal\)/);
+  assert.match(model, /useStudioModel\(props\.modelUrl\)/);
   assert.match(model, /copy\.vertexColors = false/);
   assert.match(loader, /paint\.vertexColors = false/);
-  assert.match(loader, /loader\.setMeshoptDecoder\(MeshoptDecoder\)/);
+  assert.match(loader, /readStudioModel\(url, signal\)/);
 });
 
 test('T70 四个导览位置都有可用的中英文部件，只有电池舱需要透视', () => {

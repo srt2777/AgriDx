@@ -7,8 +7,24 @@ import { catalogByName, catalogParts, hoverLabel, partTitle, selectionForPart, t
 import { faultList, partExample } from '../src/components/parts-tractor/part-faults';
 import { studioGround } from '../src/components/parts-tractor/studio-rendering';
 import { preparePartsRoot } from '../src/components/parts-tractor/load-parts-tractor';
-import { DEFAULT_PARTS_MODEL, orderedParts } from '../src/components/parts-tractor/parts-models';
+import { DEFAULT_PARTS_MODEL, orderedParts, studioEntry } from '../src/components/parts-tractor/parts-models';
 import { explodedPosition, partVisual, smoothstep, studioTransition, visualSets } from '../src/components/parts-tractor/parts-motion';
+
+test('workshop routes keep the diesel selection and never apply an unknown model to the T70', () => {
+  const request = (s: string) => studioEntry(new URLSearchParams(s));
+  assert.deepEqual(request(''), { model: 't70', selection: null });
+  assert.deepEqual(request('part=battery_box'), { model: 't70', selection: 'battery_box' });
+  assert.deepEqual(request('part=engine'), { model: 't70', selection: null });
+  assert.deepEqual(request('machine=diesel&part=battery_box'), { model: 'diesel', selection: null });
+  assert.deepEqual(request('machine=unrelated&part=wheel_fl'), { model: 't70', selection: null });
+  for (const model of ['diesel', 't70'] as const) {
+    for (const part of catalogParts(model)) {
+      const href = 'machine=' + model + '&part=';
+      assert.deepEqual(request(href + part.name), { model, selection: selectionForPart(part.partId, model) });
+      for (const child of part.children) assert.deepEqual(request(href + child.name), { model, selection: child.name });
+    }
+  }
+});
 
 test('focus and explosion finish on time after slow, paused or sparse frames', () => {
   assert.equal(studioTransition(5000, 4999, 740), 0);

@@ -13,8 +13,8 @@ export interface SimState {
   joystick: { x: number; y: number };
   /** Autopilot waypoints; null = manual control. */
   autopilot: { zone: ZoneId; route: [number, number][]; index: number } | null;
-  /** Wheel spin accumulator (radians) and front steer visual. */
-  wheelSpin: number;
+  /** Signed rolling distance in metres, converted using each modelled radius. */
+  wheelTravel: number;
   /** Whether the Rapier backend initialised (false = kinematic fallback). */
   rapierReady: boolean;
   /** Radar sweep angle (radians). */
@@ -31,7 +31,7 @@ export function createSim(atField = false): SimState {
     keys: new Set(),
     joystick: { x: 0, y: 0 },
     autopilot: null,
-    wheelSpin: 0,
+    wheelTravel: 0,
     rapierReady: false,
     radarAngle: 0,
     diagPhase: 0,

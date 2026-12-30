@@ -1,53 +1,20 @@
 import { useReducedMotion } from 'framer-motion';
-import { Fragment, use, useEffect, useMemo, useRef } from 'react';
-import { createPortal, useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
-import { Html, Line, useGLTF } from '@react-three/drei';
-import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { type RefObject, useEffect, useMemo, useRef } from 'react';
+import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
+import { useGLTF } from '@react-three/drei';
+import { useStudioModel } from '@/hooks/useStudioModel';
 import { SkeletonUtils } from 'three-stdlib';
 import * as THREE from 'three';
 
-import { useLang } from '@/hooks/useLang';
-import { HONGHU_T70_PARTS_URL, TRACTOR_COMPONENTS, TRACTOR_MODEL_URL, type TractorComponent } from './tractor-model-info';
+import { viewerLighting } from '@/lib/viewer-lighting';
+import { finishSurface } from '@/lib/studio-finish';
+import { partLabels, type LabelPoint } from '@/lib/part-labels';
+import { finishT70Paint, partsFootprint } from './parts-tractor/studio-rendering';
+import { dieselSystems, organizeDiesel, systemAnchor } from './tractor-systems';
+import { HONGHU_T70_PARTS_URL, TRACTOR_MODEL_URL, type TractorComponent } from './tractor-model-info';
 
-let studioMeshoptReady: Promise<void> | undefined;
-function ensureStudioMeshopt() {
-  studioMeshoptReady ??= (async () => {
-    if (!MeshoptDecoder.supported) throw new Error('Meshopt decoder is unavailable');
-    await MeshoptDecoder.ready;
-  })();
-  return studioMeshoptReady;
-}
-
-function attachStudioMeshopt(loader: { setMeshoptDecoder(decoder: typeof MeshoptDecoder): void }) {
-  loader.setMeshoptDecoder(MeshoptDecoder);
-}
-import { getComponentBounds, getComponentOwner, isTractorComponent } from './tractor-component-utils';
+import { getComponentOwner, isTractorComponent } from './tractor-component-utils';
 import { partOpacity, type StudioPresentation } from './studio-schematic';
-const OFFSETS: Record<string, [number, number, number]> = {
-  body: [-.1, .75, 0], cab: [.4, .8, 0], engine: [-.8, .05, 0],
-  drivetrain: [0, 0, 0], hydraulics: [.6, 0, 0], electrical: [-.2, .65, 0], wheels: [0, -.2, 0],
-};
-function SchematicLeader({ start, end, label }: { start: [number, number, number]; end: [number, number, number]; label: string }) {
-  const points = useMemo(() => [start, end], [start, end]);
-  return (
-    <group>
-      <Line points={points} color="#7ad7ff" lineWidth={1} raycast={() => null} />
-      <Html position={end} center wrapperClass="tractor-leader" zIndexRange={[20, 10]} style={{ pointerEvents: 'none' }}>
-        <span className="tractor-leader-label">{label}</span>
-      </Html>
-    </group>
-  );
-}
-
-const LEADER_OFFSETS: Record<Exclude<TractorComponent, 'all'>, [number, number, number]> = {
-  body: [-0.55, 0.35, 0.2],
-  cab: [0.45, 0.55, 0.15],
-  engine: [-0.7, 0.25, 0.1],
-  drivetrain: [0.15, -0.35, 0.45],
-  hydraulics: [0.7, 0.15, -0.1],
-  electrical: [-0.35, 0.55, -0.15],
-  wheels: [0.55, -0.25, 0.35],
-};
 
 interface TractorModelProps {
   modelUrl?: string;
@@ -55,29 +22,45 @@ interface TractorModelProps {
   component?: TractorComponent;
   exploded?: boolean;
   interactive?: boolean;
+  labels?: RefObject<HTMLDivElement | null>;
   showHotspots?: boolean;
   presentation?: StudioPresentation;
-  leaders?: boolean;
   onComponentSelect?: (component: TractorComponent) => void;
   onLayoutSettled?: (object: THREE.Object3D) => void;
 }
 
-/** Original schematic GLB. Cache geometry is shared; all changed materials are cloned. */
-export default function TractorModel({ onLoaded, component = 'all', exploded = false, modelUrl = TRACTOR_MODEL_URL, interactive = false, showHotspots = false, presentation = 'solid', leaders = false, onComponentSelect, onLayoutSettled }: TractorModelProps) {
-  const lang = useLang();
+export default function TractorModel({ modelUrl = TRACTOR_MODEL_URL, ...props }: TractorModelProps) {
+  return modelUrl === TRACTOR_MODEL_URL || modelUrl === HONGHU_T70_PARTS_URL
+    ? <PackagedTractor key={modelUrl} {...props} modelUrl={modelUrl} />
+    : <ImportedTractor key={modelUrl} {...props} modelUrl={modelUrl} />;
+}
+
+function PackagedTractor(props: TractorModelProps & { modelUrl: string }) {
+  const asset = useStudioModel(props.modelUrl);
+  return asset ? <Systems {...props} scene={asset.source} /> : null;
+}
+
+function ImportedTractor(props: TractorModelProps & { modelUrl: string }) {
+  const { scene } = useGLTF(props.modelUrl);
+  return <Systems {...props} scene={scene} />;
+}
+
+/** Source geometry and textures are shared. Each display has independent materials. */
+function Systems({ scene, onLoaded, component = 'all', exploded = false, modelUrl = TRACTOR_MODEL_URL, interactive = false, labels, showHotspots = false, presentation = 'solid', onComponentSelect, onLayoutSettled }: TractorModelProps & { scene: THREE.Group }) {
   const reducedMotion = useReducedMotion();
   const invalidate = useThree(state => state.invalidate);
   const originalModel = modelUrl === TRACTOR_MODEL_URL;
   const photoParts = modelUrl === HONGHU_T70_PARTS_URL;
-  use(ensureStudioMeshopt());
   const callbacks = useRef({ onLoaded, onLayoutSettled });
   const pendingLayout = useRef(false);
   useEffect(() => {
     callbacks.current = { onLoaded, onLayoutSettled };
   }, [onLoaded, onLayoutSettled]);
-  const { scene } = useGLTF(modelUrl, photoParts ? false : undefined, photoParts ? false : undefined, photoParts ? attachStudioMeshopt : undefined);
+  const lighting = useMemo(() => viewerLighting(), []);
+  useEffect(() => () => lighting.dispose(), [lighting]);
   const model = useMemo(() => {
-    const cloned = SkeletonUtils.clone(scene);
+    const cloned = SkeletonUtils.clone(scene) as THREE.Group;
+    if (originalModel) organizeDiesel(cloned);
     cloned.traverse(node => {
       if (!(node instanceof THREE.Mesh)) return;
       const materials = Array.isArray(node.material) ? node.material : [node.material];
@@ -87,6 +70,9 @@ export default function TractorModel({ onLoaded, component = 'all', exploded = f
         if (copy instanceof THREE.MeshStandardMaterial) {
           if (photoParts) {
             copy.vertexColors = false;
+            finishT70Paint(copy, node.name);
+          } else if (originalModel) {
+            finishSurface(copy, lighting);
           } else {
             copy.envMapIntensity = Math.max(copy.envMapIntensity, 1.25);
             copy.roughness = THREE.MathUtils.clamp(copy.roughness, 0.2, 0.88);
@@ -111,7 +97,10 @@ export default function TractorModel({ onLoaded, component = 'all', exploded = f
     cloned.position.set(-center.x, -scaled.min.y - .4, -center.z);
     cloned.updateMatrixWorld(true);
     return cloned;
-  }, [scene, photoParts]);
+  }, [scene, photoParts, originalModel, lighting]);
+
+  const footprint = useMemo(() => originalModel && interactive ? partsFootprint(model) : null, [model, originalModel, interactive]);
+  useEffect(() => () => footprint?.dispose(), [footprint]);
 
   const componentGroups = useMemo(() => {
     const groups: { id: Exclude<TractorComponent, 'all'>; object: THREE.Object3D; basePosition: THREE.Vector3; target: THREE.Vector3 }[] = [];
@@ -123,32 +112,15 @@ export default function TractorModel({ onLoaded, component = 'all', exploded = f
     return groups;
   }, [model, originalModel]);
 
-  const leaderMarks = useMemo(() => componentGroups.map(({ id, object }) => {
-    const bounds = new THREE.Box3().setFromObject(object);
-    if (bounds.isEmpty()) return null;
-    const start = object.worldToLocal(bounds.getCenter(new THREE.Vector3()));
-    const end = start.clone().add(new THREE.Vector3(...LEADER_OFFSETS[id]));
-    return {
-      id,
-      object,
-      start: start.toArray() as [number, number, number],
-      end: end.toArray() as [number, number, number],
-    };
-  }).filter(item => item !== null), [componentGroups]);
-
-  const hotspots = useMemo(() => componentGroups.map(({ id, object }) => {
-    const bounds = getComponentBounds(model, id);
-    if (bounds.isEmpty()) return null;
-    const size = bounds.getSize(new THREE.Vector3());
-    const anchor = bounds.getCenter(new THREE.Vector3());
-    // Keep anchors on the visible outer edge of the real component bounds.
-    anchor.z = bounds.max.z + Math.max(size.z * .04, .04);
-    if (id === 'cab') anchor.y = bounds.max.y + .04;
-    else if (id === 'body') anchor.x = bounds.min.x + size.x * .18;
-    else if (id === 'electrical') anchor.x = bounds.min.x;
-    else if (id === 'wheels') anchor.x = bounds.max.x - size.x * .22;
-    return { id, object, position: object.worldToLocal(anchor).toArray() as [number, number, number] };
-  }).filter(item => item !== null), [model, componentGroups]);
+  const spots = useMemo(() => componentGroups.map(({ id, object }) => ({
+    id, object, local: systemAnchor(object, id),
+  })), [componentGroups]);
+  const point = useMemo(() => new THREE.Vector3(), []);
+  const meshList = useMemo(() => {
+    const meshes: THREE.Mesh[] = [];
+    model.traverse(node => { if (node instanceof THREE.Mesh) meshes.push(node); });
+    return meshes;
+  }, [model]);
 
   // Keep component separation fluid when switching between overview and exploded
   // views. The previous implementation snapped every group to its offset, which
@@ -156,7 +128,7 @@ export default function TractorModel({ onLoaded, component = 'all', exploded = f
   useEffect(() => {
     componentGroups.forEach(group => {
       group.target.copy(group.basePosition);
-      if (exploded) group.target.add(new THREE.Vector3(...OFFSETS[group.id]));
+      if (exploded) group.target.add(new THREE.Vector3(...dieselSystems[group.id].offset));
     });
     pendingLayout.current = true;
     invalidate();
@@ -171,13 +143,45 @@ export default function TractorModel({ onLoaded, component = 'all', exploded = f
       if (object.position.distanceToSquared(target) > 0.0004) geometryMoving = true;
       else object.position.copy(target);
     });
-    model.traverse(node => {
-      if (!(node instanceof THREE.Mesh)) return;
+    lighting.exposed.value = component !== 'all' ? 1 : Math.min(1,
+      Math.abs(componentGroups.find(g => g.id === 'body')?.object.position.y ?? 0) / 2.62);
+    if (footprint) {
+      const wheels = componentGroups.find(g => g.id === 'wheels');
+      footprint.floor.position.y = -.4 + (wheels?.object.position.y ?? 0) * model.scale.y;
+      footprint.floor.material.opacity = component === 'all' && presentation === 'solid' ? .88 : .16;
+      footprint.floor.visible = presentation !== 'isolate' || component === 'all' || component === 'wheels';
+    }
+    if (showHotspots && labels?.current) {
+      state.camera.updateMatrixWorld();
+      const projected: LabelPoint[] = [];
+      const container = labels.current;
+      for (const { id, object, local } of spots) {
+        const target = container.querySelector<HTMLElement>('[data-system="' + id + '"]');
+        if (!target) continue;
+        object.localToWorld(point.copy(local)).project(state.camera);
+        const visible = Math.abs(point.x) <= 1 && Math.abs(point.y) <= 1 && Math.abs(point.z) < 1;
+        target.style.visibility = visible ? 'visible' : 'hidden';
+        if (!visible) continue;
+        const name = target.lastElementChild as HTMLElement;
+        projected.push({ id, x: (1 + point.x) * state.size.width / 2, y: (1 - point.y) * state.size.height / 2,
+          width: name.offsetWidth, height: name.offsetHeight });
+      }
+      for (const { id, x, y, center, row, end } of partLabels(projected, state.size.width, state.size.height, true)) {
+        const target = container.querySelector<HTMLElement>('[data-system="' + id + '"]')!;
+        const line = target.firstElementChild as HTMLElement, name = target.lastElementChild as HTMLElement;
+        target.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+        const dx = end - x, dy = row - y;
+        line.style.transform = `rotate(${Math.atan2(dy, dx)}rad) scaleX(${Math.hypot(dx, dy)})`;
+        name.style.transform = `translate3d(${center - x}px, ${dy}px, 0) translate(-50%, -50%)`;
+      }
+    }
+    meshList.forEach(node => {
       const materials = Array.isArray(node.material) ? node.material : [node.material];
       materials.forEach(material => {
         const targetOpacity = material.userData.targetOpacity as number | undefined;
         if (targetOpacity === undefined) return;
         material.opacity = THREE.MathUtils.lerp(material.opacity, targetOpacity, alpha);
+        material.visible = material.opacity > .002;
         if (Math.abs(material.opacity - targetOpacity) > 0.002) materialMoving = true;
         else {
           material.opacity = targetOpacity;
@@ -216,13 +220,16 @@ export default function TractorModel({ onLoaded, component = 'all', exploded = f
       materials.forEach(material => {
         const targetOpacity = partOpacity(mode, selected, viewingAll, material.userData.baseOpacity ?? 1);
         material.userData.targetOpacity = targetOpacity;
-        material.transparent = true;
+        material.transparent = material.userData.baseTransparent || material.opacity !== targetOpacity || targetOpacity < 1;
+        material.visible = targetOpacity > 0 || material.opacity > .002;
         material.depthWrite = targetOpacity > 0.5 ? material.userData.baseDepthWrite : false;
         material.needsUpdate = true;
       });
     });
     invalidate();
   }, [model, component, originalModel, presentation, invalidate]);
+
+  useEffect(() => { invalidate(); }, [showHotspots, invalidate]);
 
   useEffect(() => {
     model.updateWorldMatrix(true, true);
@@ -232,42 +239,13 @@ export default function TractorModel({ onLoaded, component = 'all', exploded = f
   const handleMeshClick = (event: ThreeEvent<MouseEvent>) => {
     if (!originalModel || !interactive || event.delta > 4) return;
     const owner = getComponentOwner(event.object);
-    if (!owner) return;
+    if (!owner || (presentation === 'isolate' && component !== 'all' && owner.userData.component !== component)) return;
     event.stopPropagation();
     onComponentSelect?.(owner.userData.component as TractorComponent);
   };
 
   return <>
     <primitive object={model} onClick={originalModel && interactive ? handleMeshClick : undefined} dispose={null} />
-    {originalModel && interactive && showHotspots && hotspots.map(({ id, object, position }, index) => {
-      const info = TRACTOR_COMPONENTS.find(item => item.id === id)!;
-      const label = lang === 'zh' ? info.zh : info.en;
-      const selected = component === id;
-      return <Fragment key={id}>{createPortal(
-        <Html position={position} center wrapperClass="tractor-hotspot-anchor" zIndexRange={[12, 1]}>
-          <button
-            type="button"
-            className="tractor-hotspot"
-            style={{ minWidth: 36, minHeight: 36 }}
-            aria-label={lang === 'zh' ? `选择${label}` : `Select ${label}`}
-            aria-pressed={selected}
-            title={label}
-            onPointerDown={event => event.stopPropagation()}
-            onClick={event => { event.stopPropagation(); onComponentSelect?.(id); }}
-          >
-            <span className="tractor-hotspot-dot" aria-hidden="true">{index + 1}</span>
-            {selected && <span className="tractor-hotspot-label">{label}</span>}
-          </button>
-        </Html>, object,
-      )}</Fragment>;
-    })}
-    {originalModel && leaders && leaderMarks.map(({ id, object, start, end }) => {
-      if (presentation === 'isolate' && component !== 'all' && component !== id) return null;
-      const info = TRACTOR_COMPONENTS.find(item => item.id === id)!;
-      const label = lang === 'zh' ? info.zh : info.en;
-      return <Fragment key={`leader-${id}`}>{createPortal(
-        <SchematicLeader start={start} end={end} label={label} />, object,
-      )}</Fragment>;
-    })}
+    {footprint && <primitive object={footprint.floor} dispose={null} />}
   </>;
 }
