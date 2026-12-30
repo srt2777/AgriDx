@@ -1,12 +1,18 @@
 import * as T from 'three';
 import { attachInspectionOrbit } from './inspection-resources';
+import { readStudioLight, reflectionCards } from '../../lib/studio-environment';
+import { frameEase, orbitDamping } from '../../lib/motion-tokens';
+import { readPackagedModel } from '../../lib/packaged-model';
+import { motionFrames } from '../../lib/motion-frames';
+import { inspectionRatios, motionBudget, motionDetail } from './motion-detail';
+import { studioShadow } from '../../lib/studio-shadow';
+import { finishSurface } from '../../lib/studio-finish';
 import { viewerLighting } from '../../lib/viewer-lighting';
-import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { decodeStudioModel } from '../../lib/studio-model';
 import { publicAsset } from '@/lib/public-asset';
 import { assemblies, exhibitPath, hallAssets, type CameraView, type DeviceId } from './inspection';
 import type { Dimension } from './exhibit-dimensions';
-import { cameraDirection, fitPerspective, glideView, type CameraPose } from './camera-fit';
+import { cameraDirection, detailVertices, fitPerspective, glideView, resizeOrbit, verticalLimit, type CameraPose } from './camera-fit';
 
 export interface ViewState {
   selected: string | null;
@@ -22,6 +28,7 @@ interface Callbacks {
   pick: (name: string | null) => void;
   interrupt: () => void;
   lost: () => void;
+  firstFrame: () => void;
   bearing: (angle: number) => void;
   guide: (x1: number, y1: number, x2: number, y2: number, width: number, height: number) => void;
 }
@@ -30,19 +37,14 @@ export interface Viewer {
   zoom: (step: number) => void;
   rotate: (dx: number, dy: number) => void;
 }
-interface Finish {
-  material: T.MeshStandardMaterial;
-  color: T.Color;
-  emission: T.Color;
-}
 interface Group {
   key: string;
   node: T.Object3D;
   origin: T.Vector3;
   delta: T.Vector3;
   xyz: Float32Array;
-  paints: Finish[];
-  emphasis: number;
+  paints: T.MeshStandardMaterial[];
+  focus: { value: number };
 }
 
 const origin = new T.Vector3();
@@ -71,78 +73,90 @@ function machineGroups(model: T.Group, id: DeviceId) {
     const node = model.children.find(child => child.userData.assembly === key);
     if (!node || !assemblies[key]) throw new Error('Assembly unavailable');
     const colors = new Map<T.Material, T.MeshStandardMaterial>();
-    const points: number[] = [];
+    const start = meshes.length;
+    let count = 0;
     node.traverse(child => {
       if (!(child instanceof T.Mesh)) return;
       meshes.push(child);
       keys.set(child, key);
-      const p = child.geometry.getAttribute('position');
-      const v = new T.Vector3();
-      for (let i = 0; i < p.count; i++) {
-        v.fromBufferAttribute(p, i).applyMatrix4(child.matrixWorld);
-        points.push(v.x, v.y, v.z);
-      }
+      count += child.geometry.getAttribute('position').count;
       if (!(child.material instanceof T.MeshStandardMaterial)) throw new Error('Unknown material');
       const source = child.material;
       original.add(source);
-      if (!colors.has(source)) colors.set(source, source.clone());
+      if (!colors.has(source)) {
+        const coat = source.clone();
+        if (coat.name === 'paint') {
+          // Keep enamel dark between the two broad panel reflections.
+          coat.roughness = .19;
+          coat.metalness = .23;
+          coat.color.multiplyScalar(.88);
+        }
+        if (coat.name === 'glass') coat.opacity = .204;
+        colors.set(source, coat);
+      }
       child.material = colors.get(source)!;
       child.castShadow = !child.material.transparent;
       child.receiveShadow = child.castShadow;
     });
-    const paints = Array.from(colors.values(), material => ({ material, color: material.color.clone(), emission: material.emissive.clone() }));
+    // A single packed array per assembly. Avoid growing and copying
+    // a second, boxed array for all of the detailed tread vertices.
+    const xyz = new Float32Array(count * 3);
+    const point = new T.Vector3();
+    let offset = 0;
+    for (let index = start; index < meshes.length; index++) {
+      const mesh = meshes[index];
+      const position = mesh.geometry.getAttribute('position');
+      for (let i = 0; i < position.count; i++, offset += 3) {
+        point.fromBufferAttribute(position, i).applyMatrix4(mesh.matrixWorld).toArray(xyz, offset);
+      }
+    }
+    const paints = Array.from(colors.values());
     groups.push({ key, node, origin: node.position.clone(), delta: new T.Vector3(...assemblies[key].offset),
-      xyz: new Float32Array(points), paints, emphasis: 0 });
+      xyz, paints, focus: { value: 0 } });
   }
   for (const material of original) material.dispose();
   return { meshes, keys, groups };
 }
 
-function studio(scene: T.Scene, shadows: boolean) {
-  const key = new T.DirectionalLight(0xfff4df, 2.38);
-  key.position.set(3.8, 7, 4.2);
-  if (shadows) {
-    key.castShadow = true;
-    key.shadow.mapSize.set(1024, 1024);
-    Object.assign(key.shadow.camera, { left: -3.5, right: 3.5, top: 3.5, bottom: -3.5, near: 3, far: 16 });
-    key.shadow.camera.updateProjectionMatrix();
-    key.shadow.normalBias = .006;
-    key.shadow.bias = -.00018;
-  }
-  const rim = new T.DirectionalLight(0xdff4ff, 2.1);
-  rim.position.set(.2, 3, -5);
-  const fill = new T.DirectionalLight(0xf3fcff, .86);
-  fill.position.set(-4, 1, -1);
-  scene.add(new T.HemisphereLight(0xfffffa, 0xcbdad6, 1.82), key, rim, fill);
-  const floor = new T.Mesh(new T.PlaneGeometry(14, 14), new T.ShadowMaterial({ opacity: .2, depthWrite: false }));
-  floor.rotation.x = -Math.PI / 2;
-  floor.position.y = -.01;
-  floor.receiveShadow = true;
-  const marks = new T.Group();
-  const mint = new T.LineBasicMaterial({ color: 0x518572, transparent: true, opacity: .45, depthWrite: false });
-  const ticks: number[] = [];
-  for (let i = 0; i < 96; i++) {
-    const t = Math.PI * 2 * i / 96;
-    for (const r of [1.82, i % 8 ? 1.854 : 1.904]) ticks.push(r * Math.sin(t), -.012, r * Math.cos(t));
-  }
-  marks.add(new T.LineSegments(new T.BufferGeometry().setAttribute('position', new T.Float32BufferAttribute(ticks, 3)), mint));
-  const ring = new T.Mesh(new T.RingGeometry(1.763, 1.77, 144),
-    new T.MeshBasicMaterial({ color: 0x699783, transparent: true, opacity: .45, side: T.DoubleSide, depthWrite: false }));
-  ring.rotation.x = -Math.PI / 2;
-  ring.position.y = -.008;
-  marks.add(ring);
-  scene.add(floor, marks);
-  return { key, floor, marks };
+function studio(scene: T.Scene, renderer: T.WebGLRenderer, groups: Group[], lookup: Uint16Array | null) {
+  const { floor, map } = studioShadow(groups);
+  const main = new T.DirectionalLight(0xfff5ea, 1.28);
+  main.position.set(-2.42, 7.1, 4.2);
+  main.castShadow = true;
+  main.shadow.mapSize.set(1024, 1024);
+  Object.assign(main.shadow.camera, { left: -3.5, right: 3.5, top: 3.5, bottom: -3.5, near: 3, far: 16 });
+  main.shadow.camera.updateProjectionMatrix();
+  main.shadow.normalBias = .0031;
+  main.shadow.bias = -.00023;
+  main.shadow.radius = 2.5;
+  const rim = new T.DirectionalLight(0xd8edff, 1.53);
+  rim.position.set(-2.1, 3.8, -5);
+  scene.add(floor, main, rim);
+  const cards = reflectionCards(renderer, lookup);
+  if (cards) {
+    scene.environment = cards.texture;
+    scene.environmentIntensity = .675;
+  } else scene.add(new T.HemisphereLight(0xfffffc, 0xe0e1e3, 2.63));
+  return {
+    floor,
+    dispose() {
+      main.shadow.dispose();
+      map.dispose();
+      scene.environment = null;
+      cards?.dispose();
+    },
+  };
 }
 
 export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, signal: AbortSignal, events: Callbacks): Promise<Viewer> {
   signal.throwIfAborted();
-  const response = await fetch(publicAsset(exhibitPath(id, 'glb')), { signal });
-  if (!response.ok) throw new Error('Model unavailable');
-  const data = await response.arrayBuffer();
+  const [data, lookup] = await Promise.all([
+    readPackagedModel(publicAsset(exhibitPath(id, 'glb')), signal),
+    readStudioLight(signal),
+  ]);
   signal.throwIfAborted();
-  const { scene: model } = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parseAsync(data, '');
-  if (signal.aborted) { disposeTree(model); signal.throwIfAborted(); }
+  const gltf = await decodeStudioModel(data, signal);
+  const { scene: model } = gltf;
   const scene = new T.Scene();
   scene.add(model);
   const cleanup: Array<() => void> = [() => disposeTree(scene)];
@@ -152,8 +166,14 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
   };
   signal.addEventListener('abort', dispose, { once: true });
   try {
+    if (signal.aborted) { dispose(); signal.throwIfAborted(); }
+    const detail = await motionDetail(gltf);
+    signal.throwIfAborted();
+    const adapt = motionBudget();
     const { meshes, keys, groups } = machineGroups(model, id);
-    const size = new T.Box3().setFromObject(model, true).getSize(new T.Vector3());
+    const envelope = new T.Box3();
+    for (const group of groups) envelope.union(new T.Box3().setFromArray(group.xyz));
+    const size = envelope.getSize(new T.Vector3());
     const scale = 3 / Math.max(size.x, size.y, size.z);
     model.scale.setScalar(scale);
     for (const group of groups) {
@@ -168,28 +188,30 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
     });
     const lighting = viewerLighting();
     cleanup.push(lighting.dispose);
-    for (const { paints } of groups) {
-      for (const { material } of paints) material.onBeforeCompile = lighting.bind;
+    for (const { paints, focus } of groups) {
+      for (const material of paints) finishSurface(material, lighting, focus);
     }
     renderer.setClearColor(0x000000, 0);
-    renderer.toneMapping = T.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.03;
+    renderer.toneMapping = T.AgXToneMapping;
+    renderer.toneMappingExposure = 1.23;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = T.PCFShadowMap;
     renderer.shadowMap.autoUpdate = false;
-    const { key, floor, marks } = studio(scene, true);
-    cleanup.push(() => key.shadow.dispose());
-    const camera = new T.PerspectiveCamera(34, 1, .01, 55);
+    const frames = motionFrames(renderer.getContext() as WebGL2RenderingContext);
+    cleanup.push(frames.release);
+    const { floor, dispose: releaseStudio } = studio(scene, renderer, groups, lookup);
+    cleanup.push(releaseStudio);
+    const camera = new T.PerspectiveCamera(24, 1, .01, 80);
     camera.position.set(4, 2, 4);
     const { controls, dispose: releaseOrbit } = attachInspectionOrbit(camera, canvas);
     cleanup.push(releaseOrbit);
     controls.enablePan = false;
     controls.enableDamping = true;
-    controls.dampingFactor = .103;
+    controls.dampingFactor = orbitDamping();
     controls.rotateSpeed = .72;
     controls.zoomSpeed = .8;
     controls.minDistance = .16;
-    controls.maxDistance = 28;
+    controls.maxDistance = 40;
     controls.minPolarAngle = .002;
     controls.maxPolarAngle = Math.PI * .87;
     controls.autoRotateSpeed = .97;
@@ -197,7 +219,9 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
     let spread = 0;
     let flight: { from: CameraPose; to: CameraPose; start: number; duration: number } | null = null;
     let stopped = false, visible = true, frame = 0, lastTime = 0;
-    let dirtyShadow = true, changing = false;
+    let dirtyShadow = true, coarseShadow = false, userOrbit = false;
+    let changing = false, painted = false, orbitChanged = false;
+    let ratios = inspectionRatios(1, 1, 1);
     const live = () => !signal.aborted && !stopped && visible && !document.hidden;
     function schedule() {
       if (!frame && live() && state) frame = requestAnimationFrame(draw);
@@ -208,7 +232,11 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
     function fit(next: ViewState) {
       const selected = next.selected;
       const target = selected && (!next.spinning || next.isolated) ? groups.filter(g => g.key === selected) : groups;
-      const geometry = target.map(g => ({ xyz: g.xyz, shift: next.separated ? g.delta : origin }));
+      const close = selected && !next.isolated && !next.separated && !next.spinning && !next.dimension;
+      const geometry = target.map(g => ({
+        xyz: close ? detailVertices(id, g.key, next.view, g.xyz, scale) : g.xyz,
+        shift: next.separated ? g.delta : origin,
+      }));
       if (next.dimension) {
         const { from, to } = next.dimension;
         geometry.push({ xyz: Float32Array.from([...from, ...to], x => x * scale), shift: origin });
@@ -232,7 +260,9 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
         const angle = Math.atan(Math.tan(T.MathUtils.degToRad(camera.fov / 2)) * Math.min(1, camera.aspect));
         return { target: center, orbit: new T.Spherical(radius / Math.sin(angle) * 1.06, 1.2, currentPose().orbit.theta) };
       }
-      return fitPerspective(geometry, cameraDirection(next.view, id), camera.aspect, camera.fov, next.dimension ? .73 : next.selected && !next.isolated ? .66 : .87);
+      const margin = next.dimension ? .73 : next.selected && !next.isolated ? .66 : .892;
+      const vertical = lastWidth < 610 ? verticalLimit(lastHeight, margin) : margin;
+      return fitPerspective(geometry, cameraDirection(next.view, id), camera.aspect, camera.fov, margin, vertical);
     }
     function fly(to: CameraPose, duration = 680, start = currentPose()) {
       // Flush residual manual inertia before following the prescribed path.
@@ -253,33 +283,36 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       state = next;
       controls.enableDamping = !next.reduced;
       const isolate = Boolean(next.selected && next.isolated);
-      for (const group of groups) group.node.visible = !isolate || next.selected === group.key;
-      marks.visible = !next.selected && !next.separated && !next.dimension;
+      for (const group of groups) {
+        const showPart = !isolate || next.selected === group.key;
+        if (group.node.visible !== showPart) dirtyShadow = true;
+        group.node.visible = showPart;
+      }
       floor.visible = !isolate && !next.separated;
-      dirtyShadow = true;
       if (!previous) {
         const to = fit(next);
         const from = { target: to.target.clone(), orbit: to.orbit.clone() };
-        from.orbit.theta += .19;
-        from.orbit.radius *= 1.095;
+        from.orbit.theta += .042;
+        from.orbit.radius *= 1.028;
         fly(to, 820, from);
       } else if (next.revision !== previous.revision || next.spinning && !previous.spinning ||
           next.separated !== previous.separated || next.isolated !== previous.isolated || next.selected !== previous.selected) {
+        userOrbit = false;
         fly(fit(next));
       } else if (!next.spinning) {
         controls.autoRotate = false;
+        if (previous.spinning) userOrbit = true;
         if (next.reduced || previous.spinning) flight = null;
       }
       schedule();
     }
     const guideA = new T.Vector3(), guideB = new T.Vector3();
-    const glow = new T.Color('#bc761b');
     function draw(time: number) {
       frame = 0;
       if (!live() || !state) return;
-      const dt = Math.min(.055, ((time - lastTime) || 16.67) / 1000);
+      const elapsed = lastTime && time > lastTime ? (time - lastTime) / 1000 : 1 / 60;
       lastTime = time;
-      const blend = state.reduced ? 1 : 1 - Math.exp(-dt * 9);
+      const blend = frameEase(9, elapsed, state.reduced);
       const ease = (before: number, after: number) => {
         const value = T.MathUtils.lerp(before, after, blend);
         if (Math.abs(value - after) < .001) return after;
@@ -294,16 +327,10 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
           dirtyShadow = true;
         }
         const highlight = state.selected && !state.isolated ? state.selected === group.key ? 1 : -1 : 0;
-        const emphasis = ease(group.emphasis, highlight);
-        if (emphasis === group.emphasis) continue;
-        group.emphasis = emphasis;
-        for (const paint of group.paints) {
-          paint.material.color.copy(paint.color);
-          if (emphasis < 0) paint.material.color.multiplyScalar(1 + .51 * emphasis);
-          paint.material.emissive.copy(paint.emission).lerp(glow, Math.max(0, emphasis) * .61);
-        }
+        group.focus.value = ease(group.focus.value, highlight);
       }
       spread = nextSpread;
+      lighting.exposed.value = state.isolated && state.selected ? 1 : spread;
       controls.autoRotate = state.spinning && !state.reduced && !flight;
       // Manual orbit eases out. A paused motor tour must not keep applying
       // the control's accumulated angular delta for several more frames.
@@ -313,10 +340,36 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
         setPose(glideView(flight.from, flight.to, t));
         if (t >= 1) flight = null;
       }
-      const moved = controls.update(dt);
-      renderer.shadowMap.needsUpdate = dirtyShadow;
-      dirtyShadow = false;
-      renderer.render(scene, camera);
+      // OrbitControls can also update *between* frames (wheel or pointer).
+      // A stationary pointer, even one still held down, should regain detail.
+      controls.dampingFactor = orbitDamping(elapsed);
+      controls.update(Math.min(.055, elapsed));
+      // A pointer event may arrive well before the next animation frame.
+      controls.dampingFactor = orbitDamping();
+      const moving = !!(changing || flight || controls.autoRotate || orbitChanged);
+      orbitChanged = false;
+      if (!frames.draw(() => {
+        const coarse = adapt(time, moving);
+        const ratio = coarse ? ratios.coarse : moving ? ratios.moving : ratios.still;
+        if (renderer.getPixelRatio() !== ratio) renderer.setPixelRatio(ratio);
+        detail(coarse);
+        // Reuse a full shadow during camera motion. If parts moved while
+        // drawing the lighter mesh, restore their full shadows at rest.
+        renderer.shadowMap.needsUpdate = dirtyShadow || (coarseShadow && !coarse);
+        if (renderer.shadowMap.needsUpdate) coarseShadow = coarse;
+        dirtyShadow = false;
+        renderer.render(scene, camera);
+      })) {
+        adapt(time, moving, true);
+        // Keep the latest pose, including the last frame after a gesture.
+        // Only move dimension and bearing overlays with a submitted frame.
+        schedule();
+        return;
+      }
+      if (!painted) {
+        painted = true;
+        events.firstFrame();
+      }
       if (state.dimension) {
         guideA.fromArray(state.dimension.from).multiplyScalar(scale).project(camera);
         guideB.fromArray(state.dimension.to).multiplyScalar(scale).project(camera);
@@ -328,18 +381,21 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
         }
       }
       events.bearing(controls.getAzimuthalAngle());
-      if (changing || flight || (state.spinning && !state.reduced) || moved) schedule();
+      if (moving) schedule();
+      else lastTime = 0;
     }
     function interrupt() {
+      userOrbit = true;
       flight = null;
       controls.autoRotate = false;
       events.interrupt();
       schedule();
     }
-    controls.addEventListener('change', schedule);
+    const onOrbit = () => { orbitChanged = true; schedule(); };
+    controls.addEventListener('change', onOrbit);
     controls.addEventListener('start', interrupt);
     cleanup.push(() => {
-      controls.removeEventListener('change', schedule);
+      controls.removeEventListener('change', onOrbit);
       controls.removeEventListener('start', interrupt);
       cancelAnimationFrame(frame);
     });
@@ -360,6 +416,7 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       const r = canvas.getBoundingClientRect();
       const ray = new T.Raycaster();
       ray.setFromCamera(new T.Vector2((e.clientX - r.left) * 2 / r.width - 1, 1 - (e.clientY - r.top) * 2 / r.height), camera);
+      detail(false);
       const hits = ray.intersectObjects(meshes, false).filter(hit =>
         !state?.isolated || keys.get(hit.object) === state.selected);
       const hit = hits[0];
@@ -376,11 +433,17 @@ export async function createViewer(canvas: HTMLCanvasElement, id: DeviceId, sign
       if (!width || !height || signal.aborted || width === lastWidth && height === lastHeight) return;
       lastWidth = width;
       lastHeight = height;
-      renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.65, Math.sqrt(2200000 / (width * height))));
-      renderer.setSize(width, height, false);
+      ratios = inspectionRatios(width, height, devicePixelRatio);
+      renderer.setDrawingBufferSize(width, height, ratios.moving);
+      const previousAspect = camera.aspect;
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
-      if (state) fly(fit(state), 340);
+      if (!state) return;
+      if (userOrbit) {
+        const pose = resizeOrbit(flight?.to ?? currentPose(), previousAspect, camera.aspect);
+        pose.orbit.radius = T.MathUtils.clamp(pose.orbit.radius, controls.minDistance, controls.maxDistance);
+        fly(pose, 340);
+      } else fly(fit(state), 340);
     }
     const bounds = new ResizeObserver(resize);
     bounds.observe(canvas);

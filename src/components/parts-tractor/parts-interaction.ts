@@ -49,7 +49,7 @@ export function partFocusDistance(radius: number, fov: number, aspect: number, m
   const ratio = Number.isFinite(aspect) && aspect > 0 ? aspect : 1;
   const limiting = Math.min(half, Math.atan(Math.tan(half) * ratio));
   const size = Number.isFinite(radius) && radius > 0 ? radius : 0;
-  return Math.min(80, Math.max(minimum, size / Math.sin(limiting) * 1.35));
+  return Math.min(80, Math.max(minimum, size / Math.sin(limiting) * 1.065));
 }
 
 export function bindPartFocusInterrupt(controls: {

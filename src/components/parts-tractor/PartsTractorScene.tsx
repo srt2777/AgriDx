@@ -1,15 +1,19 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, createPortal, events, useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
-import { Html, Line, OrbitControls } from '@react-three/drei';
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { Html, OrbitControls } from '@react-three/drei';
+import { buildLeaders, drawCallouts } from './part-callouts';
+import { orbitDamping } from '../../lib/motion-tokens';
+import { glideView } from '../../lib/glide-view';
+import { StudioBackground, EnvironmentLight } from './StudioBackground';
+import { readStudioLight } from '../../lib/studio-environment';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import * as THREE from 'three';
 import StudioLighting from './StudioLighting';
-import { motionFrames, studioGround, studioPoseBounds, studioQuality } from './studio-rendering';
-import { bindPartFocusInterrupt, createPartGesture, lightStudio, partFocusDistance } from './parts-interaction';
+import { exteriorDirection, finishT70, motionFrames, partsFootprint, studioGround, studioQuality } from './studio-rendering';
+import { bindPartFocusInterrupt, createPartGesture, lightStudio } from './parts-interaction';
+import { assemblyFrame } from './assembly-frame';
 import IntegratedEngine from './IntegratedEngine';
-import { bindContextLoss } from '@/lib/webgl';
-import { catalogByName, hoverLabel, type PartsModelId } from './parts-catalog';
+import { catalogByName, hoverLabel, partTitle, type PartsModelId } from './parts-catalog';
 import { loadPartsTractor, partOwner, visiblePartHit, type PartRecord, type PreparedTractor } from './load-parts-tractor';
 import { partVisual, smoothstep, studioTransition, visualSets, type StudioPresentation } from './parts-motion';
 import { PARTS_SHOWCASE } from './parts-models';
@@ -21,44 +25,12 @@ const GREY = new THREE.Color('#8d9aaa');
 const CYAN = new THREE.Color('#7ad7ff');
 const HOT = new THREE.Color('#ff5a2a');
 
-type Leader = { record: PartRecord; start: [number, number, number]; end: [number, number, number] };
+const screenOrigin = (): [number, number] => [0, 0];
 
 function studioEvents(store: Parameters<typeof events>[0]) {
   const manager = events(store);
   manager.filter = hits => hits.filter(hit => visiblePartHit(hit.object));
   return manager;
-}
-
-function ContextGuard({ onLost }: { onLost: () => void }) {
-  const { gl } = useThree();
-  useEffect(() => bindContextLoss(gl.domElement, onLost), [gl, onLost]);
-  return null;
-}
-
-function EnvironmentLight({ lighting, size }: { lighting: PreparedTractor['lighting']; size: number }) {
-  const { scene, gl, invalidate } = useThree();
-  useLayoutEffect(() => {
-    const pmrem = new THREE.PMREMGenerator(gl);
-    const room = new RoomEnvironment();
-    room.traverse(object => {
-      if (object instanceof THREE.Mesh && object.material instanceof THREE.MeshStandardMaterial) {
-        object.material.onBeforeCompile = lighting.bind;
-      }
-    });
-    try {
-      const environment = pmrem.fromScene(room, 0.04, 0.1, 100, { size });
-      scene.environment = environment.texture;
-      invalidate();
-      return () => {
-        scene.environment = null;
-        environment.dispose();
-      };
-    } finally {
-      room.dispose();
-      pmrem.dispose();
-    }
-  }, [scene, gl, invalidate, lighting, size]);
-  return null;
 }
 
 function applyVisual(record: PartRecord, visual: ReturnType<typeof partVisual>, simulated: boolean, replacement: boolean) {
@@ -76,7 +48,8 @@ function applyVisual(record: PartRecord, visual: ReturnType<typeof partVisual>, 
       applySimulationHighlight(paint);
     } else if (visual.accent) {
       paint.emissive.copy(CYAN);
-      paint.emissiveIntensity = visual.outline ? 0.28 : 0.2;
+      // A selection should reveal the finish, not coat the entire part in cyan.
+      paint.emissiveIntensity = visual.outline ? .006 : .012;
     } else {
       paint.emissive.copy(slot.emissive);
       paint.emissiveIntensity = slot.emissiveIntensity;
@@ -102,7 +75,7 @@ function selectedRecord(record: PartRecord, selection: string | null) {
 
 function TractorBody({
   prepared,
-  floorColor,
+  engineCutaway,
   engineRunning,
   engineSpeed,
   selection,
@@ -119,7 +92,7 @@ function TractorBody({
   onReady,
 }: {
   prepared: PreparedTractor;
-  floorColor: string;
+  engineCutaway: boolean;
   engineRunning: boolean;
   engineSpeed: number;
   selection: string | null;
@@ -138,6 +111,8 @@ function TractorBody({
   const { camera, invalidate, controls, gl, size } = useThree();
   const frames = useMemo(() => motionFrames(gl.getContext() as WebGL2RenderingContext), [gl]);
   const floor = useRef<THREE.Mesh>(null);
+  const footprint = useMemo(() => partsFootprint(prepared.root), [prepared.root]);
+  useEffect(() => footprint.dispose, [footprint]);
   const ground = useMemo(() => studioGround(prepared.records), [prepared.records]);
   const announced = useRef(false);
   useLayoutEffect(() => frames.release, [frames]);
@@ -145,7 +120,12 @@ function TractorBody({
   const current = useRef(0);
   const target = useRef(0);
   const split = useRef({ from: 0, start: 0, duration: 0 });
-  const [leaders, setLeaders] = useState<Leader[]>([]);
+  const [leaders, setLeaders] = useState<ReturnType<typeof buildLeaders>>([]);
+  const labels = useRef<SVGSVGElement | null>(null);
+  const setLabels = useCallback((node: SVGSVGElement | null) => {
+    labels.current = node;
+    if (node) invalidate();
+  }, [invalidate]);
   const recordsRef = useRef(prepared.records);
   useEffect(() => {
     recordsRef.current = prepared.records;
@@ -157,16 +137,14 @@ function TractorBody({
     active: false,
     start: 0,
     duration: 625,
-    fromPos: new THREE.Vector3(),
-    toPos: new THREE.Vector3(),
-    fromTarget: new THREE.Vector3(),
-    toTarget: new THREE.Vector3(),
+    from: { target: new THREE.Vector3(), orbit: new THREE.Spherical() },
+    to: { target: new THREE.Vector3(), orbit: new THREE.Spherical() },
   });
-  const sphere = useMemo(() => new THREE.Sphere(), []);
+  const lastCutaway = useRef(false);
   const outward = useMemo(() => new THREE.Vector3(), []);
   const hoveredRecord = prepared.records.find(record => record.name === hovered) ?? null;
   const showcase = PARTS_SHOWCASE[modelId];
-  const engineRecord = modelId === 'diesel' ? prepared.records.find(record => record.partId === 'engine') : undefined;
+  const engineRecord = modelId === 'diesel' && engineCutaway ? prepared.records.find(record => record.partId === 'engine') : undefined;
   const sets = useMemo(() => visualSets(modelId), [modelId]);
 
   useEffect(() => orbit ? bindPartFocusInterrupt(orbit, cam.current) : undefined, [orbit]);
@@ -182,10 +160,18 @@ function TractorBody({
     if (reduced || current.current === explode) {
       current.current = explode;
       writePositions(recordsRef.current, explode);
-      setLeaders(explode >= 0.98 ? buildLeaders(recordsRef.current, showcase.leaderLength) : []);
+      setLeaders(explode >= 0.98 ? buildLeaders(recordsRef.current) : []);
     } else setLeaders([]);
     invalidate();
-  }, [explode, invalidate, reduced, showcase.leaderLength]);
+  }, [explode, invalidate, reduced]);
+
+  // Let a focus flight override the previous gesture completely. Drei
+  // updates the orbit at priority -1, before we sample the flight below.
+  useFrame((_, delta) => {
+    if (!orbit) return;
+    orbit.enableDamping = !reduced && !cam.current.active;
+    orbit.dampingFactor = orbitDamping(delta);
+  }, -2);
 
   useFrame(() => {
     const records = recordsRef.current;
@@ -197,14 +183,17 @@ function TractorBody({
       current.current = progress === 1 ? target.current : from + (target.current - from) * progress;
       writePositions(records, current.current);
       busy = current.current !== target.current;
-      if (!busy) setLeaders(current.current >= 0.98 ? buildLeaders(records, showcase.leaderLength) : []);
+      if (!busy) setLeaders(current.current >= 0.98 ? buildLeaders(records) : []);
     }
     if (floor.current) floor.current.position.y = ground(smoothstep(current.current));
+    prepared.lighting.exposed.value = presentation !== 'solid' && selection ? 1 : smoothstep(current.current);
+    footprint.floor.visible = presentation === 'solid' && current.current < .05 && !faultPartId;
+    footprint.floor.material.opacity = .92 * Math.max(0, 1 - current.current * 20);
     if (cam.current.active && orbit && !reduced) {
       const progress = studioTransition(cam.current.start, now, cam.current.duration);
-      const eased = smoothstep(progress);
-      camera.position.lerpVectors(cam.current.fromPos, cam.current.toPos, eased);
-      orbit.target.lerpVectors(cam.current.fromTarget, cam.current.toTarget, eased);
+      const pose = glideView(cam.current.from, cam.current.to, progress);
+      camera.position.setFromSpherical(pose.orbit).add(pose.target);
+      orbit.target.copy(pose.target);
       orbit.update();
       if (progress < 1) busy = true;
       else cam.current.active = false;
@@ -227,7 +216,10 @@ function TractorBody({
   useFrame(({ scene }) => {
     if (!frames.draw(() => gl.render(scene, camera))) {
       invalidate();
-    } else if (!announced.current && current.current === explode && !cam.current.active) {
+      return;
+    }
+    if (labels.current) drawCallouts(labels.current, leaders, camera, size.width, size.height);
+    if (!announced.current && current.current === explode && !cam.current.active) {
       announced.current = true;
       onReady();
     }
@@ -246,49 +238,48 @@ function TractorBody({
         outlineEnabled: outline,
         occluding: sets.occluding,
         internal: sets.internal,
-      }), record.partId === simulationPartId, modelId === 'diesel' && record.partId === 'engine');
+      }), record.partId === simulationPartId, record === engineRecord);
     }
     invalidate();
-  }, [faultPartId, simulationPartId, hovered, invalidate, prepared.records, presentation, reduced, selection, sets, modelId, outline]);
+  }, [faultPartId, simulationPartId, hovered, invalidate, prepared.records, presentation, reduced, selection, sets, engineRecord, outline]);
 
   useLayoutEffect(() => {
     if (!orbit) return;
     const matched = selection ? prepared.records.filter(record => selectedRecord(record, selection)) : prepared.records;
-    const box = studioPoseBounds(matched, smoothstep(explode));
-    if (box.isEmpty()) return;
-    box.getCenter(cam.current.toTarget);
-    box.getBoundingSphere(sphere);
-    const distance = partFocusDistance(sphere.radius, camera instanceof THREE.PerspectiveCamera ? camera.fov : 38,
-      size.width / size.height, showcase.frameMin);
-    if (!fitted.current) outward.set(1, 0.72, 1);
+    const exterior = selection && matched.length > 0 && exteriorDirection(matched[0], matched.length > 1);
+    const eased = smoothstep(explode);
+    if (engineRecord) outward.set(.38, .29, 1);
+    else if (exterior) outward.copy(exterior);
+    else if (!selection && modelId === 't70' && explode) {
+      // The low front view keeps all four split wheels visible.
+      outward.set(1, .46 - .106 * eased, 1.1 - .869 * eased);
+    } else if (!fitted.current || lastCutaway.current || !selection) outward.set(1, .46, 1.1);
     else outward.copy(camera.position).sub(orbit.target);
-    if (outward.lengthSq() < 1e-4) outward.set(1, 0.72, 1);
-    outward.normalize().multiplyScalar(distance);
-    cam.current.toPos.copy(cam.current.toTarget).add(outward);
-    if (!fitted.current) {
-      camera.position.copy(cam.current.toPos);
-      orbit.target.copy(cam.current.toTarget);
+    lastCutaway.current = !!engineRecord;
+    if (outward.lengthSq() < 1e-4) outward.set(1, .46, 1.1);
+    const pose = assemblyFrame(matched, eased, outward, size.width / size.height,
+      camera instanceof THREE.PerspectiveCamera ? camera.fov : 27, !!engineRecord);
+    if (!pose) return;
+    const distance = Math.max(selection ? showcase.orbitMin : showcase.frameMin, pose.orbit.radius);
+    cam.current.to.target.copy(pose.target);
+    cam.current.to.orbit.setFromVector3(outward.setLength(distance));
+    if (!fitted.current || reduced) {
+      orbit.target.copy(cam.current.to.target);
+      camera.position.copy(orbit.target).add(outward);
       orbit.update();
+      cam.current.active = false;
       fitted.current = true;
       invalidate();
       return;
     }
-    if (reduced) {
-      camera.position.copy(cam.current.toPos);
-      orbit.target.copy(cam.current.toTarget);
-      orbit.update();
-      cam.current.active = false;
-      invalidate();
-      return;
-    }
-    cam.current.fromPos.copy(camera.position);
-    cam.current.fromTarget.copy(orbit.target);
+    cam.current.from.orbit.setFromVector3(outward.copy(camera.position).sub(orbit.target));
+    cam.current.from.target.copy(orbit.target);
     const moving = current.current !== explode;
     cam.current.start = moving ? split.current.start : performance.now();
     cam.current.duration = moving ? split.current.duration : 625;
     cam.current.active = true;
     invalidate();
-  }, [camera, explode, invalidate, orbit, outward, prepared.records, reduced, selection, focusRequest, showcase.frameMin, size.width, size.height, sphere]);
+  }, [camera, engineRecord, explode, invalidate, modelId, orbit, outward, prepared.records, reduced, selection, focusRequest, showcase.frameMin, showcase.orbitMin, size.width, size.height]);
 
   const pick = (event: ThreeEvent<PointerEvent>) => {
     const owner = partOwner(event.object);
@@ -297,10 +288,11 @@ function TractorBody({
 
   return (
     <>
-      <mesh ref={floor} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
+      <mesh ref={floor} visible={presentation !== 'isolate' || !selection} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
         <planeGeometry args={[2000, 2000]} />
-        <meshStandardMaterial onBeforeCompile={prepared.lighting.bind} color={floorColor} roughness={0.88} metalness={0.02} />
+        <shadowMaterial opacity={.28} depthWrite={false} />
       </mesh>
+      <primitive object={footprint.floor} />
       <primitive
         object={prepared.root}
         onPointerDown={(event: ThreeEvent<PointerEvent>) => gesture.start(event.nativeEvent.pointerType !== 'touch' || event.nativeEvent.isPrimary !== false)}
@@ -324,21 +316,27 @@ function TractorBody({
           if (record) onSelect(record.name);
         }}
       />
-      {engineRecord && <IntegratedEngine lighting={prepared.lighting} record={engineRecord} running={engineRunning && !reduced} speed={engineSpeed} explode={explode} presentation={presentation} visible={presentation !== 'isolate' || !selection || selectedRecord(engineRecord, selection)} />}
+      {engineRecord && <IntegratedEngine lighting={prepared.lighting} record={engineRecord} running={engineRunning && !reduced} speed={engineSpeed} spread={current} />}
       {hoveredRecord && createPortal(
         <Html center zIndexRange={[30, 0]} wrapperClass="part-tip-wrap" style={{ pointerEvents: 'none' }}>
           <div className="part-tip" role="tooltip">{hoverLabel(hoveredRecord.labelZh, lang, hoveredRecord.name, modelId)}</div>
         </Html>,
         hoveredRecord.object,
       )}
-      {leaders.filter(item => !selection || selectedRecord(item.record, selection)).map(leader => (
-        <group key={leader.record.name}>
-          <Line points={[leader.start, leader.end]} color="#7ad7ff" lineWidth={1} raycast={() => undefined} />
-          <Html position={leader.end} center wrapperClass="tractor-leader" zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
-            <span className="tractor-leader-label">{hoverLabel(leader.record.labelZh, lang, leader.record.name, modelId)}</span>
-          </Html>
-        </group>
-      ))}
+      {leaders.length > 0 && (!selection || presentation !== 'isolate') && <Html calculatePosition={screenOrigin} zIndexRange={[2, 1]}
+        wrapperClass="parts-callout-layer" style={{ pointerEvents: 'none' }}>
+        <svg ref={setLabels} aria-hidden="true"
+          width={size.width} height={size.height} className="parts-callouts">
+          {leaders.map(({ record }, index) => {
+            if (selection && !selectedRecord(record, selection)) return null;
+            const part = catalogByName(record.name, modelId);
+            const label = part ? partTitle(part.node, lang, modelId) : record.labelZh;
+            return <g key={record.name + label} data-index={index} visibility="hidden">
+              <path /><circle r="3" /><text dominantBaseline="central">{label}</text>
+            </g>;
+          })}
+        </svg>
+      </Html>}
     </>
   );
 }
@@ -354,28 +352,10 @@ function writePositions(records: PartRecord[], t: number) {
   }
 }
 
-function buildLeaders(records: PartRecord[], length: number): Leader[] {
-  const world = new THREE.Vector3();
-  const outward = new THREE.Vector3();
-  const bounds = new THREE.Box3();
-  return records.map(record => {
-    record.object.updateWorldMatrix(true, false);
-    bounds.setFromObject(record.object).getCenter(world);
-    outward.copy(record.dir);
-    if (record.object.parent) outward.transformDirection(record.object.parent.matrixWorld);
-    if (outward.lengthSq() < 1e-4) outward.set(0, 1, 0);
-    outward.normalize().multiplyScalar(length);
-    return {
-      record,
-      start: [world.x, world.y, world.z],
-      end: [world.x + outward.x, world.y + outward.y, world.z + outward.z],
-    };
-  });
-}
-
 export default function PartsTractorScene({
   url,
   engineRunning = false,
+  engineCutaway = engineRunning,
   engineSpeed = 2,
   selection,
   focusRequest = 0,
@@ -396,6 +376,7 @@ export default function PartsTractorScene({
 }: {
   url: string;
   engineRunning?: boolean;
+  engineCutaway?: boolean;
   engineSpeed?: number;
   selection: string | null;
   focusRequest?: number;
@@ -419,30 +400,34 @@ export default function PartsTractorScene({
   const quality = useMemo(() => studioQuality(constrained), [constrained]);
   const continuous = !reduced && (Boolean(faultPartId) || (engineRunning && modelId === 'diesel'));
   const showcase = PARTS_SHOWCASE[modelId];
-  const [prepared, setPrepared] = useState<PreparedTractor | null>(null);
+  const [stage, setStage] = useState<{ prepared: PreparedTractor; pixels: Uint16Array | null } | null>(null);
   const fail = useRef(onError);
   useEffect(() => {
     fail.current = onError;
   }, [onError]);
 
   useLayoutEffect(() => {
-    let alive = true;
+    const controller = new AbortController();
     let current: PreparedTractor | null = null;
-    setPrepared(null);
-    loadPartsTractor(url, name => catalogByName(name, modelId)).then(next => {
-      if (!alive) { next.dispose(); return; }
+    setStage(null);
+    const lightTable = readStudioLight(controller.signal);
+    loadPartsTractor(url, name => catalogByName(name, modelId), controller.signal).then(async next => {
+      if (controller.signal.aborted) { next.dispose(); return; }
       current = next;
-      setPrepared(next);
+      if (modelId === 't70') finishT70(next.records);
+      const pixels = await lightTable;
+      if (!controller.signal.aborted) setStage({ prepared: next, pixels });
     }).catch((error: unknown) => {
-      if (alive) fail.current(error instanceof Error ? error.message : String(error));
+      if (!controller.signal.aborted) fail.current(error instanceof Error ? error.message : String(error));
     });
     return () => {
-      alive = false;
+      controller.abort();
       current?.dispose();
     };
   }, [modelId, url]);
 
-  if (!prepared) return null;
+  if (!stage) return null;
+  const { prepared, pixels } = stage;
 
   return (
     <Canvas
@@ -450,25 +435,24 @@ export default function PartsTractorScene({
       events={studioEvents}
       frameloop={engineRunning && modelId === 'diesel' && !reduced ? 'always' : 'demand'}
       shadows
-      camera={{ position: [showcase.camera[0], showcase.camera[1], showcase.camera[2]], fov: 38 }}
+      camera={{ position: [showcase.camera[0], showcase.camera[1], showcase.camera[2]], fov: 27 }}
       gl={GL}
-      dpr={continuous && constrained ? 0.85 : quality.dpr}
+      dpr={continuous && constrained ? (engineCutaway ? [1, 1.25] : 1) : quality.dpr}
       onPointerMissed={event => { if (event.button === 0) onClear?.(); }}
       onCreated={({ gl }) => {
-        gl.toneMapping = THREE.ACESFilmicToneMapping;
-        gl.toneMappingExposure = 1;
+        gl.toneMapping = THREE.AgXToneMapping;
+        gl.toneMappingExposure = 1.15;
         gl.outputColorSpace = THREE.SRGBColorSpace;
-        gl.shadowMap.type = THREE.PCFSoftShadowMap;
+        gl.shadowMap.type = THREE.PCFShadowMap;
       }}
     >
-      <color attach="background" args={[look.background]} />
+      <StudioBackground light={light} onLost={onLost} />
       <fog attach="fog" args={[look.fog, 24, 70]} />
       <StudioLighting prepared={prepared} light={light} constrained={constrained} />
-      <ContextGuard onLost={onLost} />
-      <EnvironmentLight lighting={prepared.lighting} size={quality.reflectionSize} />
+      <EnvironmentLight pixels={pixels} size={quality.reflectionSize} />
       <TractorBody
-        floorColor={look.background}
         prepared={prepared}
+        engineCutaway={engineCutaway}
         engineRunning={engineRunning}
         engineSpeed={engineSpeed}
         selection={selection}
@@ -484,7 +468,7 @@ export default function PartsTractorScene({
         onSelect={onSelect}
         onReady={onReady}
       />
-      <OrbitControls makeDefault enableDamping={false} minDistance={showcase.orbitMin} maxDistance={80} maxPolarAngle={Math.PI / 2.05} />
+      <OrbitControls makeDefault enableDamping={!reduced} dampingFactor={orbitDamping()} minDistance={showcase.orbitMin} maxDistance={80} maxPolarAngle={Math.PI / 2.05} />
     </Canvas>
   );
 }

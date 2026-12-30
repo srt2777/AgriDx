@@ -1,6 +1,9 @@
 import dieselRaw from '../../../public/models/tractor-parts/parts.json' with { type: 'json' };
 import t70Raw from '../../../public/models/t70-parts/parts.json' with { type: 'json' };
 
+export const t70ModelPath = 'models/t70-parts/t70_parts_meshopt.glb?v=1e0d503be376';
+export const dieselModelVersion = dieselRaw.model;
+export const dieselModelPath = 'models/tractor-parts/tractor_parts.glb?v=' + dieselModelVersion;
 export type PartsModelId = 't70' | 'diesel';
 
 type RawNode = {

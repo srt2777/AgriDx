@@ -12,8 +12,10 @@ export type PartVisual = {
 /** Diesel shells that hide the powertrain. Fault mode turns these into a faint x-ray. */
 export const OCCLUDING_PARTS = new Set(['engine_hood', 'cab', 'fenders', 'headlights']);
 
-/** Diesel parts the x-ray is meant to reveal. */
-export const INTERNAL_PARTS = new Set(['engine', 'gearbox', 'clutch', 'battery']);
+/** A grille, tyres or a cover hides these parts when the tractor is intact. */
+export const INTERNAL_PARTS = new Set([
+  'engine', 'gearbox', 'clutch', 'battery', 'radiator', 'frame', 'front_axle', 'rear_axle',
+]);
 
 /** Honghu T70 shell that hides the battery bay. */
 export const T70_OCCLUDING_PARTS = new Set(['body_shell']);

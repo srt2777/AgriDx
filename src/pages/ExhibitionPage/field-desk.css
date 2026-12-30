@@ -60,21 +60,27 @@ html.theme-dark .field-input input::placeholder { color: #a6bbb4; }
 .field-head { margin-bottom: .65rem; }
 .field-desk h2 { color: var(--surface-ink); font-weight: 625; font-size: 1.23rem; }
 .field-head a { color: var(--surface-sub); font-size: .86rem; gap: 3px; }
-.field-tools { display: grid; grid-template-columns: repeat(3,minmax(0, 1fr)); gap: clamp(10px, 1.35vw, 24px); }
-.field-tools a {
-  --art-light: #8ed7ac; --art-mid: #2a9574; --art-deep: #075b46; --art-line: var(--surface-blue);
-  position: relative; isolation: isolate;
-  padding: clamp(16px,1.6vw,26px); display: grid; align-content: center; gap: .4rem; min-height: 158px;
-  border-radius: 20px; border: 1px solid var(--surface-rule);
-  background: radial-gradient(ellipse 58% 114% at 93% 100%, color-mix(in srgb, var(--art-mid) 13%, transparent), transparent), var(--surface-sheet);
-  box-shadow: var(--surface-shadow); color: var(--surface-ink);
+.field-tools {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block: 1px solid var(--surface-rule); padding-block: .5rem;
+  --tool-accent: #d89023;
 }
-.field-art { position: absolute; width: 37%; max-width: 158px; right: 4%; bottom: 8%; z-index: -1; }
-.field-link-mark { color: var(--surface-sub); position: absolute; right: 17px; top: 15px; }
-.field-tools strong { font-weight: 650; font-size: 1.15rem; letter-spacing: -.018em; }
-.field-tools small { color: var(--surface-sub); font-size: .86rem; line-height: 1.58; }
-.field-tools :is(strong, small) { width: 60%; text-wrap: balance; }
-.field-directory { border-top: 1px solid var(--surface-rule); padding: .9rem .2rem; }
+.theme-dark .field-tools { --tool-accent: #f0ba57; }
+.field-tools a {
+  position: relative; display: grid; align-content: center; align-items: center;
+  grid-template-columns: auto minmax(0,1fr) auto; gap: .18rem clamp(.72rem,1.15vw,1.25rem);
+  padding: 1.05rem clamp(.9rem,1.5vw,1.6rem); min-height: 5rem;
+}
+.field-tools a + a::before {
+  content: ""; position: absolute; left: 0; top: 20%; bottom: 20%;
+  border-left: 1px solid var(--surface-rule); pointer-events: none;
+}
+.field-art { width: 2.05rem; height: 2.05rem; color: var(--surface-blue); grid-row: 1 / 3; }
+.field-link-mark { color: var(--surface-sub); grid-area: 1 / 3 / 3; }
+.field-tools strong { font-size: 1.05rem; font-weight: 630; letter-spacing: -.01em; }
+.field-tools small { color: var(--surface-sub); grid-column: 2; font-size: .865rem; line-height: 1.5; }
+.field-tools a:is(:hover, :focus-visible) { color: var(--surface-blue); background: var(--surface-tint); }
+.field-directory { padding: 0 .2rem .75rem; }
 .field-directory > svg { color: var(--surface-sub); }
 .field-directory h2 { font-size: 1rem; }
 .field-directory a { font-size: .88rem; flex-shrink: 0; }
@@ -82,17 +88,22 @@ html.theme-dark .field-input input::placeholder { color: #a6bbb4; }
 .field-directory a:last-child { background: var(--surface-track); border-radius: 2rem; padding: .6rem 1rem; }
 .field-head a:hover, .field-directory a:hover { color: var(--surface-blue); text-decoration: underline; }
 @media (prefers-reduced-motion: no-preference) {
-  .field-desk a, .field-input button, .field-prompt { transition: transform .22s, border-color .22s, box-shadow .22s; }
-  .field-tools .art-detail { transform-origin: center; transform-box: fill-box; transition: transform .46s cubic-bezier(.2,.75,.25,1); }
-  .field-tools a:is(:hover,:focus-visible) { transform: translateY(-3px); border-color: color-mix(in srgb, var(--art-mid) 52%, var(--surface-rule)); box-shadow: 0 12px 25px -12px #30584633; }
-  .field-tools a:is(:hover,:focus-visible) .art-detail { transform: translateY(-6px); }
-  .field-tools [data-art='orbit']:is(:hover,:focus-visible) .art-detail { transform: rotate(27deg); }
+  .field-desk a, .field-input button, .field-prompt { transition: background-color .22s, color .22s, transform .22s, border-color .22s, box-shadow .22s; }
+  .field-tools :is(.art-detail, .field-link-mark) { transition: transform .32s cubic-bezier(.18,.8,.24,1); }
+  .field-tools a:is(:hover,:focus-visible) .art-detail { transform: translateY(-1.6px); }
+  .field-tools [data-art='book']:is(:hover,:focus-visible) .art-detail { transform: translateY(1.6px); }
+  .field-tools a:is(:hover,:focus-visible) .field-link-mark { transform: translate(2px, -2px); }
   .field-input button:active { transform: scale(.96); }
 }
-@media (min-width: 721px) and (max-width: 1160px) {
-  .field-art { width: 78px; top: 9px; left: 12px; }
-  .field-tools a { align-content: start; padding-top: 87px; }
-  .field-tools :is(strong, small) { width: auto; }
+@media (max-width: 1160px) {
+  .field-tools a { grid-template-columns: auto 1fr; padding-inline: .85rem; }
+  .field-link-mark { display: none; }
+}
+@media (max-width: 840px) {
+  .field-tools a { grid-template-columns: 1fr; align-content: start; justify-items: center; text-align: center; gap: .5rem; padding: .6rem .2rem; }
+  .field-art { grid-row: 1; width: 1.8rem; height: 1.8rem; }
+  .field-tools strong { text-wrap: balance; line-height: 1.4; }
+  .field-tools small { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 @media (max-width: 720px) {
   .field-hero { align-items: flex-start; padding: 1.2rem 1.15rem 9.5rem; border-radius: 19px; }
@@ -104,23 +115,20 @@ html.theme-dark .field-input input::placeholder { color: #a6bbb4; }
   .field-prompt { border-radius: 17px; padding: .4rem; }
   .field-input { gap: 4px; margin-top: .2rem; }
   .field-input button { font-size: .82rem; padding-inline: .85rem .55rem; }
-  .field-tools { grid-template-columns: 1fr; }
-  .field-tools a { min-height: 100px; padding: 1rem 1.25rem; gap: .21rem; }
-  .field-art { width: 88px; right: 9%; top: 50%; transform: translateY(-50%); }
-  .field-link-mark { right: 11px; top: 12px; }
-  .field-tools strong { font-size: 1rem; }
-  .field-tools small { font-size: .8rem; }
+  .field-head { margin-bottom: .25rem; }
   .field-directory { gap: .4rem; padding: .5rem 0; flex-wrap: wrap; }
   .field-directory > svg { display: none; }
 }
 @media (max-width: 400px) {
   .field-hero { padding-inline: .8rem; }
-  .field-art { width: 74px; }
   .field-directory a:last-child { padding-inline: .65rem; }
   .field-directory h2, .field-directory a { font-size: .82rem; }
 }
 @media (pointer: coarse) { .field-modes button { min-height: 44px; } }
-@media (forced-colors: active) { .field-modes button[aria-pressed='true'] { text-decoration: underline; } }
+@media (forced-colors: active) {
+  .field-tools { --tool-accent: LinkText; }
+  .field-art { forced-color-adjust: none; color: LinkText; }
+  .field-modes button[aria-pressed='true'] { text-decoration: underline; } }
 
 .field-showcase {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.65rem, 1.4vw, 1.4rem);
@@ -128,15 +136,15 @@ html.theme-dark .field-input input::placeholder { color: #a6bbb4; }
 .field-showcase a {
   display: grid; grid-template-columns: 1fr auto; gap: .6rem; align-items: center; padding: 1rem 1.25rem;
   border-radius: var(--field-panel-radius); border: 1px solid var(--surface-rule); font-size: .94rem;
-  background: radial-gradient(ellipse closest-side at center 60%, #4972541c, transparent 92%), linear-gradient(var(--surface-sheet), var(--surface-page));
+  background: var(--surface-sheet);
   overflow: hidden;
 }
 .field-showcase a:hover { border-color: var(--surface-blue); color: var(--surface-blue); }
-.field-showcase img { grid-column: 1 / -1; width: 100%; height: clamp(9rem, 14vw, 14rem); object-fit: contain; filter: drop-shadow(0 9px 6px #132d281f); }
+.field-showcase img { grid-column: 1 / -1; width: 100%; height: clamp(9rem, 14vw, 14rem); object-fit: contain; }
 .field-showcase svg { color: var(--surface-sub); }
 @media (prefers-reduced-motion: no-preference) {
   .field-showcase img { transition: transform .55s cubic-bezier(.2,.78,.26,1); }
-  .field-showcase a:is(:focus-visible,:hover) img { transform: translateY(-4px) scale(1.04); }
+  .field-showcase a:is(:focus-visible,:hover) img { transform: scale(1.038); }
 }
 @media (max-width: 720px) {
   .field-showcase { grid-template-columns: repeat(3, minmax(76%, 1fr)); overflow-x: auto; scroll-snap-type: x mandatory; padding: 5px; }

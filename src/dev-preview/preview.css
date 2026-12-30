@@ -30,21 +30,42 @@
 .preview-privacy { position: absolute; bottom: calc(100% + 10px); left: 0; right: 0; padding: 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); font-size: 12px; line-height: 1.7; }
 @media (max-width: 540px) { .dev-preview-status { flex-wrap: wrap; justify-content: center; gap: 4px 8px; } }
 
-/* A full-screen scene has no shell header. Reserve its rightmost controls
-   for the preview links and keep the steering pad free. */
-body:has(.showroom-page) .dev-preview-status {
-  inset: calc(.5rem + env(safe-area-inset-top)) .5rem auto auto;
-  transform: none; height: 44px; gap: .25rem; padding: 0;
-  color: var(--surface-ink); background: transparent; border: 0; border-radius: 0; box-shadow: none; backdrop-filter: none;
+/* The field's full-screen toolbar belongs to the vehicle controls. */
+.showroom-help .dev-preview-status {
+  position: static;
+  transform: none;
+  max-width: none;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: .75rem 0 0;
+  margin-top: 1rem;
+  border: none;
+  border-top: 1px solid var(--surface-rule);
+  border-radius: 0;
+  background: none;
+  color: var(--surface-sub);
+  font-size: var(--ui-caption);
+  box-shadow: none;
 }
-body:has(.showroom-page) .dev-preview-status :is(a,.preview-privacy-toggle) {
-  display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
-  border-radius: var(--field-radius); color: var(--surface-blue); background: var(--surface-sheet); border: 1px solid var(--surface-rule);
+.showroom-help .dev-preview-status > span { width: 100%; }
+.showroom-help .dev-preview-status :is(a, .preview-privacy-toggle) {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  min-width: 44px;
+  justify-content: center;
+  color: var(--surface-blue);
+  background: var(--surface-tint);
+  padding: 0 .75rem;
+  border-radius: var(--field-radius);
+  text-decoration: none;
 }
-body:has(.showroom-page) .dev-preview-status :is(a,.preview-privacy-toggle):hover { background: var(--surface-tint); }
-body:has(.showroom-page) .dev-preview-status > span, body:has(.showroom-page) .dev-preview-status a > span { display: none; }
-body:has(.showroom-page) .dev-preview-status .preview-privacy {
-  position: fixed; inset: calc(4rem + env(safe-area-inset-top)) .5rem auto auto;
-  max-width: calc(100vw - 1rem); color: var(--surface-ink); background: var(--surface-sheet);
-  border-radius: var(--field-panel-radius); box-shadow: var(--field-popover-shadow);
+.showroom-help .preview-privacy {
+  position: static;
+  margin: 0;
+  color: var(--surface-sub);
+  background: var(--surface-page);
+  box-shadow: none;
+  overflow-wrap: anywhere;
 }

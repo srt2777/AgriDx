@@ -1,18 +1,20 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, BookOpen, Box, Boxes, ChevronLeft, ChevronRight, CircleHelp,
+import { ArrowLeft, ArrowUpRight, BookOpen, Box, Boxes, Camera, ChevronLeft, ChevronRight, CircleHelp,
   Crosshair, Focus, Layers3, MapPin, Maximize2, MessageSquareText, Minimize2, Minus, Move3d,
   Pause, Play, Plus, RotateCcw, Search } from 'lucide-react';
+import { useSceneDeadline } from '@/hooks/useSceneDeadline';
 import { useLang } from '@/hooks/useLang';
 import { publicAsset } from '@/lib/public-asset';
 import { HALL_EXAMPLE_DEVICES, HALL_ZONES } from './hall-example-data';
-import { assemblies, assemblyLabel, deviceTitle, exhibit, exhibitPath, hallAssets,
+import { assemblyFocus, assemblyLabel, deviceTitle, exhibit, exhibitPath, hallAssets,
   matchingEquipment, modelQuery, type CameraView } from './inspection';
 import type { Viewer, ViewState } from './inspect-model';
 import { exhibitQuestion } from '../../../shared/equipment-reference';
 import { drawDimension, exhibitDimensions, type Dimension } from './exhibit-dimensions';
-import './equipment-gallery.css';
+import ProductRender from './ProductRender';
+import { canDrive, fieldLink } from './field-route';
 
 type Machine = NonNullable<ReturnType<typeof exhibit>>;
 function target(id: string, zone = 'all', find = '') {
@@ -35,7 +37,7 @@ function EquipmentIndex({ zone, find, zh }: { zone: string; find: string; zh: bo
       <div><h1>{zh ? '农机展厅' : 'Machinery gallery'}</h1>
         <p>{zh ? '选择展机，旋转查看外观、分开展示各组部件。' : 'Rotate a machine or spread its assemblies apart.'}</p></div>
       <label className="machine-find"><Search size={17} aria-hidden="true" />
-        <input type="search" value={find} maxLength={64} placeholder={zh ? '搜索机型或名称' : 'Search by name or model'}
+        <input type="search" value={find} maxLength={64} placeholder={zh ? '搜索机型或名称' : 'Name or model'}
           aria-label={zh ? '搜索机型或名称' : 'Search equipment'} onChange={e => set(zone, e.target.value)} />
         <span role="status">{list.length} / {HALL_EXAMPLE_DEVICES.length}</span>
       </label>
@@ -66,16 +68,18 @@ function EquipmentIndex({ zone, find, zh }: { zone: string; find: string; zh: bo
   </>;
 }
 
-function assetState(): ViewState {
-  return { selected: null, separated: false, isolated: false, spinning: false, reduced: false, view: 'angle', revision: 0 };
+function assetState(id: Machine['id'], selected: string | null = null): ViewState {
+  return { ...assemblyFocus(id, selected), separated: false, spinning: false, reduced: false, revision: 0 };
 }
 const angles: [CameraView, string, string][] = [
   ['angle', '斜视', '3/4'], ['front', '正面', 'Front'], ['side', '侧面', 'Side'], ['rear', '后方', 'Rear'], ['top', '俯视', 'Top'],
 ];
 
-function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone: string; find: string }) {
+function Inspection({ item, zh, zone, find, part }: {
+  item: Machine; zh: boolean; zone: string; find: string; part: string | null;
+}) {
   const id = item.id;
-  const { assemblies: names, triangles } = hallAssets[id];
+  const { assemblies: names } = hallAssets[id];
   const heading = deviceTitle(item, zh);
   const group = HALL_ZONES.find(z => z.id === item.zone)!;
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -83,14 +87,18 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
   const guide = useRef<SVGSVGElement>(null);
   const compass = useRef<SVGSVGElement>(null);
   const viewer = useRef<Viewer | null>(null);
-  const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
+  const [status, setStatus] = useState<'loading' | 'preparing' | 'ready' | 'error'>('loading');
+  const [picture, setPicture] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [enlarged, setEnlarged] = useState(false);
   const [manual, setManual] = useState(false);
-  const [view, setView] = useState(assetState);
+  const [view, setView] = useState(() => assetState(id, part));
   const reduce = Boolean(useReducedMotion());
   const [tips, setTips] = useState(false);
   const ready = status === 'ready';
+  const prepared = status === 'preparing' || ready;
+  const problem = status === 'error';
+  useSceneDeadline(!ready && !problem, id + attempt, () => setStatus('error'));
   const selected = view.selected;
   const active = selected && assemblyLabel(selected, zh, id);
   const all = matchingEquipment(zone, find);
@@ -99,13 +107,13 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
   const jump = (step: number) => target(cycle[(cycle.length + index + step) % cycle.length].id, zone, find);
   const reset = useCallback(() => {
     setManual(false);
-    setView(old => ({ ...assetState(), revision: old.revision + 1 }));
-  }, []);
+    setView(old => ({ ...assetState(id), revision: old.revision + 1 }));
+  }, [id]);
   const select = useCallback((key: string | null) => {
     setManual(false);
-    setView(old => ({ ...old, selected: key, spinning: false, dimension: undefined, isolated: !!key && (old.isolated || key === 'threshing'),
-      view: key ? assemblies[key].view ?? 'angle' : 'angle', revision: old.revision + 1 }));
-  }, []);
+    setView(old => ({ ...old, ...assemblyFocus(id, key, old), spinning: false, dimension: undefined,
+      revision: old.revision + 1 }));
+  }, [id]);
   const pose = (angle: CameraView) => {
     setManual(false);
     setView(old => ({ ...old, view: angle, spinning: false, dimension: undefined, revision: old.revision + 1 }));
@@ -113,6 +121,12 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
   // Each inspection is a separate exhibit, even though the route only
   // changes its query string. A scrolled catalogue may be several screens long.
   useLayoutEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }); }, [id]);
+  useLayoutEffect(() => {
+    if (!enlarged) return;
+    // Keep both the top controls and the zoom strip visible after the
+    // panel moves out of its two-column layout.
+    canvas.current?.parentElement?.scrollIntoView({ block: 'start', behavior: reduce ? 'instant' : 'smooth' });
+  }, [enlarged, reduce]);
   function revealModel(event: MouseEvent<HTMLDivElement>) {
     // Keep focused controls in view during keyboard and assistive navigation.
     if (!event.detail || !(event.target instanceof Element) || !ready) return;
@@ -127,10 +141,11 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
   const measure = (dimension: Dimension) => {
     if (view.dimension === dimension) return reset();
     setManual(false);
-    setView(old => ({ ...assetState(), dimension, view: dimension.view, selected: dimension.part ?? null,
+    setView(old => ({ ...assetState(id), dimension, view: dimension.view, selected: dimension.part ?? null,
       isolated: !!dimension.part, revision: old.revision + 1 }));
   };
   useEffect(() => {
+    if (problem) return;
     const controller = new AbortController();
     const { signal } = controller;
     const lost = () => {
@@ -144,6 +159,7 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
       if (signal.aborted || !canvas.current) return;
       const next = await createViewer(canvas.current, id, signal, {
         lost, pick: select,
+        firstFrame: () => { if (!signal.aborted) setStatus('ready'); },
         interrupt: () => {
           setManual(true);
           setView(old => old.spinning ? { ...old, spinning: false } : old);
@@ -157,19 +173,19 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
       });
       if (signal.aborted) return;
       viewer.current = next;
-      setStatus('ready');
+      setStatus('preparing');
     }
     void start().catch(lost);
     return () => {
       controller.abort();
       viewer.current = null;
     };
-  }, [id, attempt, select]);
+  }, [id, attempt, select, problem]);
   useLayoutEffect(() => {
-    if (ready) viewer.current?.show({ ...view, spinning: view.spinning && !reduce, reduced: reduce });
-  }, [view, ready, reduce]);
+    if (prepared) viewer.current?.show({ ...view, spinning: view.spinning && !reduce, reduced: reduce });
+  }, [view, prepared, reduce]);
   useEffect(() => {
-    if (!enlarged && !tips) return;
+    if (picture || (!enlarged && !tips)) return;
     function exit(e: globalThis.KeyboardEvent) {
       if (e.key !== 'Escape') return;
       if (tips) setTips(false);
@@ -177,7 +193,7 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
     }
     document.addEventListener('keydown', exit);
     return () => document.removeEventListener('keydown', exit);
-  }, [enlarged, tips]);
+  }, [enlarged, tips, picture]);
   function keyDown(e: KeyboardEvent<HTMLCanvasElement>) {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
     const keys: Record<string, () => void> = {
@@ -190,15 +206,24 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
   const keyword = modelQuery(item);
   const ask = exhibitQuestion(id, zh, selected, view.dimension);
   const t = (cn: string, en: string) => zh ? cn : en;
-  const problem = status === 'error';
   return <>
+    {picture && <ProductRender id={id} zh={zh} heading={heading} close={() => setPicture(false)} />}
     <header className="machine-title">
       <Link to={target('all', zone, find)}><ArrowLeft size={16} />{t('农机展厅', 'Gallery')}</Link>
-      <nav aria-label={t('切换展机', 'Switch machine')}>
-        <Link to={jump(-1)} aria-label={t('上一台', 'Previous machine')}><ChevronLeft size={18} /></Link>
-        <span>{index + 1} / {cycle.length}</span>
-        <Link to={jump(1)} aria-label={t('下一台', 'Next machine')}><ChevronRight size={18} /></Link>
-      </nav>
+      <div className="machine-title-actions">
+        <button className="machine-open-photo" type="button" aria-haspopup="dialog"
+          aria-label={t('查看产品渲染图', 'View product render')} title={t('查看产品渲染图', 'View product render')}
+          onClick={() => {
+            setTips(false);
+            if (view.spinning) setView({ ...view, spinning: false });
+            setPicture(true);
+          }}><Camera size={17} /><span>{t('产品图', 'Render')}</span></button>
+        <nav aria-label={t('切换展机', 'Switch machine')}>
+          <Link to={jump(-1)} aria-label={t('上一台', 'Previous machine')}><ChevronLeft size={18} /></Link>
+          <span>{index + 1} / {cycle.length}</span>
+          <Link to={jump(1)} aria-label={t('下一台', 'Next machine')}><ChevronRight size={18} /></Link>
+        </nav>
+      </div>
     </header>
     <div className="machine-banner">
       <h1>{heading}</h1>
@@ -206,8 +231,7 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
     </div>
     <div className={'machine-bay' + (enlarged ? ' is-large' : '')} onClickCapture={revealModel}>
       <div className="machine-display">
-        <div className="machine-stage" data-state={status}>
-          <div className="machine-watermark" aria-hidden="true">{id.toUpperCase()}</div>
+        <div className="machine-stage" data-machine={id} data-state={status}>
           <img className="machine-loading" src={publicAsset(exhibitPath(id, 'webp'))} alt={ready ? '' : heading} />
           <canvas key={attempt} ref={canvas} tabIndex={ready ? 0 : -1} role="img" onKeyDown={keyDown}
             aria-label={heading + t('，三维结构示意。方向键旋转，加减键缩放，Home 复位。', '. 3D illustration. Rotate with arrows, zoom with + and −, reset with Home.')} />
@@ -224,7 +248,7 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
               <button type="button" disabled={!ready} onClick={() => setTips(!tips)} aria-expanded={tips} aria-controls="machine-tips"
                 aria-label={t('操作说明', 'Controls')}><CircleHelp size={18} /></button>
               <button type="button" aria-label={enlarged ? t('还原画布', 'Collapse') : t('放大画布', 'Expand')}
-                onClick={() => setEnlarged(!enlarged)}>{enlarged ? <Minimize2 size={18} /> : <Maximize2 size={18} />}</button>
+                aria-pressed={enlarged} onClick={() => setEnlarged(!enlarged)}>{enlarged ? <Minimize2 size={18} /> : <Maximize2 size={18} />}</button>
             </div>
           </div>
           <p id="machine-tips" hidden={!tips}>{t('拖动旋转，滚轮或双指缩放。点选机身部件可聚焦。键盘可用方向键、加减键和 Home 键。',
@@ -257,8 +281,9 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
               aria-pressed={ready && !manual && !view.spinning && view.view === value}>{t(cn, en)}</button>)}
           </div>
           <div role="group" aria-label={t('展机动态', 'Model motion')}>
-            <button type="button" disabled={!ready || view.isolated} aria-pressed={view.separated}
-              onClick={() => { setManual(false); setView({ ...view, dimension: undefined, separated: !view.separated, spinning: false }); }}>
+            <button type="button" disabled={!ready} aria-pressed={view.separated}
+              onClick={() => { setManual(false); setView({ ...view, dimension: undefined, separated: !view.separated,
+                isolated: view.separated && assemblyFocus(id, selected).isolated, spinning: false }); }}>
               <Boxes size={16} />{view.separated ? t('合拢', 'Assemble') : t('分解', 'Explode')}</button>
             {!reduce && <button type="button" disabled={!ready} aria-pressed={view.spinning}
               onClick={() => { setManual(true); setView({ ...view, dimension: undefined, spinning: !view.spinning }); }}>
@@ -298,9 +323,12 @@ function Inspection({ item, zh, zone, find }: { item: Machine; zh: boolean; zone
       </aside>
     </div>
     <div className="machine-footer"><small>
-      {t('展示模型', 'Illustration')} · {triangles.toLocaleString(zh ? 'zh-CN' : 'en-US')} {t('个三角面', 'triangles')} · {t('维修与选件以对应手册为准', 'Use the applicable manual for service and options')}
+      {t('展机为三维示意，维修与选件请核对本机手册。', 'Illustrative model. Check the machine manual for service and options.')}
     </small>
-      <Link to={'/?view=campus&equipment=' + id}><MapPin size={15} />{t('园区定位', 'Find on campus')}<ArrowUpRight size={14} /></Link>
+      <div>
+        {canDrive(id) && <Link to={fieldLink(id)}>{t('田间看车', 'View in field')}<ArrowUpRight size={14} /></Link>}
+        <Link to={'/?view=campus&equipment=' + id}><MapPin size={15} />{t('园区定位', 'Find on campus')}<ArrowUpRight size={14} /></Link>
+      </div>
     </div>
   </>;
 }
@@ -311,8 +339,9 @@ export default function EquipmentGallery() {
   const zone = HALL_ZONES.find(z => z.id === params.get('zone'))?.id ?? 'all';
   const find = (params.get('find') ?? '').slice(0, 64);
   const item = exhibit(params.get('equipment') ?? '');
+  const part = item ? hallAssets[item.id].assemblies.find(key => key === params.get('part')) ?? null : null;
   return <div className="equipment-gallery" data-ui-version="new">
-    {item ? <Inspection key={item.id} item={item} zone={zone} find={find} zh={zh} /> :
+    {item ? <Inspection key={item.id + ':' + part} item={item} part={part} zone={zone} find={find} zh={zh} /> :
       <EquipmentIndex zone={zone} find={find} zh={zh} />}
   </div>;
 }

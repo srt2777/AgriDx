@@ -1,42 +1,76 @@
-import { useEffect } from 'react';
-import { useThree } from '@react-three/fiber';
-import { useBounds } from '@react-three/drei';
+import { useLayoutEffect, useRef } from 'react';
+import { useFrame, useThree } from '@react-three/fiber';
+import { useReducedMotion } from 'framer-motion';
 import * as THREE from 'three';
 import type { OrbitControls } from 'three-stdlib';
+import { glideView, type CameraPose } from '@/lib/glide-view';
+import { fitPerspective } from '@/features/campus-equipment/camera-fit';
 import type { TractorComponent } from './tractor-model-info';
-import { getComponentBounds } from './tractor-component-utils';
+import { getComponentBounds, getComponentMeshes } from './tractor-component-utils';
 import { TRACTOR_VIEWS, type TractorView } from './tractor-view-config';
 
-/** One framing controller for loading, component selection, views and resizing. */
-export default function TractorFraming({ model, component, view, request, layoutRevision }: {
+/** Project the assembled or separated geometry into the requested view.
+ * Imported meshes use box corners to cap CPU work for arbitrary local files. */
+function vertices(model: THREE.Object3D, component: TractorComponent, original: boolean) {
+  if (!original) {
+    const { min, max } = getComponentBounds(model, 'all');
+    const xyz = new Float32Array(24);
+    for (let i = 0; i < 8; i++) xyz.set([i & 1 ? min.x : max.x, i & 2 ? min.y : max.y, i & 4 ? min.z : max.z], i * 3);
+    return [{ xyz, shift: new THREE.Vector3() }];
+  }
+  model.updateWorldMatrix(true, true);
+  const point = new THREE.Vector3();
+  return getComponentMeshes(model, component).map(mesh => {
+    const pos = mesh.geometry.getAttribute('position');
+    const xyz = new Float32Array(pos.count * 3);
+    for (let i = 0; i < pos.count; i++) point.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld).toArray(xyz, 3 * i);
+    return { xyz, shift: new THREE.Vector3() };
+  });
+}
+
+export default function TractorFraming({ model, component, view, request, layoutRevision, original }: {
   model: THREE.Object3D | null;
   component: TractorComponent;
   view: TractorView;
   request: number;
   layoutRevision: number;
+  original: boolean;
 }) {
-  const bounds = useBounds();
   const { camera, controls, size, invalidate } = useThree();
-  useEffect(() => {
-    if (!model || !(camera instanceof THREE.PerspectiveCamera) || !controls) return;
-    model.updateWorldMatrix(true, true);
-    const whole = getComponentBounds(model, 'all');
-    const selected = getComponentBounds(model, component);
-    const box = selected.isEmpty() ? whole : selected;
-    if (box.isEmpty()) return;
-    bounds.refresh(box);
-    const { center, size: dimensions } = bounds.getSize();
-    const verticalFov = THREE.MathUtils.degToRad(camera.fov);
-    const horizontalFov = 2 * Math.atan(Math.tan(verticalFov / 2) * camera.aspect);
-    // A bounding sphere fits every orientation, including tall imported models.
-    const distance = dimensions.length() / 2 / Math.sin(Math.min(verticalFov, horizontalFov) / 2) * 1.25;
-    const direction = new THREE.Vector3(...TRACTOR_VIEWS.find(item => item.id === view)!.direction).normalize();
-    const position = center.clone().addScaledVector(direction, distance);
-    bounds.moveTo(position).lookAt({ target: center });
+  const reduced = useReducedMotion();
+  const framed = useRef<THREE.Object3D | null>(null);
+  const motion = useRef<{ from: CameraPose; to: CameraPose; time: number } | null>(null);
+  useLayoutEffect(() => {
+    if (!model || !(camera instanceof THREE.PerspectiveCamera) || !controls || !size.width || !size.height) return;
     const orbit = controls as OrbitControls;
-    orbit.minDistance = Math.max(.12, Math.max(dimensions.x, dimensions.y, dimensions.z) * .3);
-    orbit.maxDistance = Math.max(whole.getSize(new THREE.Vector3()).length() * 4, distance * 1.8);
+    const direction = new THREE.Vector3(...TRACTOR_VIEWS.find(item => item.id === view)!.direction).normalize();
+    if (!original && view !== 'top') direction.x *= -1;
+    const whole = getComponentBounds(model, 'all');
+    if (whole.isEmpty()) return;
+    const data = vertices(model, component, original);
+    const goal = fitPerspective(data, direction, size.width / size.height, camera.fov, component === 'all' ? .845 : .74);
+    const from = { target: orbit.target.clone(), orbit: new THREE.Spherical().setFromVector3(camera.position.clone().sub(orbit.target)) };
+    if (!Number.isFinite(goal.orbit.radius)) return;
+    orbit.minDistance = Math.max(.1, goal.orbit.radius * .14);
+    orbit.maxDistance = Math.max(whole.getSize(new THREE.Vector3()).length() * 5.5, goal.orbit.radius * 1.8);
+    motion.current = { from, to: goal, time: reduced || framed.current !== model ? 1 : 0 };
+    framed.current = model;
+    const stop = () => { motion.current = null; };
+    orbit.addEventListener('start', stop);
     invalidate();
-  }, [bounds, camera, controls, model, component, view, request, layoutRevision, size.width, size.height, invalidate]);
+    return () => { stop(); orbit.removeEventListener('start', stop); };
+  }, [camera, controls, model, component, view, request, layoutRevision, size.width, size.height, invalidate, original, reduced]);
+  useFrame((state, dt) => {
+    const go = motion.current;
+    if (!go || !controls) return;
+    go.time = Math.min(1, go.time + Math.min(.1, dt) / .52);
+    const pose = glideView(go.from, go.to, go.time);
+    const orbit = controls as OrbitControls;
+    camera.position.setFromSpherical(pose.orbit).add(pose.target);
+    orbit.target.copy(pose.target);
+    camera.lookAt(orbit.target);
+    if (go.time === 1) motion.current = null;
+    state.invalidate();
+  }, -.5);
   return null;
 }

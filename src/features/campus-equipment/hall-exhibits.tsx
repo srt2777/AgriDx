@@ -203,15 +203,19 @@ export function Drone({ moving }: { moving: boolean }) {
             <boxGeometry args={[0.55, 0.03, 0.06]} />
             <Metal color="#d7e6f2" metal={0.6} rough={0.24} />
           </mesh>
-          <group name={moving ? 'rotor' : undefined} position={[0.62, 0.08, 0]}>
+          <mesh position={[.62, .046, 0]}>
+            <cylinderGeometry args={[.068, .054, .101, 12]} />
+            <Metal color="#303639" />
+          </mesh>
+          <group name={moving ? 'rotor' : undefined} position={[.62, .103, 0]}>
             <mesh>
-              <boxGeometry args={[0.34, 0.012, 0.045]} />
-              <meshBasicMaterial color="#d7f4ff" toneMapped={false} />
+              <boxGeometry args={[.665, .012, .042]} />
+              <Metal color="#273137" metal={.18} rough={.45} />
             </mesh>
-            <mesh rotation={[0, Math.PI / 2, 0]}>
-              <boxGeometry args={[0.34, 0.012, 0.045]} />
-              <meshBasicMaterial color="#9fdfff" toneMapped={false} />
-            </mesh>
+            {[-.343, .343].map(tip => <mesh key={tip} position={[tip, 0, 0]}>
+              <boxGeometry args={[.024, .012, .042]} />
+              <Metal color="#f3a427" />
+            </mesh>)}
           </group>
         </group>
       ))}
@@ -273,15 +277,17 @@ export function StatusHalo({ id }: { id: string }) {
   const color = STATUS_HALO[status];
   return (
     <group>
-      <mesh position={[0, 0.23, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-        <ringGeometry args={[0.78, 0.96, 28]} />
+      <mesh position={[0, .004, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <ringGeometry args={[1.273, 1.311, 80]} />
         <meshBasicMaterial color={color} transparent opacity={status === 'offline' ? 0.35 : 0.9} toneMapped={false} />
       </mesh>
       {status === 'online' && (
-        <mesh name="beacon" position={[0, 1.72, 0]}>
-          <boxGeometry args={[0.22, 0.05, 0.06]} />
-          <meshBasicMaterial color={color} toneMapped={false} />
-        </mesh>
+        <group name="beacon">
+          <mesh position={[0, .005, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+            <ringGeometry args={[1.244, 1.31, 16, 1, 0, .38]} />
+            <meshBasicMaterial color={color} toneMapped={false} />
+          </mesh>
+        </group>
       )}
     </group>
   );

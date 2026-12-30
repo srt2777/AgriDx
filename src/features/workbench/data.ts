@@ -6,7 +6,7 @@ export interface WorkbenchData { datasets: Dataset[]; activities: Activity[] }
 export const WORKBENCH_KEY = 'agridx-workbench-v1';
 export const MAX_ROWS = 5000, MAX_DATASETS = 5, MAX_FILE_BYTES = 2 * 1024 * 1024;
 export function parseCsv(text: string): string[][] {
-  if (text.length > MAX_FILE_BYTES) throw new Error('CSV 超过 2 MB / CSV exceeds 2 MB');
+  if (text.length > MAX_FILE_BYTES) throw new Error('文件过大，请拆分后分批导入 / Split this CSV into smaller files and import each separately');
   const rows: string[][] = []; let row: string[] = [], cell = '', quoted = false, closed = false;
   const pushCell = () => { row.push(cell.trim()); cell = ''; closed = false; };
   const pushRow = () => { pushCell(); if (row.some(value => value !== '')) rows.push(row); row = []; if (rows.length > MAX_ROWS + 1) throw new Error('最多 5000 行 / Maximum 5000 rows'); };

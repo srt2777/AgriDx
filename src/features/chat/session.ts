@@ -195,15 +195,31 @@ export function composeDiagnosticQuestion(question: string, attachment?: Diagnos
 }
 
 /** The file stays local until the user sends its visible text with the question. */
-export async function readDiagnosticTextAttachment(file: Pick<File, 'name' | 'size' | 'arrayBuffer'>): Promise<DiagnosticTextAttachment> {
-  if (!/\.(txt|log|csv|json)$/i.test(file.name)) throw new Error('仅支持 txt、log、csv、json 文本；暂不支持图片识别');
-  if (file.size > MAX_ATTACHMENT_BYTES) throw new Error('文本文件不能超过16KB，请只保留相关故障信息');
+export async function readDiagnosticTextAttachment(
+  file: Pick<File, 'name' | 'size' | 'arrayBuffer'>,
+  lang: 'zh' | 'en' = 'zh',
+): Promise<DiagnosticTextAttachment> {
+  const zh = lang === 'zh';
+  const tooLarge = zh ? '文件过大，请只保留与故障相关的几行。' : 'File too large. Keep just the lines about the fault.';
+  if (!/\.(txt|log|csv|json)$/i.test(file.name)) throw new Error(zh
+    ? '请添加 txt、log、csv 或 json 文本。暂不支持图片识别。'
+    : 'Choose a txt, log, csv or json file. Images are not supported.');
+  if (file.size > MAX_ATTACHMENT_BYTES) throw new Error(tooLarge);
   const bytes = await file.arrayBuffer();
-  if (bytes.byteLength > MAX_ATTACHMENT_BYTES) throw new Error('文本文件不能超过16KB');
-  const content = new TextDecoder('utf-8', { fatal: true }).decode(bytes).replace(/^\uFEFF/, '').trim();
-  if (!content || [...content].some(char => char.charCodeAt(0) < 32 && !'\t\r\n'.includes(char))) throw new Error('请提供非空UTF-8文本文件，不支持二进制文件');
+  if (bytes.byteLength > MAX_ATTACHMENT_BYTES) throw new Error(tooLarge);
+  let content: string;
+  try {
+    content = new TextDecoder('utf-8', { fatal: true }).decode(bytes).replace(/^\uFEFF/, '').trim();
+  } catch {
+    throw new Error(zh ? '请将文件另存为 UTF-8 文本后重试。' : 'Save the file as UTF-8 text and try again.');
+  }
+  if (!content || [...content].some(char => char.charCodeAt(0) < 32 && !'\t\r\n'.includes(char))) {
+    throw new Error(zh ? '请添加非空文本，不支持二进制文件。' : 'Choose a non-empty text file. Binary files are not supported.');
+  }
   const attachment = { name: file.name.replace(/[\r\n<>]/g, '').slice(0, 100), text: content };
-  if (composeDiagnosticQuestion('', attachment).length > MAX_QUESTION_LENGTH) throw new Error('文本内容过长，请缩短后再添加；描述与文件合计上限2000字符');
+  if (composeDiagnosticQuestion('', attachment).length > MAX_QUESTION_LENGTH) throw new Error(zh
+    ? '请缩短故障文本，问题和附件合计最多 ' + MAX_QUESTION_LENGTH + ' 个字符。'
+    : 'Shorten the text. The question and attachment can contain up to ' + MAX_QUESTION_LENGTH + ' characters in total.');
   return attachment;
 }
 

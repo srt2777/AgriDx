@@ -216,8 +216,6 @@ html.theme-dark .new-version-shell[data-ui-version="new"] select { color-scheme:
 .new-version-shell[data-ui-version="new"] .demo-help-shortcuts { min-height: 44px; padding: 8px 12px; border: 1px solid var(--nv-border); border-radius: var(--nv-radius-md); color: var(--nv-primary); }
 .new-version-shell[data-ui-version="new"] :is(.nv-shortcuts-panel dt, .nv-shortcuts-panel dd) { font-size: var(--nv-text-sm); }
 
-.new-version-shell[data-ui-version="new"] .campus-equipment-detail .expo-zone-card-top { align-items: flex-start; gap: 16px; }
-.new-version-shell[data-ui-version="new"] .campus-equipment-detail .expo-zone-card-top > span { min-width: 0; overflow-wrap: anywhere; font-size: var(--nv-text-xs); line-height: var(--nv-leading); }
 /* The studio's former HUD text was fixed to white; pair it with the new surface. */
 .new-version-shell[data-ui-version="new"] :is(.parts-panel, .parts-drawer) :is(p, button, summary, h2, h3) { color: var(--nv-text); }
 .new-version-shell[data-ui-version="new"] :is(.parts-panel, .parts-drawer) button { border-color: var(--nv-border); }

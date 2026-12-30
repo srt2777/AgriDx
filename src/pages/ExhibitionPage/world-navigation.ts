@@ -78,6 +78,48 @@ export function isWalkable(x: number, z: number): boolean {
   );
 }
 
+// Inspect the tractor where the driver parked it. Try the front quarters
+// first, then the sides and rear so a pavilion or display cannot sit in the
+// foreground. Use the same radii that keep the driven tractor clear.
+const sightlines = [-.76, .76, -1.16, 1.16, 0, -1.57, 1.57, -2.1, 2.1, -2.55, 2.55, Math.PI];
+const obstacles = [
+  ...WORLD_ZONES.map(zone => ({ x: zone.x, z: zone.z, radius: 3.1 })),
+  ...CAMPUS_EXHIBITS.map(item => ({ x: item.position[0], z: item.position[2], radius: 1.55 })),
+];
+
+export function parkedCamera(pose: Pick<DriveState, 'x' | 'z' | 'heading'>, aspect: number, compact = false) {
+  const fit = Math.max(1, 1.03 / Math.max(.3, aspect));
+  // The compact panel places the dock below the canvas, leaving more
+  // vertical space for the tractor when the picture is wider than tall.
+  const close = compact && aspect > 1.25;
+  const radius = (close ? 4.05 : 4.63) * fit;
+  let clearance = -Infinity;
+  let dx = 0, dz = 0;
+  for (const offset of sightlines) {
+    const x = -Math.cos(pose.heading + offset);
+    const z = Math.sin(pose.heading + offset);
+    let gap = Infinity;
+    for (const obstacle of obstacles) {
+      const px = obstacle.x - pose.x, pz = obstacle.z - pose.z;
+      const distance = Math.max(0, Math.min(radius, px * x + pz * z));
+      gap = Math.min(gap, Math.hypot(px - distance * x, pz - distance * z) - obstacle.radius);
+    }
+    if (gap > clearance) {
+      dx = x;
+      dz = z;
+      clearance = gap;
+    }
+    if (clearance >= -.001) break;
+  }
+  const target = .61;
+  const elevation = clearance < -.001 ? 3.7 : close ? 1.06 : 1.18;
+  return {
+    look: [pose.x, target, pose.z] as [number, number, number],
+    position: [pose.x + radius * dx, target + fit * elevation,
+      pose.z + radius * dz] as [number, number, number],
+  };
+}
+
 function moveWithinCampus(state: DriveState, x: number, z: number): DriveState {
   const nextX = Math.max(-12.4, Math.min(12.4, x));
   const nextZ = Math.max(-10, Math.min(10, z));

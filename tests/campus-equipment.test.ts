@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { CAMPUS_EXHIBITS, equipmentCamera, exhibitForDevice } from '../src/features/campus-equipment/campus-layout';
+import { assemblyFocus } from '../src/features/campus-equipment/inspection';
+import { CAMPUS_EXHIBITS, campusDistanceLimit, equipmentCamera, exhibitForDevice,
+  overviewScale, standPolarLimit, tourPixelRatio } from '../src/features/campus-equipment/campus-layout';
 import { HALL_EXAMPLE_DEVICES, HALL_ZONES } from '../src/features/campus-equipment/hall-example-data';
 import { isWalkable, WORLD_ZONES } from '../src/pages/ExhibitionPage/world-navigation';
 import { filterCommands } from '../src/lib/command-routes';
@@ -49,4 +51,53 @@ test('设备镜头在同一园区定位，手机视角更远；非法记录不�
 test('快速导航不再产生独立展厅入口，旧搜索词仍能找到大厅', () => {
   for (const word of ['展厅','hall','equipment']) assert.equal(filterCommands(word)[0]?.path, '/');
   assert.equal(filterCommands('').some(item => item.path === '/hall'), false);
+});
+
+test('静止后展台及总览能落在轨道控制范围内，不会为不可达的镜头持续重绘', () => {
+  for (const aspect of [.25, .48, .95, 1.4, 2.3]) {
+    assert.ok(overviewScale(aspect) * Math.hypot(17, 30, 34) + Math.hypot(1.15, .38) < campusDistanceLimit);
+    for (const { id } of CAMPUS_EXHIBITS) {
+      for (const narrow of [false, true]) {
+        const { position, look } = equipmentCamera(id, narrow, aspect)!;
+        const [x, y, z] = position.map((v, i) => v - look[i]);
+        const distance = Math.hypot(x, y, z);
+        assert.ok(distance > 3 && distance < campusDistanceLimit, id);
+        const polar = Math.atan2(Math.hypot(x, z), y);
+        assert.ok(polar > .15 && polar < standPolarLimit, id + ' polar ' + polar);
+      }
+    }
+  }
+});
+
+test('展台仅在聚焦时提高清晰度，超宽屏限制实时画布的像素总量', () => {
+  for (const [w, h] of [[320, 520], [640, 840], [1366, 890], [1920, 1080], [3840, 2160]]) {
+    const full = tourPixelRatio(true, w, h, 3);
+    assert.ok(full >= tourPixelRatio(false, w, h, 3));
+    assert.ok(full ** 2 * w * Math.min(h, 940) <= 1_920_001);
+  }
+  assert.equal(tourPixelRatio(false, 1080, 880, 1), 1);
+  assert.equal(tourPixelRatio(true, 390, 844, 2.6), 2);
+});
+
+test('隐藏总成首次打开时看得到，切回外部件自动恢复周围结构', () => {
+  const cab = assemblyFocus('a2', 'interior');
+  assert.equal(cab.isolated, true);
+  const wheel = assemblyFocus('a2', 'rear', { ...cab, separated: false });
+  assert.equal(wheel.isolated, false);
+  assert.equal(assemblyFocus('a2', 'front', { ...wheel, isolated: true, separated: false }).isolated, true);
+  assert.equal(assemblyFocus('a2', 'interior', { ...wheel, separated: true }).isolated, false);
+  assert.equal(assemblyFocus('a2', 'interior', { ...cab, isolated: false, separated: false }).isolated, false);
+  assert.equal(assemblyFocus('a2', 'exhaust').view, 'front');
+  assert.equal(assemblyFocus('b1', 'drive').isolated, true);
+  for (const id of ['b1', 'b3'] as const) {
+    assert.equal(assemblyFocus(id, 'opener').view, 'side');
+    assert.equal(assemblyFocus(id, 'press').view, 'side');
+  }
+  assert.equal(assemblyFocus('c2', 'threshing').isolated, true);
+  assert.equal(assemblyFocus('c2', 'feeder').view, 'side');
+  assert.equal(assemblyFocus('d1', 'tank').view, 'rear');
+  assert.equal(assemblyFocus('d1', 'spray').view, 'side');
+  assert.equal(assemblyFocus('d3', 'frame').isolated, false);
+  assert.equal(assemblyFocus('d3', 'frame').view, 'rear');
+  assert.equal(assemblyFocus('d3', null).view, 'angle');
 });

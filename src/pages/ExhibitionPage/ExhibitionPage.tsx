@@ -15,6 +15,8 @@ import {
   ArrowRight,
   ArrowUp,
   BookOpen,
+  Boxes,
+  Camera,
   Check,
   ChevronRight,
   Compass,
@@ -35,6 +37,7 @@ import { LiquidGlass } from '@/components/ui/liquid-glass';
 import DeferredScene from '@/components/DeferredScene';
 import SceneFallback from '@/components/SceneFallback';
 import { preloadPage } from '@/lib/page-loaders';
+import { useSceneDeadline } from '@/hooks/useSceneDeadline';
 import { probeWebGL, type GraphicsReason } from '@/lib/webgl';
 import { useLang } from '@/hooks/useLang';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
@@ -52,6 +55,11 @@ import {
   type ZoneId,
 } from './world-navigation';
 import type { WorldInput } from './ExhibitionWorld';
+import { publicAsset } from '@/lib/public-asset';
+import { deviceTitle, exhibitPath, isDevice, modelQuery } from '@/features/campus-equipment/inspection';
+import { canDrive, fieldLink } from '@/features/campus-equipment/field-route';
+import dieselPhoto from '@/components/parts-tractor/diesel-preview.webp';
+import ProductRender from '@/features/campus-equipment/ProductRender';
 import CampusEquipmentCatalog from '@/features/campus-equipment/CampusEquipmentCatalog';
 import { HALL_EXAMPLE_DEVICES, HALL_ZONES, HALL_STATUS_EXAMPLE } from '@/features/campus-equipment/hall-example-data';
 import './exhibition.css';
@@ -124,7 +132,9 @@ export default function ExhibitionPage() {
   }, [intro, endIntro]);
   const [graphics, setGraphics] = useState<GraphicsReason | 'live'>(() => (probeWebGL() ? 'loading' : 'unsupported'));
   const [coarse, setCoarse] = useState(() => window.matchMedia?.('(pointer: coarse)').matches ?? false);
-  const onLive = useCallback(() => setGraphics('live'), []);
+  const onLive = useCallback(() => setGraphics(state => state === 'loading' ? 'live' : state), []);
+  useSceneDeadline(graphics === 'loading', 'campus', () => setGraphics('error'));
+  const retryWorld = () => setGraphics(probeWebGL() ? 'loading' : 'unsupported');
   const onLost = useCallback(() => setGraphics((current) => (current === 'unsupported' ? current : 'lost')), []);
   useEffect(() => {
     const media = window.matchMedia('(pointer: coarse)');
@@ -142,8 +152,9 @@ export default function ExhibitionPage() {
   const [mapOpen, setMapOpen] = useState(false);
   const [catalogOpen, setCatalogOpen] = useState(false);
   const { catalog, loading, failed, retry } = useKnowledgeCatalog('', catalogOpen);
-  const [tractorOpen, setTractorOpen] = useState(false);
   const [equipmentId, setEquipmentId] = useState<string | null>(null);
+  const [productOpen, setProductOpen] = useState(false);
+  const tractorOpen = equipmentId === 'diesel';
   const [equipmentMoving, setEquipmentMoving] = useState(false);
   const equipmentClose = useRef<HTMLButtonElement>(null);
   const equipmentTrigger = useRef<HTMLElement | null>(null);
@@ -167,7 +178,6 @@ export default function ExhibitionPage() {
   const selectZone = useCallback(
     (id: ZoneId) => {
       setEquipmentId(null);
-      setTractorOpen(false);
       setSelected(id);
       setFocus(id);
       setMode('overview');
@@ -230,10 +240,10 @@ export default function ExhibitionPage() {
 
   function handleDriveKey(event: KeyboardEvent<HTMLElement>) {
     const target = event.target as HTMLElement;
+    if (target.closest('dialog[open]')) return;
     if (event.key === 'Escape') {
       if (equipmentId) { closeEquipment(); return; }
       setEquipmentId(null);
-      setTractorOpen(false);
       stopInput();
       if (catalogOpen) {
         setCatalogOpen(false);
@@ -264,7 +274,6 @@ export default function ExhibitionPage() {
   }
   function startDrive() {
     setEquipmentId(null);
-    setTractorOpen(false);
     setMode('drive');
     setFocus(null);
     setCatalogOpen(false);
@@ -284,15 +293,14 @@ export default function ExhibitionPage() {
     setDestination(null);
   }
   function resetWorld() {
-    setTractorOpen(false);
     overview();
     setSelected(null);
     setReset((value) => value + 1);
   }
   const openEquipment = useCallback((id: string) => {
-    if (!HALL_EXAMPLE_DEVICES.some(item => item.id === id)) return;
+    if (id !== 'diesel' && !HALL_EXAMPLE_DEVICES.some(item => item.id === id)) return;
     if (document.activeElement instanceof HTMLElement && document.activeElement !== document.body) equipmentTrigger.current = document.activeElement;
-    stopInput(); setMode('overview'); setFocus(null); setSelected(null); setTractorOpen(false); setCatalogOpen(false); setEquipmentId(id);
+    stopInput(); setMode('overview'); setFocus(null); setSelected(null); setCatalogOpen(false); setProductOpen(false); setEquipmentId(id);
     stage.current?.scrollIntoView({ behavior: 'instant', block: 'start' });
   }, [stopInput]);
   function closeEquipment() {
@@ -303,7 +311,9 @@ export default function ExhibitionPage() {
   useEffect(() => {
     if (!equipmentRequest) return;
     endIntro();
-    if (equipmentRequest === 'all') {
+    if (equipmentRequest === 'diesel') {
+      openEquipment('diesel');
+    } else if (equipmentRequest === 'all') {
       document.getElementById('campus-equipment-catalog')?.scrollIntoView({ behavior: 'instant', block: 'start' });
     } else {
       const device = HALL_EXAMPLE_DEVICES.find(item => item.id === equipmentRequest || item.zone === equipmentRequest);
@@ -374,6 +384,7 @@ export default function ExhibitionPage() {
             if (!event.currentTarget.contains(event.relatedTarget as Node | null)) stopInput();
           }}
           data-mode={mode}
+          data-equipment={!catalogOpen ? equipmentId ?? undefined : undefined}
           data-tractor-x={position.x.toFixed(2)}
           data-tractor-z={position.z.toFixed(2)}
         >
@@ -383,7 +394,8 @@ export default function ExhibitionPage() {
             </button>
           )}
           <div className={`expo-world-canvas${graphics === 'live' ? ' is-live' : ''}`}>
-            <SceneFallback kind="campus" reason={graphics === 'live' ? 'loading' : graphics} hidden={graphics === 'live'} />
+            {graphics !== 'live' && <SceneFallback kind="campus" reason={graphics} onRetry={retryWorld}
+              preview={tractorOpen ? dieselPhoto : equipment && isDevice(equipment.id) ? publicAsset(exhibitPath(equipment.id, 'webp')) : undefined} />}
             {(graphics === 'loading' || graphics === 'live') && <DeferredScene
               priority
               fallback={null}
@@ -402,18 +414,25 @@ export default function ExhibitionPage() {
                 onLost={onLost}
                 onSelect={selectZone}
                 equipmentFocus={equipmentId}
-                equipmentMoving={equipmentMoving && !reducedMotion}
+                equipmentMoving={equipmentMoving && !reducedMotion && !productOpen}
                 onEquipmentSelect={openEquipment}
-                onTractorSelect={() => {
-                  setEquipmentId(null);
-                  stopInput(); setMode('overview'); setCatalogOpen(false); setSelected(null); setFocus(null); setTractorOpen(true);
-                }}
+                onTractorSelect={() => openEquipment('diesel')}
                 onPosition={setPosition}
                 onNearby={onNearby}
               />
             </DeferredScene>}
           </div>
           <div className="expo-world-vignette" aria-hidden="true" />
+          {productOpen && tractorOpen && <div className="equipment-gallery">
+            <ProductRender workshop="diesel" exploded={false} heading={t('柴油拖拉机', 'Diesel tractor')}
+              zh={lang === 'zh'} close={() => setProductOpen(false)} />
+          </div>}
+          {productOpen && equipment && isDevice(equipment.id) && (
+            <div className="equipment-gallery">
+              <ProductRender key={equipment.id} id={equipment.id} heading={deviceTitle(equipment, lang === 'zh')}
+                zh={lang === 'zh'} close={() => setProductOpen(false)} />
+            </div>
+          )}
           <AnimatePresence initial={false}>{selectedZone && detail && !catalogOpen && !equipmentId && (
             <FloatingPanel
               key={selectedZone.id}
@@ -471,18 +490,73 @@ export default function ExhibitionPage() {
               </div>
             </FloatingPanel>
           )}</AnimatePresence>
-          <AnimatePresence initial={false}>{equipment && !catalogOpen && <FloatingPanel key={`equipment-${equipment.id}`} as="aside" className="expo-zone-card campus-equipment-detail" glass label={t('装备示例详情', 'Example equipment detail')}>
-            <div className="expo-zone-card-top"><span>{equipmentZone ? `${equipmentZone.id} · ${t(equipmentZone.zh, equipmentZone.en)}` : t('装备详情', 'Equipment details')}</span><button ref={equipmentClose} type="button" className="expo-icon-button" aria-label={t('关闭装备详情', 'Close equipment detail')} onClick={closeEquipment}><X size={16} /></button></div>
-            <h2>{equipment.name}</h2><p>{t('示例数据 · 未接实车与传感器。陈列为结构示意，不是该型号的精确模型。', 'Example data · no physical machine or sensors. The exhibit is a schematic, not an exact model.')}</p>
-            <dl><dt>{t('分类', 'Category')}</dt><dd>{equipmentZone && t(equipmentZone.zh, equipmentZone.en)}</dd><dt>{t('示例状态', 'Example status')}</dt><dd>{equipmentStatus && t(equipmentStatus.zh, equipmentStatus.en)}</dd><dt>{t('示例规格', 'Example specs')}</dt><dd>{t(equipment.specZh, equipment.specEn)}</dd><dt>{t('示例管理人', 'Example manager')}</dt><dd>{equipment.manager}</dd></dl>
-            <div className="expo-zone-actions"><Link className="expo-fault-link" to={'/?equipment=' + equipment.id}>{t('查看精细模型', 'Inspect model')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to={`/knowledge?${new URLSearchParams({ collection: 'archive', q: equipment.name })}`}>{t('按名称查找资料', 'Search evidence by name')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to="/models">{t('打开模型工坊', 'Open model studio')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to="/fault-detection">{t('故障检测演示', 'Fault detection demo')}<ArrowRight size={15} /></Link></div>
-          </FloatingPanel>}</AnimatePresence>
-          <AnimatePresence initial={false}>{tractorOpen && !catalogOpen && <FloatingPanel key="tractor-preview" as="aside" className="expo-zone-card" glass label={t('中央拖拉机预览', 'Central tractor preview')}>
-            <div className="expo-zone-card-top"><span>{t('中央拖拉机', 'CENTRAL TRACTOR')}</span><button type="button" className="expo-icon-button" aria-label={t('关闭拖拉机预览', 'Close tractor preview')} onClick={() => setTractorOpen(false)}><X size={16} /></button></div>
-            <h2>{t('从结构到故障排查', 'Structure to fault checks')}</h2>
-            <p>{t('园区车辆仅用于导航。故障工作台使用独立柴油结构示意与模拟数据，不是此车的实测数据。', 'The campus vehicle is for navigation. The workbench uses a separate diesel schematic and simulated data, not measurements from this vehicle.')}</p>
-            <div className="expo-zone-actions"><Link className="expo-fault-link" to="/fault-detection">{t('故障检测演示', 'Fault detection demo')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to="/models">{t('查看模型结构', 'View model structure')}<ArrowRight size={15} /></Link><button type="button" onClick={startDrive}>{t('继续园区漫游', 'Continue campus exploration')}<Navigation size={15} /></button></div>
-          </FloatingPanel>}</AnimatePresence>
+          <AnimatePresence initial={false}>{equipment && !catalogOpen && (
+            <FloatingPanel key={`equipment-${equipment.id}`} as="aside" className="campus-machine-panel"
+              label={t('装备示例详情', 'Example equipment detail')}>
+              <header>
+                <div>
+                  <span><span className="campus-category">{equipmentZone && t(equipmentZone.zh, equipmentZone.en)} · </span>{t('示意模型', 'Illustration')}</span>
+                  <h2>{deviceTitle(equipment, lang === 'zh')}</h2>
+                </div>
+                <button ref={equipmentClose} type="button" aria-label={t('关闭装备详情', 'Close equipment detail')} onClick={closeEquipment}><X size={17} /></button>
+              </header>
+              <div className="campus-quick">
+                <Link className="campus-inspect" to={'/?equipment=' + equipment.id}>
+                  <Boxes size={17} aria-hidden="true" />{t('部件浏览', 'Parts')}<ArrowRight size={15} aria-hidden="true" />
+                </Link>
+                <button type="button" className="campus-photo" aria-haspopup="dialog"
+                  onClick={() => { stopInput(); setProductOpen(true); }}>
+                  <Camera size={17} aria-hidden="true" />{t('产品图', 'Render')}
+                </button>
+                <Link to={`/knowledge?${new URLSearchParams({ collection: 'archive', q: modelQuery(equipment) })}`}>
+                  <BookOpen size={17} aria-hidden="true" />{t('查资料', 'Manuals')}
+                </Link>
+                {canDrive(equipment.id) && <Link className="campus-field" to={fieldLink(equipment.id)}>
+                  <Tractor size={17} aria-hidden="true" />{t('田间看车', 'Field')}
+                </Link>}
+              </div>
+              <details>
+                <summary>{t('示例信息与工具', 'Example data and tools')}</summary>
+                <p>{t('以下为演示数据，未连接实车。', 'Example data without live telemetry.')}</p>
+                <dl>
+                  <dt>{t('状态', 'Status')}</dt><dd>{equipmentStatus && t(equipmentStatus.zh, equipmentStatus.en)}</dd>
+                  <dt>{t('规格', 'Specs')}</dt><dd>{t(equipment.specZh, equipment.specEn)}</dd>
+                  <dt>{t('管理人', 'Manager')}</dt><dd>{equipment.manager}</dd>
+                </dl>
+                <Link to="/models">{t('模型工坊', 'Model studio')}<ArrowRight size={15} /></Link>
+                <Link to="/fault-detection">{t('故障检测演示', 'Fault detection demo')}<ArrowRight size={15} /></Link>
+              </details>
+            </FloatingPanel>
+          )}</AnimatePresence>
+          <AnimatePresence initial={false}>{tractorOpen && !catalogOpen && (
+            <FloatingPanel key="tractor-preview" as="aside" className="campus-machine-panel"
+              label={t('中央拖拉机预览', 'Central tractor preview')}>
+              <header>
+                <div>
+                  <span>{t('中央拖拉机 · 结构示意', 'Central tractor · Illustration')}</span>
+                  <h2>{t('柴油拖拉机', 'Diesel tractor')}</h2>
+                </div>
+                <button ref={equipmentClose} type="button" aria-label={t('关闭拖拉机预览', 'Close tractor preview')}
+                  onClick={closeEquipment}><X size={17} /></button>
+              </header>
+              <div className="campus-quick">
+                <Link className="campus-inspect" to="/models?machine=diesel">
+                  <Boxes size={17} aria-hidden="true" />{t('部件浏览', 'Parts')}<ArrowRight size={15} aria-hidden="true" />
+                </Link>
+                <button type="button" className="campus-photo" aria-haspopup="dialog"
+                  onClick={() => { stopInput(); setProductOpen(true); }}>
+                  <Camera size={17} aria-hidden="true" />{t('产品图', 'Render')}
+                </button>
+                <Link to="/fault-detection">
+                  <Cpu size={17} aria-hidden="true" />{t('故障演示', 'Demo')}
+                </Link>
+                <button type="button" className="campus-field" onClick={startDrive}>
+                  <Navigation size={17} aria-hidden="true" />{t('继续漫游', 'Drive')}
+                </button>
+              </div>
+              <small>{t('故障演示使用模拟数据。', 'The fault demo uses simulated readings.')}</small>
+            </FloatingPanel>
+          )}</AnimatePresence>
           <AnimatePresence initial={false}>{catalogOpen && (
             <FloatingPanel
               key="catalog"

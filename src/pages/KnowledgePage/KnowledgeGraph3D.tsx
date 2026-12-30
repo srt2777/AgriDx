@@ -48,8 +48,6 @@ function usePointSearch(groups: PointColumns[] | undefined, needle: string, page
   return { ...pointPage(groups, completed.hits, active, PAGE_SIZE), active };
 }
 const REVISION_INTERVAL = 15_000;
-const graphSize = (n: number) => n < 104_858
-  ? Math.ceil(n / 1024).toLocaleString() + ' KiB' : (n / 1_048_576).toFixed(1) + ' MiB';
 
 function usePoints() {
   const [data, setData] = useState<PointIndex>();
@@ -339,9 +337,8 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
           <span role="status">{reading.received === reading.total
             ? t('正在校验图谱…', 'Verifying graph…')
             : t('正在下载图谱…', 'Downloading graph…')}</span>
-          <progress aria-label={t('已下载图谱', 'Graph download')} max={reading.total ?? 1}
-            value={reading.total ? reading.received : undefined} />
-          <small>{graphSize(reading.received)}{reading.total && ' / ' + graphSize(reading.total)}</small>
+          <progress aria-label={t('已下载图谱', 'Graph download')} max={100}
+            value={reading.total ? 100 * reading.received / reading.total : undefined} />
         </> : <>
           <span role="status">{reading && reading.rows === reading.total
             ? t('正在核对目录和索引…', 'Verifying catalog and index…')

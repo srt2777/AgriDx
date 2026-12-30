@@ -1,8 +1,9 @@
 {
   "a1": {
-    "model": "6a80694d0269",
-    "poster": "6b6d3779ccd9",
-    "triangles": 50660,
+    "model": "cc26a3ef7680",
+    "poster": "b53adcbe1a09",
+    "studio": "a9a6177108e6",
+    "triangles": 298084,
     "assemblies": [
       "frame",
       "rear",
@@ -15,9 +16,10 @@
     ]
   },
   "a2": {
-    "model": "18708f5eed17",
-    "poster": "4e2a9a080822",
-    "triangles": 61936,
+    "model": "0c8144df3678",
+    "poster": "c07d679733bb",
+    "studio": "e481c04b4cba",
+    "triangles": 305148,
     "assemblies": [
       "frame",
       "frontHitch",
@@ -31,9 +33,10 @@
     ]
   },
   "a3": {
-    "model": "6985fad516c0",
-    "poster": "f53e682533dd",
-    "triangles": 50660,
+    "model": "5e391eaee8c7",
+    "poster": "bd14d0c7abff",
+    "studio": "dceee714b415",
+    "triangles": 304744,
     "assemblies": [
       "frame",
       "rear",
@@ -46,9 +49,10 @@
     ]
   },
   "b1": {
-    "model": "f7922f1c29ed",
-    "poster": "5e4b7044492c",
-    "triangles": 67052,
+    "model": "9f16033eadf5",
+    "poster": "8302c7bbe63c",
+    "studio": "434844440a59",
+    "triangles": 228224,
     "assemblies": [
       "frame",
       "wheel",
@@ -60,9 +64,10 @@
     ]
   },
   "b2": {
-    "model": "5c1c0266b5f4",
-    "poster": "8cb046bdb48f",
-    "triangles": 50660,
+    "model": "f4bdfbcb8056",
+    "poster": "cb38599b66d0",
+    "studio": "33ae0c2a9501",
+    "triangles": 298924,
     "assemblies": [
       "frame",
       "rear",
@@ -75,9 +80,10 @@
     ]
   },
   "b3": {
-    "model": "0cfd5b60d62b",
-    "poster": "90950f3f2c82",
-    "triangles": 56540,
+    "model": "574f244325fb",
+    "poster": "e35886c37d9f",
+    "studio": "44f77c99d9a3",
+    "triangles": 379856,
     "assemblies": [
       "frame",
       "wheel",
@@ -88,24 +94,26 @@
     ]
   },
   "c1": {
-    "model": "32dab46d73cf",
-    "poster": "def094e5c634",
-    "triangles": 43604,
+    "model": "19ba1736787d",
+    "poster": "9df5f2bc8227",
+    "studio": "685ede4acb5d",
+    "triangles": 129712,
     "assemblies": [
       "frame",
       "tracks",
+      "cab",
       "body",
       "bin",
-      "cab",
       "auger",
       "header",
       "reel"
     ]
   },
   "c2": {
-    "model": "708b76d7356e",
-    "poster": "987b995be801",
-    "triangles": 115832,
+    "model": "abd905bec902",
+    "poster": "cc21f633d1c8",
+    "studio": "056546d6204b",
+    "triangles": 351508,
     "assemblies": [
       "frame",
       "front",
@@ -123,26 +131,28 @@
     ]
   },
   "c3": {
-    "model": "8685b411a84d",
-    "poster": "a5925d499a2f",
-    "triangles": 44484,
+    "model": "521bf08ed2a7",
+    "poster": "9249f6c64569",
+    "studio": "1acb7eda14cc",
+    "triangles": 223716,
     "assemblies": [
       "frame",
       "front",
       "rear",
-      "body",
-      "bin",
       "cab",
       "interior",
+      "body",
+      "bin",
       "auger",
       "header",
       "reel"
     ]
   },
   "d1": {
-    "model": "5643751fc9fa",
-    "poster": "173fdcc99368",
-    "triangles": 14184,
+    "model": "2ce569bc11b9",
+    "poster": "35ccb304b4fb",
+    "studio": "5fdbd1f5cdcf",
+    "triangles": 50264,
     "assemblies": [
       "frame",
       "tank",
@@ -154,9 +164,10 @@
     ]
   },
   "d2": {
-    "model": "8a8d2def613a",
-    "poster": "c358a78291a1",
-    "triangles": 4484,
+    "model": "d3756f466354",
+    "poster": "a88368f61793",
+    "studio": "2e1afcb8b599",
+    "triangles": 18312,
     "assemblies": [
       "mount",
       "display",
@@ -166,9 +177,10 @@
     ]
   },
   "d3": {
-    "model": "6b98b0472f10",
-    "poster": "dc709adbab99",
-    "triangles": 38820,
+    "model": "83d2e05e210f",
+    "poster": "dac52d97c157",
+    "studio": "7f7bbf0d1567",
+    "triangles": 160124,
     "assemblies": [
       "frame",
       "front",

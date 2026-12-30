@@ -128,7 +128,8 @@ test('text attachments preserve UTF-8 evidence verbatim, remain user reports and
   assert.match(composed, /报警E001\n水温高；用户报告/);
   assert.ok(composeDiagnosticQuestion('x'.repeat(2000), attachment).length > 2000);
   await assert.rejects(readDiagnosticTextAttachment(file('铭牌.jpg', 'image')), /不支持图片/);
-  await assert.rejects(readDiagnosticTextAttachment(file('dump.log', 'small', 16_385)), /16KB/);
+  await assert.rejects(readDiagnosticTextAttachment(file('dump.log', 'small', 16_385)), /文件过大.*故障/);
+  await assert.rejects(readDiagnosticTextAttachment(file('dump.log', ' '.repeat(16_385), 1), 'en'), /File too large/);
   await assert.rejects(readDiagnosticTextAttachment(file('data.json', 'x'.repeat(2000))), /2000/);
   await assert.rejects(readDiagnosticTextAttachment(file('dump.csv', 'a\u0000b')), /二进制/);
   await assert.rejects(readDiagnosticTextAttachment(file('empty.txt', '  ')), /非空/);

@@ -1,4 +1,4 @@
-import { catalogParts, type CatalogPart, type PartsModelId } from './parts-catalog';
+import { dieselModelPath, t70ModelPath, catalogParts, selectionForPart, type CatalogPart, type PartsModelId } from './parts-catalog';
 
 export type PartsShowcase = {
   id: PartsModelId;
@@ -8,7 +8,6 @@ export type PartsShowcase = {
   summaryEn: string;
   file: string;
   shotName: string;
-  leaderLength: number;
   frameMin: number;
   orbitMin: number;
   camera: readonly [number, number, number];
@@ -17,6 +16,25 @@ export type PartsShowcase = {
 /** New-version studio opens on the Honghu T70. The diesel parts tractor stays one switch away. */
 export const DEFAULT_PARTS_MODEL: PartsModelId = 't70';
 
+/** Legacy /models?part= links describe the default T70. A request for
+ * a different machine must never transfer a similarly named part to it. */
+export function studioEntry(params: URLSearchParams) {
+  const requested = params.get('machine');
+  const model = requested === 'diesel' ? 'diesel' : DEFAULT_PARTS_MODEL;
+  const part = params.get('part');
+  if (part && (requested === null || requested === model)) {
+    for (const node of catalogParts(model)) {
+      if (node.partId === part || node.name === part) {
+        return { model, selection: selectionForPart(node.partId, model) };
+      }
+      // Both individual headlamps can share their parent's part id.
+      const child = node.children.find(item => item.name === part);
+      if (child) return { model, selection: child.name };
+    }
+  }
+  return { model, selection: null };
+}
+
 export const PARTS_SHOWCASE: Record<PartsModelId, PartsShowcase> = {
   t70: {
     id: 't70',
@@ -24,22 +42,20 @@ export const PARTS_SHOWCASE: Record<PartsModelId, PartsShowcase> = {
     titleEn: 'Honghu T70',
     summaryZh: '电动无人拖拉机部件示意',
     summaryEn: 'Electric unmanned tractor, parts schematic',
-    file: 'models/t70-parts/t70_parts_meshopt.glb',
+    file: t70ModelPath,
     shotName: 'sijia-honghu-t70.png',
-    leaderLength: 0.2,
     frameMin: 0.32,
     orbitMin: 0.28,
     camera: [2.1, 1.25, 2.1],
   },
   diesel: {
     id: 'diesel',
-    titleZh: '柴油部件机',
-    titleEn: 'Diesel parts tractor',
+    titleZh: '柴油拖拉机',
+    titleEn: 'Diesel tractor',
     summaryZh: '柴油拖拉机部件示意',
     summaryEn: 'Diesel tractor, parts schematic',
-    file: 'models/tractor-parts/tractor_parts.glb',
+    file: dieselModelPath,
     shotName: 'sijia-parts-tractor.png',
-    leaderLength: 0.42,
     frameMin: 2.4,
     orbitMin: 1.2,
     camera: [4.4, 2.5, 4.4],

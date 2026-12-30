@@ -20,6 +20,12 @@
   max-height: 78%;
 }
 
+.scene-fallback:has(.scene-fallback-exhibit) {
+  padding: 10px 16px; gap: .25rem;
+  background: linear-gradient(#ced4d6, #f6f7f7);
+}
+.scene-fallback-exhibit { object-fit: contain; width: 95%; height: calc(100% - 46px); min-height: 0; }
+.theme-dark .scene-fallback:has(.scene-fallback-exhibit) { background: linear-gradient(#323b39, #1d2623); }
 .scene-fallback-note {
   display: inline-flex;
   align-items: center;
@@ -37,6 +43,15 @@
   border-radius: 999px;
   background: color-mix(in srgb, var(--hub-card) 72%, transparent);
   border: 1px solid color-mix(in srgb, var(--hub-primary) 32%, transparent);
+}
+.scene-fallback-note button {
+  pointer-events: auto;
+  padding: 0 .875rem;
+  min-height: 42px;
+  white-space: nowrap;
+  color: var(--primary-foreground);
+  background: var(--primary);
+  border-radius: .5rem;
 }
 .scene-fallback-ring {
   width: 14px;

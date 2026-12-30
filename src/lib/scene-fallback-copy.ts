@@ -10,12 +10,18 @@ export function sceneFallbackCopy(kind: 'campus' | 'hall', reason: GraphicsReaso
       note: lang === 'zh' ? `正在打开三维${place}…` : `Opening the 3D ${place}…`,
     };
   }
+  if (reason === 'error') {
+    return {
+      title: lang === 'zh' ? `${place}静态示意` : `Static ${place} plan`,
+      note: lang === 'zh' ? '暂时无法打开三维视图，可以继续浏览装备。' : '3D could not load. You can still browse the machines.',
+    };
+  }
   if (reason === 'lost') {
     return {
       title: lang === 'zh' ? `${place}静态示意` : `Static ${place} plan`,
       note: lang === 'zh'
-        ? '图形上下文已中断，已改用静态示意。展区导航仍然可用。'
-        : 'The graphics context stopped. This static plan stays available, and zone navigation still works.',
+        ? '三维视图已中断。仍可查看静态示意和展区导航。'
+        : '3D paused. You can still use the static view and zone navigation.',
     };
   }
   return {

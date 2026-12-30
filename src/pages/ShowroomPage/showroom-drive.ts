@@ -75,6 +75,8 @@ export const FIELD_PARAMS: VehicleParams = {
 export const BOOST_MULTIPLIER = 1.35;
 
 export interface StepOptions {
+  /** Wheelbase measured on a uniformly scaled display model. */
+  wheelBase?: number;
   /** Surface grip 0..1 (wet/snow lower it): scales accel, eases drag. */
   grip?: number;
 }
@@ -103,7 +105,8 @@ export function stepVehicle(pose: Pose, input: DriveInput, dt: number, params: V
   const steerTarget = input.steer * params.maxSteer * steerAuthority(speed, topSpeed);
   const steer = pose.steer + (steerTarget - pose.steer) * Math.min(1, clampedDt * 6);
   // Bicycle model: heading rate grows with speed and steer, wheelbase caps the turn.
-  const heading = pose.heading + (speed / params.wheelBase) * Math.tan(steer) * clampedDt;
+  const base = opts.wheelBase && opts.wheelBase > 0 ? opts.wheelBase : params.wheelBase;
+  const heading = pose.heading + (speed / base) * Math.tan(steer) * clampedDt;
   const x = pose.x + Math.sin(heading) * speed * clampedDt;
   const z = pose.z - Math.cos(heading) * speed * clampedDt;
   return { x, z, heading, speed, steer };

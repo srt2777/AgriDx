@@ -125,8 +125,11 @@ html .new-version-shell .new-version-content .wb-page {
 html .new-version-shell .new-version-content .catalog-applicability[open] > summary { margin-bottom: 1rem; }
 html .new-version-shell .new-version-content :is(.archive-overview, .knowledge-search) { border-radius: var(--field-panel-radius); }
 html .new-version-shell .new-version-content .field-hero { border-radius: var(--field-panel-radius); }
-html .new-version-shell .new-version-content .field-tools a { border-radius: var(--field-panel-radius); }
-html .new-version-shell .new-version-content .field-tools strong { font-size: var(--ui-subhead); font-weight: var(--ui-strong); }
+html .new-version-shell .new-version-content .field-tools a { border-radius: var(--field-radius); }
+html .new-version-shell .new-version-content .field-tools strong { font-size: var(--ui-body); font-weight: var(--ui-strong); }
+@media (max-width: 540px) {
+  html .new-version-shell .new-version-content .field-tools strong { font-size: var(--ui-label); }
+}
 html .new-version-shell .new-version-content .field-directory h2 { font-size: var(--ui-body); }
 
 /* One compact app bar. On touch screens a native modal replaces the rail. */

@@ -9,20 +9,28 @@ export default function SceneFallback({
   kind,
   reason,
   hidden = false,
+  preview,
+  onRetry,
 }: {
   kind: 'campus' | 'hall';
   reason: GraphicsReason;
   hidden?: boolean;
+  preview?: string;
+  onRetry?: () => void;
 }) {
   const lang = useLang();
   const copy = sceneFallbackCopy(kind, reason, lang === 'zh' ? 'zh' : 'en');
+  const note = preview && reason !== 'loading'
+    ? lang === 'zh' ? '三维视图暂不可用' : '3D view unavailable'
+    : copy.note;
   return (
-    <div className="scene-fallback" role="img" aria-label={copy.title} aria-hidden={hidden || undefined} data-graphics={reason}>
-      {kind === 'campus' ? <CampusPlan /> : <HallPlan />}
-      <p className="scene-fallback-note" role="status">
+    <div className="scene-fallback" role="group" aria-label={preview ? lang === 'zh' ? '装备预览' : 'Equipment preview' : copy.title} aria-hidden={hidden || undefined} data-graphics={reason}>
+      {preview ? <img className="scene-fallback-exhibit" src={preview} alt="" /> : kind === 'campus' ? <CampusPlan /> : <HallPlan />}
+      <p className="scene-fallback-note" role="status" title={note !== copy.note ? copy.note : undefined}>
         {reason === 'loading' && PREMIUM_MOTION_ENABLED
-          ? <ThinkingOrbs state="searching" label={copy.note} />
-          : <>{reason === 'loading' && <i className="scene-fallback-ring" aria-hidden="true" />}{copy.note}</>}
+          ? <ThinkingOrbs state="searching" label={note} />
+          : <>{reason === 'loading' && <i className="scene-fallback-ring" aria-hidden="true" />}{note}</>}
+        {reason !== 'loading' && onRetry && <button type="button" onClick={onRetry}>{lang === 'zh' ? '重试' : 'Retry'}</button>}
       </p>
     </div>
   );

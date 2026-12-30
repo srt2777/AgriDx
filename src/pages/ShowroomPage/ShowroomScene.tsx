@@ -1,42 +1,40 @@
 import { canvasFont } from '../../lib/canvas-font';
 /**
- * Showroom 3D scene: the field, the T70, the four zones, weather and the
+ * Showroom 3D scene: the field, the selected tractor, the four zones, weather and the
  * camera/drive rig. WebGL2 via React Three Fiber; quality tiers switch
  * pixel ratio / shadows / post-processing. A WebGPU renderer is not used:
  * R3F 9 has no stable WebGPURenderer binding, so the scene renders on the
- * WebGL2 path and reports WebGPU availability only as a capability badge
- * (see ShowroomPage). Post uses the in-repo @react-three/postprocessing
+ * WebGL2 path. Post uses the in-repo @react-three/postprocessing
  * stack (N8AO + Bloom) — no extra effect libraries.
  */
-import { createContext, createRef, Suspense, use, useEffect, useMemo, useRef } from 'react';
+import { createContext, createRef, Suspense, use, useEffect, useLayoutEffect, useMemo, useRef, useSyncExternalStore } from 'react';
+import { useReducedMotion } from 'framer-motion';
 import { useLang } from '@/hooks/useLang';
+import { installSceneLighting } from '@/lib/scene-lighting';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { useGLTF, useProgress } from '@react-three/drei';
-import { Bloom, EffectComposer, N8AO } from '@react-three/postprocessing';
-import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
-import { SkeletonUtils } from 'three-stdlib';
+import { bindContextLoss, watchViewport } from '@/lib/webgl';
+import { Bloom, BrightnessContrast, EffectComposer, HueSaturation, N8AO, ToneMapping } from '@react-three/postprocessing';
+import { type EffectComposer as Composer, ToneMappingMode } from 'postprocessing';
+import { FieldFocus } from './field-focus';
+import { orbitDamping } from '@/lib/motion-tokens';
+import { motionFrames } from '@/lib/motion-frames';
+import { partLabels, type LabelPoint } from '@/lib/part-labels';
+import { useFieldModel, type FieldModel } from './showroom-loader';
+import { fieldParts, type FieldTractor } from './field-fleet';
+import { fieldDistance, fieldTractor, slewCamera } from './showroom-tractor';
+import { reflectionCards } from '@/lib/studio-environment';
+import { useStudioLight } from '@/hooks/useStudioLight';
+import { attachInspectionOrbit } from '@/features/campus-equipment/inspection-resources';
 import * as THREE from 'three';
-import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { HONGHU_T70_PARTS_URL } from '@/components/tractor-model-info';
-import { CROP_PLOTS, FIELD_OBSTACLES, QUALITY_TIERS, SHOWROOM_ZONES, T70_PARTS, T70_PART_SOURCES, cropHeight, gripForWeather, terrainHeight, type QualityId, type ZoneId } from './showroom-data';
+import { bindFieldOcclusion } from './field-occlusion';
+import { finishGround, soilRelief } from './field-soil';
+import { ridges, twigTexture, windbreak } from './field-vegetation';
+import { CROP_PLOTS, FIELD_OBSTACLES, fieldPixelRatio, QUALITY_TIERS, SHOWROOM_ZONES, cropHeight, gripForWeather, terrainHeight, type QualityId, type ZoneId } from './showroom-data';
 import type { BlendedWeather } from './showroom-weather';
-import { autopilotInput, FIELD_PARAMS, hasManualInput, keysToDriveInput, resolveCollision, stepVehicle, TRACTOR_RADIUS } from './showroom-drive';
-import { createRapierVehicle, type RapierVehicle } from './rapier-vehicle';
+import { autopilotInput, hasManualInput, keysToDriveInput } from './showroom-drive';
+import { advanceVehicle, createRapierVehicle, type RapierVehicle } from './rapier-vehicle';
 import { cropGeometry, farmGroundGeometry, paintFarmGround } from './showroom-farm-meshes';
 import type { SimState } from './showroom-state';
-
-let studioMeshoptReady: Promise<void> | undefined;
-function ensureStudioMeshopt() {
-  studioMeshoptReady ??= (async () => {
-    if (!MeshoptDecoder.supported) throw new Error('Meshopt decoder is unavailable');
-    await MeshoptDecoder.ready;
-  })();
-  return studioMeshoptReady;
-}
-function attachStudioMeshopt(loader: { setMeshoptDecoder(decoder: typeof MeshoptDecoder): void }) {
-  loader.setMeshoptDecoder(MeshoptDecoder);
-}
-useGLTF.preload(HONGHU_T70_PARTS_URL);
 
 /* ---------------------------------------------------------------- */
 /* Canvas texture helpers                                            */
@@ -70,13 +68,13 @@ function kioskTexture(): THREE.CanvasTexture {
     ctx.fillRect(48, 190, 420, 150);
     ctx.fillStyle = '#ffffff';
     ctx.font = `28px ${canvasFont()}`;
-    ctx.fillText('鸿鹄 T70 · 作业监测', 72, 240);
-    ctx.fillText('发动机 正常 · 液压 正常', 72, 290);
+    ctx.fillText('司稼 · 作业监测', 72, 240);
+    ctx.fillText('电池 · 驱动 · 感知', 72, 290);
     ctx.fillStyle = '#123f2e';
     ctx.fillRect(508, 190, 468, 150);
     ctx.fillStyle = '#a3d4ec';
-    ctx.fillText('知识库 6,000+ 条', 532, 240);
-    ctx.fillText('诊断准确率 98.2%（演示）', 532, 290);
+    ctx.fillText('手册与故障码', 532, 240);
+    ctx.fillText('按机型检索维修依据', 532, 290);
     ctx.fillStyle = '#886423';
     ctx.fillRect(48, 380, 928, 130);
     ctx.fillStyle = '#ffffff';
@@ -122,193 +120,144 @@ function cloudTexture(variant: number): THREE.CanvasTexture {
 }
 
 /* ---------------------------------------------------------------- */
-/* T70                                                               */
+/* Vehicles                                                          */
 /* ---------------------------------------------------------------- */
 
-function findPartNodes(root: THREE.Object3D): Map<string, THREE.Object3D[]> {
-  const map = new Map<string, THREE.Object3D[]>();
-  root.traverse((node) => {
-    for (const [id, source] of Object.entries(T70_PART_SOURCES)) {
-      if (node.name === id || node.name === source || node.name.includes(id) || node.name.includes(source)) {
-        const list = map.get(id) ?? [];
-        list.push(node);
-        map.set(id, list);
-      }
-    }
-  });
-  return map;
-}
 
 // Each DOM label belongs to the page's React tree. The scene only supplies
 // anchors. Creating a second React root per label can race route teardown
 // when R3F reconnects its event target during a camera or quality change.
-const sensorParts = T70_PARTS.filter(part => part.hotspot);
-function createLabelAnchors() {
-  const items = [...SHOWROOM_ZONES, ...sensorParts];
+function createLabelAnchors(id: FieldTractor) {
+  const items = [...SHOWROOM_ZONES, ...fieldParts(id)];
   return new Map(items.map(({ id }) => [id, {
     anchor: createRef<THREE.Group>(), label: createRef<HTMLDivElement>(),
+    text: createRef<HTMLSpanElement>(), leader: createRef<HTMLSpanElement>(),
   }]));
 }
 
 const LabelAnchors = createContext<ReturnType<typeof createLabelAnchors>>(new Map());
 
-function ProjectLabels() {
+/** Keep overlay positions in sync with submitted frames, including on
+ * slower hardware. The simulation and controls are never blocked by a fence. */
+function FieldRender({ quality, sim, inspect, onReady, onLost }: Pick<ShowroomSceneProps,
+  'quality' | 'sim' | 'inspect' | 'onReady' | 'onLost'>) {
+  const presented = useRef(false);
   const anchors = use(LabelAnchors);
+  const gl = useThree(s => s.gl);
+  const frames = useMemo(() => motionFrames(gl.getContext() as WebGL2RenderingContext), [gl]);
+  const composer = useRef<Composer>(null);
+  const lastSize = useRef({ width: 0, height: 0, dpr: 0 });
   const point = useMemo(() => new THREE.Vector3(), []);
-  useFrame(({ camera, size }) => {
-    camera.updateMatrixWorld();
-    for (const { anchor, label } of anchors.values()) {
-      const node = label.current;
-      if (!node) continue;
-      if (anchor.current) anchor.current.getWorldPosition(point).project(camera);
-      const visible = anchor.current && Math.abs(point.z) < 1 && Math.abs(point.x) <= 1 && Math.abs(point.y) <= 1;
-      node.style.visibility = visible ? 'visible' : 'hidden';
-      if (!visible) continue;
-      const x = (1 + point.x) * size.width / 2;
-      const y = (1 - point.y) * size.height / 2;
-      node.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
-    }
-  });
-  return null;
+  const post = QUALITY_TIERS[quality].post;
+  const focus = useMemo(() => post === 'full' ? new FieldFocus() : null, [post]);
+  useEffect(() => () => focus?.dispose(), [focus]);
+  useEffect(() => () => frames.release(), [frames]);
+  useEffect(() => bindContextLoss(gl.domElement, onLost), [gl, onLost]);
+  useFrame(({ camera, size, scene }, dt) => {
+    frames.draw(() => {
+      const effects = composer.current;
+      if (effects && effects.passes.length > 1) {
+        const { width, height } = size;
+        const dpr = gl.getPixelRatio();
+        const previous = lastSize.current;
+        if (width !== previous.width || height !== previous.height || dpr !== previous.dpr) {
+          effects.setSize(width, height);
+          lastSize.current = { width, height, dpr };
+        }
+        if (focus) {
+          const { x, z } = sim.tractor;
+          focus.focus(inspect ? camera.position.distanceTo(point.set(x, .77 + terrainHeight(x, z), z)) : null);
+        }
+        const saved = gl.autoClear;
+        gl.autoClear = true;
+        try { effects.render(dt); } finally { gl.autoClear = saved; }
+      } else {
+        gl.toneMapping = THREE.AgXToneMapping;
+        gl.render(scene, camera);
+      }
+
+      if (!presented.current) {
+        presented.current = true;
+        onReady();
+      }
+      const sensors: LabelPoint[] = [];
+      for (const [id, { anchor, label, text }] of anchors) {
+        const node = label.current;
+        if (!node) continue;
+        if (anchor.current) anchor.current.getWorldPosition(point).project(camera);
+        const visible = anchor.current?.visible && Math.abs(point.z) < 1 && Math.abs(point.x) <= 1 && Math.abs(point.y) <= 1;
+        node.style.visibility = visible ? 'visible' : 'hidden';
+        if (!visible) continue;
+        const x = (1 + point.x) * size.width / 2;
+        const y = (1 - point.y) * size.height / 2;
+        node.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+        if (text.current) sensors.push({ id, x, y, width: text.current.offsetWidth, height: text.current.offsetHeight });
+      }
+      for (const { id, x, y, center, row, end } of partLabels(sensors, size.width, size.height)) {
+        const refs = anchors.get(id);
+        const line = refs?.leader.current;
+        const label = refs?.text.current;
+        if (!line || !label) continue;
+        const dx = end - x, dy = row - y;
+        line.style.transform = `rotate(${Math.atan2(dy, dx)}rad) scaleX(${Math.hypot(dx, dy)})`;
+        label.style.transform = `translate3d(${center - x}px, ${dy}px, 0) translate(-50%, -50%)`;
+      }
+    });
+  }, 1);
+  // Offscreen HDR colour needs its own highlight rolloff. The direct
+  // mobile and still paths use the same AgX curve in the renderer.
+  return post !== 'none' ? (
+    <EffectComposer ref={composer} enabled={false} multisampling={post === 'full' ? 4 : 2}>
+      {post === 'full' && <N8AO ref={bindFieldOcclusion} halfRes depthAwareUpsampling aoRadius={.43} distanceFalloff={.6} intensity={.68} />}
+      {focus && <primitive object={focus} />}
+      <Bloom intensity={.09} luminanceThreshold={1.25} luminanceSmoothing={.22} mipmapBlur />
+      <ToneMapping mode={ToneMappingMode.AGX} />
+      <HueSaturation saturation={.205} />
+      <BrightnessContrast contrast={.076} />
+    </EffectComposer>
+  ) : null;
 }
 
-function T70({ sim, snow }: { sim: SimState; snow: { value: number } }) {
+type DrivingModel = ReturnType<typeof fieldTractor>;
+
+function Tractor({ machine, machineId, sim, snow, weather, sensors, pixels }: Pick<ShowroomSceneProps,
+  'machineId' | 'sim' | 'weather' | 'sensors'> & { machine: DrivingModel; pixels: Uint16Array | null; snow: { value: number } }) {
   const labels = use(LabelAnchors);
-  use(ensureStudioMeshopt());
-  const { scene } = useGLTF(HONGHU_T70_PARTS_URL, false, false, attachStudioMeshopt);
+  const gl = useThree(state => state.gl);
   const group = useRef<THREE.Group>(null);
-  const wheelPivots = useRef<Map<string, THREE.Group>>(new Map());
-  const wheelMeshes = useRef<Map<string, THREE.Object3D>>(new Map());
-  const hubMeshes = useRef<Map<string, THREE.Object3D>>(new Map());
   const radar = useRef<THREE.Group>(null);
-
-  const model = useMemo(() => {
-    const cloned = SkeletonUtils.clone(scene);
-    cloned.traverse((node) => {
-      if (!(node instanceof THREE.Mesh)) return;
-      const materials = Array.isArray(node.material) ? node.material : [node.material];
-      const copies = materials.map((material) => {
-        const copy = material.clone();
-        if (copy instanceof THREE.MeshStandardMaterial) {
-          copy.envMapIntensity = Math.max(copy.envMapIntensity, 0.9);
-          // Clearcoat highlight on the painted shell / roof (PBR clearcoat).
-          if (node.name.includes('part_4') || node.name.includes('part_5') || node.name.includes('body_shell') || node.name.includes('roof_cap')) {
-            const physical = new THREE.MeshPhysicalMaterial();
-            physical.copy(copy as THREE.MeshStandardMaterial);
-            physical.clearcoat = 1;
-            physical.clearcoatRoughness = 0.12;
-            return physical;
-          }
-        }
-        return copy;
-      });
-      // Keep single materials single: a 1-element material array on a mesh
-      // without geometry groups renders nothing in three.js.
-      node.material = Array.isArray(node.material) ? copies : copies[0];
-      node.castShadow = true;
-      node.receiveShadow = true;
-    });
-    const box = new THREE.Box3().setFromObject(cloned);
-    const size = box.getSize(new THREE.Vector3());
-    const maxDimension = Math.max(size.x, size.y, size.z);
-    cloned.scale.setScalar(2.8 / maxDimension);
-    cloned.updateMatrixWorld(true);
-    const scaled = new THREE.Box3().setFromObject(cloned);
-    const center = scaled.getCenter(new THREE.Vector3());
-    cloned.position.set(-center.x, -scaled.min.y, -center.z);
-    cloned.updateMatrixWorld(true);
-    return cloned;
-  }, [scene]);
-
-  const hotspots = useMemo(() => {
-    const nodes = findPartNodes(model);
-    return sensorParts.map((part) => {
-      const targets = nodes.get(part.id) ?? [];
-      if (targets.length === 0) return null;
-      const box = new THREE.Box3();
-      targets.forEach((t) => box.expandByObject(t));
-      if (box.isEmpty()) return null;
-      const center = box.getCenter(new THREE.Vector3());
-      const size = box.getSize(new THREE.Vector3());
-      const lift = part.id === 'sensor_roof_l' ? 0.3 : 0.12;
-      return { part, position: [center.x, center.y + size.y * 0.5 + lift, center.z] as [number, number, number] };
-    }).filter((h): h is NonNullable<typeof h> => h !== null);
-  }, [model]);
-
-  // Wrap front wheels in steer pivots; record spin meshes.
-  // Wheel fix (see showroom-data WHEEL_SPIN_AXIS): the GLB tyre is a
-  // disc in the XY plane (axle = local Z) and the hub is a separate,
-  // smaller disc (diameter ~57% of the tyre, offset 4 cm outboard), so
-  // the annulus between hub edge and tyre inner edge is see-through —
-  // the "hollow donut" in the screenshot. A procedural filler disc
-  // (rim + centre cap, child of the wheel mesh so it steers/spins with
-  // it) closes that annulus without touching the GLB file.
-  useEffect(() => {
-    const nodes = findPartNodes(model);
-    wheelPivots.current.clear();
-    wheelMeshes.current.clear();
-    hubMeshes.current.clear();
-    for (const id of ['wheel_fl', 'wheel_fr', 'wheel_rl', 'wheel_rr']) {
-      const targets = nodes.get(id) ?? [];
-      targets.forEach((mesh) => {
-        wheelMeshes.current.set(`${id}:${mesh.uuid}`, mesh);
-        if (mesh instanceof THREE.Mesh && mesh.geometry) {
-          mesh.geometry.computeBoundingBox();
-          const bb = mesh.geometry.boundingBox;
-          if (bb) {
-            const size = new THREE.Vector3();
-            bb.getSize(size);
-            const centre = new THREE.Vector3();
-            bb.getCenter(centre);
-            const radius = (size.y / 2) * 0.88;
-            const thickness = size.z * 0.55;
-            const filler = new THREE.Group();
-            filler.position.copy(centre);
-            const rim = new THREE.Mesh(
-              new THREE.CylinderGeometry(radius, radius, thickness, 40),
-              new THREE.MeshStandardMaterial({ color: '#6f7477', metalness: 0.7, roughness: 0.35 }),
-            );
-            rim.rotation.x = Math.PI / 2;
-            rim.castShadow = true;
-            filler.add(rim);
-            const cap = new THREE.Mesh(
-              new THREE.CylinderGeometry(radius * 0.28, radius * 0.28, thickness * 1.15, 24),
-              new THREE.MeshStandardMaterial({ color: '#d7d9d6', metalness: 0.6, roughness: 0.3 }),
-            );
-            cap.rotation.x = Math.PI / 2;
-            filler.add(cap);
-            for (let s = 0; s < 5; s++) {
-              const spoke = new THREE.Mesh(
-                new THREE.BoxGeometry(radius * 1.7, radius * 0.2, thickness * 0.5),
-                new THREE.MeshStandardMaterial({ color: '#8a8f92', metalness: 0.65, roughness: 0.4 }),
-              );
-              spoke.rotation.z = (s / 5) * Math.PI;
-              filler.add(spoke);
-            }
-            mesh.add(filler);
-          }
-        }
-        if (id === 'wheel_fl' || id === 'wheel_fr') {
-          const parent = mesh.parent;
-          if (!parent) return;
-          const box = new THREE.Box3().setFromObject(mesh);
-          const center = box.getCenter(new THREE.Vector3());
-          const pivot = new THREE.Group();
-          pivot.position.copy(parent.worldToLocal(center.clone()));
-          parent.add(pivot);
-          pivot.attach(mesh);
-          wheelPivots.current.set(id, pivot);
-        }
-      });
+  useEffect(() => () => machine.dispose(), [machine]);
+  useLayoutEffect(() => {
+    // Bind reflections before the first draw to avoid recompiling every paint
+    // shader while the user is already moving the camera.
+    let cards: ReturnType<typeof reflectionCards>;
+    try { cards = reflectionCards(gl, pixels, 64); }
+    catch { return; } // Sun and sky still light the machine.
+    if (!cards) return;
+    for (const paint of machine.surface) {
+      paint.envMap = cards.texture;
+      paint.needsUpdate = true;
     }
-    for (const id of ['hub_fl', 'hub_fr', 'hub_rl', 'hub_rr']) {
-      (nodes.get(id) ?? []).forEach((mesh) => {
-        hubMeshes.current.set(`${id}:${mesh.uuid}`, mesh);
-      });
-    }
-  }, [model]);
+    return () => {
+      for (const paint of machine.surface) paint.envMap = null;
+      cards.dispose();
+    };
+  }, [gl, machine, pixels]);
 
-  useFrame(() => {
+  const hotspots = useMemo(() => fieldParts(machineId).flatMap(part => {
+    const target = machine.parts.get(part.id);
+    if (!target) return [];
+    const box = new THREE.Box3().setFromObject(target, true);
+    if (box.isEmpty()) return [];
+    const position = box.getCenter(new THREE.Vector3());
+    if (machineId === 't70' && part.id !== 'battery_box') position.y = box.max.y - .018;
+    if (part.id === 'hood') position.y = THREE.MathUtils.lerp(box.min.y, box.max.y, .77);
+    if (part.id === 'cab') position.y = THREE.MathUtils.lerp(box.min.y, box.max.y, .74);
+    return [{ part, position }];
+  }), [machine, machineId]);
+
+  const eye = useMemo(() => new THREE.Vector3(), []);
+  useFrame(({ camera }) => {
     // Follow the terrain: the body rides on the field undulation
     // (flat on the dirt track) with a gentle pitch/roll from the slope.
     const g = group.current;
@@ -326,35 +275,31 @@ function T70({ sim, snow }: { sim: SimState; snow: { value: number } }) {
       // Simulation headings are clockwise from -Z.
       g.rotation.set(-roll, Math.PI / 2 - heading, pitch);
     }
-    const spin = -sim.wheelSpin;
-    // Spin around the axle (local Z): rotating around X flipped the
-    // wheel out of its plane like a coin.
-    wheelMeshes.current.forEach((mesh) => {
-      mesh.rotation.z = spin;
-    });
-    hubMeshes.current.forEach((mesh) => {
-      mesh.rotation.z = spin;
-    });
-    wheelPivots.current.forEach((pivot) => {
-      pivot.rotation.y = -sim.tractor.steer * 0.9;
-    });
+    machine.placeShadow(sim.tractor.x, sim.tractor.z, Math.PI / 2 - sim.tractor.heading);
+    machine.roll(sim.wheelTravel, sim.tractor.steer);
+    if (sensors && g && machineId !== 't70') {
+      g.worldToLocal(eye.copy(camera.position));
+      for (const { part } of hotspots) {
+        const anchor = labels.get(part.id)?.anchor.current;
+        if (anchor) machine.alignLabel(part.id, eye, anchor);
+      }
+    }
+    machine.snow.value = snow.value;
+    machine.wet.value = weather.wet;
+    for (const paint of machine.surface) paint.envMapIntensity = .5 + .21 * weather.sun;
     if (radar.current) radar.current.rotation.y = sim.radarAngle;
   });
 
-  return (
+  return <>
+    <primitive object={machine.floor} dispose={null} />
     <group
       ref={group}
       position={[sim.tractor.x, 0, sim.tractor.z]}
       rotation={[0, Math.PI / 2 - sim.tractor.heading, 0]}
     >
-      <primitive object={model} />
-      {/* Snow settling on the cab roof (opacity follows accumulation). */}
-      <mesh position={[0, 2.32, -0.1]}>
-        <boxGeometry args={[1.7, 0.14, 2.3]} />
-        <meshStandardMaterial color="#ffffff" roughness={1} transparent opacity={snow.value * 0.95} depthWrite={false} />
-      </mesh>
-      {/* Lidar sweep ring above the roof sensors. */}
-      <group ref={radar} position={[0, 2.05, 0]}>
+      <primitive object={machine.model} dispose={null} />
+      {/* Only annotate the machine when its sensors have been requested. */}
+      <group visible={sensors && machineId === 't70'} ref={radar} position={[-.54, 1.76, 0]}>
         <mesh rotation={[-Math.PI / 2, 0, 0]}>
           <ringGeometry args={[0.55, 0.62, 48]} />
           <meshBasicMaterial color="#7ad7ff" transparent opacity={0.55} side={THREE.DoubleSide} />
@@ -368,14 +313,14 @@ function T70({ sim, snow }: { sim: SimState; snow: { value: number } }) {
         <group key={part.id} ref={labels.get(part.id)?.anchor} position={position} />
       ))}
     </group>
-  );
+  </>;
 }
 
 /* ---------------------------------------------------------------- */
 /* Weather visuals                                                   */
 /* ---------------------------------------------------------------- */
 
-const SUN_POSITION = [38, 10, -9] as const;
+const SUN_POSITION = [35, 27, -22] as const;
 
 const skyVertex = /* glsl */ `
   varying vec3 vPos;
@@ -429,7 +374,14 @@ function SkyDome({ weather }: { weather: BlendedWeather }) {
 }
 
 function Clouds({ weather }: { weather: BlendedWeather }) {
+  // Sprite's default quad is module-global. Its geometry listeners otherwise
+  // keep a reference to every canvas used to render the clouds.
+  const quad = useMemo(() => new THREE.PlaneGeometry(1, 1), []);
   const textures = useMemo(() => [cloudTexture(0), cloudTexture(1), cloudTexture(2)], []);
+  useEffect(() => () => {
+    textures.forEach(texture => texture.dispose());
+    quad.dispose();
+  }, [textures, quad]);
   const refs = useRef<(THREE.Sprite | null)[]>([]);
   const clouds = useMemo(() => Array.from({ length: 14 }, (_, i) => {
     const angle = i * Math.PI * 2 / 14 + 0.12;
@@ -455,7 +407,7 @@ function Clouds({ weather }: { weather: BlendedWeather }) {
   return (
     <group>
       {clouds.map(({ position, size }, i) => (
-        <sprite key={i} ref={(el) => { refs.current[i] = el; }} position={position} scale={[size, size * 0.47, 1]}>
+        <sprite key={i} geometry={quad} ref={(el) => { refs.current[i] = el; }} position={position} scale={[size, size * 0.47, 1]}>
           <spriteMaterial map={textures[i % textures.length]} color={weather.sun < 0.5 ? '#bac3d0' : '#fff8ec'}
             transparent opacity={Math.min(0.94, 0.38 + weather.clouds * 0.56)} depthWrite={false} fog={false} />
         </sprite>
@@ -488,8 +440,8 @@ function getPrecipitationPositions(): Float32Array {
 
 /**
  * Farm plots: one InstancedMesh per plot (6 plots, 3 crops at different
- * growth stages), each plant an X-shaped pair of alpha-cutout planes
- * merged into a single geometry, so the whole field costs 6 draw calls.
+ * growth stages). Stems, bent leaves and seed heads share a mesh.
+ * Coarser tiers retain the same outline with fewer segments.
  * Wind is a vertex-shader bend along the weather wind direction
  * (uWindDir) with amplitude uSway — no per-plant CPU work per frame.
  * LOD: every 0.5 s each plot's instance count is thinned by camera
@@ -503,7 +455,8 @@ function CropField({ weather, quality, snow }: { weather: BlendedWeather; qualit
     () => ({ uTime: { value: 0 }, uSway: { value: 0.15 }, uWindDir: { value: new THREE.Vector2(0.7, 0.7) }, uSnow: { value: 0 } }),
     [],
   );
-  const geometries = useMemo(() => CROP_PLOTS.map(cropGeometry), []);
+  const geometries = useMemo(() => CROP_PLOTS.map(plot => cropGeometry(plot, quality === 'high')), [quality]);
+  useEffect(() => () => geometries.forEach(mesh => mesh.dispose()), [geometries]);
   const plots = useMemo(() => {
     let seed = 4242;
     const rand = () => {
@@ -544,7 +497,7 @@ function CropField({ weather, quality, snow }: { weather: BlendedWeather; qualit
   const meshRefs = useRef<(THREE.InstancedMesh | null)[]>([]);
   const matRefs = useRef<(THREE.MeshStandardMaterial | null)[]>([]);
   const lodTimer = useRef(0);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const dummy = new THREE.Object3D();
     const tint = new THREE.Color();
     plots.forEach((entry, pi) => {
@@ -561,7 +514,10 @@ function CropField({ weather, quality, snow }: { weather: BlendedWeather; qualit
       mesh.instanceMatrix.needsUpdate = true;
       if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
       mesh.count = entry.full;
+      mesh.computeBoundingSphere();
+      if (mesh.boundingSphere) mesh.boundingSphere.radius += 1; // extra clearance for wind
     });
+    lodTimer.current = 0;
   }, [plots]);
   useFrame(({ clock, camera }) => {
     wind.uTime.value = clock.elapsedTime;
@@ -580,8 +536,8 @@ function CropField({ weather, quality, snow }: { weather: BlendedWeather; qualit
       ref.color.setRGB(r, g, b);
     }
     // LOD / distance culling, throttled to twice a second.
-    lodTimer.current += 1;
-    if (lodTimer.current % 30 === 0) {
+    if (clock.elapsedTime >= lodTimer.current) {
+      lodTimer.current = clock.elapsedTime + .5;
       plots.forEach((entry, pi) => {
         const mesh = meshRefs.current[pi];
         if (!mesh) return;
@@ -631,7 +587,6 @@ ${shader.vertexShader.replace(
             meshRefs.current[pi] = el;
           }}
           args={[geometries[pi], undefined, entry.list.length]}
-          frustumCulled={false}
           castShadow={false}
           receiveShadow
         >
@@ -643,74 +598,79 @@ ${shader.vertexShader.replace(
 }
 
 function Treeline({ weather }: { weather: BlendedWeather }) {
-  const crown = useMemo(() => {
-    const lobes = [
-      [-0.95, 0.25, 0.22, 1.25, 1.45], [0.83, 0.48, -0.3, 1.35, 1.55],
-      [0.12, 1.35, 0.07, 1.42, 1.65], [0.18, 0.03, 0.7, 1.45, 1.2],
-      [-0.28, 0.26, -0.89, 1.36, 1.25],
-    ].map(([x, y, z, width, height]) =>
-      new THREE.IcosahedronGeometry(1, 1).scale(width, height, width).translate(x, y, z));
-    const geometry = mergeGeometries(lobes);
-    lobes.forEach((lobe) => lobe.dispose());
-    if (!geometry) throw new Error('Could not build tree crown');
-    return geometry;
-  }, []);
-  const canopies = useRef<(THREE.Mesh | null)[]>([]);
-  const trees = useMemo(() => {
-    let seed = 777;
-    const rand = () => {
-      seed = (seed * 16807) % 2147483647;
-      return seed / 2147483647;
-    };
-    return Array.from({ length: 56 }, (_, i) => {
-      const a = (i / 56) * Math.PI * 2 + rand() * 0.1;
-      const r = 46 + rand() * 12;
-      return { x: Math.cos(a) * r, z: Math.sin(a) * r * 0.8, s: 0.8 + rand() * 0.9, phase: rand() * Math.PI * 2 };
-    });
-  }, []);
-  // Canopy sway: the whole crown leans with the wind (amplitude follows
-  // the weather sway; trunks stay put).
+  const grove = useMemo(() => windbreak(), []);
+  const horizon = useMemo(() => ridges(), []);
+  const map = useMemo(() => twigTexture(), []);
+  const trunks = useRef<THREE.InstancedMesh>(null);
+  const sprays = useRef<THREE.InstancedMesh>(null);
+  const breeze = useMemo(() => ({ value: new THREE.Vector3() }), []);
+  useLayoutEffect(() => {
+    for (const mesh of [trunks.current, sprays.current]) {
+      if (!mesh) continue;
+      grove.trees.forEach(({ matrix, color }, i) => {
+        mesh.setMatrixAt(i, matrix);
+        if (mesh === sprays.current) mesh.setColorAt(i, color);
+      });
+      mesh.instanceMatrix.needsUpdate = true;
+      if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+      mesh.computeBoundingSphere();
+      if (mesh.boundingSphere) mesh.boundingSphere.radius += .6;
+    }
+  }, [grove]);
+  useEffect(() => () => {
+    grove.bark.dispose();
+    grove.leaves.dispose();
+    horizon.dispose();
+    map.dispose();
+  }, [grove, horizon, map]);
   useFrame(({ clock }) => {
-    const t = clock.elapsedTime;
-    canopies.current.forEach((mesh, i) => {
-      if (!mesh) return;
-      const phase = trees[i]?.phase ?? 0;
-      mesh.rotation.z = Math.sin(t * 1.1 + phase) * weather.sway * 0.05;
-      mesh.rotation.x = Math.cos(t * 0.9 + phase) * weather.sway * 0.03;
-    });
+    const angle = weather.windDeg * Math.PI / 180;
+    breeze.value.set(-Math.sin(angle) * weather.sway, Math.cos(angle) * weather.sway, clock.elapsedTime);
   });
-  return (
-    <group>
-      {trees.map((t, i) => (
-        <group key={i} position={[t.x, terrainHeight(t.x, t.z), t.z]} scale={t.s}>
-          <mesh position={[0, 1, 0]} castShadow>
-            <cylinderGeometry args={[0.22, 0.3, 2, 8]} />
-            <meshStandardMaterial color="#6b4a2f" roughness={0.9} />
-          </mesh>
-          <mesh
-            position={[0, 2.7, 0]}
-            geometry={crown}
-            castShadow
-            ref={(el) => {
-              canopies.current[i] = el;
-            }}
-          >
-            <meshStandardMaterial color={['#405c28', '#516d35', '#36532c'][i % 3]} roughness={0.94} />
-          </mesh>
-        </group>
-      ))}
-    </group>
-  );
+  return <>
+    <mesh geometry={horizon}>
+      <meshLambertMaterial vertexColors />
+    </mesh>
+    <instancedMesh ref={trunks} args={[grove.bark, undefined, grove.trees.length]}>
+      <meshLambertMaterial color="#615040" />
+    </instancedMesh>
+    <instancedMesh ref={sprays} args={[grove.leaves, undefined, grove.trees.length]}>
+      <meshLambertMaterial vertexColors map={map} alphaTest={.27} side={THREE.DoubleSide}
+        onBeforeCompile={shader => {
+          shader.uniforms.breeze = breeze;
+          shader.vertexShader = 'uniform vec3 breeze;\n' + shader.vertexShader.replace(
+            '#include <begin_vertex>', `#include <begin_vertex>
+              float wave = sin(dot(instanceMatrix[3].xz, vec2(.5, .23)) + breeze.z * 1.43 + position.x);
+              vec2 drag = .055 * position.y * wave * breeze.xy;
+              transformed.x += dot(drag, normalize(instanceMatrix[0].xz));
+              transformed.z += dot(drag, normalize(instanceMatrix[2].xz));`);
+        }} />
+    </instancedMesh>
+  </>;
+}
+
+function useParticleTexture() {
+  const map = useMemo(() => canvasTexture(64, 64, ctx => {
+    const opacity = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+    opacity.addColorStop(0, '#fff');
+    opacity.addColorStop(.45, '#ffffffa1');
+    opacity.addColorStop(1, '#fff0');
+    ctx.fillStyle = opacity;
+    ctx.fillRect(0, 0, 64, 64);
+  }), []);
+  useEffect(() => () => map.dispose(), [map]);
+  return map;
 }
 
 function Precipitation({ weather, quality }: { weather: BlendedWeather; quality: QualityId }) {
   const points = useRef<THREE.Points>(null);
-  const positions = useMemo(() => getPrecipitationPositions(), []);
+  const positions = useMemo(() => getPrecipitationPositions().slice(), []);
   const geometry = useMemo(() => {
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
     return geo;
   }, [positions]);
+  const drop = useParticleTexture();
   const count = Math.round(weather.particles * QUALITY_TIERS[quality].particles);
   useFrame((_, dt) => {
     if (!points.current) return;
@@ -735,15 +695,7 @@ function Precipitation({ weather, quality }: { weather: BlendedWeather; quality:
   if (weather.particleKind === 'none' || count === 0) return null;
   return (
     <points ref={points} geometry={geometry} frustumCulled={false}>
-      {/* depthWrite: precipitation must write depth. The high tier's
-          depth of field blurs each pixel by the depth-buffer value
-          behind it — with depthWrite off, flakes inherit the sky /
-          far-ground depth and are blurred to nothing, so a snow scene
-          showed no falling snow at all (rain only looked rainy
-          because of the separate DOM droplet overlay). With depth
-          written, near flakes stay sharp and far ones soften
-          naturally. Overlap artefacts are negligible at this size. */}
-      <pointsMaterial size={weather.particleKind === 'snow' ? 0.5 : 0.09} color={weather.particleKind === 'snow' ? '#ffffff' : '#bcd8ea'} transparent opacity={0.85} sizeAttenuation depthWrite />
+      <pointsMaterial map={drop} size={weather.particleKind === 'snow' ? .14 : .048} color={weather.particleKind === 'snow' ? '#ffffff' : '#bcd8ea'} transparent opacity={0.85} sizeAttenuation depthWrite={false} />
     </points>
   );
 }
@@ -799,6 +751,7 @@ function Puddles({ weather }: { weather: BlendedWeather }) {
  */
 function DustPuffs({ sim, weather }: { sim: SimState; weather: BlendedWeather }) {
   const COUNT = 48;
+  const drop = useParticleTexture();
   const points = useRef<THREE.Points>(null);
   const data = useRef(
     Array.from({ length: COUNT }, () => ({ life: 0, x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0 })),
@@ -819,7 +772,7 @@ function DustPuffs({ sim, weather }: { sim: SimState; weather: BlendedWeather })
         if (driving && Math.random() < 0.5) {
           p.life = 0.9;
           p.x = bx + (Math.random() - 0.5) * 1.2;
-          p.y = 0.25;
+          p.y = terrainHeight(bx, bz) + .19;
           p.z = bz + (Math.random() - 0.5) * 1.2;
           p.vx = (Math.random() - 0.5) * 0.6 - Math.sin(heading) * sim.tractor.speed * 0.2;
           p.vy = 0.5 + Math.random() * 0.5;
@@ -834,7 +787,7 @@ function DustPuffs({ sim, weather }: { sim: SimState; weather: BlendedWeather })
       p.y += p.vy * dt;
       p.z += p.vz * dt;
       positions[i * 3] = p.x;
-      positions[i * 3 + 1] = Math.max(0.05, p.y);
+      positions[i * 3 + 1] = p.y;
       positions[i * 3 + 2] = p.z;
     });
     const attr = geometry.getAttribute('position') as THREE.BufferAttribute;
@@ -844,7 +797,7 @@ function DustPuffs({ sim, weather }: { sim: SimState; weather: BlendedWeather })
   const wet = weather.wet > 0.4;
   return (
     <points ref={points} geometry={geometry} frustumCulled={false}>
-      <pointsMaterial size={0.55} color={wet ? '#6d7a72' : '#c9b18a'} transparent opacity={0.4} depthWrite={false} />
+      <pointsMaterial map={drop} size={.68} color={wet ? '#6d7a72' : '#c9b18a'} transparent opacity={.28} depthWrite={false} />
     </points>
   );
 }
@@ -936,13 +889,17 @@ function ZoneBooth({ zone, sim, onZoneSelect }: { zone: (typeof SHOWROOM_ZONES)[
   const labels = use(LabelAnchors);
   const wallTexture = useMemo(() => (zone.id === 'embodied' ? boardTexture(['感知 — 激光雷达 · 摄像头', '决策 — 任务规划 · 避障', '执行 — 六轴机械臂 · 采摘'], '具身智能闭环') : null), [zone.id]);
   const kiosk = useMemo(() => (zone.id === 'agridex' ? kioskTexture() : null), [zone.id]);
+  useEffect(() => () => {
+    kiosk?.dispose();
+    wallTexture?.dispose();
+  }, [kiosk, wallTexture]);
   const center: [number, number, number] =
     zone.id === 'diagnosis' ? [16.5, 0, -10] : zone.id === 'embodied' ? [-16.5, 0, -10] : [16.5, 0, 10];
   return (
-    <group position={center}>
-      <mesh position={[0, 0.008, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-        <circleGeometry args={[3.4, 40]} />
-        <meshStandardMaterial color="#a98f63" roughness={1} />
+    <group position={[center[0], terrainHeight(center[0], center[2]) + .14, center[2]]}>
+      <mesh position={[0, -.18, 0]} receiveShadow>
+        <cylinderGeometry args={[3.4, 3.52, .36, 64]} />
+        <meshStandardMaterial color="#c3b392" roughness={.87} />
       </mesh>
       <mesh position={[0, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]} onClick={() => onZoneSelect(zone.id)}>
         <ringGeometry args={[2.6, 2.85, 48]} />
@@ -1014,9 +971,34 @@ function ZoneBooth({ zone, sim, onZoneSelect }: { zone: (typeof SHOWROOM_ZONES)[
 /* Camera + drive rig                                                */
 /* ---------------------------------------------------------------- */
 
-function CameraRig({ sim, weather, quality, onPosition, onAutopilotArrived }: Pick<ShowroomSceneProps,
-  'sim' | 'weather' | 'quality' | 'onPosition' | 'onAutopilotArrived'>) {
-  const { camera } = useThree();
+function CameraRig({ sim, weather, inspect, quality, onPosition, onAutopilotArrived, geometry }: Pick<ShowroomSceneProps,
+  'sim' | 'weather' | 'quality' | 'inspect' | 'onPosition' | 'onAutopilotArrived'> & { geometry: DrivingModel['geometry'] }) {
+  const { camera, gl, size } = useThree();
+  const reduced = useReducedMotion();
+  // Drive and inspection share a single render camera. The orbit controller
+  // changes only this local offset, never the vehicle's heading or speed.
+  const orbit = useMemo(() => new THREE.PerspectiveCamera(33, 1, .1, 300), []);
+  const rig = useRef<ReturnType<typeof attachInspectionOrbit> | null>(null);
+  useLayoutEffect(() => {
+    if (!inspect) return;
+    const distance = fieldDistance(size.width, size.height);
+    orbit.position.set(.97, .34, 1.09).setLength(distance)
+      .applyAxisAngle(new THREE.Vector3(0, 1, 0), Math.PI / 2 - sim.tractor.heading);
+    const handle = attachInspectionOrbit(orbit, gl.domElement);
+    const { controls } = handle;
+    controls.enablePan = false;
+    controls.enableDamping = !reduced;
+    controls.dampingFactor = orbitDamping();
+    controls.maxPolarAngle = Math.PI / 2 - .045;
+    controls.minDistance = 2;
+    controls.maxDistance = distance * 1.7;
+    controls.update();
+    rig.current = handle;
+    return () => {
+      rig.current = null;
+      handle.dispose();
+    };
+  }, [gl, orbit, inspect, reduced, sim, size.width, size.height]);
   const lastReport = useRef(0);
   const rapierRef = useRef<RapierVehicle | null>(null);
   const lookTarget = useRef(new THREE.Vector3(0, 1.2, 0));
@@ -1027,7 +1009,7 @@ function CameraRig({ sim, weather, quality, onPosition, onAutopilotArrived }: Pi
 
   useEffect(() => {
     let cancelled = false;
-    void createRapierVehicle(sim.tractor)
+    void createRapierVehicle(sim.tractor, geometry.offsets)
       .then((vehicle) => {
         if (cancelled) return vehicle.dispose();
         vehicle.setPose(sim.tractor);
@@ -1043,7 +1025,7 @@ function CameraRig({ sim, weather, quality, onPosition, onAutopilotArrived }: Pi
       rapierRef.current = null;
       sim.rapierReady = false;
     };
-  }, [sim]);
+  }, [sim, geometry]);
 
   useFrame((state, dt) => {
     const clampedDt = Math.min(Math.max(dt, 0.0001), 0.05);
@@ -1078,20 +1060,8 @@ function CameraRig({ sim, weather, quality, onPosition, onAutopilotArrived }: Pi
         }
       }
     }
-    const vehicle = rapierRef.current;
-    let next = sim.tractor;
-    // Field speed limit + wet/snow grip (see showroom-drive).
-    const params = FIELD_PARAMS;
     const grip = gripForWeather(weather.wet, weather.snow);
-    if (vehicle) {
-      const stepped = vehicle.step(input, clampedDt, { grip });
-      next = stepped.pose;
-      sim.tractor = next;
-    } else {
-      next = resolveCollision(stepVehicle(sim.tractor, input, clampedDt, params, { grip }), sim.tractor, TRACTOR_RADIUS);
-      sim.tractor = next;
-    }
-    sim.wheelSpin += (next.speed / 0.45) * clampedDt;
+    const next = advanceVehicle(sim, rapierRef, input, clampedDt, { grip, wheelBase: geometry.span });
     const heading = next.heading;
     const speedAbs = Math.abs(next.speed);
     const accel = (next.speed - prevSpeed.current) / Math.max(camDt, 0.001);
@@ -1107,22 +1077,32 @@ function CameraRig({ sim, weather, quality, onPosition, onAutopilotArrived }: Pi
     const desired = new THREE.Vector3(bx, height + terrainHeight(bx, bz), bz);
     const aim = new THREE.Vector3(next.x + Math.sin(heading) * 2.3,
       1.55 + terrainHeight(next.x, next.z) + pitchLook, next.z - Math.cos(heading) * 2.3);
-    if (!cameraReady.current) {
+    const centre = new THREE.Vector3(next.x, .77 + terrainHeight(next.x, next.z), next.z);
+    if (inspect) {
+      const controls = rig.current?.controls;
+      if (controls) {
+        controls.dampingFactor = orbitDamping(dt);
+        controls.update(camDt);
+        controls.dampingFactor = orbitDamping();
+      }
+      aim.copy(centre);
+      desired.copy(centre).add(orbit.position);
+    }
+    const persp = camera as THREE.PerspectiveCamera;
+    const fov = inspect ? 33 : 55 + Math.min(8, speedAbs * .9);
+    const snap = !cameraReady.current || !!reduced;
+    if (snap) {
       cameraReady.current = true;
       camera.position.copy(desired);
       lookTarget.current.copy(aim);
     } else {
-      camera.position.lerp(desired, 1 - Math.exp(-camDt * 3.5));
+      // Move around the machine on a change of view, never through it.
+      slewCamera(camera.position, desired, centre, 1 - Math.exp(-camDt * (inspect ? 17 : 6.7)));
+      lookTarget.current.lerp(aim, 1 - Math.exp(-camDt * 8));
     }
-    // Smooth the look target too: looking straight at the live pose
-    // while the camera lagged behind made the view whip and shake
-    // whenever the tractor turned or the Rapier pose jittered.
-    lookTarget.current.lerp(aim, 1 - Math.exp(-camDt * 8));
     camera.lookAt(lookTarget.current);
-    const persp = camera as THREE.PerspectiveCamera;
-    const targetFov = 55 + Math.min(8, speedAbs * 0.9);
-    if (Math.abs(persp.fov - targetFov) > 0.1) {
-      persp.fov += (targetFov - persp.fov) * Math.min(1, camDt * 3);
+    if (Math.abs(persp.fov - fov) > .01) {
+      persp.fov = snap ? fov : THREE.MathUtils.lerp(persp.fov, fov, 1 - Math.exp(-camDt * 7));
       persp.updateProjectionMatrix();
     }
     if (sunRef.current) sunRef.current.intensity = 2.1 * weather.sun;
@@ -1142,7 +1122,7 @@ function CameraRig({ sim, weather, quality, onPosition, onAutopilotArrived }: Pi
       <directionalLight ref={sunRef} position={SUN_POSITION} color="#fff1d5" intensity={2.1}
         castShadow={QUALITY_TIERS[quality].shadows} shadow-mapSize-width={2048} shadow-mapSize-height={2048}
         shadow-camera-left={-36} shadow-camera-right={36} shadow-camera-top={30} shadow-camera-bottom={-30}
-        shadow-camera-far={95} shadow-normalBias={0.075} shadow-bias={-0.0003} />
+        shadow-camera-far={95} shadow-normalBias={.026} shadow-bias={-.00019} />
       <hemisphereLight ref={hemiRef} args={['#e8f0f4', '#8a7a5a', 0.7]} />
     </>
   );
@@ -1154,28 +1134,37 @@ function CameraRig({ sim, weather, quality, onPosition, onAutopilotArrived }: Pi
 
 export interface ShowroomSceneProps {
   sim: SimState;
+  machineId: FieldTractor;
+  inspect: boolean;
+  sensors: boolean;
   weather: BlendedWeather;
   quality: QualityId;
+  paused: boolean;
   photoRequest: number;
   onPosition: (x: number, z: number, speedKmh: number) => void;
-  onProgress: (progress: number) => void;
+  onReady: () => void;
+  onLost: () => void;
   onAutopilotArrived: (id: ZoneId) => void;
   onPartSelect: (id: string) => void;
   onZoneSelect: (id: ZoneId) => void;
 }
 
-function ProgressReporter({ onProgress }: { onProgress: (progress: number) => void }) {
-  const { progress, active } = useProgress();
-  useEffect(() => {
-    onProgress(active ? progress : 100);
-  }, [progress, active, onProgress]);
-  return null;
-}
-
-function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProgress, onZoneSelect, onAutopilotArrived }: ShowroomSceneProps) {
+function SceneContents({ asset, pixels, machineId, sim, weather, quality, inspect, sensors, photoRequest,
+  onPosition, onReady, onLost, onZoneSelect, onAutopilotArrived }: ShowroomSceneProps & { asset: FieldModel; pixels: Uint16Array | null }) {
+  const machine = useMemo(() => fieldTractor(asset.source, machineId), [asset, machineId]);
+  // Use the gallery's short index buffers during travel. Stationary inspection
+  // and export always use the complete geometry.
+  useFrame(() => asset.detail(!inspect && Math.abs(sim.tractor.speed) > .03));
   const { gl, scene, camera } = useThree();
+  useLayoutEffect(() => installSceneLighting(scene), [scene]);
   const farmGroundTex = useMemo(() => canvasTexture(2048, 2048, paintFarmGround), []);
+  const relief = useMemo(() => soilRelief(), []);
   const terrain = useMemo(() => farmGroundGeometry(), []);
+  useEffect(() => () => {
+    relief.dispose();
+    farmGroundTex.dispose();
+    terrain.dispose();
+  }, [farmGroundTex, terrain, relief]);
   const photoRef = useRef(0);
   const tier = QUALITY_TIERS[quality];
   // Snow accumulation: builds slowly while it snows (~50 s to full
@@ -1205,6 +1194,7 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
       groundMat.current.color.setRGB(r + (1 - r) * sn * 0.7, r + (1 - r) * sn * 0.7, r + (1 - r) * sn * 0.65);
     }
     snowCoverMaterial.opacity = sn * 0.85;
+    snowCoverMaterial.visible = sn > .001;
   });
 
   useEffect(() => {
@@ -1225,8 +1215,8 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
 
   useEffect(() => {
     gl.shadowMap.enabled = tier.shadows;
-    gl.toneMapping = THREE.ACESFilmicToneMapping;
-    gl.toneMappingExposure = 1.05;
+    gl.toneMapping = tier.post === 'none' ? THREE.AgXToneMapping : THREE.NoToneMapping;
+    gl.toneMappingExposure = 1.14;
   }, [gl, tier]);
 
   // 4K still capture: render once at 3840×2160, download, restore.
@@ -1236,12 +1226,17 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
     const prevSize = new THREE.Vector2();
     gl.getSize(prevSize);
     const prevRatio = gl.getPixelRatio();
+    const prevTone = gl.toneMapping;
+    const prevClear = gl.autoClear;
     const camera2 = camera as THREE.PerspectiveCamera;
     const prevAspect = camera2.aspect;
     // Snapshot the frame during the same task as render. No persistent
     // drawing buffer or full-resolution render loop is needed for export.
     try {
+      gl.toneMapping = THREE.AgXToneMapping;
+      gl.autoClear = true;
       gl.setPixelRatio(1);
+      asset.detail(false);
       gl.setSize(3840, 2160, false);
       camera2.aspect = 3840 / 2160;
       camera2.updateProjectionMatrix();
@@ -1253,20 +1248,21 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
         a.href = url;
         a.download = `agridx-showroom-4k-${photoRequest}.png`;
         a.click();
-        URL.revokeObjectURL(url);
+        window.setTimeout(() => URL.revokeObjectURL(url), 1000);
       }, 'image/png');
     } finally {
+      gl.toneMapping = prevTone;
+      gl.autoClear = prevClear;
       gl.setPixelRatio(prevRatio);
       gl.setSize(prevSize.x, prevSize.y, false);
       camera2.aspect = prevAspect;
       camera2.updateProjectionMatrix();
     }
-  }, [photoRequest, gl, scene, camera]);
+  }, [photoRequest, gl, scene, camera, asset]);
 
   return (
     <>
-      <ProgressReporter onProgress={onProgress} />
-      <CameraRig sim={sim} weather={weather} quality={quality} onPosition={onPosition} onAutopilotArrived={onAutopilotArrived} />
+      <CameraRig geometry={machine.geometry} sim={sim} weather={weather} inspect={inspect} quality={quality} onPosition={onPosition} onAutopilotArrived={onAutopilotArrived} />
       <SkyDome weather={weather} />
       <Clouds weather={weather} />
       <Precipitation weather={weather} quality={quality} />
@@ -1276,77 +1272,63 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
       <DustPuffs sim={sim} weather={weather} />
       {/* Farm ground: textured soil/grass with furrows + dirt track. */}
       <mesh geometry={terrain} receiveShadow>
-        <meshStandardMaterial ref={groundMat} map={farmGroundTex} bumpMap={farmGroundTex}
-          bumpScale={quality === 'low' ? 0 : 0.075} roughness={1} metalness={0} />
+        <meshStandardMaterial ref={groundMat} map={farmGroundTex} bumpMap={relief}
+          onBeforeCompile={finishGround} bumpScale={.018} roughness={1} metalness={0} />
       </mesh>
       {/* Snow cover over the whole field (opacity ramps with
           accumulation) — one uniform sheet. */}
       <mesh position={[0, 0.02, 0]} geometry={terrain} material={snowCoverMaterial} />
-      <GuideLine />
+      {!inspect && <GuideLine />}
       {/* Guide light strip along the track edges */}
-      {[-3.2, 3.2].map((z) => (
+      {!inspect && [-3.2, 3.2].map((z) => (
         <mesh key={z} position={[0, 0.015, z]} rotation={[-Math.PI / 2, 0, 0]}>
           <planeGeometry args={[40, 0.08]} />
           <meshBasicMaterial color="#7ad7ff" transparent opacity={0.8} />
         </mesh>
       ))}
-      {/* T70 centre stage */}
-      <Suspense fallback={null}>
-        <T70 sim={sim} snow={snow} />
-      </Suspense>
+      <Tractor machine={machine} pixels={pixels} machineId={machineId} sim={sim} snow={snow} weather={weather} sensors={sensors} />
       {SHOWROOM_ZONES.filter((z) => z.id !== 'tractor').map((zone) => (
         <ZoneBooth key={zone.id} zone={zone} sim={sim} onZoneSelect={onZoneSelect} />
       ))}
-      {/* Post: full on high, bloom only on medium, none on low. */}
-      {tier.post === 'full' && (
-        <EffectComposer multisampling={4}>
-          <N8AO aoRadius={1.4} distanceFalloff={1} intensity={0.85} />
-          <Bloom intensity={0.35} luminanceThreshold={0.85} luminanceSmoothing={0.2} mipmapBlur />
-        </EffectComposer>
-      )}
-      {tier.post === 'bloom' && (
-        <EffectComposer multisampling={0}>
-          <Bloom intensity={0.3} luminanceThreshold={0.85} luminanceSmoothing={0.2} mipmapBlur />
-        </EffectComposer>
-      )}
+      <FieldRender sim={sim} inspect={inspect} quality={quality} onReady={onReady} onLost={onLost} />
     </>
   );
 }
 
-// Keep each dot on the measured part. Offset only its text, with one
-// quadrant for each of the four close sensor positions on the T70.
-const labelSide: Record<string, string> = {
-  gps_antenna: 'beidou', sensor_roof_l: 'roof-l', sensor_roof_r: 'roof-r', battery_box: 'battery',
-};
-
 export default function ShowroomScene(props: ShowroomSceneProps) {
   const tier = QUALITY_TIERS[props.quality];
-  const labels = useMemo(() => createLabelAnchors(), []);
+  const dpr = useSyncExternalStore(watchViewport, () =>
+    fieldPixelRatio(props.quality, window.innerWidth, window.innerHeight, window.devicePixelRatio), () => 1);
+  const labels = useMemo(() => createLabelAnchors(props.machineId), [props.machineId]);
   const zh = useLang() === 'zh';
+  const asset = useFieldModel(props.machineId);
+  const pixels = useStudioLight();
+  if (!asset || pixels === undefined) return null;
   return (
     <>
       <Canvas
-        dpr={tier.pixelRatio}
+        frameloop={props.paused ? 'never' : 'always'}
+        dpr={dpr}
         shadows={tier.shadows}
         gl={{ antialias: true }}
         camera={{ fov: 55, near: 0.1, far: 400 }}
         style={{ touchAction: 'none' }}
       >
         <LabelAnchors value={labels}>
-          <SceneContents {...props} />
-          <ProjectLabels />
+          <Suspense fallback={null}><SceneContents {...props} asset={asset} pixels={pixels} /></Suspense>
         </LabelAnchors>
       </Canvas>
-      {SHOWROOM_ZONES.map(zone => (
+      {!props.inspect && SHOWROOM_ZONES.map(zone => (
         <div key={zone.id} ref={labels.get(zone.id)?.label} className="showroom-projection showroom-zone-tag"
           style={{ borderColor: zone.color }}>{zh ? zone.zh : zone.en}</div>
       ))}
-      {sensorParts.map(part => (
+      {props.sensors && fieldParts(props.machineId).map(part => (
         <div key={part.id} ref={labels.get(part.id)?.label} className="showroom-projection showroom-hotspot-anchor">
           <button type="button" className="showroom-hotspot-dotbtn" title={zh ? part.zh : part.en}
             aria-label={zh ? part.zh : part.en} onClick={() => props.onPartSelect(part.id)}>
+            <span className="showroom-hotspot-line" ref={labels.get(part.id)?.leader} />
             <span className="showroom-hotspot-dot" />
-            <span className={`showroom-hotspot-label showroom-hotspot-label--${labelSide[part.id]}`}>{zh ? part.zh : part.en}</span>
+            <span className="showroom-hotspot-label" ref={labels.get(part.id)?.text}>{zh ? part.zh : part.en}</span>
           </button>
         </div>
       ))}
